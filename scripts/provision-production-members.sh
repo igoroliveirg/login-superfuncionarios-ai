@@ -50,7 +50,7 @@ csv=$(find "$release_dir" -path '*/.secrets/confirmed-members.csv' -print -quit)
 docker cp "$migration" supabase-db:/tmp/member-magic.sql
 docker cp "$csv" supabase-db:/tmp/confirmed-members.csv
 docker exec supabase-db psql -X -U supabase_admin -d postgres -v ON_ERROR_STOP=1 -f /tmp/member-magic.sql >/dev/null
-docker exec supabase-db psql -X -U supabase_admin -d postgres -v ON_ERROR_STOP=1 <<'SQL' >/dev/null
+docker exec -i supabase-db psql -X -U supabase_admin -d postgres -v ON_ERROR_STOP=1 <<'SQL' >/dev/null
 create temporary table incoming_member_access (
   email text,
   full_name text,
@@ -111,7 +111,7 @@ if failed:
     raise SystemExit(1)
 PY
 
-docker exec supabase-db psql -X -U supabase_admin -d postgres -v ON_ERROR_STOP=1 <<'SQL' >/dev/null
+docker exec -i supabase-db psql -X -U supabase_admin -d postgres -v ON_ERROR_STOP=1 <<'SQL' >/dev/null
 insert into public.member_profiles (id, full_name)
 select users.id, access.full_name
 from auth.users users
