@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#020a14">
+  <meta name="description" content="Área de membros da Imersão IA — transforme conhecimento em sistemas, escala e liberdade.">
+  <title>Imersão IA — Área de membros</title>
+  <link rel="stylesheet" href="assets/brand/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Pular para o conteúdo</a>
+
+  <section class="login" id="login" aria-labelledby="login-title">
+    <div class="login-story" aria-hidden="true">
+      <div class="login-brand"><img src="assets/brand/logo-imersao-ia.svg" alt=""></div>
+      <p class="eyebrow">A virada começa agora</p>
+      <h1>Não assista ao futuro.<br><em>Construa o seu.</em></h1>
+      <p>Uma jornada prática para transformar inteligência artificial em sistemas, escala e liberdade.</p>
+      <div class="signal"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="login-panel">
+      <form class="login-card" id="login-form">
+        <img class="login-logo" src="assets/brand/logo-imersao-ia.svg" alt="Imersão IA">
+        <p class="eyebrow">Área de membros</p>
+        <h2 id="login-title">Continue a sua evolução</h2>
+        <p class="muted">Acesso de demonstração. Use os dados abaixo.</p>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="username" value="demo@superfuncionarios.ai" required>
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" value="imersao2026" required>
+        <p class="form-error" id="login-error" role="alert" hidden>E-mail ou senha de demonstração incorretos.</p>
+        <button class="button button-primary button-wide" type="submit">Entrar na Imersão <span aria-hidden="true">→</span></button>
+        <p class="demo-note"><span class="status-dot"></span> Ambiente demonstrativo — sem dados pessoais ou cobrança</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="app" id="app" hidden>
+    <aside class="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#home" data-route="home" aria-label="Imersão IA — Início">
+        <img src="assets/brand/logo-imersao-ia.svg" alt="Imersão IA">
+      </a>
+      <nav class="nav-list">
+        <a href="#home" data-route="home"><span class="icon" style="--icon:url('assets/icons/home.svg')"></span>Início</a>
+        <a href="#courses" data-route="courses"><span class="icon" style="--icon:url('assets/icons/courses.svg')"></span>Cursos</a>
+        <a href="#explore" data-route="explore"><span class="icon" style="--icon:url('assets/icons/explore.svg')"></span>Explorar</a>
+        <a href="#progress" data-route="progress"><span class="icon" style="--icon:url('assets/icons/progress.svg')"></span>Progresso</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="copilot-mini" type="button" data-copilot>
+          <img src="assets/images/ui/copilot-orb.svg" alt="">
+          <span><strong>Copiloto IA</strong><small>Pronto para ajudar</small></span>
+        </button>
+        <button class="profile-mini" type="button" data-route-button="progress">
+          <span class="avatar">IO</span><span><strong>Igor Oliveira</strong><small>Minha evolução</small></span>
+        </button>
+      </div>
+    </aside>
+
+    <header class="topbar">
+      <a href="#home" data-route="home"><img src="assets/brand/mark-imersao-ia.svg" alt="Imersão IA"></a>
+      <div class="top-actions">
+        <button class="icon-button" type="button" data-search aria-label="Pesquisar"><span class="icon" style="--icon:url('assets/icons/search.svg')"></span></button>
+        <button class="avatar" type="button" data-route-button="progress" aria-label="Abrir meu progresso">IO</button>
+      </div>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section class="view" data-view="home" aria-labelledby="home-title">
+        <div class="home-heading">
+          <div><p class="eyebrow">Domingo, 24 de agosto</p><h1 id="home-title">Bom dia, Igor.</h1><p>Você não está fazendo um curso. Está construindo uma nova forma de operar.</p></div>
+          <div class="streak"><span class="icon" style="--icon:url('assets/icons/streak.svg')"></span><strong>7 dias</strong><small>em evolução</small></div>
+        </div>
+
+        <article class="hero-card">
+          <img class="hero-image" src="assets/images/courses/course-cosmovisao-ia.png" alt="Horizonte futurista dourado sobre uma cidade azul">
+          <div class="hero-shade"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Continue de onde parou · 42% concluído</p>
+            <h2>Cosmovisão da IA</h2>
+            <p>A mudança não é sobre ferramentas. É sobre enxergar o que a maioria ainda não consegue ver.</p>
+            <div class="lesson-line"><span class="chapter">03</span><span><small>Próxima aula · 18 min</small><strong>O fim do trabalho como conhecemos</strong></span></div>
+            <button class="button button-primary" type="button" data-open-lesson><span class="icon" style="--icon:url('assets/icons/play.svg')"></span>Continuar aula</button>
+          </div>
+          <div class="hero-progress" aria-label="42 por cento concluído"><span style="width:42%"></span></div>
+        </article>
+
+        <div class="section-heading"><div><p class="eyebrow">Seu mapa da virada</p><h2>Da visão à escala</h2></div><a href="#courses" data-route="courses">Ver jornada completa <span aria-hidden="true">→</span></a></div>
+        <div class="pathway" aria-label="Trilha de evolução">
+          <div class="path-line"><span style="width:36%"></span></div>
+          <article class="path-step done"><span class="path-number">01</span><div><small>Marco conquistado</small><h3>Despertar</h3><p>Entender a mudança</p></div></article>
+          <article class="path-step current"><span class="path-number">02</span><div><small>Você está aqui</small><h3>Visão</h3><p>Enxergar possibilidades</p></div></article>
+          <article class="path-step"><span class="path-number">03</span><div><small>Próximo marco</small><h3>Sistemas</h3><p>Construir a operação</p></div></article>
+          <article class="path-step"><span class="path-number">04</span><div><small>Destino</small><h3>Escala</h3><p>Multiplicar resultados</p></div></article>
+        </div>
+
+        <div class="home-grid">
+          <section class="surface action-list" aria-labelledby="today-title">
+            <p class="eyebrow">Para hoje</p><h2 id="today-title">Três movimentos. Uma virada.</h2>
+            <button type="button" data-open-lesson><span class="task-check active"></span><span><small>18 min · Aula</small><strong>O fim do trabalho como conhecemos</strong></span><span aria-hidden="true">→</span></button>
+            <button type="button" data-copilot><span class="task-check"></span><span><small>5 min · Reflexão</small><strong>Qual trabalho não deveria mais existir?</strong></span><span aria-hidden="true">→</span></button>
+            <button type="button" data-route-button="explore"><span class="task-check"></span><span><small>12 min · Caso real</small><strong>Como uma indústria criou 3 superfuncionários</strong></span><span aria-hidden="true">→</span></button>
+          </section>
+          <aside class="surface quote-card"><span class="quote-mark">“</span><blockquote>A IA não substitui pessoas. Pessoas com IA substituem pessoas sem IA.</blockquote><p>— A tese que guia sua jornada</p></aside>
+        </div>
+      </section>
+
+      <section class="view" data-view="courses" aria-labelledby="courses-title" hidden>
+        <div class="page-heading"><p class="eyebrow">Sua jornada</p><h1 id="courses-title">Aprenda na ordem que transforma.</h1><p>Cada trilha muda uma camada do seu negócio — da visão à operação exponencial.</p></div>
+        <div class="filter-row" role="group" aria-label="Filtrar cursos">
+          <button class="chip active" type="button" data-filter="all">Todos</button><button class="chip" type="button" data-filter="progress">Em andamento</button><button class="chip" type="button" data-filter="new">Para começar</button>
+        </div>
+        <div class="course-grid" id="course-grid">
+          <article class="course-card featured" data-status="progress"><img src="assets/images/courses/course-cosmovisao-ia.png" alt="Cidade futurista dourada"><div><p class="eyebrow">Trilha 01 · Em andamento</p><h2>Cosmovisão da IA</h2><p>Enxergue a ruptura antes de decidir quais ferramentas usar.</p><div class="card-meta"><span>8 aulas</span><span>42% concluído</span></div><div class="mini-progress"><span style="width:42%"></span></div><button class="button button-primary" type="button" data-open-lesson>Continuar</button></div></article>
+          <article class="course-card" data-status="new"><img src="assets/images/courses/course-lideranca-era-ia.png" alt="Líder diante de uma paisagem de dados"><div><p class="eyebrow">Trilha 02</p><h2>Liderança na era da IA</h2><p>Lidere pessoas e decisões quando a inteligência se torna abundante.</p><div class="card-meta"><span>7 aulas</span><span>1h 54min</span></div><button class="button button-secondary" type="button" data-open-course>Conhecer trilha</button></div></article>
+          <article class="course-card" data-status="new"><img src="assets/images/courses/course-ia-aplicada-empresa.png" alt="Arquitetura tecnológica aplicada a empresas"><div><p class="eyebrow">Trilha 03</p><h2>IA aplicada à empresa</h2><p>Escolha problemas reais e converta potencial em retorno.</p><div class="card-meta"><span>9 aulas</span><span>2h 26min</span></div><button class="button button-secondary" type="button" data-open-course>Conhecer trilha</button></div></article>
+          <article class="course-card" data-status="new"><img src="assets/images/courses/course-sistemas-inteligentes.png" alt="Rede de sistemas inteligentes conectados"><div><p class="eyebrow">Trilha 04</p><h2>Sistemas inteligentes</h2><p>Desenhe processos que aprendem e trabalham em conjunto.</p><div class="card-meta"><span>10 aulas</span><span>2h 48min</span></div><button class="button button-secondary" type="button" data-open-course>Conhecer trilha</button></div></article>
+          <article class="course-card" data-status="new"><img src="assets/images/courses/course-agentes-automacao.png" alt="Agentes digitais automatizando uma operação"><div><p class="eyebrow">Trilha 05</p><h2>Agentes & automação</h2><p>Crie superfuncionários para tarefas, decisões e rotinas.</p><div class="card-meta"><span>12 aulas</span><span>3h 12min</span></div><button class="button button-secondary" type="button" data-open-course>Conhecer trilha</button></div></article>
+          <article class="course-card" data-status="new"><img src="assets/images/courses/course-operacoes-exponenciais.png" alt="Operação empresarial em escala exponencial"><div><p class="eyebrow">Trilha 06</p><h2>Operações exponenciais</h2><p>Transforme ganho de eficiência em uma vantagem impossível de ignorar.</p><div class="card-meta"><span>8 aulas</span><span>2h 04min</span></div><button class="button button-secondary" type="button" data-open-course>Conhecer trilha</button></div></article>
+        </div>
+        <div class="empty-state" id="course-empty" hidden><h2>Nenhuma trilha aqui ainda.</h2><p>Troque o filtro para continuar explorando.</p></div>
+      </section>
+
+      <section class="view" data-view="explore" aria-labelledby="explore-title" hidden>
+        <div class="page-heading"><p class="eyebrow">Laboratório de possibilidades</p><h1 id="explore-title">Veja a IA funcionando no mundo real.</h1><p>Casos, experimentos e perguntas que encurtam a distância entre aprender e aplicar.</p></div>
+        <label class="search-box"><span class="icon" style="--icon:url('assets/icons/search.svg')"></span><span class="sr-only">Buscar casos e experimentos</span><input id="explore-search" type="search" placeholder="Busque um setor, problema ou possibilidade…"></label>
+        <div class="section-heading compact"><div><p class="eyebrow">Casos reais</p><h2>O impossível já está em produção.</h2></div></div>
+        <div class="case-grid" id="case-grid">
+          <article class="case-card" data-searchable="indústria operação qualidade superfuncionários"><img src="assets/images/cases/case-industria.png" alt="Linha de produção industrial automatizada"><div><span class="tag">Indústria</span><h2>Três superfuncionários que nunca param</h2><p>Da inspeção de qualidade ao planejamento de manutenção.</p><button type="button" data-case="Indústria">Abrir caso <span aria-hidden="true">→</span></button></div></article>
+          <article class="case-card" data-searchable="serviços atendimento comercial proposta"><img src="assets/images/cases/case-servicos.png" alt="Equipe de serviços usando inteligência artificial"><div><span class="tag">Serviços</span><h2>Da reunião à proposta em 11 minutos</h2><p>Uma operação comercial que aprende a cada conversa.</p><button type="button" data-case="Serviços">Abrir caso <span aria-hidden="true">→</span></button></div></article>
+          <article class="case-card" data-searchable="varejo estoque demanda cliente personalização"><img src="assets/images/cases/case-varejo.png" alt="Varejo conectado por dados e inteligência artificial"><div><span class="tag">Varejo</span><h2>Um negócio que prevê antes de reagir</h2><p>Demanda, estoque e experiência conectados por uma nova inteligência.</p><button type="button" data-case="Varejo">Abrir caso <span aria-hidden="true">→</span></button></div></article>
+        </div>
+        <div class="empty-state" id="explore-empty" hidden><h2>Nenhum caso encontrado.</h2><p>Tente uma busca mais ampla.</p></div>
+        <section class="experiment-band"><div><p class="eyebrow">Experimento da semana</p><h2>Elimine uma tarefa que ninguém deveria fazer.</h2><p>Em 15 minutos, transforme uma rotina repetitiva em um primeiro sistema inteligente.</p></div><button class="button button-primary" type="button" data-copilot>Começar com o copiloto</button></section>
+      </section>
+
+      <section class="view" data-view="progress" aria-labelledby="progress-title" hidden>
+        <div class="progress-hero"><div><p class="eyebrow">Sua evolução</p><h1 id="progress-title">Você já não pensa como pensava há 7 dias.</h1><p>Conhecimento só importa quando muda a forma como você enxerga, decide e constrói.</p></div><div class="progress-ring" role="img" aria-label="28 por cento da jornada concluída"><span>28%</span><small>da jornada</small></div></div>
+        <div class="evolution-grid">
+          <section class="surface timeline" aria-labelledby="timeline-title"><p class="eyebrow">Linha da evolução</p><h2 id="timeline-title">O que já mudou</h2>
+            <article class="timeline-item done"><span></span><div><small>18 de agosto</small><h3>Você reconheceu a ruptura</h3><p>Concluiu o marco Despertar e mapeou o impacto da IA no seu setor.</p></div></article>
+            <article class="timeline-item current"><span></span><div><small>Hoje</small><h3>Você está construindo visão</h3><p>3 de 8 aulas concluídas em Cosmovisão da IA.</p></div></article>
+            <article class="timeline-item"><span></span><div><small>Próximo</small><h3>Você desenhará seu primeiro sistema</h3><p>Um problema real, uma nova forma de operar.</p></div></article>
+          </section>
+          <aside class="surface profile-card"><span class="avatar avatar-large">IO</span><h2>Igor Oliveira</h2><p>Líder em evolução</p><dl><div><dt>Tempo de aprendizado</dt><dd>2h 36min</dd></div><div><dt>Aulas concluídas</dt><dd>11</dd></div><div><dt>Sequência atual</dt><dd>7 dias</dd></div></dl><button class="button button-secondary" type="button" id="logout">Sair da demonstração</button></aside>
+        </div>
+        <section class="surface achievements"><div class="section-heading compact"><div><p class="eyebrow">Marcos</p><h2>Provas de que você está avançando.</h2></div></div><div class="achievement-list"><article class="earned"><span class="icon" style="--icon:url('assets/icons/vision.svg')"></span><h3>Nova visão</h3><p>Primeiro módulo concluído</p></article><article class="earned"><span class="icon" style="--icon:url('assets/icons/streak.svg')"></span><h3>Consistência</h3><p>7 dias em evolução</p></article><article><span class="icon" style="--icon:url('assets/icons/systems.svg')"></span><h3>Construtor</h3><p>Crie seu primeiro sistema</p></article><article><span class="icon" style="--icon:url('assets/icons/scale.svg')"></span><h3>Exponencial</h3><p>Conclua toda a jornada</p></article></div></section>
+      </section>
+
+      <section class="view lesson-view" data-view="lesson" aria-labelledby="lesson-title" hidden>
+        <button class="back-link" type="button" data-route-button="home"><span aria-hidden="true">←</span> Voltar ao início</button>
+        <div class="lesson-layout">
+          <div>
+            <div class="video-shell" id="video-shell">
+              <img src="assets/images/courses/course-cosmovisao-ia.png" alt="Capa da aula O fim do trabalho como conhecemos">
+              <div class="video-overlay"><button class="play-button" type="button" id="play-toggle" aria-label="Reproduzir demonstração"><span class="icon" style="--icon:url('assets/icons/play.svg')"></span></button><p id="video-status">Prévia demonstrativa · 18 min</p></div>
+              <div class="video-controls" aria-label="Controles da demonstração"><span>03:42</span><div class="video-track"><span></span></div><span>18:06</span><button type="button" aria-label="Legendas"><span class="icon" style="--icon:url('assets/icons/captions.svg')"></span></button><button type="button" aria-label="Tela cheia"><span class="icon" style="--icon:url('assets/icons/fullscreen.svg')"></span></button></div>
+            </div>
+            <p class="eyebrow lesson-kicker">Cosmovisão da IA · Aula 03</p><h1 id="lesson-title">O fim do trabalho como conhecemos</h1><p class="lesson-lead">O trabalho não desaparece. Ele muda de lugar: da execução repetitiva para a construção de sistemas que ampliam o que só você sabe fazer.</p>
+            <div class="lesson-tabs" role="tablist" aria-label="Materiais da aula"><button role="tab" aria-selected="true" aria-controls="tab-content" data-tab="Resumo">Resumo</button><button role="tab" aria-selected="false" aria-controls="tab-content" data-tab="Transcrição">Transcrição</button><button role="tab" aria-selected="false" aria-controls="tab-content" data-tab="Notas">Minhas notas</button></div>
+            <div class="surface tab-content" id="tab-content"><h2>A ideia que muda tudo</h2><p>Quando inteligência deixa de ser escassa, o diferencial deixa de ser executar mais rápido. Passa a ser escolher melhor os problemas e desenhar sistemas que aprendem.</p><ul><li>Separe trabalho humano de execução repetitiva.</li><li>Use IA para multiplicar julgamento, não apenas cortar tempo.</li><li>Comece pelo gargalo que limita o crescimento hoje.</li></ul></div>
+          </div>
+          <aside class="lesson-sidebar">
+            <div class="surface module-list"><div><p class="eyebrow">Módulo 01</p><h2>A ruptura</h2><p>3 de 8 aulas</p><div class="mini-progress"><span style="width:42%"></span></div></div>
+              <button class="done" type="button"><span>01</span><span><small>12 min</small><strong>O mundo mudou silenciosamente</strong></span><span class="icon" style="--icon:url('assets/icons/check.svg')"></span></button>
+              <button class="done" type="button"><span>02</span><span><small>16 min</small><strong>Inteligência deixou de ser escassa</strong></span><span class="icon" style="--icon:url('assets/icons/check.svg')"></span></button>
+              <button class="active" type="button"><span>03</span><span><small>18 min</small><strong>O fim do trabalho como conhecemos</strong></span><span class="icon" style="--icon:url('assets/icons/play.svg')"></span></button>
+              <button type="button"><span>04</span><span><small>14 min</small><strong>A empresa que aprende</strong></span><span class="icon" style="--icon:url('assets/icons/lock.svg')"></span></button>
+            </div>
+            <button class="button button-primary button-wide" type="button" id="complete-lesson">Marcar aula como concluída</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <nav class="mobile-nav" aria-label="Navegação móvel">
+      <a href="#home" data-route="home"><span class="icon" style="--icon:url('assets/icons/home.svg')"></span>Início</a><a href="#courses" data-route="courses"><span class="icon" style="--icon:url('assets/icons/courses.svg')"></span>Cursos</a><a href="#explore" data-route="explore"><span class="icon" style="--icon:url('assets/icons/explore.svg')"></span>Explorar</a><a href="#progress" data-route="progress"><span class="icon" style="--icon:url('assets/icons/profile.svg')"></span>Perfil</a>
+    </nav>
+  </div>
+
+  <dialog id="dialog"><button class="dialog-close" type="button" aria-label="Fechar">×</button><div id="dialog-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="small" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0v64" fill="none" stroke="#8FA2B8" stroke-opacity=".055"/></pattern>
+    <pattern id="large" width="256" height="256" patternUnits="userSpaceOnUse"><rect width="256" height="256" fill="url(#small)"/><path d="M256 0H0v256" fill="none" stroke="#F5B942" stroke-opacity=".045"/></pattern>
+    <radialGradient id="fade" cx="78%" cy="15%" r="72%"><stop stop-color="#F5B942" stop-opacity=".12"/><stop offset=".45" stop-color="#071525" stop-opacity=".04"/><stop offset="1" stop-color="#020A14" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#large)"/><rect width="1600" height="900" fill="url(#fade)"/>
+</svg>

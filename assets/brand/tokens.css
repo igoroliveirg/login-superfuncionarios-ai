@@ -1,0 +1,17 @@
+:root {
+  --immersao-bg: #020a14;
+  --immersao-surface: #071525;
+  --immersao-surface-raised: #0b1b2d;
+  --immersao-gold: #f5b942;
+  --immersao-gold-deep: #d99a2b;
+  --immersao-cream: #f5ebdd;
+  --immersao-muted: #8fa2b8;
+  --immersao-cyan: #20d6c7;
+  --immersao-border: rgba(245, 185, 66, 0.38);
+  --immersao-radius-sm: 12px;
+  --immersao-radius-md: 20px;
+  --immersao-radius-lg: 28px;
+  --immersao-shadow: 0 24px 80px rgba(0, 0, 0, 0.44);
+  --immersao-font-ui: Inter, Arial, Helvetica, sans-serif;
+  --immersao-font-display: Georgia, "Times New Roman", serif;
+}
