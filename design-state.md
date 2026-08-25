@@ -26,11 +26,20 @@
 
 ## Dívida conhecida
 
-- DD-001: autenticação real ainda não conectada.
-- DD-002: catálogo e progresso usam dados de demonstração.
+- DD-001 resolvida: autenticação real conectada ao Supabase Auth, com sessão renovável e recuperação de senha.
+- DD-002 resolvida: catálogo, matrículas, progresso, notas, favoritos e perfil persistem no Supabase com RLS.
+- DD-003: os 24 conteúdos funcionam como aulas em leitura até que URLs dos vídeos oficiais sejam fornecidas.
 
-## Questões para a integração real
+## Integrações futuras
 
-- Provedor de identidade dos alunos.
-- Plataforma de vídeo e origem do catálogo.
-- Regras de acesso, compra e expiração.
+- Plataforma de vídeo e URLs das aulas oficiais.
+- Automação de matrícula após compra; hoje novos usuários autorizados recebem as trilhas publicadas.
+- CMS administrativo para edição de catálogo; a operação atual usa o banco e a migração versionada.
+
+## Arquitetura entregue
+
+- Frontend estático em Vercel, sem dependências de runtime.
+- Supabase Auth para login, renovação de sessão e recuperação de senha.
+- PostgREST com nove tabelas `member_*`, políticas RLS e trigger de perfil/matrícula.
+- Catálogo inicial: 6 cursos, 12 módulos, 24 aulas e 3 casos.
+- Progresso, posição do vídeo, notas, favoritos, meta semanal e perfil sincronizados por aluno.

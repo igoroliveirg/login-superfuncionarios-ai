@@ -1,0 +1,91 @@
+(() => {
+  const { supabaseUrl, supabaseAnonKey, siteUrl } = window.MEMBER_CONFIG;
+  const sessionKey = 'immersao-member-session';
+  let session = null;
+
+  async function request(url, options = {}) {
+    const response = await fetch(url, options);
+    const text = await response.text();
+    const data = text ? JSON.parse(text) : null;
+    if (!response.ok) throw new Error(data?.msg || data?.message || data?.error_description || 'Não foi possível concluir esta ação.');
+    return data;
+  }
+
+  async function auth(path, method = 'POST', body, token) {
+    return request(`${supabaseUrl}/auth/v1/${path}`, {
+      method,
+      headers: {
+        apikey: supabaseAnonKey,
+        Authorization: `Bearer ${token || supabaseAnonKey}`,
+        'Content-Type': 'application/json'
+      },
+      body: body ? JSON.stringify(body) : undefined
+    });
+  }
+
+  function saveSession(value) {
+    session = value;
+    if (value) {
+      value.expires_at ||= Date.now() + value.expires_in * 1000;
+      localStorage.setItem(sessionKey, JSON.stringify(value));
+    } else localStorage.removeItem(sessionKey);
+    return session;
+  }
+
+  async function refresh() {
+    if (!session?.refresh_token) return null;
+    try {
+      return saveSession(await auth('token?grant_type=refresh_token', 'POST', { refresh_token: session.refresh_token }));
+    } catch {
+      return saveSession(null);
+    }
+  }
+
+  async function restore() {
+    try { session = JSON.parse(localStorage.getItem(sessionKey)); } catch { session = null; }
+    if (session && session.expires_at < Date.now() + 60_000) await refresh();
+    return session;
+  }
+
+  async function signIn(email, password) {
+    return saveSession(await auth('token?grant_type=password', 'POST', { email, password }));
+  }
+
+  async function signOut() {
+    if (session?.access_token) await auth('logout', 'POST', null, session.access_token).catch(() => {});
+    saveSession(null);
+  }
+
+  async function recover(email) {
+    return auth('recover', 'POST', { email, redirect_to: `${siteUrl}/` });
+  }
+
+  async function updatePassword(accessToken, password) {
+    return auth('user', 'PUT', { password }, accessToken);
+  }
+
+  async function rest(table, query = '', options = {}, retry = true) {
+    if (!session?.access_token) throw new Error('Sua sessão terminou. Entre novamente.');
+    const response = await fetch(`${supabaseUrl}/rest/v1/${table}${query ? `?${query}` : ''}`, {
+      ...options,
+      headers: {
+        apikey: supabaseAnonKey,
+        Authorization: `Bearer ${session.access_token}`,
+        'Content-Type': 'application/json',
+        ...(options.headers || {})
+      }
+    });
+    if (response.status === 401 && retry && await refresh()) return rest(table, query, options, false);
+    const text = await response.text();
+    const data = text ? JSON.parse(text) : null;
+    if (!response.ok) throw new Error(data?.message || 'Não foi possível carregar seus dados.');
+    return data;
+  }
+
+  const select = (table, query) => rest(table, query);
+  const patch = (table, query, body) => rest(table, query, { method: 'PATCH', headers: { Prefer: 'return=representation' }, body: JSON.stringify(body) });
+  const upsert = (table, conflict, body) => rest(table, `on_conflict=${encodeURIComponent(conflict)}`, { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=representation' }, body: JSON.stringify(body) });
+  const remove = (table, query) => rest(table, query, { method: 'DELETE' });
+
+  window.memberDb = { restore, signIn, signOut, recover, updatePassword, select, patch, upsert, remove, get session() { return session; } };
+})();
