@@ -1,0 +1,361 @@
+A gente acabou o setup.
+O que é o setup?
+Era o que precisava para rodar.
+E aí, existe uma coisa que é só vocês clicarem aqui ó, vocês estão vendo esse split?
+Vocês vão conseguir ver dois clouds, ou melhor, dois terminais.
+Tchau, tchau, Leandro.
+Até mais.
+Dois terminais.
+E aqui, o que vocês precisam fazer.
+Para ver o que vocês acabaram de criar?
+Eu vou colocar boom room dev.
+O que significa isso?
+BAN.
+A gente instalou, que era uma dependência.
+Run dev isso significa que eu quero.
+Ver esse aplicativo que a gente acabou de construir aqui o template né quero ver a casa sem mobília no modo desenvolvedor que é no meu computador não.
+No domínio no site então ó acabou de criar aqui ó localhost.
+Exatamente, quase todo mundo conhece esse localhost.
+Mas é só, de novo, clicar em command-click ou ctrl-click que você vai cair nosso projeto.
+Vamos ver se vai dar certo.
+Aqui vocês conseguem ver como se fossem os logs, ou seja, é o que está acontecendo por baixo dos panos.
+Se tiver erro no seu aplicativo.
+Você vai ver esse logado.
+Só que aqui deu certo.
+Ele falou que compilou e, como foi.
+A primeira vez, demorou bastante.
+Eu tenho o número dele, pode ficar tranquilo, pessoal.
+Mas aqui, funcionou, compilou.
+até agora já funcionou.
+Esse aqui é o nosso template que já está funcional.
+Esse aqui é a casa.
+Todo aquele código mostra exatamente isso aqui.
+Então, olha só, já tem uma primeira paginazinha.
+Não está bonita, mas ela existe.
+Em verde, porque eu queria.
+Eu consigo clicar em login, olha só que legal.
+Funciona.
+Não vai me desapontar.
+não vai dar certo porque a gente não colocou o localhost 3001, colocou o 3000 e também vai aparecer aqui.
+Get login deu erro interno do servidor.
+Aí você começa a desesperar.
+Não, vamos lá.
+Dentro das credenciais, a gente tinha aqui E essa que estava mostrando, eu tinha colocado que era para autorizar localhost 3000.
+Eu tenho que autorizar a outra que eu estou, que é a 3001.
+Porque a 3000 já estava usando em outro lugar.
+Isso não vai acontecer com vocês, tá gente?
+Mas, enfim.
+3001.
+Salvar.
+Alguém vai falar?
+Porque assim, não vai acontecer, mas se acontecer, aparecer aquele erro na página que a gente fez, você sugere que envia o erro direto aqui pro Claudio, tipo, me ajude, porque a gente não vai saber, mas eu não saberia de imediato.
+Que seria isso, eu ia precisar da ajuda.
+Mandaria direto pro chat que eu já tô desenvolvendo ou pro Maiá fora?
+Tipo, esse erro.
+Pro Claudio, inclusive, ele vai ter todo o contexto que ele precisa de responder pra...
+Consegui resolver o problema.
+Então, eu vou copiar esse erro aqui.
+E vou colocar assim.
+Eu acabei de executar o aplicativo e quando entrei na página de login eu tive este erro.
+Então, eu mandei aqui dentro.
+Realmente, está com esse erro mesmo.
+Eu mudei.
+O 3001 ainda está com esse erro.
+Aí ele vai checar o environment, que é onde ficam as senhas.
+A gente vai ver isso dentro das aulas.
+Mas aí ele está acabando de ver que é erro no próprio template.
+Que eu tinha criado para a aula, que ele precisa de ser de outra forma.
+Então ele já está buscando aqui todas as necessidades.
+mas isso aqui precisa de ser validado.
+Já mudei e olha só o que aconteceu.
+É porque eu passei a parte certa.
+Deixa eu recarregar.
+Ainda está com erro, mas é de hydration.
+Quando isso aqui aparecer, gente é comum de aparecer não fiquem apavorados que isso aqui é muito tranquilo de resolver é só eu reiniciar é como se fosse uma hidratação eu preciso de eu mudei o código eu preciso de atualizar ele para ver de novo então quando der.
+De novo provavelmente já vai resolver eu.
+Vou colocar aqui e perguntar isso foi.
+Resolvido porque provavelmente já foi resolvido era.
+Só problema de hidratação.
+Aí ele.
+Já vai identificar qualquer erro.
+Essa parte aqui não tem nada de mágico não.
+Isso aqui é bem tranquilo.
+A gente vai começar o workflow daqui a pouco.
+Acho que é melhor eu fazer uma aula separada, porque não sei se vocês vão aguentar pelo tempo.
+Mas se eu clicar em login, continuar.
+Com o Google, ele já vai funcionar.
+Com o Google, quer ver?
+Escolhi uma conta, eu vou selecionar minha conta, isso é aplicativo que a gente acabou de criar, tá?
+E continuar.
+Isso aqui já vai estar nosso banco de dados.
+Ele já vai receber, ai já tava querendo mudar as coisas, ele vai receber os dados de quem logou dentro do banco de dados.
+Então dentro do nosso banco de dados da Cloudflare, a gente vai ver justamente o o usuário, que é o lucas.grow.com, sendo criado.
+Lucas, uma dúvida aqui.
+Pode falar.
+Quando foi que você mesclou esse banco.
+De dados da Cloudflare?
+Já estava mesclado em banco de.
+Dados que está na Cloudflare, né?
+Isso.
+E quando foi que você puxou esse DD?
+Não, o aplicativo já tem o template.
+Então, quando eu conecto a minha conta da Cloudflare para receber os dados, com.
+O banco de dados, e eu conecto.
+A minha conta do Google, o fluxo de login do Google envia os dados para a Cloudflare.
+Então, pelo template e a minha conta do Google, ele já vê que a.
+Minha conta da Cloudflare...
+Isso.
+Entendi.
+E eu fiz o login com a.
+Conta da Cloudflare, que é onde está.
+O banco de dados, e quando eu configuro o Google, Então eu consigo automaticamente receber os dados do Google no meu banco de dados pelo aplicativo.
+Lucas, como é que tu tá em uma aplicação local e fazendo autorização pelo Google, já conectado com o servidor?
+Estou confundindo as coisas.
+Não, não, está certo.
+É que o servidor é o meu computador no modo desenvolvedor.
+Então, quando eu conecto o Google com cliente de autenticação, certo?
+E eu autorizei funcionar com o Localhost.
+Que é o meu computador.
+O Localhost é o meu computador, é a minha máquina.
+Eu iniciei o aplicativo dentro do meu.
+Computador, se você perceber aqui, Deixe-me iniciar de novo.
+Run dev.
+No modo desenvolvimento, ele está usando o local, ele está usando a minha máquina como base.
+Então, ele compila, quer dizer, o aplicativo ele carrega como se eu baixasse esse.
+Aplicativo no meu banco local, que é.
+Meu computador, que tem também banco de dados local de teste, igual da Cloudflare, isso já é pouco mais avançado, mas já respondendo tenho banco de dados desenvolvimento que fica dentro do meu computador então da mesma forma que no modo desenvolvimento o meu banco de dados ele é alimentado no modo de produção que eu colocasse num domínio que fosse a meuapplicative.com ele ia mandar direto pra Cloudflare.
+Mas aí no caso esse login do Google, ele digamos que é login fake, né?
+Porque você não está conectado com a autorização do Google porque você não está enviando dados para servidor na nuvem, né?
+Você está dentro da sua máquina, né?
+Essa que é a minha dúvida.
+É como se meu computador fosse a nuvem.
+Então, ele sim está funcionando perfeitamente com o Google e...
+o meu computador funciona como a nuvem, no modo desenvolvedor que é esse que eu estou é o Google funcionando mesmo e mandando os dados para o meu computador como se fosse a nuvem então no meu computador eu consigo receber aqui o callback do Google, e-mail, profile, eu já tenho todas.
+As informações beleza, ele está funcionando como.
+Servidor no caso exatamente ok E como.
+Vocês viram, deu erro aqui.
+Eu tentei logar com o Google e está com erro de configuração.
+Eu posso clicar em inspecionar e eu conseguiria ver aqui que está com alguns erros.
+No caso aqui, nem vou entrar nesse tópico aqui.
+Mas eu vou copiar esses erros aqui e vou explicar.
+Está funcionando perfeitamente.
+Quando eu tentei fazer o login com.
+O Google, com o Google, ele deu.
+erro de configuração.
+E esses foram os logs.
+Então, eu copiei e colei o resultado.
+Que eu tive aqui, porque realmente deu erro de configuração, não sei porque que deu esse erro.
+Isso é muito comum.
+Hidratação de novo.
+Mas ele consegue ver que tem.
+Erro no adaptador do banco de dados, que seria como se eu não pudesse adicionar uma informação no meu banco de dados por uma restrição.
+Ele já está mudando aqui.
+Eu entendi isso, então consigo acompanhar o raciocínio dele.
+E vou aceitando, de fato.
+Isso vocês não precisariam se preocupar, realmente ceder o contexto do que está acontecendo.
+Ele já vai corrigir.
+Você pode, se tiver dúvida, perguntar.
+Mas eu não entendi muito bem o que aconteceu.
+Pode me explicar?
+Tem até prompt para deixar essa situação palatável.
+Então, ele já corrigiu.
+Era uma coluna que tinha problema.
+E aí, agora vai dar certo.
+Eu vou recarregar a página e dar.
+login com o Google, usar a.
+Minha conta e espero que dê certo.
+Vamos ver.
+realmente não deu certo.
+Eu ainda estou no processo de garantir que a casa vá funcionar.
+Esse é o fluxo de correção de problema.
+Eu vou reiniciar de novo, porque eu.
+Fiz mudanças no código não preciso de.
+Fazer isso sempre, mas é...
+O que você aperta para reiniciar sem de fato reiniciar?
+Tipo, é o CTRL-C?
+CTRL-C e CTRL-C, duas vezes.
+Exatamente.
+E aí, ele tá explorando esse erro.
+Que deu com esquema como se.
+Fosse do Excel, que ele não tá aceitando que eu adicionasse campo específico lá dentro.
+Eu acho que ainda não resolveu, mas vamos lá.
+Vamos ver se está funcionando.
+Login.
+Vamos lá.
+Vamos ver.
+Se não der, realmente o cloud está trabalhando, mas só quero confirmar que deu certo.
+Não, realmente já está mudando o adaptador.
+Dos dados do banco de dados para que o login funcione.
+Pronto, pode falar.
+Eu ia falar que assim, nesse momento de construção de casa, eu acho melhor você esperar chegar o momento das aulas para eles.
+Sim, sim.
+Porque aí, se não vai confundir acho que vai confundir todo mundo, porque ele é muito complexo.
+É muito mais complexo usar o aplicativo do que fazer só site.
+Não tô conseguindo.
+Tava pouquinho baixo aqui.
+O que eu falei é que essa.
+Parte...
+Fica ai gente, pronto.
+Era isso.
+Pronto, graças a Deus.
+O que acontece?
+Foi template que eu construí agora né, pra gente testar e realmente eu.
+Errei em fazer o setup, porque eu.
+Queria que o setup fosse interativo, mas da vez que vocês forem usar, eu já vou ter corrigido a versão, o git, da versão que vocês vão instalar.
+Então a gente já consegue ver que.
+Quando vocês usarem, já tivemos uma experiência.
+De erros e correção de erros, mas quando vocês instalarem já vai estar funcionando dessa forma.
+Então a gente já consegue pegar aqui.
+Ó, Elfaria Phone, que é o meu.
+E-Mail, como você viu Renan, o Google.
+Realmente está aqui e tem o meu.
+Nome e ele me dá o template já funcionando que foi o template da própria plataforma diária de membros que eu construí.
+E aqui a gente já consegue ver Profile e Lightmo...
+Não tem nada, né?
+É aplicativo com o nome Vision.
+Que a gente vai conseguir construir o nosso Trello.
+Mas enfim...
+Eu falei com o Lucas que ele literalmente pegou a parte mais difícil pra fazer ao vivo, porque é a construção da casa, né?
+E, assim, site, por exemplo, teria sido pouco mais fácil pra você estar compartilhando uma visualização.
+É uma estrutura muito básica.
+Sim, sim.
+E eu não sei se vocês perceberam, a gente tem aplicativo que tem.
+Site e área funcional.
+Área autorizada e área não autorizada.
+Se eu fizer logout, olha só, vou.
+Fazer logout, vou tentar entrar no dashboard, tá?
+Provavelmente eu não vou conseguir.
+Tô na página.
+Essa aqui é a página do aplicativo.
+Eu vou tentar fazer o dashboard.
+Vamos ver o que acontece?
+Não, você tem que fazer o login, meu irmão.
+É isso aí.
+Eu consegui fazer o login.
+Boa.
+Agora vamos para a parte que interessa.
+Hoje...
+pra ficar mais rápido, não vai passar mais de 20 minutos.
+Eu só vou mostrar workflow de como que a gente faria o Trello.
+Só de cabeça aqui, quero saber de vocês.
+Se fosse pra gente construir Trello aqui, o que vocês fariam?
+Primeira coisa, quero construir Trello.
+Cara, eu iria procurar ferramenta...
+e a configuração para o Cláudio me escutar e a partir disso eu ia começar a.
+Dar os comandos Eu ia para o GitHub achar o...
+Eu ia comentar, achar isso pelo menos.
+A estrutura de Kanban pronta, né?
+Boa!
+Isso é uma boa!
+Isso é a forma mais, vamos colocar assim, anti-burra de fazer realmente é encontrar pronto, né?
+A forma hardmode é o que o.
+Reachão falou, e tem no meio do caminho aí, que é o que eu gosto de usar para construir aplicativos personalizados.
+Mas sim pessoal, eu tenho certeza que.
+Tem uma versão do Trello open source.
+Então a gente pode colocar aqui no GitHub, o que eu faria?
+Open Trello open source.
+O que a gente vai achar?
+E aí eu vou colocar best match, vou colocar mais estrelas porque eu quero.
+Os que as pessoas mais favoritaram isso aqui é muito bom se não tivesse.
+repositório, clone do Trello por exemplo no Cloud Code você consegue tirar print e mandar pra ele replicar.
+Mais do que isso eu custa pra você mais do que isso agora você.
+Vai ficar de cara Porque essa é a parte que a cabeça explode.
+Primeiro, ótimo, parabéns pra quem falou Open Source realmente, pessoal.
+A gente entra aqui.
+Coisas importantes pra vocês usarem o GitHub.
+Primeira coisa, atualização.
+Quando que essa atualização foi feita?
+2025, outubro.
+Parece que tá pouco descuidado.
+Esse aqui foi feito 8 horas atrás.
+8 horas atrás é muito bom, né?
+tem quatro mil estrelas, que não é número baixo.
+Então, olha, interessante.
+E aí, normalmente, sempre que vocês entram.
+Aqui, vocês vão conseguir ver as características e olha só que bonitinho que fica.
+É isso aí.
+Maravilhoso.
+Ele já mostra tudo aqui, os detalhes no Readme.
+E eu vou mostrar duas coisas para vocês hoje que já vai adiantar a.
+Vida demais dar conta.
+A primeira é que sim, quem pensou no GitHub tá certo.
+Eu poderia pegar esse link dele e.
+Ao invés de clonar de novo, eu.
+Já tenho meu template.
+Eu vou fazer o seguinte, vou tirar.
+Essa primeira tela, vou adicionar outra limpa.
+Que eu gosto de ver as coisas.
+Vou colocar cloud, E aí, vocês já vão aprender uma coisa aí.
+Eu acabei de fechar aquela tela, né?
+Falei, nossa, perdi tudo que eu tinha conversado com o Claudio.
+Não.
+Barra, resume.
+Resumir.
+Resumir uma conversa prévia.
+Se você está em uma conversa maravilhosa e está entendendo tudo o que eu estou falando, beleza, você não perdeu, está em uma sessão.
+É como se fosse uma conversa no chat e você consegue abrir de novo.
+E aqui, Resumir, ele vai me mostrar qual conversa que eu quero resumir.
+E essa aqui foi a que eu acabei de conversar seis minutos atrás, está.
+Aqui, já apareceu de novo.
+Vou falar assim, olha, funcionou, agora temos projeto e eu gostaria de abrir uma tarefa, sim, uma tarefa, no seu.
+Modo de plano, pra gente fazer plano pra clonar o aplicativo Trello, ok?
+Não é só o aplicativo, eu quero.
+Clonar também a página dele.
+Para ser a nossa página principal de landing page.
+Eu quero clonar a página do Trello, chamando ele de Bellow.
+E eu quero que você use a sua extensão no Chrome para avaliar o.
+Aplicativo, mapear ele, e também utilize esse repositório que eu encontrei, que eu acho que é meio caminhão dado para você conseguir entender qual que é a estrutura.
+Por baixo dos panos, seja no back-end.
+Ou no front-end do nosso amado Belo.
+E aí, eu gravei isso e joguei pra cá.
+Vai transcrever em...
+Pronto!
+É...
+O...
+É...
+Vamos falar...
+Belo com dois L's, né?
+Belo.
+É...
+Deixa eu mudar aqui também porque.
+Eu quero deixar consistente.
+O repositório é esse aqui.
+E o trelo eu vou colocar aqui.
+E o site é tal.
+Tal.
+Só isso.
+Eu vou fazer uma coisa...
+O que é o repositório que você colou, Lucas?
+Aqui ó, o githubkambankam.
+É esse aqui que a gente tinha acabado de explorar.
+E a gente achou que tinha 4.
+Mil estrelas, foi atualizado há pouco tempo atrás.
+E ele tem exatamente a visão que o Henricão trouxe.
+Eu queria isso aqui, eu quero isso aqui desse jeito.
+Tá muito bom.
+Então, com isso, eu botei a base.
+Pra...
+criar meu plano.
+Então eu apertei Shift Tab.
+Quando você apertar Shift Tab, apareceu assim ó, Aceitar Edits.
+E ele apareceu Shift Tab pra mudar.
+Aí eu vou apertar de novo.
+Plano.
+No caso, Plan Mode.
+O que significa Plan Mode?
+Ele vai planejar.
+Ele não vai escrever código.
+Ele precisa criar plano, gente.
+Não adianta eu querer já começar assim, ó, faz isso, faz aquilo, você vai se dar muito mal.
+Pode até se dar bem, mas você.
+Vai demorar triplo de tempo.
+Aquela velha história de afiar o machado, isso aqui é realmente muito importante, criar plano.
+E aí, esse plano, existe modo do Cloud Code para planejar.
+Dei Enter.
+Eu já tinha instalado a extensão no.
+Google, e ele vai fazer algumas coisas pra mim.
+Então, vamos montar esse plano.
+Vou explorar três frentes paralelas.
+Codebase atual, Repositório do Kanban e o site do Trello.
+Então, vamos lá.
+Ele já começou e já está.

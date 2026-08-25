@@ -1,0 +1,945 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.000
+Boa pessoal, agora a gente vai começar de verdade.
+
+2
+00:00:03.140 --> 00:00:04.930
+Vamos instalar, configurar e botar o Cloud Code para rodar
+
+3
+00:00:04.930 --> 00:00:06.720
+no seu computador.
+
+4
+00:00:07.380 --> 00:00:08.970
+A gente precisa de garantir que você consiga colocar isso
+
+5
+00:00:08.970 --> 00:00:10.560
+na sua máquina
+
+6
+00:00:10.560 --> 00:00:13.060
+para poder usar o Cloud Code de verdade.
+
+7
+00:00:13.760 --> 00:00:16.270
+E já aviso para os iniciantes, não se assustem com
+
+8
+00:00:16.270 --> 00:00:18.780
+nada que vocês vão ver agora.
+
+9
+00:00:19.560 --> 00:00:21.640
+Eu sei quando você começa a abrir terminal e falar
+
+10
+00:00:21.640 --> 00:00:23.720
+CLI, Command.
+
+11
+00:00:24.680 --> 00:00:26.680
+Eu sei que alguns estão olhando e pensando, nossa, que
+
+12
+00:00:26.680 --> 00:00:28.680
+coisa.
+
+13
+00:00:28.680 --> 00:00:30.380
+fica tranquilo
+
+14
+00:00:30.380 --> 00:00:32.820
+muito fácil, muito direto
+
+15
+00:00:32.820 --> 00:00:35.340
+vou te mostrar exatamente como fazer
+
+16
+00:00:35.340 --> 00:00:37.080
+vou fazer literalmente
+
+17
+00:00:37.080 --> 00:00:39.140
+o que você faria se você estivesse
+
+18
+00:00:39.140 --> 00:00:40.600
+instalando isso pela primeira vez
+
+19
+00:00:40.600 --> 00:00:43.280
+então vamos falar de como resolver qualquer
+
+20
+00:00:43.280 --> 00:00:45.340
+bug, qualquer problema de setup
+
+21
+00:00:45.340 --> 00:00:47.180
+é muito fácil e é muito mais fácil
+
+22
+00:00:47.180 --> 00:00:48.780
+resolver com o que? com IA
+
+23
+00:00:48.780 --> 00:00:50.980
+então vamos começar com
+
+24
+00:00:50.980 --> 00:00:53.400
+a instalação, vamos falar dos requisitos
+
+25
+00:00:53.400 --> 00:00:54.480
+do sistema
+
+26
+00:00:54.480 --> 00:00:57.100
+o legal do Cloud Code de novo
+
+27
+00:00:57.100 --> 00:00:59.080
+é porque ele é muito leve
+
+28
+00:00:59.080 --> 00:01:01.280
+e o negócio
+
+29
+00:01:01.280 --> 00:01:02.800
+é que ele roda direto
+
+30
+00:01:02.800 --> 00:01:04.340
+na maioria dos seus computadores
+
+31
+00:01:04.340 --> 00:01:07.200
+tem suporte para Mac, Linux
+
+32
+00:01:07.200 --> 00:01:09.120
+Windows, você não precisa de um
+
+33
+00:01:09.120 --> 00:01:10.780
+computador super potente, hoje em dia
+
+34
+00:01:10.780 --> 00:01:13.040
+você vai conseguir instalar o Cloud Code
+
+35
+00:01:13.040 --> 00:01:14.180
+você só precisa de Git
+
+36
+00:01:14.180 --> 00:01:17.080
+não precisa de mais nada
+
+37
+00:01:17.080 --> 00:01:18.600
+a Antropic tem
+
+38
+00:01:18.600 --> 00:01:21.040
+um instalador que vai resolver tudo
+
+39
+00:01:21.040 --> 00:01:22.840
+para você, vai ser muito tranquilo
+
+40
+00:01:22.840 --> 00:01:25.380
+por algum motivo, se tiver algum problema
+
+41
+00:01:25.380 --> 00:01:27.300
+de novo, você vai me ouvir
+
+42
+00:01:27.300 --> 00:01:29.460
+isso repetir muito nesse curso
+
+43
+00:01:29.460 --> 00:01:31.360
+mas é tipo um mantra
+
+44
+00:01:31.360 --> 00:01:33.360
+hoje, então acostuma
+
+45
+00:01:33.360 --> 00:01:35.640
+comigo falando esse tempo todo, se você encontrar qualquer erro
+
+46
+00:01:35.640 --> 00:01:37.720
+vai aparecer alguma mensagem de erro
+
+47
+00:01:37.720 --> 00:01:39.360
+feia
+
+48
+00:01:39.360 --> 00:01:40.360
+no seu terminal
+
+49
+00:01:40.360 --> 00:01:43.180
+se der errado, vai acontecer
+
+50
+00:01:43.180 --> 00:01:45.300
+com bem pouquíssimos
+
+51
+00:01:45.300 --> 00:01:46.840
+de vocês, mas
+
+52
+00:01:46.840 --> 00:01:49.460
+para os que tiverem problema, vai lá, copia
+
+53
+00:01:49.460 --> 00:01:50.620
+tudo o que foi
+
+54
+00:01:50.620 --> 00:01:53.320
+joga dentro do seu chat de
+
+55
+00:01:53.320 --> 00:01:55.360
+IA favorito, pega esse erro, copia
+
+56
+00:01:55.360 --> 00:01:56.160
+e cola direto lá.
+
+57
+00:01:57.040 --> 00:01:59.320
+Na maioria das vezes, vai ter a resposta
+
+58
+00:01:59.320 --> 00:02:00.720
+exata que você precisa.
+
+59
+00:02:01.680 --> 00:02:02.800
+Esses modelos são muito bons
+
+60
+00:02:02.800 --> 00:02:05.680
+em encontrar e resolver
+
+61
+00:02:05.680 --> 00:02:07.400
+bugs. Então, se aparecer essa
+
+62
+00:02:07.400 --> 00:02:09.440
+mensagem de erro feia, só copia
+
+63
+00:02:09.440 --> 00:02:10.940
+e cola no modelo de A,
+
+64
+00:02:11.220 --> 00:02:13.300
+dá um contexto que você está instalando o Cloud Code
+
+65
+00:02:13.300 --> 00:02:15.020
+para olhar para a documentação,
+
+66
+00:02:15.620 --> 00:02:17.440
+quase sempre vai resolver o problema. Só segue
+
+67
+00:02:17.440 --> 00:02:18.240
+as instruções de lá.
+
+68
+00:02:19.020 --> 00:02:21.660
+E pronto. Vocês têm esses professores
+
+69
+00:02:21.660 --> 00:02:23.400
+poderosíssimos, 24 horas
+
+70
+00:02:23.400 --> 00:02:24.560
+barra 7, então aproveita.
+
+71
+00:02:25.360 --> 00:02:30.800
+E, beleza, vão ser três passos muito fáceis, tá bom?
+
+72
+00:02:31.360 --> 00:02:34.700
+Isso aqui é para todos os dispositivos.
+
+73
+00:02:35.380 --> 00:02:37.370
+Passo 1, você vai rodar o comando de instalação, caso
+
+74
+00:02:37.370 --> 00:02:39.360
+você esteja vendo esse comando aqui.
+
+75
+00:02:39.620 --> 00:02:41.380
+Alguns de vocês estão pensando, ah, eu não faço ideia
+
+76
+00:02:41.380 --> 00:02:43.140
+do que está acontecendo.
+
+77
+00:02:43.860 --> 00:02:44.640
+Tivei falado disso.
+
+78
+00:02:45.240 --> 00:02:47.840
+Segundo, você faz CT, que é só mudar o diretório,
+
+79
+00:02:47.840 --> 00:02:50.440
+que é mudar a pasta.
+
+80
+00:02:50.440 --> 00:02:53.328
+um comando de linha do terminal para a pasta que
+
+81
+00:02:53.328 --> 00:02:56.216
+voc quer trabalhar com o cloud Mas isso n tem
+
+82
+00:02:56.216 --> 00:02:59.104
+a ver com a instala tem a ver com como
+
+83
+00:02:59.104 --> 00:03:01.993
+voc vai fazer o setup dele
+
+84
+00:03:03.993 --> 00:03:06.893
+Então, você tem um projeto, você vai começar a trabalhar
+
+85
+00:03:06.893 --> 00:03:09.793
+com o Cloud dentro desse projeto,
+
+86
+00:03:09.913 --> 00:03:11.903
+você vai dar um CD, que é mudar o diretório,
+
+87
+00:03:11.903 --> 00:03:13.893
+Change Directory.
+
+88
+00:03:13.893 --> 00:03:16.813
+E três, para iniciar o Cloud Code, você vai só
+
+89
+00:03:16.813 --> 00:03:19.733
+digitar Cloud no terminal,
+
+90
+00:03:19.733 --> 00:03:22.833
+depois de ter instalado e ele vai acordar.
+
+91
+00:03:23.053 --> 00:03:25.023
+E antes de continuar, vou falar um pouco sobre esses
+
+92
+00:03:25.023 --> 00:03:26.993
+comandos de instalação,
+
+93
+00:03:27.893 --> 00:03:30.883
+porque hoje o jeito recomendado de instalar é usando o
+
+94
+00:03:30.883 --> 00:03:33.873
+instalador nativo da Antropic.
+
+95
+00:03:34.873 --> 00:03:37.143
+No Mac ou no Linux, você vai colar isso aqui
+
+96
+00:03:37.143 --> 00:03:39.413
+no seu terminal que eu deixei até aqui.
+
+97
+00:03:39.413 --> 00:03:42.613
+no Windows é isso aqui
+
+98
+00:03:42.613 --> 00:03:43.893
+irm
+
+99
+00:03:43.893 --> 00:03:46.273
+https cloud.ai
+
+100
+00:03:46.273 --> 00:03:48.533
+install.ps1
+
+101
+00:03:48.533 --> 00:03:50.113
+irm.is
+
+102
+00:03:50.113 --> 00:03:52.553
+vou deixar embaixo aqui da descrição do vídeo
+
+103
+00:03:52.553 --> 00:03:54.173
+e o que esse comando faz?
+
+104
+00:03:54.293 --> 00:03:56.633
+ele vai baixar o script da Antropic
+
+105
+00:03:56.633 --> 00:03:58.213
+ou seja, ele vai
+
+106
+00:03:58.213 --> 00:04:00.633
+buscar um script
+
+107
+00:04:00.633 --> 00:04:02.533
+e vai instalar o Cloud Code
+
+108
+00:04:02.533 --> 00:04:04.033
+na sua máquina, simples
+
+109
+00:04:04.033 --> 00:04:05.953
+vantagem é que ele faz
+
+110
+00:04:05.953 --> 00:04:08.453
+tudo sozinho, ele vai sempre estar atualizado
+
+111
+00:04:08.453 --> 00:04:10.013
+você não precisa se preocupar com a versão.
+
+112
+00:04:10.013 --> 00:04:13.133
+Se você já usa Mac e prefere Homebrew,
+
+113
+00:04:14.193 --> 00:04:16.313
+e isso aí acho que pouquíssimos vão usar,
+
+114
+00:04:16.693 --> 00:04:18.043
+você pode usar a Brew Install, também vai estar na
+
+115
+00:04:18.043 --> 00:04:19.393
+descrição.
+
+116
+00:04:20.393 --> 00:04:23.493
+E, enfim, também funciona com o método antigo,
+
+117
+00:04:23.593 --> 00:04:25.213
+que foi o que eu instalei pela primeira vez,
+
+118
+00:04:25.833 --> 00:04:28.393
+que não vem ao caso, porque esse é o atualizado.
+
+119
+00:04:28.573 --> 00:04:31.243
+Depois de instalado, o Cloud vai deixar você delegar todo
+
+120
+00:04:31.243 --> 00:04:33.913
+tipo de tarefa para ele,
+
+121
+00:04:34.033 --> 00:04:35.693
+direto do terminal.
+
+122
+00:04:35.693 --> 00:04:39.623
+E aí, na instalação, eu vou recomendar que você use
+
+123
+00:04:39.623 --> 00:04:43.553
+o VS Code também.
+
+124
+00:04:44.173 --> 00:04:47.193
+Você usando o VS Code, o cloud vai funcionar lá
+
+125
+00:04:47.193 --> 00:04:50.213
+dentro e vai ser o creme do creme.
+
+126
+00:04:50.353 --> 00:04:54.833
+Vai funcionar perfeitamente dentro dos seus arquivos, você vai conseguir
+
+127
+00:04:54.833 --> 00:04:59.313
+resolver todos os problemas com o cloud instalado.
+
+128
+00:04:59.853 --> 00:05:02.393
+Então, é isso. Vamos para dentro, vamos instalar.
+
+129
+00:05:02.393 --> 00:05:10.573
+Então vamos fazer isso aqui entrar no computador.
+
+130
+00:05:10.573 --> 00:05:13.873
+Pesquisem aí, terminal ou Windows PowerShell, que é o terminal,
+
+131
+00:05:13.873 --> 00:05:17.173
+vai funcionar da mesma forma,
+
+132
+00:05:17.173 --> 00:05:19.053
+vai abrir isso aqui.
+
+133
+00:05:19.053 --> 00:05:22.883
+E aí eu tinha aberto a aba oficial do Cloud,
+
+134
+00:05:22.883 --> 00:05:26.713
+que está aqui, justamente para você já copiar
+
+135
+00:05:26.713 --> 00:05:30.093
+e colar, já deixei dentro do vídeo.
+
+136
+00:05:30.093 --> 00:05:34.783
+E aí, entrou aqui, Ana Júlia Macbook, e aí eu
+
+137
+00:05:34.783 --> 00:05:39.473
+colo, dou, return, enter, e ele já vai
+
+138
+00:05:39.473 --> 00:05:42.533
+buscar o script lá da Anthropic, certo?
+
+139
+00:05:42.533 --> 00:05:45.133
+Já vai instalar aqui dentro.
+
+140
+00:05:45.133 --> 00:05:50.990
+j t no setting up instalando native build latest vamos
+
+141
+00:05:50.990 --> 00:05:56.848
+l eu j tenho um problema ent com esse problema
+
+142
+00:05:56.848 --> 00:06:02.705
+o que voc faria
+
+143
+00:06:02.705 --> 00:06:07.795
+você viria aqui jogaria na internet, viria por exemplo no
+
+144
+00:06:07.795 --> 00:06:12.885
+Gemini e aí vamos entrar aqui dentro do Gemini
+
+145
+00:06:12.885 --> 00:06:15.445
+uma conversa, e o que você falaria?
+
+146
+00:06:15.685 --> 00:06:21.385
+Estou instalando o Cloud Code e tive esse erro.
+
+147
+00:06:22.865 --> 00:06:26.045
+Não consegui seguir.
+
+148
+00:06:26.865 --> 00:06:28.085
+Pode me ajudar?
+
+149
+00:06:29.285 --> 00:06:30.465
+Poderia ter usado qualquer outro.
+
+150
+00:06:31.405 --> 00:06:34.105
+Então eu digitaria isso, por exemplo, copiei e colei
+
+151
+00:06:34.105 --> 00:06:38.925
+lá do próprio terminal e ele já vai me responder.
+
+152
+00:06:39.085 --> 00:06:40.845
+Estou instalando o Cloud Code e tive esse erro.
+
+153
+00:06:41.005 --> 00:06:42.325
+Não consegui seguir. Pode me ajudar?
+
+154
+00:06:42.885 --> 00:06:45.375
+E aí ele já vai me ajudar com qual que
+
+155
+00:06:45.375 --> 00:06:47.865
+é o erro que aconteceu.
+
+156
+00:06:48.465 --> 00:06:50.365
+Esse é um erro, não é um erro grave.
+
+157
+00:06:50.465 --> 00:06:52.985
+A instalação funcionou, veja, funcionou, exatamente.
+
+158
+00:06:53.785 --> 00:06:57.175
+O aviso diz que o arquivo foi salvo em uma
+
+159
+00:06:57.175 --> 00:07:00.565
+pasta que não está na sua lista de atalhos automáticos.
+
+160
+00:07:01.285 --> 00:07:02.685
+O que você deve fazer agora?
+
+161
+00:07:03.065 --> 00:07:03.945
+Copiar isso aqui.
+
+162
+00:07:03.945 --> 00:07:08.375
+Ele vai adicionar essa pasta de instalação à configuração do
+
+163
+00:07:08.375 --> 00:07:12.805
+terminal para que o sistema saiba onde encontrar.
+
+164
+00:07:12.885 --> 00:07:15.145
+E aí depois funciona.
+
+165
+00:07:15.345 --> 00:07:16.265
+Então vamos testar.
+
+166
+00:07:18.185 --> 00:07:18.865
+Foi.
+
+167
+00:07:19.285 --> 00:07:20.445
+Agora eu vou cloud.
+
+168
+00:07:23.185 --> 00:07:24.145
+Vamos ver.
+
+169
+00:07:27.565 --> 00:07:28.245
+Resolvido.
+
+170
+00:07:29.145 --> 00:07:29.905
+Pronto, pessoal.
+
+171
+00:07:30.185 --> 00:07:31.405
+Cloud está instalado.
+
+172
+00:07:32.045 --> 00:07:34.345
+E aí com um tutorial de como resolver um problema
+
+173
+00:07:34.345 --> 00:07:36.645
+tão simples quanto esse.
+
+174
+00:07:36.645 --> 00:07:41.145
+E aí posso usar qual for o texto.
+
+175
+00:07:41.525 --> 00:07:44.365
+Eu seguiria no dark mode, que é o melhor.
+
+176
+00:07:46.165 --> 00:07:48.905
+Mas é isso, é só dar enter.
+
+177
+00:07:49.625 --> 00:07:54.225
+E aí a gente entra na parte de selecionar qual
+
+178
+00:07:54.225 --> 00:07:58.825
+seria a nossa forma de trabalhar dentro do Cloud Code.
+
+179
+00:07:59.245 --> 00:08:01.645
+E eu vou falar sobre isso daqui a pouquinho, sobre
+
+180
+00:08:01.645 --> 00:08:04.045
+os planos.
+
+181
+00:08:04.045 --> 00:08:07.395
+E não menos importante, depois de ter instalado o Cloud,
+
+182
+00:08:07.395 --> 00:08:10.745
+eu sugiro fortemente que você instale o VS Code.
+
+183
+00:08:11.245 --> 00:08:13.545
+Aqui já está pronto para o Mac, porque ele localiza.
+
+184
+00:08:14.005 --> 00:08:15.025
+Posso aceitar os cookies.
+
+185
+00:08:16.185 --> 00:08:18.145
+E aí, baixo aqui para Mac.
+
+186
+00:08:18.925 --> 00:08:23.025
+E ele já vai baixar aqui, sem problema nenhum, certo?
+
+187
+00:08:24.765 --> 00:08:26.625
+Baixou, clico nele.
+
+188
+00:08:27.685 --> 00:08:31.045
+Ele já vai me deixar funcionar.
+
+189
+00:08:34.045 --> 00:08:37.855
+copiando para aplicativos, e olha que beleza, vamos lá, vamos
+
+190
+00:08:37.855 --> 00:08:41.665
+lá, vamos lá,
+
+191
+00:08:44.725 --> 00:08:50.682
+foi Posso fechar aqui e j vou digitar Visual Studio
+
+192
+00:08:50.682 --> 00:08:56.638
+Code Posso clicar aqui e ele
+
+193
+00:08:56.638 --> 00:09:00.488
+já vai abrir, como vocês conseguirem ver aqui em baixo,
+
+194
+00:09:00.488 --> 00:09:04.338
+ele já vai abrir corretamente
+
+195
+00:09:04.338 --> 00:09:11.378
+dentro da pasta de home, do geral, posso abrir sim.
+
+196
+00:09:11.378 --> 00:09:18.918
+E vocês vão ver que essa é a imagem inicial.
+
+197
+00:09:19.838 --> 00:09:20.798
+Ele ainda não carregou.
+
+198
+00:09:24.838 --> 00:09:27.138
+Mas essa é a imagem inicial.
+
+199
+00:09:27.358 --> 00:09:29.405
+E ele já está aqui com a gente, que é
+
+200
+00:09:29.405 --> 00:09:31.451
+o Copilot da Microsoft, porque o VS Code é da
+
+201
+00:09:31.451 --> 00:09:33.498
+Microsoft.
+
+202
+00:09:34.498 --> 00:09:36.398
+E aí você pode colocar assim.
+
+203
+00:09:37.398 --> 00:09:38.558
+Vou usar.
+
+204
+00:09:39.518 --> 00:09:40.498
+Posso fazer o login.
+
+205
+00:09:40.498 --> 00:09:45.118
+sugiro que faça com o github com google, tanto faz,
+
+206
+00:09:45.118 --> 00:09:49.738
+vou fazer login com google, usar e-mail,
+
+207
+00:09:49.738 --> 00:10:00.028
+vou continuar, e aí já criou a conta para o
+
+208
+00:10:00.028 --> 00:10:10.318
+github também, vou autorizar,
+
+209
+00:10:10.318 --> 00:10:40.298
+Ele me volta e continua.
+
+210
+00:10:40.298 --> 00:10:42.318
+a tela, certo?
+
+211
+00:10:45.078 --> 00:10:46.858
+Se tiver o erro de GitHub,
+
+212
+00:10:47.198 --> 00:10:49.018
+se você tiver com a conta,
+
+213
+00:10:49.578 --> 00:10:50.818
+é só logar.
+
+214
+00:10:52.038 --> 00:10:52.958
+E eu posso tentar
+
+215
+00:10:52.958 --> 00:10:55.058
+de novo aqui, agora.
+
+216
+00:10:55.638 --> 00:10:56.678
+Tentar fazer o login.
+
+217
+00:10:58.358 --> 00:10:59.338
+Já estou mostrando
+
+218
+00:10:59.338 --> 00:11:01.478
+bom que deu todos os erros que poderiam dar, né?
+
+219
+00:11:04.478 --> 00:11:07.638
+E aí, agora já está funcionando.
+
+220
+00:11:07.638 --> 00:11:12.058
+sem problema você não vai usar o copilot
+
+221
+00:11:12.058 --> 00:11:13.178
+eu acredito
+
+222
+00:11:13.178 --> 00:11:16.158
+mas está aqui
+
+223
+00:11:16.158 --> 00:11:17.758
+e aí a gente vai trabalhar com isso daqui a
+
+224
+00:11:17.758 --> 00:11:19.358
+pouquinho
+
+225
+00:11:19.358 --> 00:11:20.738
+mas o que é interessante é que você pode vir
+
+226
+00:11:20.738 --> 00:11:22.118
+aqui
+
+227
+00:11:22.118 --> 00:11:24.158
+tem o terminal
+
+228
+00:11:24.158 --> 00:11:27.218
+e aí dentro do terminal vamos ver o que tem
+
+229
+00:11:27.218 --> 00:11:29.938
+a mesma coisa que aparecia aqui
+
+230
+00:11:29.938 --> 00:11:31.698
+certo?
+
+231
+00:11:32.498 --> 00:11:34.558
+então se você digitar cloud aqui
+
+232
+00:11:34.558 --> 00:11:37.258
+olha o que vai aparecer
+
+233
+00:11:37.258 --> 00:11:40.098
+já vai aparecer o cloud
+
+234
+00:11:40.098 --> 00:11:42.398
+para você confirmar que é no dark mode
+
+235
+00:11:42.398 --> 00:11:43.478
+para fazer o login
+
+236
+00:11:43.478 --> 00:11:46.358
+até aqui estamos instalados

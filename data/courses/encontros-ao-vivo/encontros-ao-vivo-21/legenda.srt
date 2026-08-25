@@ -1,0 +1,1251 @@
+1
+00:00:00,000 --> 00:00:02,067
+Lucas Faria: E aí eu vou conseguir testar o meu aplicativo com esse banco de dados local, em modo desenvolvimento, pra depois publicar na Cloudflare.
+
+2
+00:00:02,807 --> 00:00:05,707
+Lucas Faria: Então, pronto.
+
+3
+00:00:06,667 --> 00:00:09,647
+Lucas Faria: Com isso, eu vou seguindo aqui, eu.
+
+4
+00:00:09,647 --> 00:00:16,887
+Lucas Faria: tenho o meu commit, eu já tenho vários outros pontos de exemplos aqui do.
+
+5
+00:00:16,887 --> 00:00:18,867
+Lucas Faria: que eu precisaria fazer de acordo com o meu plano.
+
+6
+00:00:19,527 --> 00:00:25,443
+Lucas Faria: Então, tem todos aqui, e aí eu crio as correlações com o meu drive,
+
+7
+00:00:25,603 --> 00:00:29,823
+Lucas Faria: que seria a logo do cliente, tudo, tudo aqui.
+
+8
+00:00:31,143 --> 00:00:32,243
+Lucas Faria: E vai rolando.
+
+9
+00:00:33,203 --> 00:00:37,883
+Lucas Faria: Então, aqui dentro, como vocês conseguem ver dentro de Docs, eu tenho os planos.
+
+10
+00:00:38,923 --> 00:00:43,743
+Lucas Faria: E aí, com isso, usando essa skill, de novo, instalem, por favor, superpowers.
+
+11
+00:00:44,303 --> 00:00:48,143
+Lucas Faria: Ajuda muito, é uma que eu uso demais e recomendo para vocês usarem.
+
+12
+00:00:50,463 --> 00:00:52,503
+Lucas Faria: Ele executa passo por passo.
+
+13
+00:00:53,800 --> 00:00:57,400
+Lucas Faria: E aí, eu preciso de ter uma.
+
+14
+00:00:57,400 --> 00:01:00,780
+Lucas Faria: conta na Cloudflare, justamente para conseguir o quê?
+
+15
+00:01:01,820 --> 00:01:02,780
+Lucas Faria: Publicar isso.
+
+16
+00:01:02,920 --> 00:01:04,680
+Lucas Faria: Preciso de ter domínio, preciso de ter uma conta.
+
+17
+00:01:05,620 --> 00:01:07,780
+Lucas Faria: O bom, gente, é que se vocês.
+
+18
+00:01:07,780 --> 00:01:18,900
+Lucas Faria: criam uma conta na Cloudflare, então com API, por exemplo, o Claude vai conseguir criar tudo para você, daqui, do terminal.
+
+19
+00:01:19,080 --> 00:01:21,520
+Lucas Faria: Você não precisa fazer nada, quase, dentro.
+
+20
+00:01:21,520 --> 00:01:23,440
+Lucas Faria: do painel da Cloudflare.
+
+21
+00:01:24,412 --> 00:01:25,572
+Lucas Faria: Mas o que eu quero mostrar pra.
+
+22
+00:01:25,572 --> 00:01:33,892
+Lucas Faria: vocês é o banco de dados desse ponto.
+
+23
+00:01:34,672 --> 00:01:35,232
+Lucas Faria: Então vamos lá.
+
+24
+00:01:36,032 --> 00:01:36,432
+Lucas Faria: D1.
+
+25
+00:01:37,072 --> 00:01:38,332
+Lucas Faria: Vocês vão ver que quando eu pesquisar.
+
+26
+00:01:38,332 --> 00:01:45,712
+Lucas Faria: D1, eu tenho o banco de dados que é o Creative Post.
+
+27
+00:01:48,290 --> 00:01:51,270
+Lucas Faria: E aí, aqui vocês vão conseguir ver.
+
+28
+00:01:51,270 --> 00:01:55,250
+Lucas Faria: que tem tudo o que as pessoas fizeram lá dentro.
+
+29
+00:01:56,350 --> 00:02:00,350
+Lucas Faria: E vocês conseguem ver que aqui dentro.
+
+30
+00:02:00,350 --> 00:02:07,190
+Lucas Faria: vocês vão conseguir enxergar todo o conteúdo da planilha.
+
+31
+00:02:09,050 --> 00:02:12,590
+Lucas Faria: Então, aqui dentro é a configuração.
+
+32
+00:02:12,710 --> 00:02:17,830
+Lucas Faria: Você pode clicar em explorar os dados e vocês vão ver as planilhas que eu criei.
+
+33
+00:02:19,288 --> 00:02:22,069
+Lucas Faria: Isso aqui é muito importante, por favor, não percam.
+
+34
+00:02:23,469 --> 00:02:24,629
+Lucas Faria: De novo, D1 é o que?
+
+35
+00:02:24,788 --> 00:02:25,589
+Lucas Faria: Banco de dados.
+
+36
+00:02:25,889 --> 00:02:27,309
+Lucas Faria: Dentro do banco de dados eu tenho o que?
+
+37
+00:02:28,029 --> 00:02:28,769
+Lucas Faria: O esquema.
+
+38
+00:02:28,988 --> 00:02:29,889
+Lucas Faria: Isso aqui é o esquema.
+
+39
+00:02:30,849 --> 00:02:32,908
+Lucas Faria: É como se fosse o Excel completo.
+
+40
+00:02:35,049 --> 00:02:37,349
+Lucas Faria: As tabs, que seriam as páginas.
+
+41
+00:02:37,689 --> 00:02:40,229
+Lucas Faria: Eu tenho uma página, outra página, três, quatro, cinco.
+
+42
+00:02:40,408 --> 00:02:42,249
+Lucas Faria: E as colunas dentro das páginas.
+
+43
+00:02:43,328 --> 00:02:47,969
+Lucas Faria: Então eu tenho a coluna, o ID do usuário, tipo,
+
+44
+00:02:50,086 --> 00:02:51,486
+Lucas Faria: Aqui, no caso, conta, né?
+
+45
+00:02:51,566 --> 00:03:06,166
+Lennon Eduardo Teodoro Silva: Seria Excel, por exemplo, aquela parte da coluna que está na vertical, quer dizer, na vertical tem pele no canto, seria a parte de baixo do Excel, e cada uma que você clica seria uma aba lá de baixo.
+
+46
+00:03:06,746 --> 00:03:08,185
+Lucas Faria: Exatamente, exatamente.
+
+47
+00:03:09,326 --> 00:03:10,305
+Lucas Faria: Qual que é a diferença aqui?
+
+48
+00:03:10,386 --> 00:03:14,265
+Lucas Faria: Vocês estão vendo que tem umas coisas que estão, por exemplo, ó, uma chave,
+
+49
+00:03:14,886 --> 00:03:19,606
+Lucas Faria: outra coisa está referenciando, ou não?
+
+50
+00:03:21,658 --> 00:03:28,819
+Lucas Faria: Então, são as correlações entre a parte de baixo do Excel ou do Google Sheets, são as correlações entre os dados.
+
+51
+00:03:29,259 --> 00:03:32,179
+Lucas Faria: Se eu vier aqui, User ID, é.
+
+52
+00:03:32,179 --> 00:03:33,738
+Lucas Faria: o ID do usuário.
+
+53
+00:03:33,999 --> 00:03:35,299
+Lucas Faria: Eu estou na conta, tá?
+
+54
+00:03:35,499 --> 00:03:39,198
+Lucas Faria: Então, tem várias contas e as contas tem o usuário que tem o ID.
+
+55
+00:03:40,479 --> 00:03:43,599
+Lucas Faria: Então, olha só, se eu vejo esse.
+
+56
+00:03:43,599 --> 00:03:50,839
+Lucas Faria: ID aqui, o User ID, ele está referenciando a tabela Usuário com o ID do usuário, que é isso aqui.
+
+57
+00:03:52,473 --> 00:03:54,313
+Lucas Faria: User, aí tem o User ID.
+
+58
+00:03:54,773 --> 00:03:55,513
+Lucas Faria: O que é uma chave?
+
+59
+00:03:55,713 --> 00:03:58,813
+Lucas Faria: É que é a chave que identifica qualquer usuário.
+
+60
+00:03:59,793 --> 00:04:00,833
+Lennon Eduardo Teodoro Silva: Seria a única dela?
+
+61
+00:04:01,433 --> 00:04:01,993
+Lucas Faria: Exatamente.
+
+62
+00:04:02,433 --> 00:04:03,353
+Lucas Faria: É o que a gente chama de.
+
+63
+00:04:03,353 --> 00:04:07,593
+Lucas Faria: PK, que é a chave primária, Primary Key.
+
+64
+00:04:08,593 --> 00:04:15,873
+Lucas Faria: Então, essa chave primária quer dizer que o Lucas pode ter 30 Lucas Faria, mas todos eles vão ter chaves diferentes.
+
+65
+00:04:16,813 --> 00:04:21,880
+Lucas Faria: Então, isso vai identificar Exatamente, é o.
+
+66
+00:04:21,880 --> 00:04:22,980
+Lucas Faria: código de barra do usuário.
+
+67
+00:04:23,920 --> 00:04:25,780
+Lucas Faria: E isso vai estar, por exemplo, dentro.
+
+68
+00:04:25,780 --> 00:04:33,000
+Lucas Faria: de pontas, eu vou ter a referenciação do FK, que é uma chave de.
+
+69
+00:04:33,000 --> 00:04:39,200
+Lucas Faria: fora, que referencia essa chave primária do código de barra.
+
+70
+00:04:40,360 --> 00:04:42,510
+Lucas Faria: Então, com isso, até aqui a gente.
+
+71
+00:04:42,510 --> 00:04:45,440
+Lucas Faria: está na mesma parte.
+
+72
+00:04:46,692 --> 00:04:47,452
+Lucas Faria: E é isso.
+
+73
+00:04:47,932 --> 00:04:50,632
+Lucas Faria: Então, os jobs que igual eu criei.
+
+74
+00:04:50,632 --> 00:04:53,732
+Lucas Faria: aqui, do projeto Samuel, foi justamente o que?
+
+75
+00:04:53,812 --> 00:04:57,292
+Lucas Faria: Mudar a cara da mulher pra ficar fazendo assim, né?
+
+76
+00:04:57,412 --> 00:04:57,792
+Lucas Faria: Flácida.
+
+77
+00:04:58,432 --> 00:05:05,112
+Lucas Faria: Eu tenho o ID desse trabalho que eu fiz, qual que era o ID do projeto, qual que era o template que foi usado.
+
+78
+00:05:06,612 --> 00:05:08,292
+Lucas Faria: Olha só, diga adeus à flacidez.
+
+79
+00:05:09,732 --> 00:05:12,332
+Lucas Faria: CTA, teste, keywords.
+
+80
+00:05:12,652 --> 00:05:13,292
+Lucas Faria: Olha, já mudou.
+
+81
+00:05:13,392 --> 00:05:14,912
+Lucas Faria: Flacidez em vez de miniglifting.
+
+82
+00:05:15,312 --> 00:05:15,952
+Lucas Faria: Ficou em primeiro.
+
+83
+00:05:17,455 --> 00:05:23,735
+Lucas Faria: não teve erro, foi completo, e eu tenho o output que está no meu drive.
+
+84
+00:05:24,435 --> 00:05:29,895
+Lucas Faria: Meu drive vai conter esse jpg, essa.
+
+85
+00:05:29,895 --> 00:05:34,095
+Lucas Faria: imagem, que está dentro do meu banco de dados, que é no meu drive.
+
+86
+00:05:36,715 --> 00:05:39,395
+Lucas Faria: E aí, com isso, a gente já tem tudo.
+
+87
+00:05:39,615 --> 00:05:44,375
+Lucas Faria: Quem criou, quem criou, quando foi criado, quando foi completado,
+
+88
+00:05:46,109 --> 00:05:47,229
+Lucas Faria: E aí, pessoal, a.
+
+89
+00:05:47,229 --> 00:05:48,169
+Lucas Faria: gente tem o R2.
+
+90
+00:05:48,529 --> 00:05:51,289
+Lucas Faria: E o R2 é praticamente a mesma.
+
+91
+00:05:51,289 --> 00:05:54,049
+Lucas Faria: coisa do D1, só que pra...
+
+92
+00:05:54,049 --> 00:05:54,709
+Lucas Faria: O que?
+
+93
+00:05:55,309 --> 00:05:56,449
+Lucas Faria: Mídia.
+
+94
+00:05:57,469 --> 00:05:58,709
+Lucas Faria: Vocês conseguem ver aqui, ó.
+
+95
+00:06:00,289 --> 00:06:02,009
+Lucas Faria: Outputs no R2.
+
+96
+00:06:02,209 --> 00:06:02,569
+Lucas Faria: O que é?
+
+97
+00:06:02,709 --> 00:06:04,789
+Lucas Faria: Projeto, Projeto Samuel Carbon Latch.
+
+98
+00:06:05,769 --> 00:06:09,449
+Lucas Faria: Outputs, que foi resultado, do Job.
+
+99
+00:06:10,469 --> 00:06:11,409
+Lucas Faria: PNG.
+
+100
+00:06:12,409 --> 00:06:13,089
+Lennon Eduardo Teodoro Silva: Transformar.
+
+101
+00:06:13,769 --> 00:06:15,129
+Lucas Faria: Exatamente.
+
+102
+00:06:16,180 --> 00:06:17,140
+Lucas Faria: Eu tenho...
+
+103
+00:06:17,140 --> 00:06:17,840
+Lucas Faria: Pode falar.
+
+104
+00:06:18,600 --> 00:06:29,720
+Lucas Faria: Não sei se tá todo mundo ouvindo, mas, por exemplo, eu já entendi que no banco de dados o esquema é, literalmente, esquerda ou salto do projeto, é a coisa mais importante que é a primeira coisa que você vai fazer.
+
+105
+00:06:29,880 --> 00:06:37,260
+Lucas Faria: Como que eu vou confiar que o Claude tá criando esquema de acordo com o meu projeto, não tá faltando nada?
+
+106
+00:06:37,380 --> 00:06:39,860
+Lucas Faria: Porque, assim, você tem mais noção desses relacionamentos.
+
+107
+00:06:39,980 --> 00:06:40,840
+Lucas Faria: Sim, exato.
+
+108
+00:06:40,860 --> 00:06:41,380
+Lucas Faria: Mas o Claude não tem.
+
+109
+00:06:41,520 --> 00:06:44,400
+Lucas Faria: Como que eu vou ter certeza que tá tudo ali?
+
+110
+00:06:45,391 --> 00:06:46,351
+Lucas Faria: Você tem que saber o que você quer.
+
+111
+00:06:49,871 --> 00:06:51,031
+Lucas Faria: É, isso é a resposta.
+
+112
+00:06:51,571 --> 00:06:51,991
+Lucas Faria: Por quê?
+
+113
+00:06:52,991 --> 00:06:58,011
+Lucas Faria: Se eu quero criar uma imagem, eu quero saber quem fez essa imagem?
+
+114
+00:06:58,271 --> 00:07:00,931
+Lucas Faria: Ou eu vou deixar todo mundo criar e não quero saber quem fez?
+
+115
+00:07:03,091 --> 00:07:04,251
+Lucas Faria: Pergunta.
+
+116
+00:07:05,131 --> 00:07:06,371
+Lucas Faria: Eu quero.
+
+117
+00:07:06,651 --> 00:07:07,051
+Lucas Faria: Quer saber?
+
+118
+00:07:07,291 --> 00:07:08,731
+Lucas Faria: Você quer saber quando que fez?
+
+119
+00:07:09,431 --> 00:07:09,911
+Lucas Faria: Sim.
+
+120
+00:07:10,450 --> 00:07:13,310
+Lucas Faria: Você quer saber qual projeto que foi feito ou não?
+
+121
+00:07:13,470 --> 00:07:15,870
+Lucas Faria: Pode ser monte de imagem ou não?
+
+122
+00:07:16,030 --> 00:07:17,110
+Lucas Faria: Qual foi a conta?
+
+123
+00:07:17,530 --> 00:07:18,930
+Lucas Faria: Vai ter monte de criativo.
+
+124
+00:07:19,010 --> 00:07:21,110
+Lucas Faria: Você quer saber qual é de qual cliente?
+
+125
+00:07:21,150 --> 00:07:22,150
+Lucas Faria: Com certeza.
+
+126
+00:07:22,790 --> 00:07:26,950
+Lucas Faria: Você quer saber, por exemplo, se foi uma imagem gerada primeiro ou se foi.
+
+127
+00:07:26,950 --> 00:07:27,970
+Lucas Faria: uma edição ou não?
+
+128
+00:07:28,730 --> 00:07:29,350
+Lucas Faria: Quer?
+
+129
+00:07:30,490 --> 00:07:31,850
+Lucas Faria: Tudo que você está me falando são.
+
+130
+00:07:31,850 --> 00:07:37,930
+Lucas Faria: dados que você precisa saber pelo esquema.
+
+131
+00:07:40,032 --> 00:07:42,812
+Lucas Faria: Se eu te perguntar, quando foi criado?
+
+132
+00:07:43,512 --> 00:07:44,412
+Lucas Faria: Eu preciso saber.
+
+133
+00:07:44,612 --> 00:07:45,032
+Lucas Faria: Então está o que?
+
+134
+00:07:45,132 --> 00:07:45,872
+Lucas Faria: CREATED BY.
+
+135
+00:07:46,712 --> 00:07:48,472
+Lucas Faria: Você quer saber quanto tempo está demorando?
+
+136
+00:07:49,412 --> 00:07:49,612
+Lucas Faria: Sim.
+
+137
+00:07:49,812 --> 00:07:51,232
+Lucas Faria: Quando foi completado?
+
+138
+00:07:51,812 --> 00:07:52,852
+Lucas Faria: Quer saber quem criou?
+
+139
+00:07:53,012 --> 00:07:53,252
+Lucas Faria: Sim.
+
+140
+00:07:53,452 --> 00:07:54,032
+Lucas Faria: CREATED BY.
+
+141
+00:07:54,545 --> 00:08:02,665
+Lucas Faria: O que vai acontecer?
+
+142
+00:08:03,365 --> 00:08:13,885
+Lucas Faria: Você vai gerar uma nova migração, que.
+
+143
+00:08:13,885 --> 00:08:17,605
+Lucas Faria: é isso aqui, olha só, creative post.
+
+144
+00:08:18,365 --> 00:08:20,525
+Lucas Faria: Estou falando que em projetos eu vou ter tudo isso, certo?
+
+145
+00:08:21,747 --> 00:08:30,087
+Lucas Faria: Mas depois eu decidi que eu queria mudar uma tabela jobs para adicionar uma coluna de referência de imagem.
+
+146
+00:08:31,307 --> 00:08:33,347
+Lucas Faria: Isso eu fiz depois que eu criei.
+
+147
+00:08:34,127 --> 00:08:42,547
+Lucas Faria: Então eu vi que deu erro e eu falei assim, não, eu preciso de criar agora uma funcionalidade da pessoa colocar uma imagem de referência para ser considerada.
+
+148
+00:08:43,127 --> 00:08:43,807
+Lucas Faria: Entende?
+
+149
+00:08:44,247 --> 00:08:56,104
+Lucas Faria: Então ele vai criar comando para alterar o Excel, seria exatamente isso, vai criar comando para mudar a tabela jobs, adicionar a coluna referência de imagem.
+
+150
+00:08:58,004 --> 00:08:58,844
+Lucas Faria: O que vai acontecer?
+
+151
+00:08:59,604 --> 00:09:06,444
+Lucas Faria: Tudo que você fez antes, provavelmente, se você não tiver esse dado, vai ficar vazio.
+
+152
+00:09:06,704 --> 00:09:10,464
+Lucas Faria: Mas a partir do momento que você criou esse processo e atualizou o aplicativo.
+
+153
+00:09:10,464 --> 00:09:11,884
+Lucas Faria: para a pessoa colocar a referência de.
+
+154
+00:09:11,884 --> 00:09:16,044
+Lucas Faria: imagem, nas que a pessoa colocar, vai ficar preenchido.
+
+155
+00:09:16,624 --> 00:09:17,144
+Lucas Faria: Entende?
+
+156
+00:09:18,025 --> 00:09:20,805
+Lucas Faria: Então, isso é importante.
+
+157
+00:09:22,645 --> 00:09:24,165
+Lucas Faria: Boa.
+
+158
+00:09:24,465 --> 00:09:25,345
+Lucas Faria: Alguém teve dúvida?
+
+159
+00:09:29,025 --> 00:09:32,025
+Lucas Faria: Boa.
+
+160
+00:09:34,325 --> 00:09:36,685
+Lucas Faria: E com isso, pessoal, a gente tem o D1.
+
+161
+00:09:37,365 --> 00:09:40,325
+Lucas Faria: Que é o que, como vocês estão vendo aqui, é de texto.
+
+162
+00:09:40,565 --> 00:09:44,145
+Lucas Faria: É de texto organizado.
+
+163
+00:09:44,925 --> 00:09:45,245
+Lucas Faria: No Excel.
+
+164
+00:09:46,207 --> 00:09:48,387
+Lucas Faria: E a gente faz a referência ao R2.
+
+165
+00:09:49,027 --> 00:09:50,627
+Lucas Faria: E aí vamos entrar no R2 pra vocês verem.
+
+166
+00:09:51,267 --> 00:09:51,827
+Lucas Faria: R2.
+
+167
+00:09:53,047 --> 00:09:53,927
+Lucas Faria: Buckets.
+
+168
+00:09:54,387 --> 00:09:55,627
+Lucas Faria: São os baldes.
+
+169
+00:09:55,887 --> 00:09:58,307
+Lucas Faria: Literalmente, tem que ser gordo pra aguentar o balde.
+
+170
+00:09:58,987 --> 00:10:00,947
+Lucas Faria: E aí a gente vai ter, que.
+
+171
+00:10:00,947 --> 00:10:02,267
+Lucas Faria: são arquivos pesados, né?
+
+172
+00:10:02,587 --> 00:10:04,267
+Lucas Faria: Olha só, só tem projetos.
+
+173
+00:10:05,067 --> 00:10:05,927
+Lucas Faria: Nesse caso.
+
+174
+00:10:06,787 --> 00:10:10,687
+Lucas Faria: Se a gente entrar em projetos, vai ter os projetos de cada cliente.
+
+175
+00:10:10,807 --> 00:10:13,167
+Lucas Faria: Eu numerei de acordo com o ID da pessoa.
+
+176
+00:10:14,894 --> 00:10:23,274
+Lucas Faria: E aí dentro do ID da pessoa, eu tenho os assets que seriam a logo, qual que são as imagens dela, que estão aqui.
+
+177
+00:10:24,154 --> 00:10:29,114
+Lucas Faria: Logo Dark, eu posso clicar para visualizar e ele visualiza.
+
+178
+00:10:30,294 --> 00:10:37,554
+Lucas Faria: É drive, eu posso baixar, posso excluir aqui, ou eu posso ver os.
+
+179
+00:10:37,554 --> 00:10:44,014
+Lucas Faria: outputs, ou seja, o que eu fiz para a Adriana como resultado, quais foram os criativos gerados para ela.
+
+180
+00:10:44,314 --> 00:10:47,654
+Lucas Faria: Então aqui, eu consigo ver que esse.
+
+181
+00:10:47,654 --> 00:10:50,294
+Lucas Faria: criativo aqui foi gerado, termômetro das finanças.
+
+182
+00:10:51,134 --> 00:10:54,874
+Lucas Faria: Isso aqui, vocês conseguem ver que é caminho?
+
+183
+00:10:54,994 --> 00:10:58,854
+Lucas Faria: É como se fosse uma pasta também, eu posso copiar esse nome aqui do caminho.
+
+184
+00:10:59,434 --> 00:11:06,254
+Lucas Faria: É uma árvore genealógica.
+
+185
+00:11:06,515 --> 00:11:07,355
+Lucas Faria: É isso aí.
+
+186
+00:11:08,655 --> 00:11:13,695
+Lucas Faria: Inclusive tem formas de você gerar visualizações desse banco de dados.
+
+187
+00:11:15,095 --> 00:11:16,995
+Lucas Faria: O Paulo estava falando do Supabase.
+
+188
+00:11:17,135 --> 00:11:20,075
+Lucas Faria: O Supabase deixa você visualizar de formas muito legais.
+
+189
+00:11:20,595 --> 00:11:24,415
+Lucas Faria: Apesar de novo, já usei, mas acho caro.
+
+190
+00:11:24,455 --> 00:11:25,235
+Lucas Faria: Porque entrega.
+
+191
+00:11:26,355 --> 00:11:28,475
+Lucas Faria: Mas é muito bom também isso.
+
+192
+00:11:28,715 --> 00:11:29,315
+Lucas Faria: Vocês vão usar.
+
+193
+00:11:30,695 --> 00:11:32,635
+Lucas Faria: Ele limita muito o caso também, né?
+
+194
+00:11:33,075 --> 00:11:33,455
+Lucas Faria: É o quê?
+
+195
+00:11:34,561 --> 00:11:36,361
+Lucas Faria: Eu acho que ele limita muito no grátis também, né?
+
+196
+00:11:36,461 --> 00:11:39,521
+Lucas Faria: A gente fez umas coisas pra grow lá, que eu acho que rapidinho ele vai ter que mudar pra outro lugar.
+
+197
+00:11:40,541 --> 00:11:42,561
+Lucas Faria: É, assim...
+
+198
+00:11:42,561 --> 00:11:43,221
+Lucas Faria: Sim.
+
+199
+00:11:44,541 --> 00:11:46,361
+Lucas Faria: Ele limita pouco.
+
+200
+00:11:47,461 --> 00:11:48,621
+Lucas Faria: Mas...
+
+201
+00:11:48,621 --> 00:11:50,521
+Lucas Faria: Vou mostrar aqui no Supabase exemplo.
+
+202
+00:11:51,621 --> 00:11:52,141
+Lucas Faria: Esse aqui, ó.
+
+203
+00:11:53,961 --> 00:11:55,121
+Lucas Faria: Cês tão vendo aí?
+
+204
+00:11:56,441 --> 00:11:59,841
+Lucas Faria: Então a gente tem as tabelas, e.
+
+205
+00:11:59,841 --> 00:12:03,401
+Lucas Faria: quando a gente clica numa tabela, por exemplo, a maioria vai tá...
+
+206
+00:12:03,670 --> 00:12:06,030
+Lucas Faria: Eu tenho a mesma coisa que a gente viu lá.
+
+207
+00:12:07,730 --> 00:12:08,870
+Lucas Faria: Supabase é isso aqui.
+
+208
+00:12:09,430 --> 00:12:11,860
+Lucas Faria: Eu tenho as tabelas no esquema, que.
+
+209
+00:12:11,860 --> 00:12:13,930
+Lucas Faria: seria a estrutura de dados público.
+
+210
+00:12:15,410 --> 00:12:19,430
+Lucas Faria: E aí eu tenho formas de visualizar.
+
+211
+00:12:19,590 --> 00:12:22,290
+Lucas Faria: Quer dizer que eu não sei onde está isso.
+
+212
+00:12:23,170 --> 00:12:25,650
+Lucas Faria: Mas tem formas de a gente visualizar.
+
+213
+00:12:25,650 --> 00:12:30,270
+Lucas Faria: esses dados de forma interativa, legal.
+
+214
+00:12:31,110 --> 00:12:32,610
+Lucas Faria: Tem até que pegar aqui.
+
+215
+00:12:33,286 --> 00:12:34,846
+Lucas Faria: Eu acho que é aqui, pronto.
+
+216
+00:12:35,726 --> 00:12:39,886
+Lucas Faria: Então, vocês veem as tabelas do Excel que você pode colocar e ver.
+
+217
+00:12:40,106 --> 00:12:41,126
+Lucas Faria: Nossa, que bonito.
+
+218
+00:12:41,326 --> 00:12:44,086
+Lucas Faria: Então, olha, uma coisa está ligada a outra.
+
+219
+00:12:44,166 --> 00:12:48,366
+Lucas Faria: Eu vejo que tem produto e tem aqui.
+
+220
+00:12:49,186 --> 00:12:51,246
+Lucas Faria: Quer dizer, é a mesma coisa, né?
+
+221
+00:12:51,946 --> 00:12:53,026
+Lucas Faria: É uma visualização.
+
+222
+00:12:53,726 --> 00:12:56,126
+Lucas Faria: Está vendo as correlações dos dados entre os outros?
+
+223
+00:12:56,286 --> 00:12:56,946
+Filipe Oliveira: É legal de ver?
+
+224
+00:12:57,226 --> 00:12:57,706
+Lucas Faria: É, está aqui.
+
+225
+00:13:01,636 --> 00:13:03,756
+Lucas Faria: Então, no máximo é isso.
+
+226
+00:13:04,376 --> 00:13:05,936
+Lucas Faria: Mas é a mesma coisa, tá?
+
+227
+00:13:06,976 --> 00:13:08,596
+Lucas Faria: Então...
+
+228
+00:13:08,596 --> 00:13:12,136
+Lucas Faria: Isso é muito importante que vocês saibam.
+
+229
+00:13:13,336 --> 00:13:15,676
+Lucas Faria: Assim, é uma espinha dorsal mesmo, assim,
+
+230
+00:13:16,096 --> 00:13:18,116
+Lucas Faria: de qualquer aplicação que a gente for construir.
+
+231
+00:13:19,376 --> 00:13:25,856
+Lucas Faria: E eu acredito que, a partir disso, vocês vão conseguir entender isso aqui.
+
+232
+00:13:27,185 --> 00:13:33,565
+Lucas Faria: Aqui eu tenho as tables, projetos, templates, trabalhos, que cheiam aos jogos, referências dos projetos.
+
+233
+00:13:34,645 --> 00:13:37,565
+Lucas Faria: Vou ter as configurações de tudo e.
+
+234
+00:13:37,565 --> 00:13:40,565
+Lucas Faria: vou ter os buckets de projetos, id,
+
+235
+00:13:41,185 --> 00:13:45,405
+Lucas Faria: das logos, aqui os criativos gerados.
+
+236
+00:13:46,325 --> 00:13:48,685
+Lucas Faria: E aí com isso eu vou criar.
+
+237
+00:13:48,685 --> 00:13:50,805
+Lucas Faria: fluxo com as APIs, que não.
+
+238
+00:13:50,805 --> 00:13:57,970
+Lucas Faria: vai dar tempo de falar hoje API, que vão chamar e vão se interagir com o banco de dados.
+
+239
+00:13:59,090 --> 00:14:04,630
+Lucas Faria: Então, se a gente fosse renomear a primeira fase de Codeplayer é o mapa.
+
+240
+00:14:05,390 --> 00:14:06,070
+Lucas Faria: O que?
+
+241
+00:14:06,390 --> 00:14:06,810
+Lucas Faria: Como assim?
+
+242
+00:14:07,310 --> 00:14:11,410
+Lucas Faria: Por exemplo, a diferença entre Bunkit e o R2 e o D1.
+
+243
+00:14:12,710 --> 00:14:18,850
+Lucas Faria: Então, é como se fosse mapa e o outro é o que está armazenado nesse mapa.
+
+244
+00:14:19,810 --> 00:14:20,590
+Lucas Faria: As informações.
+
+245
+00:14:21,830 --> 00:14:23,930
+Lucas Faria: Eu preferiria que você pensasse o D1.
+
+246
+00:14:23,930 --> 00:14:26,770
+Lucas Faria: como sheet que tem estrutura.
+
+247
+00:14:27,260 --> 00:14:31,740
+Lucas Faria: é o Google Sheets e o Cloudflare.
+
+248
+00:14:31,740 --> 00:14:35,600
+Lucas Faria: 2 é o Drive que vai ter o vídeo e o que você vai ter no Sheet?
+
+249
+00:14:35,680 --> 00:14:37,020
+Lucas Faria: Você vai ter o link do vídeo, né?
+
+250
+00:14:38,140 --> 00:14:39,180
+Lucas Faria: É isso, é a mesma coisa.
+
+251
+00:14:39,660 --> 00:14:47,260
+Lucas Faria: Dentro do D1 você vai ter, por exemplo, num Job que gerou Criativo A, vai ter o link do Criativo A que está no Drive.
+
+252
+00:14:47,780 --> 00:14:49,660
+Lucas Faria: Você vai conseguir clicar dentro da tabela para ver.
+
+253
+00:14:53,551 --> 00:14:58,091
+Lucas Faria: você vai ver o conteúdo que está dentro do drive que é o R2.
+
+254
+00:14:58,091 --> 00:15:08,551
+Lucas Faria: estou tentando explicar de forma bem clara né pessoal é, isso ficou claro?
+
+255
+00:15:09,231 --> 00:15:15,245
+Lucas Faria: boa E aí, só ia terminar.
+
+256
+00:15:16,005 --> 00:15:18,565
+Lucas Faria: Alguém tem alguma dúvida ou quer perguntar.
+
+257
+00:15:18,565 --> 00:15:30,485
+Lucas Faria: alguma coisa sobre essa criação de D1, R2 ou de Postgres que seria o Supabase com o Bucket?
+
+258
+00:15:30,705 --> 00:15:31,725
+Lucas Faria: Alguma dúvida?
+
+259
+00:15:34,125 --> 00:15:40,784
+Henrique Lambert: Eu teria dúvida, mas é mais no projeto lá, né?
+
+260
+00:15:40,785 --> 00:15:47,482
+Henrique Lambert: Tipo, seria no mesmo seria o mesmo processo do assistente de WhatsApp?
+
+261
+00:15:47,762 --> 00:15:59,042
+Henrique Lambert: Se ele funcionaria com esse banco de dados ou se o assistente utilizaria outro esquema de banco de dados?
+
+262
+00:16:00,262 --> 00:16:03,062
+Lucas Faria: É, você vai ver que depende muito, tá, Henrique?
+
+263
+00:16:03,582 --> 00:16:06,982
+Lucas Faria: Como o projeto desse assistente é bem.
+
+264
+00:16:06,982 --> 00:16:12,742
+Lucas Faria: diferente de aplicativo, a resposta é que depende muito.
+
+265
+00:16:14,230 --> 00:16:17,730
+Lucas Faria: Porque você pode ter uma VPS que.
+
+266
+00:16:17,730 --> 00:16:22,010
+Lucas Faria: vai rodar o seu projeto e ele pode baixar as coisas diretamente lá dentro.
+
+267
+00:16:23,170 --> 00:16:25,950
+Lucas Faria: E vai ficar armazenado como se estivesse no seu computador.
+
+268
+00:16:26,770 --> 00:16:30,430
+Lucas Faria: Da mesma forma que você pode configurar.
+
+269
+00:16:30,430 --> 00:16:32,270
+Lucas Faria: para que ele use banco de dados.
+
+270
+00:16:32,870 --> 00:16:34,610
+Lucas Faria: Que ele use e salve, por exemplo,
+
+271
+00:16:34,690 --> 00:16:36,930
+Lucas Faria: todas as conversas de WhatsApp dentro de banco de dados Z1.
+
+272
+00:16:37,872 --> 00:16:39,652
+Lucas Faria: todas as mídias do Whatsapp dentro de.
+
+273
+00:16:39,652 --> 00:16:45,572
+Lucas Faria: Cloudflare R2 ou de Bucket R2 do provedor VPS que você está.
+
+274
+00:16:45,572 --> 00:16:51,012
+Lucas Faria: usando então depende do volume porque com.
+
+275
+00:16:51,012 --> 00:16:56,812
+Lucas Faria: certeza você não vai querer colocar localmente, colocar dentro da VPS ou dentro do.
+
+276
+00:16:56,812 --> 00:16:58,192
+Lucas Faria: seu Mac Mini ou dentro do seu.
+
+277
+00:16:58,192 --> 00:17:01,912
+Lucas Faria: PC baixar todos os conteúdos e armazenar.
+
+278
+00:17:01,912 --> 00:17:03,412
+Lucas Faria: lá é muito melhor você usar.
+
+279
+00:17:03,412 --> 00:17:06,521
+Lucas Faria: banco de dados E é isso que as pessoas fazem, né?
+
+280
+00:17:06,521 --> 00:17:08,461
+Lucas Faria: Com backup, porque você pode perder.
+
+281
+00:17:08,701 --> 00:17:13,681
+Lucas Faria: Então é nível mais avançado, mas é a mesma teoria, assim.
+
+282
+00:17:14,481 --> 00:17:14,941
+Lucas Faria: Boa, boa.
+
+283
+00:17:16,141 --> 00:17:16,641
+Henrique Lambert: Fechou.
+
+284
+00:17:17,901 --> 00:17:19,641
+Lucas Faria: E aí...
+
+285
+00:17:19,641 --> 00:17:23,641
+Lucas Faria: Enfim, isso aí depende da estrutura.
+
+286
+00:17:23,761 --> 00:17:27,521
+Lucas Faria: Isso a gente conversa depois também, mais especificamente, tudo no projeto.
+
+287
+00:17:29,021 --> 00:17:31,121
+Lucas Faria: Mas não folha a regra.
+
+288
+00:17:32,461 --> 00:17:33,401
+Lucas Faria: E...
+
+289
+00:17:35,804 --> 00:17:40,364
+Lucas Faria: Acho que para finalizar uma coisa, alguém tem mais alguma pergunta ou comentário.
+
+290
+00:17:40,364 --> 00:17:41,864
+Lucas Faria: sobre D1 e R2?
+
+291
+00:17:45,584 --> 00:17:51,704
+Lucas Faria: De novo, o vosso é mais barato.
+
+292
+00:17:52,730 --> 00:17:55,470
+Lucas Faria: e dar mais recursos, talvez seja mais.
+
+293
+00:17:55,470 --> 00:17:58,090
+Lucas Faria: bonitinho, acho que mais interativo, fica mais bonitinho.
+
+294
+00:17:59,430 --> 00:18:03,650
+Lucas Faria: é Postgres e o Cloudflare é.
+
+295
+00:18:03,650 --> 00:18:06,210
+Lucas Faria: MySQL, mas não vai fazer muita diferença pra você não.
+
+296
+00:18:06,730 --> 00:18:09,290
+Lucas Faria: Então, eu iria no template do Cloudflare.
+
+297
+00:18:11,350 --> 00:18:12,370
+Lucas Faria: Isso aí vai ser muito útil pro.
+
+298
+00:18:12,370 --> 00:18:21,270
+Lucas Faria: Fio, porque eu vou precisar armazenar, enfim, áudio, vídeo, tudo, inclusive uma preocupação minha pra rodar essa aplicação é o custo disso.
+
+299
+00:18:23,324 --> 00:18:29,664
+Lennon Eduardo Teodoro Silva: Esse que você está utilizando é o Postgres ou o MySQL que eu perdi aqui?
+
+300
+00:18:30,244 --> 00:18:41,304
+Lucas Faria: No D1 é o MySQL O Supabase é o Postgres Sim, não tem muita.
+
+301
+00:18:41,304 --> 00:18:45,124
+Lennon Eduardo Teodoro Silva: diferença, mas eu prefiro o Postgres Eu.
+
+302
+00:18:45,124 --> 00:18:54,710
+Lucas Faria: confesso que já usei os dois e nunca Tipo, acho que é a mesma coisa, né?
+
+303
+00:18:54,730 --> 00:18:57,390
+Lucas Faria: Linguagem Python e TypeScript.
+
+304
+00:18:57,530 --> 00:18:59,390
+Lucas Faria: Acho que eu nunca vi muita diferença.
+
+305
+00:18:59,390 --> 00:19:05,150
+Lucas Faria: assim, mas Postgres já iria de Supabase mesmo, que é ótimo, né?
+
+306
+00:19:05,730 --> 00:19:06,170
+Lucas Faria: Sim.
+
+307
+00:19:07,770 --> 00:19:16,470
+Lucas Faria: Pra começar projeto do zero, até você ter usuário pagante, Postgres no Supabase é muito bom.
+
+308
+00:19:16,790 --> 00:19:18,510
+Lucas Faria: Então, vai dar também.
+
+309
+00:19:19,850 --> 00:19:21,270
+Lennon Eduardo Teodoro Silva: E a versão gratuita dele?
+
+310
+00:19:21,880 --> 00:19:22,440
+Lucas Faria: Exato.
+
+311
+00:19:22,740 --> 00:19:26,040
+Lucas Faria: Você vai conseguir usar de forma gratuita por bastante tempo.
+
+312
+00:19:26,320 --> 00:19:26,520
+Henrique Lambert: Sim.
+
+313
+00:19:27,580 --> 00:19:30,000
+Lucas Faria: Acho que a última coisa que eu.

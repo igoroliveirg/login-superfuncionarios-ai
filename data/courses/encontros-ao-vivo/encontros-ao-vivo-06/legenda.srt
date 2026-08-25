@@ -1,0 +1,1027 @@
+1
+00:00:00,260 --> 00:00:01,660
+a aula de hoje.
+
+2
+00:00:01,820 --> 00:00:04,520
+Ô Gregory, agora sim.
+
+3
+00:00:06,520 --> 00:00:07,880
+Bom demais, fechou.
+
+4
+00:00:10,120 --> 00:00:11,640
+Chegou começando,
+
+5
+00:00:12,220 --> 00:00:14,040
+hoje o bicho vai pegar,
+
+6
+00:00:14,200 --> 00:00:16,220
+porque eu vou falar das coisas preferidas
+
+7
+00:00:16,220 --> 00:00:18,180
+que vocês vão ver
+
+8
+00:00:18,180 --> 00:00:20,340
+que vai ser essencial para até os agentes
+
+9
+00:00:20,340 --> 00:00:21,660
+que vocês forem construir
+
+10
+00:00:21,660 --> 00:00:24,160
+e para o workflow de vocês também.
+
+11
+00:00:25,260 --> 00:00:26,300
+Então, a gente vai falar
+
+12
+00:00:26,300 --> 00:00:27,100
+sobre as skills.
+
+13
+00:00:27,100 --> 00:00:29,200
+há habilidades
+
+14
+00:00:29,200 --> 00:00:31,600
+então a gente vai ver como dar
+
+15
+00:00:31,600 --> 00:00:33,940
+neurônio para o Cloud Code
+
+16
+00:00:33,940 --> 00:00:36,100
+pensar e não ser
+
+17
+00:00:36,100 --> 00:00:37,880
+aquela experiência de
+
+18
+00:00:37,880 --> 00:00:40,120
+nossa, que burro
+
+19
+00:00:40,120 --> 00:00:41,460
+que burro, de novo
+
+20
+00:00:41,460 --> 00:00:43,600
+estou tendo que repetir a mesma coisa
+
+21
+00:00:43,600 --> 00:00:44,660
+no mesmo processo
+
+22
+00:00:44,660 --> 00:00:47,100
+e eu não quero repetir isso nunca mais
+
+23
+00:00:47,100 --> 00:00:48,400
+enfim
+
+24
+00:00:48,400 --> 00:00:51,540
+são as skills que me possibilitam
+
+25
+00:00:51,540 --> 00:00:53,940
+estar dentro aqui da reunião
+
+26
+00:00:53,940 --> 00:00:56,360
+e depois da reunião perguntar para o meu agente
+
+27
+00:00:56,360 --> 00:00:58,760
+como é que foi a reunião e ele me dá um resumo
+
+28
+00:00:58,760 --> 00:01:01,380
+são as skills que me possibilitam
+
+29
+00:01:01,380 --> 00:01:03,140
+estar dentro do
+
+30
+00:01:03,140 --> 00:01:05,200
+meu repositório e mandar um link
+
+31
+00:01:05,200 --> 00:01:07,360
+do youtube e ter ele formatado
+
+32
+00:01:07,360 --> 00:01:09,160
+já com todas as análises
+
+33
+00:01:09,160 --> 00:01:10,580
+de frame por frame
+
+34
+00:01:10,580 --> 00:01:13,060
+da transcrição e já ter isso
+
+35
+00:01:13,060 --> 00:01:15,140
+salvo, são as skills que me
+
+36
+00:01:15,140 --> 00:01:16,780
+possibilitam eu ter
+
+37
+00:01:16,780 --> 00:01:18,980
+por exemplo um livro e eu conseguir
+
+38
+00:01:18,980 --> 00:01:21,000
+extrair desse livro todo o texto
+
+39
+00:01:21,000 --> 00:01:22,900
+estruturado, bonitinho
+
+40
+00:01:22,900 --> 00:01:25,020
+para ser consumido
+
+41
+00:01:25,020 --> 00:01:26,960
+depois. São as skills que me possibilitam
+
+42
+00:01:26,960 --> 00:01:29,180
+criar o evento no Google Agenda
+
+43
+00:01:29,180 --> 00:01:31,020
+que eu criei, que vocês estão aqui.
+
+44
+00:01:31,460 --> 00:01:33,100
+São as skills que me possibilitam
+
+45
+00:01:33,100 --> 00:01:34,840
+fazer a newsletter
+
+46
+00:01:34,840 --> 00:01:36,740
+que eu mandei outro dia
+
+47
+00:01:36,740 --> 00:01:37,700
+lá no grupo.
+
+48
+00:01:38,520 --> 00:01:40,900
+Então, vocês vão ver
+
+49
+00:01:40,900 --> 00:01:42,840
+que as skills
+
+50
+00:01:42,840 --> 00:01:44,520
+são uma das
+
+51
+00:01:44,520 --> 00:01:48,860
+habilidades que o
+
+52
+00:01:48,860 --> 00:01:49,740
+Cloud Code tem.
+
+53
+00:01:50,640 --> 00:01:52,320
+E skill é nada mais do que a habilidade
+
+54
+00:01:52,320 --> 00:01:54,900
+que vocês vão poder usar, abusar
+
+55
+00:01:55,020 --> 00:01:58,720
+E agora trazer mais eficiência para o workflow dentro do Cloud Code.
+
+56
+00:01:59,840 --> 00:02:04,560
+E aí, depois disso, a gente vai mostrar um pouco dos projetos.
+
+57
+00:02:04,560 --> 00:02:12,260
+O Paulo construiu uma coisa, o Rafa também construiu coisas reais, o Felipe acabou de construir também.
+
+58
+00:02:12,700 --> 00:02:15,320
+E eu sei que tem muita gente que está no meio termo de que começou a fazer.
+
+59
+00:02:16,220 --> 00:02:17,240
+E é essa a ideia, gente.
+
+60
+00:02:17,420 --> 00:02:23,400
+Eu não queria deixar de fazer com que vocês aprendessem também com a prática.
+
+61
+00:02:23,400 --> 00:02:33,820
+E vocês vão ver que todos os erros que vocês estão tendo agora, vai fazer com que daqui a três semanas vocês pensem de forma diferente.
+
+62
+00:02:34,940 --> 00:02:35,920
+Pode ser?
+
+63
+00:02:39,860 --> 00:02:44,180
+Inclusive, os slides da aula foram feitos com skills.
+
+64
+00:02:46,280 --> 00:02:49,540
+E aí, vou mostrar para vocês aqui.
+
+65
+00:02:51,540 --> 00:03:01,298
+Pronto Est conseguindo ver mais ou menos Estou vendo Estou vendo 100
+
+66
+00:03:01,298 --> 00:03:03,438
+Deixei a letra um pouquinho maior.
+
+67
+00:03:03,798 --> 00:03:05,358
+Eu sei que da última vez ficou pequeno.
+
+68
+00:03:06,698 --> 00:03:09,758
+Mas o que é uma biblioteca de skill?
+
+69
+00:03:11,458 --> 00:03:15,098
+Uma empresa tem playbooks, tem processos.
+
+70
+00:03:15,618 --> 00:03:17,498
+Um estacionamento tem processos.
+
+71
+00:03:17,498 --> 00:03:22,718
+Às vezes mais documentado do que muitas empresas gigantescas que trabalham com tecnologia.
+
+72
+00:03:24,258 --> 00:03:29,558
+E a gente também, para fazer uma receita de bolo, a gente tem uma receita.
+
+73
+00:03:30,258 --> 00:03:37,718
+Então, entenda que a iSkill vai ser um padrão e ela não é um template.
+
+74
+00:03:39,258 --> 00:03:41,518
+Um prompt, vocês concordam que é um comando?
+
+75
+00:03:41,518 --> 00:03:49,738
+Então, quando eu tenho um prompt, eu consigo enviar ele e usar quando eu bem quiser.
+
+76
+00:03:50,678 --> 00:03:53,278
+A skill é diferente.
+
+77
+00:03:53,898 --> 00:04:04,318
+Eu vou criar uma skill e essa receita vai estar disponível para o meu cloud utilizar quando ele bem entender.
+
+78
+00:04:05,218 --> 00:04:07,398
+Não é quando eu bem entender só.
+
+79
+00:04:07,858 --> 00:04:08,358
+Entendem?
+
+80
+00:04:08,358 --> 00:04:23,478
+Se eu criar uma skill do Google Agenda, quando eu falar qualquer coisa sobre o Google Agenda, ele vai saber que essa receita existe e já vai pensar sem ser burro, com algo que foi validado, com o playbook.
+
+81
+00:04:24,258 --> 00:04:26,998
+Então, isso aí é piece of cake.
+
+82
+00:04:27,678 --> 00:04:33,078
+Dentro do projeto do Cloud Code, vocês vão ver que é o nome do projeto.
+
+83
+00:04:33,078 --> 00:04:35,898
+Deixa eu tentar aumentar, acho que eu não vou conseguir.
+
+84
+00:04:35,898 --> 00:04:39,138
+dentro do projeto
+
+85
+00:04:39,138 --> 00:04:41,698
+a gente tem o seu repositório
+
+86
+00:04:41,698 --> 00:04:45,118
+e aí a gente tem a cloud
+
+87
+00:04:45,118 --> 00:04:47,918
+que é a regra raiz do projeto
+
+88
+00:04:47,918 --> 00:04:49,978
+vai ter uma aula que eu vou soltar hoje sobre isso
+
+89
+00:04:49,978 --> 00:04:51,378
+sobre a cloud.md
+
+90
+00:04:51,378 --> 00:04:55,158
+que são as instruções que sempre carregam no cloud code
+
+91
+00:04:55,158 --> 00:04:56,558
+toda vez que ele trabalha
+
+92
+00:04:56,558 --> 00:04:59,378
+e a gente vai ter essa pasta aqui
+
+93
+00:04:59,378 --> 00:05:00,738
+não sei se vocês já repararam
+
+94
+00:05:00,738 --> 00:05:02,718
+mas tem uma pasta que é .cloud
+
+95
+00:05:02,718 --> 00:05:05,718
+e aí a gente lá dentro vai ter
+
+96
+00:05:05,718 --> 00:05:09,578
+a nossa querida pasta de biblioteca,
+
+97
+00:05:09,638 --> 00:05:11,418
+biblioteca de skills.
+
+98
+00:05:12,378 --> 00:05:14,958
+E ela em si também vai ter um cloud.
+
+99
+00:05:16,098 --> 00:05:18,258
+Vou explicar isso na prática agora.
+
+100
+00:05:19,418 --> 00:05:22,118
+Vou passar um repositório aqui para dentro.
+
+101
+00:05:24,058 --> 00:05:24,398
+Pronto.
+
+102
+00:05:26,038 --> 00:05:29,038
+Vamos ver se vocês vão conseguir enxergar.
+
+103
+00:05:30,338 --> 00:05:31,178
+Deixa eu passar para cá.
+
+104
+00:05:31,858 --> 00:05:32,198
+Pronto.
+
+105
+00:05:32,198 --> 00:05:36,278
+Ficou esquisito.
+
+106
+00:05:40,358 --> 00:05:41,898
+Vocês conseguem ver?
+
+107
+00:05:46,558 --> 00:05:48,558
+Eu estou mostrando outra coisa.
+
+108
+00:05:49,558 --> 00:05:50,998
+Está na apresentação agora.
+
+109
+00:05:51,698 --> 00:05:52,638
+Agora vai.
+
+110
+00:05:54,758 --> 00:05:55,918
+Estão vendo aí?
+
+111
+00:05:57,618 --> 00:05:58,558
+Agora sim.
+
+112
+00:05:59,078 --> 00:05:59,838
+Agora sim.
+
+113
+00:05:59,838 --> 00:06:05,498
+Então eu vou lá, peraí que eu vou aumentar para todo mundo conseguir ler, porque senão é sacanagem.
+
+114
+00:06:06,658 --> 00:06:07,778
+Assim está demais também.
+
+115
+00:06:08,578 --> 00:06:10,798
+Pronto, eu vou fechar aqui.
+
+116
+00:06:11,798 --> 00:06:16,698
+Então, esse aqui é o meu repositório que eu uso para ser o meu bloco de notas.
+
+117
+00:06:17,698 --> 00:06:20,778
+Sim, eu não uso o Apple Notes, eu uso isso aqui.
+
+118
+00:06:20,858 --> 00:06:27,078
+É a mesma coisa do pessoal que usa Obsidian ou usa o Notes do celular, ou usa o Google Docs,
+
+119
+00:06:27,078 --> 00:06:29,018
+eu uso um repositório que está no GitHub.
+
+120
+00:06:29,018 --> 00:06:33,578
+Então, o meu agente consegue acessar de forma super rápida.
+
+121
+00:06:34,238 --> 00:06:39,118
+E aí a gente tem, de novo, igual eu estava mostrando lá, o repositório tem o ponto cloud.
+
+122
+00:06:39,618 --> 00:06:43,958
+Dentro do ponto cloud, a gente tem os agentes, como o Filipão criou.
+
+123
+00:06:44,618 --> 00:06:46,678
+A gente tem comandos, que são prompts.
+
+124
+00:06:47,438 --> 00:06:51,738
+Tem vários comandos que você pode ter personalizados.
+
+125
+00:06:52,818 --> 00:06:53,418
+Hooks.
+
+126
+00:06:54,358 --> 00:06:56,298
+E a gente tem as skills.
+
+127
+00:06:56,298 --> 00:06:59,158
+E aí, olha só que interessante.
+
+128
+00:06:59,738 --> 00:07:01,298
+A gente tem as skills.
+
+129
+00:07:01,718 --> 00:07:03,178
+Eu tenho várias skills aqui.
+
+130
+00:07:03,538 --> 00:07:04,818
+Uma delas é o Fireflies.
+
+131
+00:07:05,578 --> 00:07:12,098
+Não sei se está dando para ver, mas aqui vai estar conectado com todas as minhas notas de reunião.
+
+132
+00:07:12,658 --> 00:07:18,978
+E tem o Cloud MD, que, de novo, é o cérebro do Cloud Code.
+
+133
+00:07:20,038 --> 00:07:24,678
+E aí ele tem o Skill Library, que no caso seria a biblioteca de skills.
+
+134
+00:07:24,678 --> 00:07:34,698
+Toda vez que eu for usar uma skill, por exemplo, extrair um vídeo do tweet e gerar uma aula estruturada.
+
+135
+00:07:35,358 --> 00:07:38,078
+Ou engenharia reversa de vídeo do YouTube.
+
+136
+00:07:38,458 --> 00:07:48,178
+Para pegar um vídeo do YouTube, baixar ele, capturar todas as cenas, pegar o transcript e gerar um template replicável desse vídeo do YouTube.
+
+137
+00:07:48,318 --> 00:07:49,218
+Qualquer vídeo que eu quiser.
+
+138
+00:07:49,218 --> 00:07:51,858
+qualquer vez que eu falar
+
+139
+00:07:51,858 --> 00:07:53,758
+faz um playbook desse vídeo
+
+140
+00:07:53,758 --> 00:07:55,658
+ou engenharia reversa desse YouTube
+
+141
+00:07:55,658 --> 00:07:57,598
+ou analisa a estrutura desse vídeo
+
+142
+00:07:57,598 --> 00:08:00,438
+ele vai usar essa habilidade
+
+143
+00:08:00,438 --> 00:08:03,338
+e aí a gente tem várias
+
+144
+00:08:03,338 --> 00:08:06,018
+extrai Instagram Reels e gera playbooks
+
+145
+00:08:06,018 --> 00:08:10,338
+para análise e edição de corte, transição, hook, som
+
+146
+00:08:10,338 --> 00:08:14,118
+desenvolvimento de roteiro
+
+147
+00:08:14,118 --> 00:08:17,158
+o framework do Elon Musk
+
+148
+00:08:17,158 --> 00:08:19,738
+Fireflies
+
+149
+00:08:19,738 --> 00:08:20,718
+enfim
+
+150
+00:08:20,718 --> 00:08:24,018
+estão entendendo até aqui ou não?
+
+151
+00:08:29,398 --> 00:08:30,698
+Alguém ia falar alguma coisa?
+
+152
+00:08:31,178 --> 00:08:32,138
+Mano, eu tenho uma pergunta
+
+153
+00:08:32,138 --> 00:08:37,158
+dentro desse
+
+154
+00:08:37,158 --> 00:08:39,458
+dentro do terminal
+
+155
+00:08:39,458 --> 00:08:41,358
+vamos falar assim, quando a gente abre
+
+156
+00:08:41,358 --> 00:08:43,478
+essa janela que você está hoje
+
+157
+00:08:43,478 --> 00:08:45,038
+na minha cabeça
+
+158
+00:08:45,038 --> 00:08:46,638
+a gente vai ter
+
+159
+00:08:46,638 --> 00:08:48,538
+entre aspas, uma pasta
+
+160
+00:08:48,538 --> 00:08:50,278
+para cada projeto.
+
+161
+00:08:52,258 --> 00:08:54,858
+Esses agentes, isso daqui que você está mostrando
+
+162
+00:08:54,858 --> 00:08:56,538
+hoje, a parte de playbook,
+
+163
+00:08:56,758 --> 00:08:58,838
+a parte de party files, você está
+
+164
+00:08:58,838 --> 00:09:00,238
+colocando, como você falou,
+
+165
+00:09:00,498 --> 00:09:02,818
+num cérebro para gerar esse neurônio.
+
+166
+00:09:03,238 --> 00:09:03,418
+Correto?
+
+167
+00:09:04,538 --> 00:09:06,738
+Então, necessariamente, não está dentro
+
+168
+00:09:06,738 --> 00:09:08,238
+de um projeto específico.
+
+169
+00:09:08,538 --> 00:09:10,978
+Projetos específicos que saem de dentro
+
+170
+00:09:10,978 --> 00:09:12,138
+disso que você está mostrando agora.
+
+171
+00:09:12,138 --> 00:09:17,838
+Só para clarear, ver se responde a sua pergunta.
+
+172
+00:09:18,278 --> 00:09:21,778
+Isso aqui, Lucas Notes, é uma pasta dentro do meu computador.
+
+173
+00:09:22,738 --> 00:09:23,018
+Certo.
+
+174
+00:09:24,098 --> 00:09:28,338
+E dentro dessa pasta do meu computador, é como se fosse as notas do Lucas.
+
+175
+00:09:28,338 --> 00:09:31,278
+Então, tudo que tem aqui, dentro desse repositório,
+
+176
+00:09:32,118 --> 00:09:35,338
+porque um folder, uma pasta como essa, é um repositório,
+
+177
+00:09:36,658 --> 00:09:39,178
+dentro daqui eu posso ter várias outras pastas.
+
+178
+00:09:39,178 --> 00:09:44,258
+Então, aqui dentro eu tenho tudo que é das notas do Lucas.
+
+179
+00:09:45,418 --> 00:09:50,318
+E aqui, dentro das notas do Lucas, eu posso fazer o que eu bem entender.
+
+180
+00:09:50,458 --> 00:09:55,818
+Criar uma pasta só para Reels, uma pasta só para Playbook, etc.
+
+181
+00:09:56,938 --> 00:10:01,278
+O Cloud que está trabalhando aqui dentro do Lucas Notes,
+
+182
+00:10:01,898 --> 00:10:07,198
+veja bem, a linha CL, aqui é Command Line, linha do terminal.
+
+183
+00:10:07,198 --> 00:10:09,258
+Eu acabei de abrir.
+
+184
+00:10:10,098 --> 00:10:19,238
+Quando eu clico e escrevo cloud aqui dentro, eu estou trabalhando com o cloud que está dentro das notas do Lucas.
+
+185
+00:10:20,058 --> 00:10:27,418
+Então ele não tem acesso a nenhum outro folder fora desses todos que estão dentro da nota do Lucas.
+
+186
+00:10:27,418 --> 00:10:31,298
+dentro desta pasta
+
+187
+00:10:31,298 --> 00:10:33,338
+que está dentro das notas do Lucas
+
+188
+00:10:33,338 --> 00:10:35,478
+eu tenho as habilidades, as skills
+
+189
+00:10:35,478 --> 00:10:38,258
+que eu uso dentro das notas do Lucas
+
+190
+00:10:38,258 --> 00:10:41,638
+que não tem nada a ver com o Cloud
+
+191
+00:10:41,638 --> 00:10:44,398
+tem a ver com o Cloud
+
+192
+00:10:44,398 --> 00:10:46,638
+que está dentro das notas do Lucas
+
+193
+00:10:46,638 --> 00:10:47,558
+perfeito
+
+194
+00:10:47,558 --> 00:10:50,238
+agora se eu abrir outro
+
+195
+00:10:50,238 --> 00:10:51,638
+repositório
+
+196
+00:10:51,638 --> 00:10:54,938
+ou outra pasta, ou seja, um projeto de dashboard
+
+197
+00:10:54,938 --> 00:10:56,658
+que chamava Lucas Dashboard
+
+198
+00:10:56,658 --> 00:11:05,378
+eu teria que, nesse caso aqui, eu teria que compartilhar as skills para o outro projeto para ele conseguir usar.
+
+199
+00:11:06,098 --> 00:11:10,818
+A não ser que eu instale no cloud do computador inteiro,
+
+200
+00:11:10,918 --> 00:11:16,838
+que vai sempre ter acesso a essas habilidades que eu tenho como se fossem globais.
+
+201
+00:11:17,238 --> 00:11:22,038
+Mas aqui dentro, eu estou dentro de uma pasta, então eu tenho uma visão de burro.
+
+202
+00:11:22,038 --> 00:11:27,598
+Eu não consigo ver a skill de um projeto de dashboard, por exemplo.
+
+203
+00:11:27,858 --> 00:11:29,338
+A não ser que eu adicione aqui dentro.
+
+204
+00:11:29,978 --> 00:11:30,318
+Entendi.
+
+205
+00:11:31,998 --> 00:11:32,438
+Fechou.
+
+206
+00:11:33,878 --> 00:11:34,478
+Fechou.
+
+207
+00:11:35,478 --> 00:11:36,598
+Posso perguntar?
+
+208
+00:11:37,138 --> 00:11:37,538
+Claro.
+
+209
+00:11:37,538 --> 00:11:45,018
+Essas skills todas foram todas clonadas lá do GitHub?
+
+210
+00:11:46,158 --> 00:11:48,218
+Então, essas não.
+
+211
+00:11:48,638 --> 00:11:50,698
+Essas eu criei.
+
+212
+00:11:52,038 --> 00:11:58,258
+Porém, o que eu vou mostrar para vocês aqui é o tanto que existe até oficiais da Anthropic.
+
+213
+00:11:59,638 --> 00:12:02,558
+Então, boa.
+
+214
+00:12:03,158 --> 00:12:10,098
+Acho que até aqui a gente já está com clareza o que é uma skill, o que é uma habilidade,
+
+215
+00:12:10,098 --> 00:12:15,238
+ou pelo menos o que seria na teoria.
+
+216
+00:12:16,658 --> 00:12:20,098
+E, enfim, você pode ter três habilidades ou cinquenta.
+
+217
+00:12:20,198 --> 00:12:21,658
+Você vai personalizar como você quiser.
+
+218
+00:12:22,038 --> 00:12:25,858
+E por que você vai usar Skill?
+
+219
+00:12:26,558 --> 00:12:29,038
+Eu vou mudar a tela aqui de novo.
+
+220
+00:12:30,998 --> 00:12:31,378
+Boa.
+
+221
+00:12:32,438 --> 00:12:33,118
+Vou aumentar aqui.
+
+222
+00:12:34,638 --> 00:12:37,978
+Os agentes não têm memória, por padrão.
+
+223
+00:12:38,538 --> 00:12:43,498
+Eles vão usar o Cloud MD, mas é isso aqui que vai acontecer via de regra,
+
+224
+00:12:43,498 --> 00:12:48,378
+se você trabalhar mais algum tempo, se já não aconteceu com você antes.
+
+225
+00:12:48,378 --> 00:12:51,758
+então você está numa sessão
+
+226
+00:12:51,758 --> 00:12:54,218
+cria uma página de produtos para mim
+
+227
+00:12:54,218 --> 00:12:56,738
+aí ele vai esquecer de usar uma coisa ali
+
+228
+00:12:56,738 --> 00:12:58,018
+aí você vai ter que corrigir
+
+229
+00:12:58,018 --> 00:13:00,558
+aí depois você vai criar outra página
+
+230
+00:13:00,558 --> 00:13:01,718
+aí ele vai criar outra página
+
+231
+00:13:01,718 --> 00:13:04,438
+mesmo erro, esquecer usar isso aqui
+
+232
+00:13:04,438 --> 00:13:06,318
+terceira página
+
+233
+00:13:06,318 --> 00:13:07,558
+esqueceu e de novo
+
+234
+00:13:07,558 --> 00:13:10,198
+porque ele não tem essa memória entre sessões
+
+235
+00:13:10,198 --> 00:13:11,698
+o que a gente vai fazer
+
+236
+00:13:11,698 --> 00:13:14,918
+da primeira vez que a gente corrigiu
+
+237
+00:13:14,918 --> 00:13:15,438
+ele
+
+238
+00:13:15,438 --> 00:13:17,998
+a gente determina
+
+239
+00:13:18,378 --> 00:13:21,678
+qual foi o erro e qual é o processo de criar uma página.
+
+240
+00:13:22,778 --> 00:13:28,038
+E aí a gente cria a skill de criar uma página dentro daquele aplicativo
+
+241
+00:13:28,038 --> 00:13:29,538
+que você está trabalhando.
+
+242
+00:13:30,898 --> 00:13:34,458
+Então ele vai criar as skills com o processo que eu vou passar para vocês
+
+243
+00:13:34,458 --> 00:13:36,198
+aqui de forma praticamente automática.
+
+244
+00:13:37,258 --> 00:13:39,138
+E aí ele vai funcionar.
+
+245
+00:13:39,438 --> 00:13:42,238
+Da segunda vez que ele vai criar uma página, ele vai usar.
+
+246
+00:13:42,238 --> 00:13:47,598
+Ele sempre vai ter uma memória persistente, vai ter o playbook para usar.
+
+247
+00:13:48,378 --> 00:13:55,778
+Então, você vai documentar uma vez, ou você vai ter um processo, vai documentar ele,
+
+248
+00:13:56,398 --> 00:13:59,118
+e toda sessão essa habilidade vai fazer certo.
+
+249
+00:14:00,378 --> 00:14:06,638
+Então, entendam skill como se fosse uma ferramenta que vai estar disponível para você usar sempre.
+
+250
+00:14:07,458 --> 00:14:11,898
+E aí a gente passa para a quarta parte.
+
+251
+00:14:11,898 --> 00:14:29,796
+Quando a gente tem v skills esse Cloud MD dentro da pasta de habilidades de skills ele vai ter a lista de todas as habilidades que ele puder usar
+
+252
+00:14:29,796 --> 00:14:39,376
+E o agente, quando você fizer, ele vai ler esse índice e vai decidir sozinho qual habilidade ele vai usar, baseado na tarefa.
+
+253
+00:14:39,616 --> 00:14:43,476
+Então, tem uma forma de você escrever esse Cloud MD que eu vou passar para vocês,
+
+254
+00:14:43,476 --> 00:14:47,216
+mas é literalmente isso aqui que eu uso para todos os projetos.
+
+255
+00:14:48,036 --> 00:14:53,376
+Descaneio esta file para as relevantes skills,
+
+256
+00:14:53,676 --> 00:14:56,156
+e aí tem o índice e o diretório,
+
+257
+00:14:56,936 --> 00:15:00,000
+com exemplos do que você falaria para ele usar.

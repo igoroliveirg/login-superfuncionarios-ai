@@ -1,0 +1,803 @@
+1
+00:00:00,000 --> 00:00:05,179
+Seja muito bem-vindo ao nosso curso, a nossa formação de como dominar o Codex.
+
+2
+00:00:05,679 --> 00:00:11,240
+Esse curso aqui se tornou inevitável, porque realmente todo mundo aí fala sobre o Claude Code,
+
+3
+00:00:11,320 --> 00:00:16,879
+o Claude Code pra cá e pra lá, mas a verdade é que o Codex existe há muito tempo também.
+
+4
+00:00:17,120 --> 00:00:22,699
+Eu já uso desde 2025, mas ele se tornou praticamente impossível de ignorar.
+
+5
+00:00:23,539 --> 00:00:27,940
+Vocês vão ver que na comunidade de desenvolvedores o Codex tem ganhado muito espaço,
+
+6
+00:00:27,940 --> 00:00:29,960
+até mais do que o Claude Code.
+
+7
+00:00:30,480 --> 00:00:33,359
+E eu acredito firmemente que nos próximos dias, semanas e meses,
+
+8
+00:00:33,579 --> 00:00:38,719
+o Codex vai competir pau a pau com o Claude Code.
+
+9
+00:00:39,640 --> 00:00:43,179
+Então, realmente, aqui nesse curso você vai aprender de A a Z
+
+10
+00:00:43,179 --> 00:00:45,500
+e como dominar o Codex mesmo.
+
+11
+00:00:45,880 --> 00:00:48,320
+Entender quais são as funcionalidades, como eu posso trabalhar com ele,
+
+12
+00:00:49,000 --> 00:00:50,039
+quais são tudo.
+
+13
+00:00:50,460 --> 00:00:52,219
+Então, sem mais delongas, vamos lá.
+
+14
+00:00:52,740 --> 00:00:55,340
+O Codex é o agente de código da OpenAI.
+
+15
+00:00:55,700 --> 00:00:56,560
+O que isso significa?
+
+16
+00:00:56,560 --> 00:01:00,640
+significa que o ChatGPT virou um agente de código
+
+17
+00:01:00,640 --> 00:01:03,000
+que vai trabalhar com código
+
+18
+00:01:03,000 --> 00:01:05,099
+ele vai conseguir estar no seu computador
+
+19
+00:01:05,099 --> 00:01:06,200
+e a gente vai falar isso agora
+
+20
+00:01:06,200 --> 00:01:09,040
+para ler, editar, rodar código
+
+21
+00:01:09,040 --> 00:01:10,659
+então, ponto é
+
+22
+00:01:10,659 --> 00:01:12,959
+ele vai conseguir gerar as planilhas
+
+23
+00:01:12,959 --> 00:01:14,159
+da mesma forma que o Claude Code
+
+24
+00:01:14,159 --> 00:01:15,379
+vai controlar o seu computador
+
+25
+00:01:15,379 --> 00:01:16,680
+vai agendar tarefa
+
+26
+00:01:16,680 --> 00:01:18,859
+isso é cena dos próximos capítulos
+
+27
+00:01:18,859 --> 00:01:21,620
+mas realmente, ele vai ter a capacidade total
+
+28
+00:01:21,620 --> 00:01:23,340
+de programação de engenharia de software
+
+29
+00:01:23,340 --> 00:01:24,640
+como a gente fala, Vibe Coding
+
+30
+00:01:24,640 --> 00:01:27,299
+com o desenvolvimento de aplicativos, páginas,
+
+31
+00:01:27,780 --> 00:01:29,920
+e também vamos trabalhar muito com conhecimento.
+
+32
+00:01:30,019 --> 00:01:33,340
+Ele vai ter plena capacidade de trabalhar com os documentos, planilhas, apresentações,
+
+33
+00:01:33,879 --> 00:01:35,379
+tudo do seu computador.
+
+34
+00:01:36,780 --> 00:01:40,879
+A diferença, no ChatGPT, quando a gente está trabalhando aqui,
+
+35
+00:01:41,599 --> 00:01:43,879
+a gente tem essa interface, e a gente tem aqui,
+
+36
+00:01:44,000 --> 00:01:45,799
+quando eu coloco uma imagem,
+
+37
+00:01:46,799 --> 00:01:51,099
+essa imagem veio do meu computador e agora está dentro do ChatGPT,
+
+38
+00:01:51,099 --> 00:01:54,519
+e quando eu trabalhar com ela, quando eu pedir o que ela é,
+
+39
+00:01:54,640 --> 00:02:00,780
+essa imagem vai para a nuvem, ou seja, vai para os data centers, vai para a estrutura da OpenAI.
+
+40
+00:02:01,379 --> 00:02:03,420
+E a partir de lá é que eles vão me dar uma resposta.
+
+41
+00:02:04,739 --> 00:02:05,599
+Qual que é a diferença?
+
+42
+00:02:06,000 --> 00:02:11,599
+No Codex, e aí vocês vão ver, a gente tem uma interface muito, muito parecida.
+
+43
+00:02:12,159 --> 00:02:12,580
+Muito.
+
+44
+00:02:13,319 --> 00:02:18,479
+E aí quando eu colocar, por exemplo, alguma imagem aqui, por exemplo, essa imagem,
+
+45
+00:02:18,479 --> 00:02:43,188
+suponhamos essa imagem aqui ela veio do meu computador e ela vai permanecer no sentido de que este Codex vai ter acesso minhas pastas ele vai ter acesso a todo o meu computador Eu n vou precisar de fazer o upload Aqui ele vai ler um documento que est dentro do meu computador
+
+46
+00:02:43,868 --> 00:02:44,269
+Entendem?
+
+47
+00:02:44,889 --> 00:02:50,628
+Então, com isso, vocês já veem a maior diferença entre o ChatGPT e o Codex.
+
+48
+00:02:50,628 --> 00:02:55,149
+A gente pediu uma planilha, se eu pedir para ele criar uma imagem, ele vai criar já no meu computador.
+
+49
+00:02:55,368 --> 00:02:56,429
+Eu não vou precisar de baixar.
+
+50
+00:02:56,989 --> 00:02:59,588
+Ele já vai ter criado dentro da minha máquina, tá bom?
+
+51
+00:02:59,588 --> 00:03:03,408
+Então, se eu pedir para ele criar, é só abrir o Downloads, por exemplo, e vai aparecer para mim.
+
+52
+00:03:04,348 --> 00:03:12,649
+Então, a gente vai trabalhar aqui dentro, justamente, vocês estão vendo aqui, Lucas Notes, tem Magic Learn, tem várias pastas.
+
+53
+00:03:12,908 --> 00:03:14,968
+Isso aqui são as pastas do meu computador mesmo, tá?
+
+54
+00:03:15,748 --> 00:03:19,368
+Então, aqui eu já vou mostrar até uma coisinha para vocês.
+
+55
+00:03:20,028 --> 00:03:20,748
+Olha que interessante.
+
+56
+00:03:21,288 --> 00:03:25,769
+Ele já mostra o meu aplicativo que está dentro de uma pasta aqui dentro dele.
+
+57
+00:03:26,049 --> 00:03:28,549
+Vocês acabaram de ver, isso aqui é um spoiler para o futuro.
+
+58
+00:03:28,549 --> 00:03:31,769
+mas a minha pasta tem esse aplicativo
+
+59
+00:03:31,769 --> 00:03:32,889
+e ele consegue
+
+60
+00:03:32,889 --> 00:03:34,028
+praticamente
+
+61
+00:03:34,028 --> 00:03:37,609
+executar e me mostrar esse aplicativo
+
+62
+00:03:37,609 --> 00:03:38,989
+dentro do aplicativo do Codex
+
+63
+00:03:38,989 --> 00:03:40,628
+ou seja, eu estou vendo esse aplicativo aqui
+
+64
+00:03:40,628 --> 00:03:41,949
+que é de tradução em tempo real
+
+65
+00:03:41,949 --> 00:03:43,788
+dentro do próprio Codex
+
+66
+00:03:43,788 --> 00:03:45,109
+e isso é super interessante
+
+67
+00:03:45,109 --> 00:03:47,468
+eu posso clicar aqui e ele vai me levar
+
+68
+00:03:47,468 --> 00:03:49,149
+para o Google Chrome
+
+69
+00:03:49,149 --> 00:03:52,389
+mas ele tem a capacidade de praticamente ser um Google Chrome
+
+70
+00:03:52,389 --> 00:03:54,449
+ou de mostrar o Google Chrome
+
+71
+00:03:54,449 --> 00:03:55,489
+aqui, olha que interessante
+
+72
+00:03:55,489 --> 00:03:56,729
+isso aqui é uma janela de internet
+
+73
+00:03:56,729 --> 00:03:59,489
+então com isso
+
+74
+00:03:59,489 --> 00:04:01,449
+temos aí a diferença
+
+75
+00:04:01,449 --> 00:04:03,068
+e como eu estou trabalhando
+
+76
+00:04:03,068 --> 00:04:05,088
+isso aqui é uma pasta, como vocês conseguem ver aqui
+
+77
+00:04:05,088 --> 00:04:06,729
+está escrito users
+
+78
+00:04:06,729 --> 00:04:08,489
+barra lfari, que é o meu computador
+
+79
+00:04:08,489 --> 00:04:11,348
+na pasta de projetos tem outra pasta que chama
+
+80
+00:04:11,348 --> 00:04:12,788
+real time translation
+
+81
+00:04:12,788 --> 00:04:15,588
+que é justamente a pasta que nós estamos trabalhando
+
+82
+00:04:15,588 --> 00:04:17,429
+ou seja, eu joguei
+
+83
+00:04:17,429 --> 00:04:19,449
+essa conversa aqui
+
+84
+00:04:19,449 --> 00:04:21,369
+dentro de uma pasta do meu computador
+
+85
+00:04:21,369 --> 00:04:23,649
+e aí esse agente de código
+
+86
+00:04:23,649 --> 00:04:25,429
+ele vai trabalhar dentro dessa pasta
+
+87
+00:04:25,429 --> 00:04:28,608
+ele vai ver todos os arquivos dessa pasta, ele vai entender o que essa pasta é.
+
+88
+00:04:29,348 --> 00:04:33,009
+E quando eu perguntar, por exemplo, me explica essa pasta, ou esse projeto,
+
+89
+00:04:33,869 --> 00:04:41,488
+aqui ele já vai conseguir me mostrar que é a tradução de fala em tempo real no navegador.
+
+90
+00:04:41,908 --> 00:04:46,468
+Como é que funciona, ele vai conseguir justamente me mostrar os arquivos que estão dentro dessa pasta.
+
+91
+00:04:47,509 --> 00:04:52,608
+Inclusive, mostrar o preview, o resultado aqui do lado.
+
+92
+00:04:52,608 --> 00:04:55,288
+Então, só para vocês verem qual é essa diferença real.
+
+93
+00:04:55,429 --> 00:05:00,848
+Se vocês quiserem comparar, pode pausar o vídeo e ver aqui qual é a diferença do ChatGPT, Claude Code, Cursor e Codex.
+
+94
+00:05:01,369 --> 00:05:03,869
+Claude Code e Codex é praticamente a mesma coisa.
+
+95
+00:05:04,828 --> 00:05:18,358
+O que eu diria que diferente que a experi dentro do aplicativo do Codex tem se mostrado muito superior ao que eu vi fora algumas coisinhas que funcionam no terminal Ent mais amig E a vamos l
+
+96
+00:05:19,257 --> 00:05:19,958
+Justamente isso.
+
+97
+00:05:20,557 --> 00:05:22,737
+Familiar com esse poder embaixo.
+
+98
+00:05:23,298 --> 00:05:25,757
+Se você já usou o ChatGPT, vai parecer muito familiar.
+
+99
+00:05:25,997 --> 00:05:28,958
+Vai ter aqui os seus chats, os seus projetos.
+
+100
+00:05:29,838 --> 00:05:31,117
+E aí a conversa vai ficar no meio.
+
+101
+00:05:31,117 --> 00:05:34,458
+E embaixo o Codex vai fazendo tudo o que o ChatGPT faz.
+
+102
+00:05:34,458 --> 00:05:36,598
+Ele vai ler os seus arquivos, vai montar uma planilha
+
+103
+00:05:36,598 --> 00:05:38,577
+E inclusive vai fazer mais
+
+104
+00:05:38,577 --> 00:05:40,177
+Ele vai conseguir controlar o seu mouse
+
+105
+00:05:40,177 --> 00:05:41,517
+Controlar o teclado
+
+106
+00:05:41,517 --> 00:05:43,117
+E mais
+
+107
+00:05:43,117 --> 00:05:45,677
+Mas isso são cenas dos próximos capítulos
+
+108
+00:05:45,677 --> 00:05:47,458
+Temos muitas capacidades
+
+109
+00:05:47,458 --> 00:05:49,338
+Já falamos de acesso a arquivos
+
+110
+00:05:49,338 --> 00:05:50,997
+Ele tem memória também
+
+111
+00:05:50,997 --> 00:05:53,838
+Então da mesma forma que o ChatGPT tem uma memória
+
+112
+00:05:53,838 --> 00:05:55,658
+Que ele vai lembrando de fatos de você
+
+113
+00:05:55,658 --> 00:05:58,898
+O Codex ele tem alguns tipos de mecanismos
+
+114
+00:05:58,898 --> 00:05:59,737
+De guardar memória
+
+115
+00:05:59,737 --> 00:06:01,358
+Da mesma forma que o Claude Code tem
+
+116
+00:06:01,358 --> 00:06:03,298
+Então se você está trabalhando
+
+117
+00:06:03,298 --> 00:06:04,197
+Se você falar assim
+
+118
+00:06:04,197 --> 00:06:06,338
+lembre-se de me dar bom dia
+
+119
+00:06:06,338 --> 00:06:07,858
+toda vez que eu mandar
+
+120
+00:06:07,858 --> 00:06:09,557
+ou iniciar um projeto.
+
+121
+00:06:10,298 --> 00:06:11,958
+Ele vai guardar isso dentro do aplicativo.
+
+122
+00:06:12,038 --> 00:06:14,478
+Codex é um aplicativo. Ele vai guardar dentro de uma gavetinha
+
+123
+00:06:14,478 --> 00:06:16,577
+lá dentro e vai ter essa memória
+
+124
+00:06:16,577 --> 00:06:18,577
+para que o agente, independente de onde
+
+125
+00:06:18,577 --> 00:06:20,478
+ele esteja trabalhando, ele vai lembrar
+
+126
+00:06:20,478 --> 00:06:21,898
+dessa informação para te dar bom dia.
+
+127
+00:06:22,257 --> 00:06:24,177
+Então, vai estar aqui em memórias.
+
+128
+00:06:24,598 --> 00:06:26,517
+A gente tem plugins, da mesma forma que o
+
+129
+00:06:26,517 --> 00:06:28,098
+Claude Code também. Skills.
+
+130
+00:06:28,877 --> 00:06:30,858
+Tem um negócio legal que ele consegue
+
+131
+00:06:30,858 --> 00:06:33,437
+gerar as imagens, igual o ChatGPT faz,
+
+132
+00:06:33,437 --> 00:06:35,298
+só que vai direto para o seu computador.
+
+133
+00:06:36,298 --> 00:06:39,437
+E temos também ele controlando o seu computador e o seu navegador.
+
+134
+00:06:39,958 --> 00:06:40,937
+Automações, que seria o quê?
+
+135
+00:06:41,338 --> 00:06:45,697
+Ah, eu preciso de que todos os dias você leia meu e-mail e resuma o que eu tenho.
+
+136
+00:06:45,978 --> 00:06:49,358
+Por exemplo, ele me mande por e-mail um resumo.
+
+137
+00:06:49,978 --> 00:06:51,237
+Ele vai resumir todos os seus e-mails.
+
+138
+00:06:51,677 --> 00:06:57,218
+Ele vai conseguir fazer isso, seja uma tarefa que você queira que seja diária, semanal, mensal.
+
+139
+00:06:58,017 --> 00:07:00,218
+E aí, tem algumas coisas a mais que a gente vai ver.
+
+140
+00:07:00,778 --> 00:07:02,497
+Já dei muito spoiler, tá bom?
+
+141
+00:07:02,497 --> 00:07:21,298
+Só para você saber, até aqui, tudo bem. Onde esse agente funciona? Ele pode trabalhar só no seu computador, mas ele também pode trabalhar na nuvem, como se faz com o próprio ChatGPT.
+
+142
+00:07:21,298 --> 00:07:31,298
+E aí você vai inclusive conseguir comunicar o local com a nuvem e o seu celular.
+
+143
+00:07:32,478 --> 00:07:36,918
+Então é interessante, eu vou mostrar isso para vocês, a gente vai ter uma aula só sobre isso.
+
+144
+00:07:37,737 --> 00:07:43,737
+Mas aqui quando eu começo um novo chat, vejam que eu tenho a possibilidade de trabalhar local.
+
+145
+00:07:44,637 --> 00:07:54,726
+Que eu vou trabalhar localmente significa neste computador aqui Ou seja eu vou ter acesso a tudo que est dentro deste computador Localmente isso no seu local
+
+146
+00:07:55,987 --> 00:07:58,007
+A gente tem a possibilidade de trabalhar em WorkTree,
+
+147
+00:07:58,107 --> 00:07:59,766
+que isso aqui é uma coisa um pouquinho mais avançada,
+
+148
+00:08:00,047 --> 00:08:01,086
+a gente vai ver no futuro.
+
+149
+00:08:01,706 --> 00:08:03,306
+E a gente tem Cloud.
+
+150
+00:08:04,166 --> 00:08:04,927
+O que isso significa?
+
+151
+00:08:05,166 --> 00:08:06,007
+Justamente o que a gente falou.
+
+152
+00:08:06,686 --> 00:08:10,286
+Este código e esta seção vai funcionar,
+
+153
+00:08:10,286 --> 00:08:12,266
+mas dentro dos servidores da OpenAI.
+
+154
+00:08:12,266 --> 00:08:15,387
+Então, não vai ser necessariamente dentro do seu computador
+
+155
+00:08:15,387 --> 00:08:16,186
+Tá bom?
+
+156
+00:08:16,947 --> 00:08:19,666
+Então, só para vocês terem já esse conhecimento
+
+157
+00:08:19,666 --> 00:08:21,746
+A gente vai avançar nisso, obviamente
+
+158
+00:08:21,746 --> 00:08:23,867
+Mas eu estou mostrando para vocês como introdução
+
+159
+00:08:23,867 --> 00:08:26,107
+E para funcionar, o que você vai precisar?
+
+160
+00:08:27,126 --> 00:08:28,927
+Você precisa de um plano do ChatGPT
+
+161
+00:08:28,927 --> 00:08:30,826
+Seja o Plus de 20 dólares
+
+162
+00:08:30,826 --> 00:08:34,167
+Seja o Pro de 100 ou 200
+
+163
+00:08:34,167 --> 00:08:36,086
+Ou empresa
+
+164
+00:08:36,086 --> 00:08:38,047
+Não tem versão gratuita
+
+165
+00:08:38,047 --> 00:08:40,446
+Você precisa instalar o aplicativo do Codex
+
+166
+00:08:40,446 --> 00:08:41,886
+É muito simples, muito simples
+
+167
+00:08:41,886 --> 00:08:46,586
+é só vir aqui pesquisar Codex e aí você vai cair aqui e vai ter o Codex App.
+
+168
+00:08:46,927 --> 00:08:50,447
+Então você vai baixar ele aqui e vai funcionar perfeitamente.
+
+169
+00:08:50,807 --> 00:08:52,927
+É só abrir e logar com a sua conta.
+
+170
+00:08:54,067 --> 00:09:00,206
+E a gente vai usar hoje, em maio de 2026, GPT 5.5.
+
+171
+00:09:00,726 --> 00:09:03,846
+A gente tem esses três, eu diria quatro níveis, não coloquei aqui.
+
+172
+00:09:03,947 --> 00:09:10,427
+A gente tem o Extra High, que seria o mais inteligente de todos.
+
+173
+00:09:10,427 --> 00:09:12,547
+mas a gente tem esses níveis de pensamento
+
+174
+00:09:12,547 --> 00:09:14,427
+é a mesma coisa no ChatGPT quando a gente escolhe
+
+175
+00:09:14,427 --> 00:09:16,047
+se ele vai pensar
+
+176
+00:09:16,047 --> 00:09:18,027
+se ele vai pensar muito, etc
+
+177
+00:09:18,027 --> 00:09:20,506
+eu costumo usar a partir
+
+178
+00:09:20,506 --> 00:09:22,486
+do médio, não uso low
+
+179
+00:09:22,486 --> 00:09:24,427
+quase não uso medium
+
+180
+00:09:24,427 --> 00:09:26,086
+e uso high
+
+181
+00:09:26,086 --> 00:09:29,027
+e super high, que seria o extra high
+
+182
+00:09:29,027 --> 00:09:30,667
+e a gente tem muitos
+
+183
+00:09:30,667 --> 00:09:32,947
+plugins, vocês vão ver o que é daqui a pouquinho
+
+184
+00:09:32,947 --> 00:09:36,326
+pra gente avançar
+
+185
+00:09:36,326 --> 00:09:38,687
+pra você assistir a segunda aula, pra gente seguir no curso
+
+186
+00:09:38,687 --> 00:09:40,527
+Você precisa de responder isso aqui.
+
+187
+00:09:41,307 --> 00:09:44,586
+Por que os arquivos ficam no seu disco, no seu computador?
+
+188
+00:09:45,606 --> 00:09:47,927
+Por que isso muda como você trabalha?
+
+189
+00:09:49,226 --> 00:09:49,826
+Você sabe responder?
+
+190
+00:09:50,986 --> 00:09:59,287
+Por que o agente trabalhar dentro do seu computador e não na nuvem vai mudar a forma como você trabalha e organiza seu trabalho?
+
+191
+00:10:01,567 --> 00:10:03,726
+Qual é a diferença entre local e cloud?
+
+192
+00:10:05,366 --> 00:10:07,486
+E o que seria esse super aplicativo?
+
+193
+00:10:07,486 --> 00:10:10,086
+então se você quiser
+
+194
+00:10:10,086 --> 00:10:11,826
+a resposta dessas perguntas
+
+195
+00:10:11,826 --> 00:10:12,787
+está aqui embaixo
+
+196
+00:10:12,787 --> 00:10:15,606
+e é muito simples, imagino que você tenha visto a aula
+
+197
+00:10:15,606 --> 00:10:17,407
+você pode ver o glossário também
+
+198
+00:10:17,407 --> 00:10:20,326
+que vai ter aqui embaixo na descrição da aula
+
+199
+00:10:20,326 --> 00:10:22,266
+com isso a gente vai para a segunda aula
+
+200
+00:10:22,266 --> 00:10:23,586
+para ver justamente
+
+201
+00:10:23,586 --> 00:10:25,307
+arquivos e projetos

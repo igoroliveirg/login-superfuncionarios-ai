@@ -1,0 +1,783 @@
+1
+00:00:00,000 --> 00:00:18,059
+Então pessoal, eu queria compartilhar com vocês algumas coisas que se eu tivesse conhecimento quando eu comecei, eu teria acelerado em 10 vezes a minha produtividade e resultados com código.
+
+2
+00:00:18,059 --> 00:00:25,059
+Eu acho que a primeira coisa é como que a gente encara projetos.
+
+3
+00:00:26,559 --> 00:00:39,439
+E eu vou te dizer, todos os projetos que eu comecei só falando, por exemplo, você quer fazer um projeto que vai conectar com o WhatsApp,
+
+4
+00:00:39,439 --> 00:00:49,159
+que vai criar um robô, que vai atender pessoas e que vai fazer agendamento e que vai dar feedback, vai ter relatório.
+
+5
+00:00:51,039 --> 00:01:00,759
+Quando a gente começa a trabalhar com código, a nossa tendência como humano sempre é pensar em mais.
+
+6
+00:01:00,759 --> 00:01:10,659
+e sempre pensar em um projeto ultra perfeito ou ultra complexo
+
+7
+00:01:10,659 --> 00:01:14,239
+ou sempre estar insatisfeito com o que a gente constrói.
+
+8
+00:01:15,680 --> 00:01:23,319
+E todas as vezes que eu comecei um projeto já querendo de cara ter 20, 30 funcionalidades
+
+9
+00:01:23,319 --> 00:01:30,099
+e começando já conversando com o Claudio, já vamos começar e vamos fazer isso e vamos fazer aquilo
+
+10
+00:01:30,099 --> 00:01:33,239
+e vai conversando, nunca deu certo.
+
+11
+00:01:34,459 --> 00:01:37,140
+Sempre teve problema.
+
+12
+00:01:38,159 --> 00:01:41,719
+Seja porque tinham dois agentes fazendo a mesma coisa,
+
+13
+00:01:41,859 --> 00:01:44,780
+seja porque tinha feito pensando em uma coisa
+
+14
+00:01:44,780 --> 00:01:48,180
+e depois o agente fez outra coisa pensando em outra coisa
+
+15
+00:01:48,180 --> 00:01:50,319
+e tudo quebrava.
+
+16
+00:01:51,420 --> 00:01:55,680
+Por favor, quando vocês vão começar um projeto,
+
+17
+00:01:55,680 --> 00:01:57,459
+entendam
+
+18
+00:01:57,459 --> 00:02:00,239
+primeiro, foca no essencial
+
+19
+00:02:00,239 --> 00:02:02,700
+no essencial
+
+20
+00:02:02,700 --> 00:02:03,719
+MVP
+
+21
+00:02:03,719 --> 00:02:06,540
+o que é MVP? É mínimo viável
+
+22
+00:02:06,540 --> 00:02:09,159
+o que é mínimo viável?
+
+23
+00:02:09,240 --> 00:02:10,319
+aquilo que vai resolver
+
+24
+00:02:10,319 --> 00:02:11,520
+um problema
+
+25
+00:02:11,520 --> 00:02:13,620
+no máximo 3
+
+26
+00:02:13,620 --> 00:02:16,639
+de cara, nos seus primeiros projetos
+
+27
+00:02:16,639 --> 00:02:18,699
+por favor
+
+28
+00:02:18,699 --> 00:02:21,060
+primeira coisa
+
+29
+00:02:21,060 --> 00:02:22,039
+segunda coisa
+
+30
+00:02:22,039 --> 00:02:24,500
+não comecem
+
+31
+00:02:24,500 --> 00:02:26,219
+só conversando com o Cloud
+
+32
+00:02:26,219 --> 00:02:28,800
+sem planejar
+
+33
+00:02:28,800 --> 00:02:30,460
+sem entender
+
+34
+00:02:30,460 --> 00:02:32,560
+o que vocês estão fazendo
+
+35
+00:02:32,560 --> 00:02:33,599
+sabe
+
+36
+00:02:33,599 --> 00:02:36,780
+e aí está um outro problema
+
+37
+00:02:36,780 --> 00:02:39,000
+começar
+
+38
+00:02:39,000 --> 00:02:40,340
+no começo
+
+39
+00:02:40,340 --> 00:02:41,699
+sem nenhum template
+
+40
+00:02:41,699 --> 00:02:44,500
+sugiro
+
+41
+00:02:44,500 --> 00:02:46,280
+fortemente que vocês
+
+42
+00:02:46,280 --> 00:02:48,099
+utilizem um template
+
+43
+00:02:48,099 --> 00:02:50,620
+para começar a fazer
+
+44
+00:02:50,620 --> 00:02:51,580
+um projeto
+
+45
+00:02:51,580 --> 00:02:54,580
+Como assim Lucas? Não estou entendendo.
+
+46
+00:02:54,580 --> 00:03:02,580
+Você quer fazer um aplicativo que vai ter landing page, vai ter login, vai ter área de membros
+
+47
+00:03:02,580 --> 00:03:07,580
+ou uma área fechada que vai ter só acesso com login?
+
+48
+00:03:07,580 --> 00:03:32,819
+Usa um template de aplicativo Entende Voc quer que seja na web usa um template de aplicativo de web Ent para mim dou como dica a linguagem que eu mais uso para construir coisas na web TypeScript
+
+49
+00:03:33,419 --> 00:03:35,979
+Dentro do GitHub é um azulzinho.
+
+50
+00:03:37,180 --> 00:03:37,819
+TypeScript.
+
+51
+00:03:37,819 --> 00:03:51,500
+E para construir workflows de agente Python, pouco importa, mas eu sugiro fortemente que se você está construindo um aplicativo, que faça em TypeScript.
+
+52
+00:03:54,799 --> 00:03:57,280
+E use um template TypeScript.
+
+53
+00:03:57,280 --> 00:04:02,560
+Outra coisa
+
+54
+00:04:02,560 --> 00:04:06,900
+Quando vai fazer uma página, uma landing page
+
+55
+00:04:06,900 --> 00:04:08,400
+Pode fazer em HTML
+
+56
+00:04:08,400 --> 00:04:09,879
+Pode fazer em C++
+
+57
+00:04:09,879 --> 00:04:12,860
+Pode fazer em Python
+
+58
+00:04:12,860 --> 00:04:13,900
+Pode fazer...
+
+59
+00:04:13,900 --> 00:04:14,739
+Pode, pode
+
+60
+00:04:14,739 --> 00:04:17,819
+Mas tente buscar um template
+
+61
+00:04:17,819 --> 00:04:21,500
+Para começar o seu projeto
+
+62
+00:04:21,500 --> 00:04:25,680
+Você quer fazer igual a gente fez na primeira aula ao vivo
+
+63
+00:04:25,680 --> 00:04:28,060
+queríamos fazer o Trello
+
+64
+00:04:28,060 --> 00:04:30,479
+então eu usei um template de aplicativo
+
+65
+00:04:30,479 --> 00:04:33,000
+que teria a capacidade
+
+66
+00:04:33,000 --> 00:04:34,560
+de suportar a base
+
+67
+00:04:34,560 --> 00:04:36,399
+de arquitetura de um Trello
+
+68
+00:04:36,399 --> 00:04:39,160
+se fosse somente uma landing page
+
+69
+00:04:39,160 --> 00:04:40,479
+quer dizer uma página
+
+70
+00:04:40,479 --> 00:04:41,899
+por exemplo um link tree
+
+71
+00:04:41,899 --> 00:04:44,839
+eu não precisaria daquela complexidade
+
+72
+00:04:44,839 --> 00:04:46,039
+certo?
+
+73
+00:04:46,800 --> 00:04:46,979
+então
+
+74
+00:04:46,979 --> 00:04:51,939
+sobre o template
+
+75
+00:04:51,939 --> 00:04:54,079
+e outra coisa
+
+76
+00:04:54,079 --> 00:04:56,199
+ainda sobre template
+
+77
+00:04:56,199 --> 00:05:00,259
+até mesmo
+
+78
+00:05:00,259 --> 00:05:02,419
+com o template
+
+79
+00:05:02,419 --> 00:05:03,919
+a gente tende a
+
+80
+00:05:03,919 --> 00:05:06,779
+ter ansiedade com o código
+
+81
+00:05:06,779 --> 00:05:08,879
+a gente pensa que o cloud code
+
+82
+00:05:08,879 --> 00:05:10,600
+realmente ele vai conseguir fazer tudo
+
+83
+00:05:10,600 --> 00:05:12,899
+e só vai pedindo
+
+84
+00:05:12,899 --> 00:05:13,759
+as coisas pra ele
+
+85
+00:05:13,759 --> 00:05:15,699
+não faça isso
+
+86
+00:05:15,699 --> 00:05:17,180
+entende?
+
+87
+00:05:18,259 --> 00:05:19,019
+tem o template
+
+88
+00:05:19,019 --> 00:05:21,319
+clonou o template
+
+89
+00:05:21,319 --> 00:05:23,860
+e aí entenda que é um template
+
+90
+00:05:23,860 --> 00:05:28,319
+por um motivo, ou seja, é algo replicável que alguém construiu.
+
+91
+00:05:29,599 --> 00:05:34,860
+Então, quando você copia um template, você entra nele,
+
+92
+00:05:35,099 --> 00:05:42,439
+antes de começar, gasta um tempo perguntando para o Cloud
+
+93
+00:05:42,439 --> 00:05:49,399
+o que é esse template, quais são os componentes dele.
+
+94
+00:05:49,399 --> 00:05:57,939
+E você vai ver que o texto da página fica em um lugar dentro do código.
+
+95
+00:05:58,860 --> 00:06:00,039
+E você vai ver onde é que fica.
+
+96
+00:06:00,120 --> 00:06:01,259
+Você vai falar, olha, entendi.
+
+97
+00:06:01,759 --> 00:06:15,839
+Então, todas as páginas da minha página de vendas estão dentro de um arquivo que fica em src, que chama não autenticados.
+
+98
+00:06:16,039 --> 00:06:17,759
+Aí tem lá as páginas, entendi.
+
+99
+00:06:17,759 --> 00:06:19,959
+aí você vai começar a pensar
+
+100
+00:06:19,959 --> 00:06:24,539
+e vai criar o que eu chamo de intimidade
+
+101
+00:06:24,539 --> 00:06:39,039
+familiaridade com o projeto voc j vai saber onde ficam as coisas Ent quando voc for falar sobre uma coisa espec por exemplo sobre uma p que voc fez
+
+102
+00:06:39,139 --> 00:06:41,600
+que você quer conversar sobre ela,
+
+103
+00:06:42,139 --> 00:06:44,879
+você vai conseguir saber onde está,
+
+104
+00:06:45,079 --> 00:06:46,560
+até para falar com o Cláudio.
+
+105
+00:06:47,240 --> 00:06:48,180
+Está em tal lugar.
+
+106
+00:06:49,180 --> 00:06:50,500
+Claro que ele vai encontrar sim,
+
+107
+00:06:50,500 --> 00:07:05,699
+Mas você cria facilidade e vai ter muito mais critério para saber quando o Cloud está tendo dificuldade ou não, quando ele pode estar fazendo uma coisa errada, que isso é muito importante.
+
+108
+00:07:05,699 --> 00:07:23,959
+E aí com isso a gente chega na parte principal, que depois de entender que eu não vou construir um foguete em um dia,
+
+109
+00:07:23,959 --> 00:07:34,959
+eu preciso de construir uma coisa que seja funcional, que resolva um problema, enfim, com um template que eu entendo,
+
+110
+00:07:35,699 --> 00:07:41,159
+A gente vai começar a pensar, a construir o projeto.
+
+111
+00:07:41,159 --> 00:07:53,159
+E aí, para construir o projeto, eu preciso de contar que você vai precisar de pensar nas funcionalidades.
+
+112
+00:07:53,159 --> 00:08:05,879
+E você, muito provavelmente, eu te recomendo a fazer isso, sempre entrar no modo de planejamento antes de agir.
+
+113
+00:08:08,180 --> 00:08:18,539
+Você precisa de aprender a estruturar o seu pensamento, o que você quer, antes de sair pedindo as coisas.
+
+114
+00:08:18,539 --> 00:08:25,539
+Mas construir um aplicativo, por mais que pareça simples, é uma tarefa complexa.
+
+115
+00:08:27,759 --> 00:08:38,679
+E você ter 5 minutos, 10 minutos, meia hora de planejamento, vai te economizar muitas horas de dor de cabeça.
+
+116
+00:08:40,279 --> 00:08:46,779
+Por favor, não faça diferente do que eu estou falando aqui.
+
+117
+00:08:48,539 --> 00:08:55,620
+Invista energia no plano do que você quer ver como desfecho no final.
+
+118
+00:08:57,940 --> 00:09:06,459
+E tem até gente que usa um cloud para planejar e outro para revisar.
+
+119
+00:09:07,500 --> 00:09:12,740
+Eles dividem a tela, esse planeja e esse está revisando o planejamento.
+
+120
+00:09:13,740 --> 00:09:14,980
+Fazendo perguntas.
+
+121
+00:09:14,980 --> 00:09:18,519
+então sempre pensa antes de pedir
+
+122
+00:09:18,519 --> 00:09:21,539
+eu preciso de saber o que eu quero
+
+123
+00:09:21,539 --> 00:09:25,480
+eu preciso de ver o estado final
+
+124
+00:09:25,480 --> 00:09:28,279
+eu preciso de pensar
+
+125
+00:09:28,279 --> 00:09:31,740
+em toda a experiência que eu quero
+
+126
+00:09:31,740 --> 00:09:34,820
+que aí o Claudio vai conseguir te ajudar com o que?
+
+127
+00:09:34,820 --> 00:09:37,639
+quais são as dependências, correlações
+
+128
+00:09:37,639 --> 00:09:39,839
+interdependências
+
+129
+00:09:39,839 --> 00:10:06,279
+ou restri tem coisas que parece simples mas n s Eu ter um tipo de usu administrador e ter um tipo de usu gratuito uma coisa que impacta no aplicativo inteiro
+
+130
+00:10:06,279 --> 00:10:10,259
+em praticamente todas as páginas.
+
+131
+00:10:10,840 --> 00:10:12,419
+Impacta no banco de dados.
+
+132
+00:10:13,820 --> 00:10:15,860
+Se você tem um erro nisso,
+
+133
+00:10:17,360 --> 00:10:19,179
+e, por exemplo, isso não está definido,
+
+134
+00:10:19,179 --> 00:10:22,279
+um usuário gratuito em algum lugar
+
+135
+00:10:22,279 --> 00:10:25,440
+pode ver coisas que administradores veriam.
+
+136
+00:10:25,860 --> 00:10:29,980
+Da mesma forma que se existe pagamento ou não,
+
+137
+00:10:31,320 --> 00:10:34,519
+um usuário gratuito poderia ter acesso a coisas pagas
+
+138
+00:10:34,519 --> 00:10:35,899
+e sem você ver.
+
+139
+00:10:36,840 --> 00:10:37,259
+Entende?
+
+140
+00:10:37,539 --> 00:10:39,340
+Então, são coisas pequenas aqui
+
+141
+00:10:39,340 --> 00:10:41,639
+que são muito importantes.
+
+142
+00:10:43,259 --> 00:10:46,220
+E aí você vai entender com essas perguntas
+
+143
+00:10:46,220 --> 00:10:50,299
+onde que eu defino o lugar que fica
+
+144
+00:10:50,299 --> 00:10:53,539
+que é pago ou gratuito.
+
+145
+00:10:53,779 --> 00:10:57,080
+Você vai entender onde que fica, sabe?
+
+146
+00:10:57,179 --> 00:10:58,740
+Porque isso fica no banco de dados.
+
+147
+00:10:59,860 --> 00:11:01,399
+É um dado sobre esse aluno
+
+148
+00:11:01,399 --> 00:11:03,660
+que a gente busca para saber
+
+149
+00:11:03,660 --> 00:11:10,160
+e a página precisa de saber e receber esse dado para conseguir exibir um conteúdo A ou B.
+
+150
+00:11:10,500 --> 00:11:10,980
+Entendem?
+
+151
+00:11:12,080 --> 00:11:17,220
+Então, por favor, pensem antes de agir.
+
+152
+00:11:18,340 --> 00:11:26,120
+Façam perguntas e não estejam satisfeitos até ter um plano que você olhe e fala
+
+153
+00:11:26,120 --> 00:11:33,399
+é isso, se eu entregasse isso para um estagiário, ele ia conseguir fazer o que eu quero.
+
+154
+00:11:33,660 --> 00:11:34,779
+Tem que ser assim.
+
+155
+00:11:36,160 --> 00:11:38,220
+E até duvide da sua capacidade.
+
+156
+00:11:38,360 --> 00:11:38,740
+Fala assim.
+
+157
+00:11:39,320 --> 00:11:40,039
+Olha Claudio.
+
+158
+00:11:40,160 --> 00:11:41,000
+Eu fiz esse plano.
+
+159
+00:11:41,340 --> 00:11:43,100
+Mas eu acho que eu estou sendo burro.
+
+160
+00:11:43,500 --> 00:11:44,480
+Pode revisá-lo?
+
+161
+00:11:45,340 --> 00:11:46,559
+Faço isso todos os dias.
+
+162
+00:11:48,220 --> 00:11:49,379
+Todos os dias.
+
+163
+00:11:50,759 --> 00:11:53,200
+Pode ser um plano mais antiburro?
+
+164
+00:11:53,200 --> 00:11:54,220
+É isso aí.
+
+165
+00:11:55,580 --> 00:11:57,100
+Isso é muito importante.
+
+166
+00:11:58,480 --> 00:11:58,940
+E aí.
+
+167
+00:11:59,500 --> 00:12:01,279
+Tem várias outras coisas.
+
+168
+00:12:01,799 --> 00:12:02,019
+Mas.
+
+169
+00:12:02,019 --> 00:12:04,259
+o básico
+
+170
+00:12:04,259 --> 00:12:07,059
+do que eu queria passar
+
+171
+00:12:07,059 --> 00:12:09,360
+para vocês com essa aula é isso
+
+172
+00:12:09,360 --> 00:12:10,779
+primeiro
+
+173
+00:12:10,779 --> 00:12:12,740
+tenham humildade
+
+174
+00:12:12,740 --> 00:12:13,820
+paciência
+
+175
+00:12:13,820 --> 00:12:17,320
+uma visão muito clara de onde vocês querem ir
+
+176
+00:12:17,320 --> 00:12:18,379
+do que vocês querem fazer
+
+177
+00:12:18,379 --> 00:12:20,500
+interajam
+
+178
+00:12:20,500 --> 00:12:21,839
+tenham um template
+
+179
+00:12:21,839 --> 00:12:24,040
+entendam o template
+
+180
+00:12:24,040 --> 00:12:27,720
+gastem tempo nisso porque vai ser um tempo muito bem investido
+
+181
+00:12:27,720 --> 00:12:30,839
+e depois no planejamento
+
+182
+00:12:30,839 --> 00:12:35,860
+por favor, antes de sair pedindo coisas para o cloud
+
+183
+00:12:35,860 --> 00:12:36,779
+ok?
+
+184
+00:12:37,679 --> 00:12:40,500
+se você sair pedindo coisas para o cloud
+
+185
+00:12:40,500 --> 00:12:42,519
+você vai gastar token
+
+186
+00:12:42,519 --> 00:12:43,620
+a toa
+
+187
+00:12:43,620 --> 00:12:45,940
+e depois vai se arrepender
+
+188
+00:12:45,940 --> 00:12:47,519
+você vai olhar e vai falar
+
+189
+00:12:47,519 --> 00:12:49,059
+nossa, eu construí uma coisa
+
+190
+00:12:49,059 --> 00:12:51,040
+fica lindo aqui no meu computador
+
+191
+00:12:51,040 --> 00:12:52,660
+mas eu não consigo usar porque eu quero
+
+192
+00:12:52,660 --> 00:12:54,040
+é isso aí
+
+193
+00:12:54,040 --> 00:12:56,559
+então, tomem cuidado, planejem
+
+194
+00:12:56,559 --> 00:12:58,879
+e é isso, turma
+
+195
+00:12:58,879 --> 00:13:00,120
+por favor
+
+196
+00:13:00,839 --> 00:13:05,960
+E aí

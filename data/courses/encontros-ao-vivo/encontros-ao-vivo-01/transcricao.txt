@@ -1,0 +1,435 @@
+Oi pessoal, boa tarde.
+Boa tarde, boa tarde.
+Boa tarde, Turminha.
+E aí, Daniela, tudo bem?
+Seja muito bem-vinda.
+E aí, gente, o que vocês estão achando do Assistente Lucas?
+Eu recebo várias mensagens positivas sobre ele, sendo que nem fui eu que construí.
+Eu quase mandei uma mensagem pra ele hoje perguntando se ele queria ser meu amigo.
+Eu acho que ele tá ficando meio.
+Esquizofrênico com inteligência artificial.
+Ele não tá muito treinado ainda não, tá gente?
+Isso tá sendo experimento, pra falar a verdade.
+É experimento que...
+muito em breve vocês vão construir bem melhores né porque eu não dediquei tempo para construir ele coitado ele tá pouco de lado.
+Mas vai dar Ana diz que é.
+Muito mais funcional que muita gente eu não sei Boa.
+Eu vi.
+Eu não sei se vocês...
+Eu vou mostrar pra vocês, só o Felipe que viu, mas eu tô construindo uma pequena interface pra eu ter esse assistente, né?
+Porque ele é assistente mesmo.
+Boa tarde, Paulo.
+Boa tarde.
+Eu vou comprar isso daqui.
+Aqui, pelo que eu vi, tem gente de fora que tá entrando.
+Mas então pessoal, vocês conseguiram ver tudo?
+Vocês já tinham usado?
+Eu sei que tem gente que já usou o Cloud Code, mas...
+Alguém já tinha usado?
+Ou não?
+Entrado no terminal e usado o Cloud Code?
+Nada, nada.
+Nunca?
+Tá, mas pelo menos todo mundo tá.
+Com ele vivo aí, né?
+Então, até esse assistente o pessoal vai achar que é sistema super complexo por fora, esse assistente que eu criei.
+Ele é baseado no Cloud Coach também.
+E é super interessante porque ele é muito versátil.
+E eu vou mostrar para vocês enquanto o pessoal não entra, dar mais dois minutos para o pessoal entrar.
+Só para vocês entenderem o que está por trás dos planos.
+Acabei de...
+é Mr.
+Claus.
+Eu errando o link de novo.
+Mas, aqui eu estou criando uma interface para ele, para aquele agente Lucas que vocês viram.
+Vamos ver se...
+É aqui.
+Mas aí, vamos ver se ele conecta, se não der...
+Pronto, está conectado.
+Ele faz tudo o que vocês podem imaginar.
+Ele tem várias habilidades, estava mostrando para algumas pessoas aqui.
+Mas você pode conectar WhatsApp, Discord, esse assistente.
+E aí eu criei agente dentro desse Cloud Code.
+E tem o meu, que eu converso com ele lê meus e-mails todo dia, arquiva e-mail que é spam, mantém meu todo 100% no WhatsApp e tem o agente de estudante que tá no WhatsApp também.
+Eu tô criando essa interface pra depois no workshop vocês conseguirem criar isso.
+E aí tem várias coisas, você consegue programar tudo, tem qualquer tipo de...
+habilidade, seja baixar vídeo do YouTube, transcrever vídeo do YouTube, buscar vídeo do Reels, buscar.
+No meu caso aqui, eu pego uma.
+Lista de 80 usuários que eu acompanho no X, no Twitter, pra estar sempre de acordo com a inteligência artificial, sem ficar precisando de entrar no aplicativo, ele já me manda.
+Então, É muito legal.
+E dá pra ver as mensagens com vocês aqui também.
+Mas, enfim.
+Isso aqui eu vou mostrar depois.
+Só queria mostrar pra vocês que o.
+Lucas que tá conversando com vocês tem ..
+Por trás.
+E é muito mais simples do que.
+Vocês imaginam, por mais que aqui pareça complexo.
+Mas, enfim.
+Vamos começar, né?
+Já deu a hora.
+Vê que muita gente já conseguiu entrar.
+Boa, boa.
+Matheus, Lucas, João, o Gregori, famoso Gregori.
+Como é que vocês estão, pessoal?
+Muito animados com o curso.
+Bom demais!
+Aí o microfone fora de casa aqui, bom demais.
+Tô melhor agora.
+Feliz demais de estar participando aqui.
+Vamos que vamos.
+Mas então, pessoal, tô com o meu Fireflies aqui.
+É, ele grava.
+Inclusive isso, né, eu consigo perguntar logo depois da reunião já pro assistente como.
+É que foi a reunião, eu vou mandar o resumo que ele mandar.
+Que ele consegue ter acesso às minhas reuniões.
+É muito legal.
+É o quê?
+Dentro do seu Firefly, ele lê...
+É, ele consegue puxar as reuniões do Firefly.
+Olha o homem ali.
+Que isso, dirigindo.
+Não só fora de casa, dirigindo.
+Fala dele.
+Cara, eu gostei demais do agente ajudando no tutorial.
+Muito bom isso daí.
+Esse é só a ponta do iceberg.
+Eu tava falando pro pessoal aqui que esse assistente eu não dei atenção pra ele, coitado.
+Ele tá defasado.
+Manco ainda, mas vai ficar legal.
+Vocês vão conseguir construir muito mais interessante com o workshop do agente.
+Mas que bom.
+Então...
+Sem mais delongas, né pessoal?
+Sem mais delongas, vamos para a prática.
+Então, só antes de tudo, todo mundo conseguiu estar com o Cloud Code vivo?
+Agora que todo mundo entrou?
+100%?
+Boa!
+Eu vou compartilhar a tela.
+Está gravando também.
+Para quem está aqui, eu vou mandar a gravação.
+Para quem não está, não vai receber.
+É uma eliminatória também.
+É gratuito, mas tem compromisso.
+Então, quem não tiver a par nas semanas, seja vendo as aulas e acompanhando.
+Também, vai ser desclassificado.
+Não tem como.
+Jogos rurais.
+Mas, enfim.
+Então, vamos lá.
+Eu não sei se vocês já tinham escutado sobre Cloud Code, mas nas aulas já expliquei e eu não vou ficar enrolando aqui.
+Mas eu só queria mostrar para vocês algumas coisas do que vocês vão ser capazes de fazer com essa estrutura.
+E eu vou passar de forma bem breve, mas é só para vocês abrirem a mente mesmo, porque a gente está muito condicionado a pensar com inteligência artificial muito voltado para os aplicativos de chat.
+E aí envolve, obviamente, todos que todo.
+Mundo conhece e também aqueles outros que são voltados para a construção de aplicativos.
+Tipo Manos, Lovable.
+E quando a gente entra na gama desenvolvimento de software mesmo dentro do seu PC, dentro de ambiente, isso já é muito diferente.
+E alguns de vocês conhecem N8n, alguns já usaram muito, e alguns já até se aventuraram com o código.
+Mas eu vou passar aqui só para.
+Abrir a cabeça, porque nem todo mundo.
+Está com clareza sobre o que eu vou construir nessas próximas duas, três semanas.
+E eu acho que alguns vão construir bem mais rápido.
+Mas eu vou passar bem breve só para vocês terem essa ideia.
+Então, vamos lá.
+Como eu falei, Desde 2003 acompanha o.
+Pessoal lá de fora.
+Então, os engenheiros que trabalham dentro da Antropic, dentro da OpenAI, dentro da XAI e outras pessoas que estão nesse mundo.
+E é muito interessante porque nos últimos dias isso aqui explodiu e muitas dessas coisas eu já faço e todas são possíveis.
+Mas vou passar aqui de forma breve.
+Então, desde fazer o que esse assistente faz, de Morning Briefing, poderia pegar tempo, poderia pegar notícias, que é como faz ler uma cacetada de tweets pra mim e me manda só a curadoria.
+Hoje eu uso To-Do que fica dentro do meu agente e todo dia eu lembro de uma coisa e falo assim, coloca isso aqui no meu To-Do.
+Ele vai colocando e todo dia às 5 da manhã ele me manda, ó, esses aqui estão abertos.
+E aí eu consigo falar, esse.
+Aqui eu já fiz, então vamos fazer a minha programação de hoje.
+Ele já cria todos os eventos no Google Agenda.
+Ele vai me acompanhando.
+Isso é possível fazer.
+Essas coisas de reunião, de planejamento, é muito legal.
+A Samara, ela colocou sobre planejamento familiar e hoje tem gente, grupo com o Cláudio, com a gente.
+dentro do WhatsApp, ou dentro do Telegram, ou dentro do Discord, que dá pra você conectar com o seu ar-condicionado.
+Tem gente que conectou até o fogão.
+É muito louco.
+Enfim, tem muita gente do marketing digital aqui, pra criação de conteúdo, isso é muito fácil.
+Eu mesmo seleciono alguns vídeos do YouTube e eu tenho processo dentro do meu agente, dentro do Cloud Code, Com habilidades que ele baixa o vídeo do.
+YouTube, baixa o transcript.
+Ver as cenas do vídeo, assimila a cena com o que foi falado e faz roteiro com o meu tom de voz.
+Isso é possível.
+É muito possível fazer, inclusive.
+Eu faço isso.
+Todos os meus vídeos do YouTube passam por isso.
+E dá pra fazer monte de coisa.
+Igual falei, Smart Home.
+Dá pra você conectar com o seu ar-condicionado, com a Alexa, o que seja.
+Voice Notes.
+Dá pra você receber, fazer ligação, tudo isso.
+Por meio do que você pode construir.
+Enfim, tem muita coisa.
+E até falei pra vocês, com o Cloud Code, do jeito que está aí, hoje pra vocês, quem assinou, vocês conseguem.
+Organizar todo o computador, que podia estar uma zona, vocês conseguem organizar só conversando.
+Com o Cloud Code.
+Isso é uma coisa muito maluca.
+Enfim, tem muita coisa, tem gente que trabalha com mercado financeiro.
+Ontem teve cara que baixou 40 mil recordes do Polymarket, que é uma.
+Plataforma de trade, né?
+E tá usando de database pra agente trader pra ele.
+Então, tem muita coisa.
+Isso aqui eu vou compartilhar com vocês também.
+Mas as fontes também estão aqui.
+Não só para abrir pouco a cabeça de vocês do que é possível.
+Dá para conectar com qualquer aplicativo que vocês possam imaginar, com qualquer processo na vida que vocês possam imaginar.
+E é muito sobre como a gente vai pensar.
+Porque com o Cloud Code que vocês estão aí do jeito que está, muito provavelmente vocês conseguiriam construir alguma coisa, mas a forma de pensar vai mudar totalmente o resultado que vocês vão ter.
+Eu vou mostrar isso pra vocês, mas antes de tudo, com essa introdução, só queria abrir aqui pra gente se apresentar pouquinho, conversar na cara do outro, porque a gente viu o Whatsapp, mas não conversamos, tem muita gente que eu já trabalhei, acho que a maioria, enfim, acho que é momento legal da gente colocar Isso pra fora.
+Quem somos, de onde somos e expectativa pra aula de hoje.
+Vai.
+de cada vez.
+Fala pessoal.
+Prazer, sou o Felipe.
+Falo aqui de Aracaju.
+Tô apastaduzindo vocês.
+E a expectativa é as melhores.
+Eu já acompanho a implementação de muitas coisas que o Lucas criou com a Cláudia, aqui dentro da Ibro, consumindo da IbroDoc também, e a gente vê que é sem limites, praticamente isso.
+Então, qualquer problema que você vê, sempre tem uma solução possível a ser realizada.
+E os meus focos com o curso é realmente conseguir aplicar isso no setor de tráfego pago, que é o que eu estou mais envolvido a priori.
+Então, conseguir criar mecanismos, dashboards que se conectem e tragam inteligência para as campanhas.
+Tem muito gestor de tráfego aqui.
+Tem muita gente que trabalha com estratégia de tráfego.
+Bom, pessoal.
+Todo mundo me escutando?
+Sim, 100%.
+O que achou?
+Ótimo.
+Boa tarde pra todo mundo.
+Pra quem não me conhece, sou Gabriel Riesch.
+Pra quem me conhece, também sou Gabriel Riesch.
+Muitos rostinhos conhecidos aqui.
+Tô com saudade de todo mundo, viu?
+Saibam disso.
+Eu sou aqui de Curitiba.
+Minha expectativa com esses encontros aqui...
+Eu entrei com uma expectativa, agora já tô com outra.
+Eu espero conseguir desenvolver mais nessa parte de tecnologia, nessa parte de infraestrutura.
+Mas o meu maior ponto aqui é o quê?
+parar de pedir e delegar coisas que a gente às vezes não consegue externar com o nosso pensamento.
+A gente pensa num projeto, só que às vezes a gente não consegue externar de jeito específico e a pessoa que vai operar isso também não consegue entender justamente porque você não consegue externar.
+Então, eu acho que você tendo a habilidade de pegar isso na mão, fazer, isso te abre muitas portas e deixa mar aí muito bacana para fazer essa navegação.
+E é isso!
+Muito top!
+Isso aí é grande motivador também.
+Olá!
+Estou aqui em Portugal.
+Venho aqui pela recomendação da Larissa, que me trouxe aqui para esta aventura.
+Trabalho na área da formação e desenvolvimento.
+Obrigada, Lucas!
+Trabalho aqui na área da Formação e Desenvolvimento já há muitos anos.
+E, acima de tudo, nós utilizamos na nossa empresa a IA generativa em todos os nossos processos de trabalho.
+Desde os chats, vídeo, legendagem, porque somos uma empresa de formação e fazemos muito trabalho na área digital.
+e socorrermos-nos cada vez mais da IA para otimizar os nossos processos.
+Acima de tudo, aqui a oportunidade que vi foram duas.
+E agora já vi mais uma.
+Essa capacidade de ter agente que organiza a agenda, achei fantástica.
+Que às cinco da manhã lançasse todos os todos e limpasse aqueles que já estão feitos.
+Achei isso brilhante.
+Mas acima de tudo era...
+compreender como, se é possível, sei que é possível e como fazê-lo integrar chatbots dentro dos cursos de e-learning, que é algo que na nossa demanda em termos do nosso mercado está cada vez mais os clientes a pedirem.
+E a outra é como criar ferramentas ou uma ferramenta ou processo que ajude os nossos instructional designers a terem o conteúdo e criarem processos automatizados para transferir aquele conteúdo para storyboards.
+Obviamente, a diferenciação está em nós, no ser humano, pelo menos eu continuo a acreditar nisso, mas estes processos vêm automatizar muito e vêm agilizar, principalmente quando atuamos em mercados vermelhos, em que o preço está sempre em cima e somos pressionados, não é?
+E temos que otimizar os nossos processos internos.
+É isso.
+E aprender e partilhar e fazer parte deste grupo espetacular.
+Obrigada pela oportunidade.
+Boa.
+Vou puxar aqui, pessoal.
+Bom, prazer.
+Eu sou o Paulo, sou aqui de Minas também, né?
+Acho que grande parte aqui.
+Eu atualmente atuo na Agrô, então conheço o Lucas de lá, né?
+Enfim, no dia-a-dia ali dentro da Grulodoc, o Lucas sempre trouxe muita, muito saber da tecnologia, né?
+Desde o início com o IA até as novas possibilidades aí com criação.
+Isso acabou despertando, eu acho que todo.
+Mundo que viu ali de perto, despertando esse interesse.
+Por essa área aí.
+E como eu sou uma pessoa que está na área de produtos já tem...
+Acho que desde 2019, né?
+Já tem bastante tempo.
+E eu sou designer, né?
+Designer de produtos.
+Então, acaba que eu estou muito acostumado a construir coisas que no final não.
+Sou eu que desenvolvo, né?
+Então, acho que aqui eu tenho uma possibilidade de mudar isso.
+E além de idealizar também.
+Construir, tornar reais ali.
+Por exemplo, meu dia de hoje.
+Que é esse.
+Prazer, pessoal.
+O Paulo é dos melhores designers.
+Que eu conheço, o cara tem realmente a manha.
+Agora o código acabou.
+Bom pessoal, prazer.
+Me chamo Vitória.
+Alguém ia falar?
+Eu pulei à frente e não ouvi o latido.
+Pode seguir, pode seguir.
+Eu tinha puxado.
+Desculpei, não ouvi o latido.
+Bom, eu sou de Belo Horizonte, eu também trabalho com o Lucas há algum tempo já, e agora mais rio, na Grove Doc, e o que me inspirou mesmo a continuar e a entrar no curso é, de fato, como o Felipe falou, ver tudo o que ele faz, porque o que ele mostra lá nos vídeos do YouTube, o que a gente está vendo no curso, ele só faz.
+E por muito tempo eu falava, Lucas, eu quero aprender, eu quero entrar na sua cabeça, eu quero entender como é que você faz essas coisas.
+Então, quando ele lançou o curso, eu não tive nem dúvida de que eu ia entrar, porque, de fato, pra gente que não envolve, eu trabalhei com código e nada disso, com a parte da automação, eu ficava, como que eu vou conseguir fazer isso?
+E ele sempre falava, você consegue, que é fácil e tal.
+Enfim, eu falava, tá, mas não consigo, não.
+Então, ficou bem legal poder participar do curso, pra aprender isso com todos vocês.
+E o ponto que me trouxe, meu projeto desenvolvimento é pensando pra área de produção de conteúdo para anúncios, minha frente inicial é copy, mas também para agilidade processos, porque eu estou na área de organização, gestão da empresa.
+Então, tem muita coisa que a gente pode automatizar, agilizar os processos e que às vezes a gente fala, não, é muito difícil, mas eu quero mostrar, quero ver o que não é e fazer isso.
+Então, esse é o meu principal forno.
+Prazer, pessoal.
+Boa demais.
+Bom, vou seguir então aqui.
+Prazer, viu, gente?
+Já conheço uma galerinha daqui.
+Meu nome é Henrique, sou daqui de Belo Horizonte mesmo.
+Trabalho com marketing, principalmente na parte de infraestrutura desde 2019.
+E, bom, estou animado para a gente seguir com o curso.
+Desde 2019 na parte de infraestrutura, Carai, foi mal galera.
+Tomei muito café e o negócio tá até pesado aqui.
+O Ricão, só para vocês entenderem, desde quando eu saí da medicina para trabalhar.
+Com lançamento, ele já fazia site com 99% de velocidade.
+E agora inteligência artificial, monte de coisa que você demorava tempão para fazer, agora você consegue fazer muito mais rápido.
+Então, já me aventurei com algumas impedigências artificiais, mas Cloud Code é a primeira vez que eu vou pegar.
+Então, muita coisa para aprender aí.
+Peço desculpa aí, galera.
+Dei negócio aqui, fiquei meio misto, mas é isso aí.
+Bora seguir.
+Qualquer coisa aí, estou à disposição também para vocês.
+Fechou?
+Com certeza vai dar aula, Henrique.
+Já falou todo mundo?
+Posso falar?
+Manda bala.
+Eu sou a Larissa, acho que eu sou a vovózinha daqui.
+Eu trouxe a Daniela porque é a minha amiga aqui de Portugal, a minha irmã de Portugal.
+Eu estava acompanhando o Lucas, ele esteve aqui visitando e falou de alguns projetos, E eu falei, nossa, esse menino é gênio, tem que colar, né?
+Eu adoro, sempre adorei tecnologia, fiquei muito tempo parada e o Lucas que me incentivou a voltar aí, ativa, me pôs para fazer curso, me pôs para trabalhar.
+Então, vou seguir os passos aí, né, para ver se eu aprendo pouco mais Eu já fiz curso de inteligência artificial, mas não tinha essa parte prática.
+Então, dava muitos exemplos, mas eu fiquei assim...
+Entendi como é que funciona, só que eu não sei fazer nada.
+Então, agora eu vou pôr em prática, se eu conseguir acompanhar, quem sabe que sim.
+Aí eu vou acompanhar e, se Deus quiser, eu vou conseguir.
+Umas boas-vindas para todos.
+Opa, me chamo Lennon.
+Eu acho que eu sou o único aqui que não deve conhecer o Lucas ainda.
+No meu caso aqui, foi a indicação mesmo.
+A minha esposa trabalha com o pai do Lucas, eu acho que é isso mesmo.
+Foi através dele que...
+Ele que passou pra minha esposa e minha esposa passou o link pra mim.
+Aí eu tô participando, sou DBA.
+Tenho alguns aninhos já, então tem uns 10 anos de trabalho já.
+Comecei com consultoria de dados, pretendo implementar a IA necessariamente nessas duas áreas minhas, assim, para me prestar mais...
+Porque conhecimento com IA junto vai alavancar bastante no que eu mexo.
+Então, a ideia é essa mesmo, tanto com consultoria, que é onde eu tenho uma experiência muito grande, como DBA também.
+A ideia...
+A gente tá participando aqui é essa.
+Prazer, chamo o Lennon.
+Top demais, Lennon.
+Prazerzão.
+Seja muito bem-vindo.
+Prazer.
+Acho que faltam Mara, Rafael, Renan.
+Tá todo mundo me escutando?
+Bom, pessoal, pra quem não me conhece, meu nome é Rafael.
+Eu formei em computação e administração, trabalho com estacionamento tem uns 500 anos, e eu tive experiência de trabalhar junto com o Lucas na Growdoc por quase dois anos.
+E explodiu minha cabeça, porque é uma visão totalmente diferente de negócio tradicional.
+Então assim, aprendi muito, desde tráfego até organização de processos, tecnologia, E o que eu espero nesse curso, não é nem controlar tudo list, é não ter tudo list.
+É fazer robôs, CRM, porque hoje é muito difícil substituir manobrista nos estacionamentos com E.A.
+Ainda é difícil.
+Mas a ideia é gerir toda a parte administrativa financeira, CRM, de forma automatizada.
+sem precisar de ninguém e deixando a máquina tocar tudo.
+Então, vamos pra cima.
+Prazer, pessoal.
+Prazer.
+Só uma curiosidade pra quem não sabe.
+Essa sempre foi a frase do Rafa.
+Até antes era pré-IA.
+Era assim, como eu faço uma coisa.
+Pra nunca mais precisar de fazer essa coisa?
+Tomara que você consiga chegar nesse objetivo.
+Vai dar bom.
+Boa tarde.
+Estão me ouvindo?
+Eu sou a Samara eu estou na mesma vibe do Rafael de tentar otimizar o máximo e a minha vida tanto profissional quanto pessoal.
+Quem é mulher e mãe sabe a correria que é conciliar tudo que a gente tem que fazer.
+Então assim eu acredito que.
+O meu ponto aqui é aprender as soluções para aplicar em tudo que eu puder, né?
+Então, curiosidade, eu sou cunhada do Lucas, irmã da Ana Júlia, e sou muito fã do Lucas, né?
+Então, assim, todos os encontros de família a gente tá sempre conversando sobre tecnologias, sobre as possibilidades, trocando ideias.
+Então, assim, essa oportunidade vai ser incrível pra mim.
+Tô aqui disponível, né?
+Pra aprender o máximo que eu puder, tá bom?
+Obrigada pela atenção, pessoal.
+Muito bem-vindo, Samara.
+Olá, pessoal.
+Boa tarde.
+Eu sou o Renan.
+Eu conheci o Lucas num grupo que a gente tem em comum, mas eu não o conhecia antes.
+E hoje eu atuo como diretor de operações de uma empresa digital.
+A gente é uma empresa que trabalha com mentoria para profissionais de harmonização facial.
+E a gente inclusive tem time de Inteligência Artificial, de tecnologia interno, né?
+E olha a ironia, eu lidero esse time, mas eu ainda tô defasado com algumas questões de Inteligência Artificial.
+Eu tenho background de tecnologia de produto, né?
+Então já dirigi muito time de produto e nesse contexto eu sou parecido com o Paulo ali Que criei monte de produto já, fui diretor de produto lá do Novo Mercado, que é uma empresa digital mas eu mesmo nunca programei produto do zero pro assim como é possível hoje, né?
+E aí eu decidi separar esse tempo pra dentro desse projeto do Lucas poder tá de fato resolvendo essa questão de skill, né?
+Pra poder conseguir tirar os projetos do ar e conseguir fazer a coisa acontecer e poder tá atualizado com o potencial que a IA pode gerar de autonomia pra gente, tá?
+Então, essa é pouco da expectativa que eu tenho com o curso, né?
+E do meu contexto, e também tenho a expectativa de, junto a vocês, encontrar pessoas que, enfim, tenham skills e necessidades que venham a se encaixar com o que a gente tá precisando lá na área de educação, porque a gente tá expandindo a empresa e eu espero poder ter a oportunidade de trabalhar junto com alguns de vocês, quem sabe, no futuro também.
+Tá, então é isso.
+Cara, que legal.
+Renan, seja muito bem-vindo de novo.
+Obrigado pela confiança.
+Não vou te desapontar, espero.
+E eu acho que, assim, esse momento é justamente pra isso.
+A gente tá aqui, já tem...
+por.
+Volta de 20 minutos nessa apresentação, mas é justamente porque isso aqui tem que ser pessoal também.
+Se alguém conseguir fazer algo, compartilhar esse cargo vai ser muito importante.
+Da mesma forma que se eu fizer uma coisa, eu vou querer compartilhar, eu coloquei os meus melhores prompts lá, justamente para isso.
+Eu acabei de adicionar a possibilidade de vocês colocarem os seus prompts também, então quem usa.
+Essa é a ideia, a gente participar disso em conjunto, né?
+Não ser só eu também, espero que muitos daqui deem aulas também no futuro.
+Pensando no que vão construir.
+Mas é isso aí, top.
+João e Ana.
+Bom, então galera, eu vou me apresentar aqui.
+Eu sou o João, moro aqui em Paulo, estou gatinho.
+e hoje atualmente eu sou gestor de automação na agência e o que eu busco hoje é justamente eu poder automatizar muitas coisas em relação à automação, hoje eu trabalho muito com API algumas automação via API N8n, então algo que eu preciso muito, que eu vejo é essa integração, essa ajuda para fazer algumas funções E eu acho que, pelo que eu vi até agora, eu acho que o cloud ele vai ser assim extraordinário para qualquer tipo de automação que você possa precisar de ajuda para fazer, para poder automatizar tudo isso.
+Então acredito que vai ser grande ajudador nessa parte aí também.
+Então é isso, buscar também melhorar processos, né?
+Hoje a gente, muitas vezes, a gente trabalha com a soca cabeça, né?
+A gente fica lá, não, tem que fazer isso, tem que fazer aquilo, tal, aí daqui a pouco você vai lá, você esqueceu, é negócio importante, tem que fazer.
+Então eu acredito que ele vai ajudar muito nessa questão também.
+Então é isso, bora pra cima e fazer acontecer também pra que a gente consiga melhorar cada vez mais.
+Boa demais.
+Seja bem-vindo, João.
+Bora, Ana.
+Pode falar.
+Gente, pra finalizar essa roda do bem, eu sou a Ana, eu sou a noiva do Lucas e, bom, eu acho que não tem muito o que falar.
+Eu tô do lado do Lucas, então tá na hora de eu tomar vergonha, né, cara?
+Eu sou comercial na Girl Doc e, querendo ou não, eu também cuido com a parte de marcar os clientes pessoal.
+Mas assim, eu sou muito rápida em tudo que eu faço.
+Todo mundo que me conhece sabe que eu sou uma pessoa muito precisóvel e muito rápida.
+Com o IA eu tenho a possibilidade de ser 20 mil vezes mais rápida.
+E esse é o meu objetivo.
+Fazer tudo bem feito e muito mais rápido.
+Boa.
+Com isso, acho que...
+Falta alguém?
+Não sei se tem gente que...
+Então.
+Eu pronto é então eu criei esse.
+Curso justamente porque eu não encontrava nenhum.
+Curso aqui é que pudesse acelerar o.
+Caminho 10 20 vezes o que você.
+Poderia aprender com o cunhado tanto nessa.
+Já tempão já errei tudo que vocês podem imaginar já gastei muito mais que vocês conseguem imaginar também dentro das assinaturas APIs.
+Enfim, com esse ecossistema de AI.
+E eu espero realmente economizar dezenas de milhares de reais.
+para vocês.

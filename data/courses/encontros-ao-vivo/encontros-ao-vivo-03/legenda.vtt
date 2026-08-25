@@ -1,0 +1,1084 @@
+WEBVTT
+
+00:00:00.556 --> 00:00:01.616
+A gente acabou o setup.
+
+00:00:02.796 --> 00:00:03.636
+O que é o setup?
+
+00:00:03.736 --> 00:00:05.356
+Era o que precisava para rodar.
+
+00:00:06.176 --> 00:00:13.836
+E aí, existe uma coisa que é só vocês clicarem aqui ó, vocês estão vendo esse split?
+
+00:00:14.838 --> 00:00:19.178
+Vocês vão conseguir ver dois clouds, ou melhor, dois terminais.
+
+00:00:19.818 --> 00:00:20.538
+Tchau, tchau, Leandro.
+
+00:00:20.938 --> 00:00:21.118
+Até mais.
+
+00:00:22.438 --> 00:00:23.598
+Dois terminais.
+
+00:00:24.378 --> 00:00:27.798
+E aqui, o que vocês precisam fazer.
+
+00:00:27.798 --> 00:00:30.238
+Para ver o que vocês acabaram de criar?
+
+00:00:30.898 --> 00:00:34.618
+Eu vou colocar boom room dev.
+
+00:00:35.118 --> 00:00:36.138
+O que significa isso?
+
+00:00:36.998 --> 00:00:37.518
+BAN.
+
+00:00:37.898 --> 00:00:41.178
+A gente instalou, que era uma dependência.
+
+00:00:42.766 --> 00:00:45.706
+Run dev isso significa que eu quero.
+
+00:00:45.706 --> 00:00:56.926
+Ver esse aplicativo que a gente acabou de construir aqui o template né quero ver a casa sem mobília no modo desenvolvedor que é no meu computador não.
+
+00:00:56.926 --> 00:01:07.222
+No domínio no site então ó acabou de criar aqui ó localhost.
+
+00:01:07.642 --> 00:01:09.962
+Exatamente, quase todo mundo conhece esse localhost.
+
+00:01:10.262 --> 00:01:17.222
+Mas é só, de novo, clicar em command-click ou ctrl-click que você vai cair nosso projeto.
+
+00:01:17.982 --> 00:01:19.142
+Vamos ver se vai dar certo.
+
+00:01:38.183 --> 00:01:48.223
+Aqui vocês conseguem ver como se fossem os logs, ou seja, é o que está acontecendo por baixo dos panos.
+
+00:01:48.643 --> 00:01:50.303
+Se tiver erro no seu aplicativo.
+
+00:01:50.443 --> 00:01:52.623
+Você vai ver esse logado.
+
+00:01:52.763 --> 00:01:53.683
+Só que aqui deu certo.
+
+00:01:54.043 --> 00:01:56.763
+Ele falou que compilou e, como foi.
+
+00:01:56.763 --> 00:01:58.363
+A primeira vez, demorou bastante.
+
+00:01:59.163 --> 00:02:02.283
+Eu tenho o número dele, pode ficar tranquilo, pessoal.
+
+00:02:02.663 --> 00:02:04.503
+Mas aqui, funcionou, compilou.
+
+00:02:06.247 --> 00:02:08.307
+até agora já funcionou.
+
+00:02:08.647 --> 00:02:11.307
+Esse aqui é o nosso template que já está funcional.
+
+00:02:12.607 --> 00:02:14.267
+Esse aqui é a casa.
+
+00:02:14.927 --> 00:02:18.827
+Todo aquele código mostra exatamente isso aqui.
+
+00:02:19.927 --> 00:02:23.667
+Então, olha só, já tem uma primeira paginazinha.
+
+00:02:24.007 --> 00:02:25.867
+Não está bonita, mas ela existe.
+
+00:02:26.127 --> 00:02:27.227
+Em verde, porque eu queria.
+
+00:02:27.965 --> 00:02:31.585
+Eu consigo clicar em login, olha só que legal.
+
+00:02:31.865 --> 00:02:32.605
+Funciona.
+
+00:02:32.845 --> 00:02:34.425
+Não vai me desapontar.
+
+00:02:34.565 --> 00:02:44.005
+não vai dar certo porque a gente não colocou o localhost 3001, colocou o 3000 e também vai aparecer aqui.
+
+00:02:44.485 --> 00:02:47.485
+Get login deu erro interno do servidor.
+
+00:02:48.705 --> 00:02:50.485
+Aí você começa a desesperar.
+
+00:02:50.845 --> 00:02:51.745
+Não, vamos lá.
+
+00:02:52.725 --> 00:03:02.141
+Dentro das credenciais, a gente tinha aqui E essa que estava mostrando, eu tinha colocado que era para autorizar localhost 3000.
+
+00:03:02.841 --> 00:03:07.561
+Eu tenho que autorizar a outra que eu estou, que é a 3001.
+
+00:03:08.381 --> 00:03:11.041
+Porque a 3000 já estava usando em outro lugar.
+
+00:03:12.221 --> 00:03:13.561
+Isso não vai acontecer com vocês, tá gente?
+
+00:03:13.701 --> 00:03:14.241
+Mas, enfim.
+
+00:03:15.501 --> 00:03:17.101
+3001.
+
+00:03:18.081 --> 00:03:18.401
+Salvar.
+
+00:03:19.821 --> 00:03:21.901
+Alguém vai falar?
+
+00:03:23.213 --> 00:03:35.373
+Porque assim, não vai acontecer, mas se acontecer, aparecer aquele erro na página que a gente fez, você sugere que envia o erro direto aqui pro Claudio, tipo, me ajude, porque a gente não vai saber, mas eu não saberia de imediato.
+
+00:03:35.373 --> 00:03:36.933
+Que seria isso, eu ia precisar da ajuda.
+
+00:03:37.353 --> 00:03:40.853
+Mandaria direto pro chat que eu já tô desenvolvendo ou pro Maiá fora?
+
+00:03:41.313 --> 00:03:41.893
+Tipo, esse erro.
+
+00:03:42.173 --> 00:03:49.533
+Pro Claudio, inclusive, ele vai ter todo o contexto que ele precisa de responder pra...
+
+00:03:51.040 --> 00:03:52.020
+Consegui resolver o problema.
+
+00:03:52.460 --> 00:03:56.740
+Então, eu vou copiar esse erro aqui.
+
+00:03:56.740 --> 00:03:58.740
+E vou colocar assim.
+
+00:04:00.460 --> 00:04:06.420
+Eu acabei de executar o aplicativo e quando entrei na página de login eu tive este erro.
+
+00:04:10.460 --> 00:04:15.860
+Então, eu mandei aqui dentro.
+
+00:04:16.320 --> 00:04:17.920
+Realmente, está com esse erro mesmo.
+
+00:04:18.020 --> 00:04:18.660
+Eu mudei.
+
+00:04:19.475 --> 00:04:21.475
+O 3001 ainda está com esse erro.
+
+00:04:23.575 --> 00:04:28.455
+Aí ele vai checar o environment, que é onde ficam as senhas.
+
+00:04:28.615 --> 00:04:30.535
+A gente vai ver isso dentro das aulas.
+
+00:04:32.315 --> 00:04:35.815
+Mas aí ele está acabando de ver que é erro no próprio template.
+
+00:04:35.815 --> 00:04:43.055
+Que eu tinha criado para a aula, que ele precisa de ser de outra forma.
+
+00:04:43.215 --> 00:04:48.175
+Então ele já está buscando aqui todas as necessidades.
+
+00:04:49.765 --> 00:04:52.625
+mas isso aqui precisa de ser validado.
+
+00:04:53.025 --> 00:04:57.105
+Já mudei e olha só o que aconteceu.
+
+00:04:59.045 --> 00:05:04.725
+É porque eu passei a parte certa.
+
+00:05:07.165 --> 00:05:08.185
+Deixa eu recarregar.
+
+00:05:09.385 --> 00:05:12.285
+Ainda está com erro, mas é de hydration.
+
+00:05:12.565 --> 00:05:31.510
+Quando isso aqui aparecer, gente é comum de aparecer não fiquem apavorados que isso aqui é muito tranquilo de resolver é só eu reiniciar é como se fosse uma hidratação eu preciso de eu mudei o código eu preciso de atualizar ele para ver de novo então quando der.
+
+00:05:31.510 --> 00:05:35.030
+De novo provavelmente já vai resolver eu.
+
+00:05:35.030 --> 00:05:37.650
+Vou colocar aqui e perguntar isso foi.
+
+00:05:37.650 --> 00:05:41.590
+Resolvido porque provavelmente já foi resolvido era.
+
+00:05:41.590 --> 00:05:42.970
+Só problema de hidratação.
+
+00:05:48.980 --> 00:05:49.260
+Aí ele.
+
+00:05:49.260 --> 00:05:51.060
+Já vai identificar qualquer erro.
+
+00:05:51.840 --> 00:05:55.080
+Essa parte aqui não tem nada de mágico não.
+
+00:05:55.540 --> 00:05:58.240
+Isso aqui é bem tranquilo.
+
+00:05:59.440 --> 00:06:02.660
+A gente vai começar o workflow daqui a pouco.
+
+00:06:02.960 --> 00:06:06.800
+Acho que é melhor eu fazer uma aula separada, porque não sei se vocês vão aguentar pelo tempo.
+
+00:06:07.880 --> 00:06:13.620
+Mas se eu clicar em login, continuar.
+
+00:06:13.620 --> 00:06:16.720
+Com o Google, ele já vai funcionar.
+
+00:06:16.720 --> 00:06:19.652
+Com o Google, quer ver?
+
+00:06:21.112 --> 00:06:27.112
+Escolhi uma conta, eu vou selecionar minha conta, isso é aplicativo que a gente acabou de criar, tá?
+
+00:06:27.292 --> 00:06:28.032
+E continuar.
+
+00:06:28.832 --> 00:06:30.672
+Isso aqui já vai estar nosso banco de dados.
+
+00:06:32.312 --> 00:06:41.552
+Ele já vai receber, ai já tava querendo mudar as coisas, ele vai receber os dados de quem logou dentro do banco de dados.
+
+00:06:41.672 --> 00:06:53.074
+Então dentro do nosso banco de dados da Cloudflare, a gente vai ver justamente o o usuário, que é o lucas.grow.com, sendo criado.
+
+00:06:54.534 --> 00:06:56.574
+Lucas, uma dúvida aqui.
+
+00:06:57.314 --> 00:06:57.834
+Pode falar.
+
+00:06:58.034 --> 00:07:00.074
+Quando foi que você mesclou esse banco.
+
+00:07:00.074 --> 00:07:00.974
+De dados da Cloudflare?
+
+00:07:01.674 --> 00:07:05.274
+Já estava mesclado em banco de.
+
+00:07:05.274 --> 00:07:06.534
+Dados que está na Cloudflare, né?
+
+00:07:07.114 --> 00:07:07.474
+Isso.
+
+00:07:08.414 --> 00:07:10.334
+E quando foi que você puxou esse DD?
+
+00:07:12.545 --> 00:07:14.925
+Não, o aplicativo já tem o template.
+
+00:07:15.105 --> 00:07:19.585
+Então, quando eu conecto a minha conta da Cloudflare para receber os dados, com.
+
+00:07:19.585 --> 00:07:21.305
+O banco de dados, e eu conecto.
+
+00:07:21.305 --> 00:07:25.925
+A minha conta do Google, o fluxo de login do Google envia os dados para a Cloudflare.
+
+00:07:26.905 --> 00:07:31.025
+Então, pelo template e a minha conta do Google, ele já vê que a.
+
+00:07:31.025 --> 00:07:32.485
+Minha conta da Cloudflare...
+
+00:07:32.485 --> 00:07:32.945
+Isso.
+
+00:07:34.305 --> 00:07:34.785
+Entendi.
+
+00:07:35.045 --> 00:07:36.285
+E eu fiz o login com a.
+
+00:07:36.285 --> 00:07:38.625
+Conta da Cloudflare, que é onde está.
+
+00:07:38.625 --> 00:07:51.021
+O banco de dados, e quando eu configuro o Google, Então eu consigo automaticamente receber os dados do Google no meu banco de dados pelo aplicativo.
+
+00:07:53.001 --> 00:08:09.401
+Lucas, como é que tu tá em uma aplicação local e fazendo autorização pelo Google, já conectado com o servidor?
+
+00:08:12.772 --> 00:08:13.952
+Estou confundindo as coisas.
+
+00:08:14.392 --> 00:08:15.612
+Não, não, está certo.
+
+00:08:16.392 --> 00:08:19.772
+É que o servidor é o meu computador no modo desenvolvedor.
+
+00:08:20.652 --> 00:08:26.672
+Então, quando eu conecto o Google com cliente de autenticação, certo?
+
+00:08:27.232 --> 00:08:32.172
+E eu autorizei funcionar com o Localhost.
+
+00:08:32.252 --> 00:08:32.952
+Que é o meu computador.
+
+00:08:33.012 --> 00:08:34.872
+O Localhost é o meu computador, é a minha máquina.
+
+00:08:35.192 --> 00:08:39.032
+Eu iniciei o aplicativo dentro do meu.
+
+00:08:39.032 --> 00:08:42.935
+Computador, se você perceber aqui, Deixe-me iniciar de novo.
+
+00:08:43.355 --> 00:08:44.815
+Run dev.
+
+00:08:45.415 --> 00:08:52.575
+No modo desenvolvimento, ele está usando o local, ele está usando a minha máquina como base.
+
+00:08:53.055 --> 00:08:57.875
+Então, ele compila, quer dizer, o aplicativo ele carrega como se eu baixasse esse.
+
+00:08:57.875 --> 00:09:02.695
+Aplicativo no meu banco local, que é.
+
+00:09:02.695 --> 00:09:36.205
+Meu computador, que tem também banco de dados local de teste, igual da Cloudflare, isso já é pouco mais avançado, mas já respondendo tenho banco de dados desenvolvimento que fica dentro do meu computador então da mesma forma que no modo desenvolvimento o meu banco de dados ele é alimentado no modo de produção que eu colocasse num domínio que fosse a meuapplicative.com ele ia mandar direto pra Cloudflare.
+
+00:09:38.581 --> 00:09:42.681
+Mas aí no caso esse login do Google, ele digamos que é login fake, né?
+
+00:09:42.721 --> 00:09:52.201
+Porque você não está conectado com a autorização do Google porque você não está enviando dados para servidor na nuvem, né?
+
+00:09:52.241 --> 00:09:53.941
+Você está dentro da sua máquina, né?
+
+00:09:54.621 --> 00:09:57.261
+Essa que é a minha dúvida.
+
+00:09:58.061 --> 00:10:00.941
+É como se meu computador fosse a nuvem.
+
+00:10:02.401 --> 00:10:08.541
+Então, ele sim está funcionando perfeitamente com o Google e...
+
+00:10:09.783 --> 00:10:27.903
+o meu computador funciona como a nuvem, no modo desenvolvedor que é esse que eu estou é o Google funcionando mesmo e mandando os dados para o meu computador como se fosse a nuvem então no meu computador eu consigo receber aqui o callback do Google, e-mail, profile, eu já tenho todas.
+
+00:10:27.903 --> 00:10:31.303
+As informações beleza, ele está funcionando como.
+
+00:10:31.303 --> 00:10:36.210
+Servidor no caso exatamente ok E como.
+
+00:10:36.210 --> 00:10:37.410
+Vocês viram, deu erro aqui.
+
+00:10:37.970 --> 00:10:40.750
+Eu tentei logar com o Google e está com erro de configuração.
+
+00:10:41.590 --> 00:10:52.050
+Eu posso clicar em inspecionar e eu conseguiria ver aqui que está com alguns erros.
+
+00:10:52.230 --> 00:10:56.390
+No caso aqui, nem vou entrar nesse tópico aqui.
+
+00:10:57.150 --> 00:11:00.850
+Mas eu vou copiar esses erros aqui e vou explicar.
+
+00:11:01.790 --> 00:11:03.550
+Está funcionando perfeitamente.
+
+00:11:03.730 --> 00:11:05.030
+Quando eu tentei fazer o login com.
+
+00:11:05.030 --> 00:11:06.955
+O Google, com o Google, ele deu.
+
+00:11:06.955 --> 00:11:08.075
+erro de configuração.
+
+00:11:08.315 --> 00:11:09.235
+E esses foram os logs.
+
+00:11:10.475 --> 00:11:16.655
+Então, eu copiei e colei o resultado.
+
+00:11:16.655 --> 00:11:21.475
+Que eu tive aqui, porque realmente deu erro de configuração, não sei porque que deu esse erro.
+
+00:11:21.755 --> 00:11:22.595
+Isso é muito comum.
+
+00:11:24.295 --> 00:11:25.575
+Hidratação de novo.
+
+00:11:26.095 --> 00:11:29.155
+Mas ele consegue ver que tem.
+
+00:11:29.155 --> 00:11:44.340
+Erro no adaptador do banco de dados, que seria como se eu não pudesse adicionar uma informação no meu banco de dados por uma restrição.
+
+00:11:45.220 --> 00:11:46.340
+Ele já está mudando aqui.
+
+00:11:47.380 --> 00:11:50.620
+Eu entendi isso, então consigo acompanhar o raciocínio dele.
+
+00:11:52.200 --> 00:11:53.820
+E vou aceitando, de fato.
+
+00:11:55.160 --> 00:11:59.520
+Isso vocês não precisariam se preocupar, realmente ceder o contexto do que está acontecendo.
+
+00:12:02.137 --> 00:12:03.197
+Ele já vai corrigir.
+
+00:12:03.297 --> 00:12:04.857
+Você pode, se tiver dúvida, perguntar.
+
+00:12:04.937 --> 00:12:06.817
+Mas eu não entendi muito bem o que aconteceu.
+
+00:12:06.937 --> 00:12:07.517
+Pode me explicar?
+
+00:12:07.757 --> 00:12:12.117
+Tem até prompt para deixar essa situação palatável.
+
+00:12:13.237 --> 00:12:15.857
+Então, ele já corrigiu.
+
+00:12:16.697 --> 00:12:19.817
+Era uma coluna que tinha problema.
+
+00:12:20.617 --> 00:12:22.237
+E aí, agora vai dar certo.
+
+00:12:23.037 --> 00:12:26.157
+Eu vou recarregar a página e dar.
+
+00:12:26.157 --> 00:12:27.657
+login com o Google, usar a.
+
+00:12:27.657 --> 00:12:29.437
+Minha conta e espero que dê certo.
+
+00:12:29.997 --> 00:12:30.357
+Vamos ver.
+
+00:12:35.836 --> 00:12:38.196
+realmente não deu certo.
+
+00:12:48.056 --> 00:12:52.516
+Eu ainda estou no processo de garantir que a casa vá funcionar.
+
+00:12:55.296 --> 00:12:58.396
+Esse é o fluxo de correção de problema.
+
+00:13:03.477 --> 00:13:06.097
+Eu vou reiniciar de novo, porque eu.
+
+00:13:06.097 --> 00:13:08.757
+Fiz mudanças no código não preciso de.
+
+00:13:08.757 --> 00:13:12.717
+Fazer isso sempre, mas é...
+
+00:13:13.817 --> 00:13:16.977
+O que você aperta para reiniciar sem de fato reiniciar?
+
+00:13:17.057 --> 00:13:17.917
+Tipo, é o CTRL-C?
+
+00:13:18.277 --> 00:13:19.677
+CTRL-C e CTRL-C, duas vezes.
+
+00:13:20.157 --> 00:13:22.937
+Exatamente.
+
+00:13:24.337 --> 00:13:26.777
+E aí, ele tá explorando esse erro.
+
+00:13:26.777 --> 00:13:30.677
+Que deu com esquema como se.
+
+00:13:30.677 --> 00:13:35.248
+Fosse do Excel, que ele não tá aceitando que eu adicionasse campo específico lá dentro.
+
+00:13:37.008 --> 00:13:40.888
+Eu acho que ainda não resolveu, mas vamos lá.
+
+00:13:41.228 --> 00:13:46.328
+Vamos ver se está funcionando.
+
+00:13:46.808 --> 00:13:47.368
+Login.
+
+00:13:48.108 --> 00:13:48.468
+Vamos lá.
+
+00:13:49.128 --> 00:13:49.448
+Vamos ver.
+
+00:13:52.988 --> 00:14:03.873
+Se não der, realmente o cloud está trabalhando, mas só quero confirmar que deu certo.
+
+00:14:07.873 --> 00:14:12.393
+Não, realmente já está mudando o adaptador.
+
+00:14:12.393 --> 00:14:15.713
+Dos dados do banco de dados para que o login funcione.
+
+00:14:17.193 --> 00:14:18.653
+Pronto, pode falar.
+
+00:14:19.233 --> 00:14:26.593
+Eu ia falar que assim, nesse momento de construção de casa, eu acho melhor você esperar chegar o momento das aulas para eles.
+
+00:14:26.893 --> 00:14:27.433
+Sim, sim.
+
+00:14:28.578 --> 00:14:32.698
+Porque aí, se não vai confundir acho que vai confundir todo mundo, porque ele é muito complexo.
+
+00:14:32.758 --> 00:14:35.638
+É muito mais complexo usar o aplicativo do que fazer só site.
+
+00:14:37.678 --> 00:14:47.258
+Não tô conseguindo.
+
+00:14:48.578 --> 00:14:53.238
+Tava pouquinho baixo aqui.
+
+00:14:54.447 --> 00:14:56.167
+O que eu falei é que essa.
+
+00:14:56.167 --> 00:14:56.407
+Parte...
+
+00:14:56.407 --> 00:14:57.247
+Fica ai gente, pronto.
+
+00:14:57.907 --> 00:14:58.527
+Era isso.
+
+00:14:59.387 --> 00:15:03.387
+Pronto, graças a Deus.
+
+00:15:04.067 --> 00:15:04.907
+O que acontece?
+
+00:15:05.287 --> 00:15:10.627
+Foi template que eu construí agora né, pra gente testar e realmente eu.
+
+00:15:10.627 --> 00:15:14.127
+Errei em fazer o setup, porque eu.
+
+00:15:14.127 --> 00:15:22.747
+Queria que o setup fosse interativo, mas da vez que vocês forem usar, eu já vou ter corrigido a versão, o git, da versão que vocês vão instalar.
+
+00:15:23.557 --> 00:15:25.617
+Então a gente já consegue ver que.
+
+00:15:25.617 --> 00:15:30.597
+Quando vocês usarem, já tivemos uma experiência.
+
+00:15:30.597 --> 00:15:35.817
+De erros e correção de erros, mas quando vocês instalarem já vai estar funcionando dessa forma.
+
+00:15:35.977 --> 00:15:37.217
+Então a gente já consegue pegar aqui.
+
+00:15:37.217 --> 00:15:38.937
+Ó, Elfaria Phone, que é o meu.
+
+00:15:38.937 --> 00:15:42.197
+E-Mail, como você viu Renan, o Google.
+
+00:15:42.197 --> 00:15:45.397
+Realmente está aqui e tem o meu.
+
+00:15:45.397 --> 00:15:56.088
+Nome e ele me dá o template já funcionando que foi o template da própria plataforma diária de membros que eu construí.
+
+00:15:56.328 --> 00:16:01.208
+E aqui a gente já consegue ver Profile e Lightmo...
+
+00:16:01.208 --> 00:16:01.988
+Não tem nada, né?
+
+00:16:01.988 --> 00:16:05.208
+É aplicativo com o nome Vision.
+
+00:16:05.208 --> 00:16:07.608
+Que a gente vai conseguir construir o nosso Trello.
+
+00:16:08.048 --> 00:16:08.688
+Mas enfim...
+
+00:16:09.997 --> 00:16:17.177
+Eu falei com o Lucas que ele literalmente pegou a parte mais difícil pra fazer ao vivo, porque é a construção da casa, né?
+
+00:16:17.677 --> 00:16:22.757
+E, assim, site, por exemplo, teria sido pouco mais fácil pra você estar compartilhando uma visualização.
+
+00:16:22.977 --> 00:16:24.657
+É uma estrutura muito básica.
+
+00:16:24.737 --> 00:16:25.157
+Sim, sim.
+
+00:16:25.397 --> 00:16:28.237
+E eu não sei se vocês perceberam, a gente tem aplicativo que tem.
+
+00:16:28.237 --> 00:16:30.757
+Site e área funcional.
+
+00:16:31.217 --> 00:16:33.637
+Área autorizada e área não autorizada.
+
+00:16:34.117 --> 00:16:36.957
+Se eu fizer logout, olha só, vou.
+
+00:16:36.957 --> 00:16:39.337
+Fazer logout, vou tentar entrar no dashboard, tá?
+
+00:16:40.304 --> 00:16:41.624
+Provavelmente eu não vou conseguir.
+
+00:16:41.784 --> 00:16:42.784
+Tô na página.
+
+00:16:43.004 --> 00:16:44.364
+Essa aqui é a página do aplicativo.
+
+00:16:44.864 --> 00:16:47.284
+Eu vou tentar fazer o dashboard.
+
+00:16:47.624 --> 00:16:48.344
+Vamos ver o que acontece?
+
+00:16:49.304 --> 00:16:51.084
+Não, você tem que fazer o login, meu irmão.
+
+00:16:52.264 --> 00:16:52.744
+É isso aí.
+
+00:16:53.564 --> 00:16:54.604
+Eu consegui fazer o login.
+
+00:16:57.144 --> 00:17:00.144
+Boa.
+
+00:17:04.904 --> 00:17:07.444
+Agora vamos para a parte que interessa.
+
+00:17:08.004 --> 00:17:08.784
+Hoje...
+
+00:17:10.240 --> 00:17:13.640
+pra ficar mais rápido, não vai passar mais de 20 minutos.
+
+00:17:14.400 --> 00:17:18.480
+Eu só vou mostrar workflow de como que a gente faria o Trello.
+
+00:17:19.160 --> 00:17:21.780
+Só de cabeça aqui, quero saber de vocês.
+
+00:17:22.060 --> 00:17:24.940
+Se fosse pra gente construir Trello aqui, o que vocês fariam?
+
+00:17:27.000 --> 00:17:29.040
+Primeira coisa, quero construir Trello.
+
+00:17:30.320 --> 00:17:33.960
+Cara, eu iria procurar ferramenta...
+
+00:17:35.249 --> 00:17:41.769
+e a configuração para o Cláudio me escutar e a partir disso eu ia começar a.
+
+00:17:41.769 --> 00:17:46.889
+Dar os comandos Eu ia para o GitHub achar o...
+
+00:17:46.889 --> 00:17:52.109
+Eu ia comentar, achar isso pelo menos.
+
+00:17:52.109 --> 00:17:53.689
+A estrutura de Kanban pronta, né?
+
+00:17:54.029 --> 00:17:54.789
+Boa!
+
+00:17:54.889 --> 00:17:56.389
+Isso é uma boa!
+
+00:17:56.729 --> 00:18:02.949
+Isso é a forma mais, vamos colocar assim, anti-burra de fazer realmente é encontrar pronto, né?
+
+00:18:04.257 --> 00:18:06.437
+A forma hardmode é o que o.
+
+00:18:06.437 --> 00:18:13.157
+Reachão falou, e tem no meio do caminho aí, que é o que eu gosto de usar para construir aplicativos personalizados.
+
+00:18:14.557 --> 00:18:17.357
+Mas sim pessoal, eu tenho certeza que.
+
+00:18:17.357 --> 00:18:20.577
+Tem uma versão do Trello open source.
+
+00:18:20.757 --> 00:18:23.057
+Então a gente pode colocar aqui no GitHub, o que eu faria?
+
+00:18:23.157 --> 00:18:26.437
+Open Trello open source.
+
+00:18:26.837 --> 00:18:27.897
+O que a gente vai achar?
+
+00:18:28.844 --> 00:18:33.484
+E aí eu vou colocar best match, vou colocar mais estrelas porque eu quero.
+
+00:18:33.484 --> 00:18:39.364
+Os que as pessoas mais favoritaram isso aqui é muito bom se não tivesse.
+
+00:18:39.364 --> 00:18:51.064
+repositório, clone do Trello por exemplo no Cloud Code você consegue tirar print e mandar pra ele replicar.
+
+00:18:51.064 --> 00:18:56.224
+Mais do que isso eu custa pra você mais do que isso agora você.
+
+00:18:56.224 --> 00:19:01.737
+Vai ficar de cara Porque essa é a parte que a cabeça explode.
+
+00:19:02.357 --> 00:19:06.817
+Primeiro, ótimo, parabéns pra quem falou Open Source realmente, pessoal.
+
+00:19:07.257 --> 00:19:08.017
+A gente entra aqui.
+
+00:19:08.917 --> 00:19:10.957
+Coisas importantes pra vocês usarem o GitHub.
+
+00:19:11.197 --> 00:19:12.537
+Primeira coisa, atualização.
+
+00:19:12.737 --> 00:19:14.797
+Quando que essa atualização foi feita?
+
+00:19:15.477 --> 00:19:16.817
+2025, outubro.
+
+00:19:17.217 --> 00:19:19.237
+Parece que tá pouco descuidado.
+
+00:19:20.437 --> 00:19:22.477
+Esse aqui foi feito 8 horas atrás.
+
+00:19:23.617 --> 00:19:25.577
+8 horas atrás é muito bom, né?
+
+00:19:27.383 --> 00:19:29.763
+tem quatro mil estrelas, que não é número baixo.
+
+00:19:30.023 --> 00:19:31.183
+Então, olha, interessante.
+
+00:19:31.643 --> 00:19:35.643
+E aí, normalmente, sempre que vocês entram.
+
+00:19:35.643 --> 00:19:40.443
+Aqui, vocês vão conseguir ver as características e olha só que bonitinho que fica.
+
+00:19:40.763 --> 00:19:41.323
+É isso aí.
+
+00:19:41.763 --> 00:19:42.483
+Maravilhoso.
+
+00:19:42.563 --> 00:19:45.103
+Ele já mostra tudo aqui, os detalhes no Readme.
+
+00:19:46.103 --> 00:19:50.143
+E eu vou mostrar duas coisas para vocês hoje que já vai adiantar a.
+
+00:19:50.143 --> 00:19:52.457
+Vida demais dar conta.
+
+00:19:52.777 --> 00:19:57.017
+A primeira é que sim, quem pensou no GitHub tá certo.
+
+00:19:57.137 --> 00:20:00.017
+Eu poderia pegar esse link dele e.
+
+00:20:00.017 --> 00:20:01.597
+Ao invés de clonar de novo, eu.
+
+00:20:01.597 --> 00:20:02.637
+Já tenho meu template.
+
+00:20:04.077 --> 00:20:06.317
+Eu vou fazer o seguinte, vou tirar.
+
+00:20:06.317 --> 00:20:15.337
+Essa primeira tela, vou adicionar outra limpa.
+
+00:20:15.537 --> 00:20:17.057
+Que eu gosto de ver as coisas.
+
+00:20:18.017 --> 00:20:22.588
+Vou colocar cloud, E aí, vocês já vão aprender uma coisa aí.
+
+00:20:22.988 --> 00:20:25.168
+Eu acabei de fechar aquela tela, né?
+
+00:20:25.228 --> 00:20:27.688
+Falei, nossa, perdi tudo que eu tinha conversado com o Claudio.
+
+00:20:28.548 --> 00:20:28.748
+Não.
+
+00:20:29.868 --> 00:20:31.908
+Barra, resume.
+
+00:20:32.348 --> 00:20:32.848
+Resumir.
+
+00:20:34.327 --> 00:20:36.227
+Resumir uma conversa prévia.
+
+00:20:36.307 --> 00:20:42.107
+Se você está em uma conversa maravilhosa e está entendendo tudo o que eu estou falando, beleza, você não perdeu, está em uma sessão.
+
+00:20:42.767 --> 00:20:45.567
+É como se fosse uma conversa no chat e você consegue abrir de novo.
+
+00:20:46.127 --> 00:20:50.807
+E aqui, Resumir, ele vai me mostrar qual conversa que eu quero resumir.
+
+00:20:51.267 --> 00:20:54.567
+E essa aqui foi a que eu acabei de conversar seis minutos atrás, está.
+
+00:20:54.567 --> 00:20:57.187
+Aqui, já apareceu de novo.
+
+00:20:58.222 --> 00:21:09.582
+Vou falar assim, olha, funcionou, agora temos projeto e eu gostaria de abrir uma tarefa, sim, uma tarefa, no seu.
+
+00:21:09.582 --> 00:21:18.642
+Modo de plano, pra gente fazer plano pra clonar o aplicativo Trello, ok?
+
+00:21:19.122 --> 00:21:21.422
+Não é só o aplicativo, eu quero.
+
+00:21:21.422 --> 00:21:23.422
+Clonar também a página dele.
+
+00:21:24.074 --> 00:21:28.194
+Para ser a nossa página principal de landing page.
+
+00:21:28.534 --> 00:21:32.374
+Eu quero clonar a página do Trello, chamando ele de Bellow.
+
+00:21:33.094 --> 00:21:43.754
+E eu quero que você use a sua extensão no Chrome para avaliar o.
+
+00:21:43.754 --> 00:21:54.461
+Aplicativo, mapear ele, e também utilize esse repositório que eu encontrei, que eu acho que é meio caminhão dado para você conseguir entender qual que é a estrutura.
+
+00:21:54.461 --> 00:21:57.101
+Por baixo dos panos, seja no back-end.
+
+00:21:57.101 --> 00:22:00.421
+Ou no front-end do nosso amado Belo.
+
+00:22:01.301 --> 00:22:05.761
+E aí, eu gravei isso e joguei pra cá.
+
+00:22:06.341 --> 00:22:07.821
+Vai transcrever em...
+
+00:22:07.821 --> 00:22:08.061
+Pronto!
+
+00:22:08.841 --> 00:22:09.221
+É...
+
+00:22:09.221 --> 00:22:10.521
+O...
+
+00:22:10.521 --> 00:22:10.941
+É...
+
+00:22:10.941 --> 00:22:11.461
+Vamos falar...
+
+00:22:11.461 --> 00:22:12.581
+Belo com dois L's, né?
+
+00:22:13.221 --> 00:22:13.621
+Belo.
+
+00:22:14.821 --> 00:22:16.361
+É...
+
+00:22:17.838 --> 00:22:19.018
+Deixa eu mudar aqui também porque.
+
+00:22:19.018 --> 00:22:20.398
+Eu quero deixar consistente.
+
+00:22:21.298 --> 00:22:25.358
+O repositório é esse aqui.
+
+00:22:26.258 --> 00:22:29.318
+E o trelo eu vou colocar aqui.
+
+00:22:30.398 --> 00:22:33.478
+E o site é tal.
+
+00:22:35.558 --> 00:22:35.858
+Tal.
+
+00:22:36.438 --> 00:22:36.938
+Só isso.
+
+00:22:37.498 --> 00:22:41.158
+Eu vou fazer uma coisa...
+
+00:22:41.498 --> 00:22:44.438
+O que é o repositório que você colou, Lucas?
+
+00:22:46.559 --> 00:22:48.539
+Aqui ó, o githubkambankam.
+
+00:22:48.959 --> 00:22:54.519
+É esse aqui que a gente tinha acabado de explorar.
+
+00:22:55.039 --> 00:22:57.579
+E a gente achou que tinha 4.
+
+00:22:57.579 --> 00:23:00.059
+Mil estrelas, foi atualizado há pouco tempo atrás.
+
+00:23:00.899 --> 00:23:04.439
+E ele tem exatamente a visão que o Henricão trouxe.
+
+00:23:04.479 --> 00:23:06.919
+Eu queria isso aqui, eu quero isso aqui desse jeito.
+
+00:23:07.519 --> 00:23:08.179
+Tá muito bom.
+
+00:23:09.159 --> 00:23:12.379
+Então, com isso, eu botei a base.
+
+00:23:12.379 --> 00:23:13.179
+Pra...
+
+00:23:14.133 --> 00:23:14.913
+criar meu plano.
+
+00:23:15.533 --> 00:23:17.533
+Então eu apertei Shift Tab.
+
+00:23:18.393 --> 00:23:24.153
+Quando você apertar Shift Tab, apareceu assim ó, Aceitar Edits.
+
+00:23:25.593 --> 00:23:27.733
+E ele apareceu Shift Tab pra mudar.
+
+00:23:28.013 --> 00:23:28.813
+Aí eu vou apertar de novo.
+
+00:23:30.073 --> 00:23:31.093
+Plano.
+
+00:23:31.453 --> 00:23:32.933
+No caso, Plan Mode.
+
+00:23:33.373 --> 00:23:34.613
+O que significa Plan Mode?
+
+00:23:34.993 --> 00:23:35.973
+Ele vai planejar.
+
+00:23:36.413 --> 00:23:37.393
+Ele não vai escrever código.
+
+00:23:37.913 --> 00:23:39.193
+Ele precisa criar plano, gente.
+
+00:23:41.150 --> 00:23:46.510
+Não adianta eu querer já começar assim, ó, faz isso, faz aquilo, você vai se dar muito mal.
+
+00:23:47.630 --> 00:23:49.010
+Pode até se dar bem, mas você.
+
+00:23:49.010 --> 00:23:50.310
+Vai demorar triplo de tempo.
+
+00:23:51.270 --> 00:23:56.910
+Aquela velha história de afiar o machado, isso aqui é realmente muito importante, criar plano.
+
+00:23:58.110 --> 00:24:05.110
+E aí, esse plano, existe modo do Cloud Code para planejar.
+
+00:24:06.070 --> 00:24:06.530
+Dei Enter.
+
+00:24:07.330 --> 00:24:10.190
+Eu já tinha instalado a extensão no.
+
+00:24:10.190 --> 00:24:15.964
+Google, e ele vai fazer algumas coisas pra mim.
+
+00:24:16.244 --> 00:24:17.184
+Então, vamos montar esse plano.
+
+00:24:17.304 --> 00:24:18.704
+Vou explorar três frentes paralelas.
+
+00:24:18.864 --> 00:24:25.164
+Codebase atual, Repositório do Kanban e o site do Trello.
+
+00:24:25.724 --> 00:24:27.044
+Então, vamos lá.
+
+00:24:27.964 --> 00:24:29.724
+Ele já começou e já está.

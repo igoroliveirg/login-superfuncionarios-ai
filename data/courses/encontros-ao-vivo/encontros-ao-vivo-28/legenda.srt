@@ -1,0 +1,1587 @@
+1
+00:00:00,000 --> 00:00:02,240
+marido de aluguel, tô brincando
+
+2
+00:00:02,240 --> 00:00:08,380
+mas é isso, muito bom
+
+3
+00:00:08,380 --> 00:00:12,440
+e assim, falando sobre isso
+
+4
+00:00:12,440 --> 00:00:14,300
+realmente isso aqui eu acho que impacta muito
+
+5
+00:00:14,300 --> 00:00:15,480
+principalmente
+
+6
+00:00:15,480 --> 00:00:18,560
+Felipe e Victoria que trabalham
+
+7
+00:00:18,560 --> 00:00:18,920
+com
+
+8
+00:00:18,920 --> 00:00:22,000
+com marketing, mas obviamente
+
+9
+00:00:22,000 --> 00:00:24,060
+Cacá também, justamente
+
+10
+00:00:24,060 --> 00:00:26,140
+isso aqui é design, né gente
+
+11
+00:00:26,140 --> 00:00:28,820
+e aí
+
+12
+00:00:28,820 --> 00:00:31,640
+lançou esse modelo. Vocês já viram que o pessoal
+
+13
+00:00:31,640 --> 00:00:34,300
+mandou lá no grupo
+
+14
+00:00:34,300 --> 00:00:35,600
+com um prompt horrível.
+
+15
+00:00:36,660 --> 00:00:37,620
+E realmente,
+
+16
+00:00:37,940 --> 00:00:38,540
+olha isso aqui.
+
+17
+00:00:39,900 --> 00:00:41,660
+Olha que doideira.
+
+18
+00:00:41,800 --> 00:00:43,160
+Se a gente for pegar aqui,
+
+19
+00:00:44,160 --> 00:00:46,220
+eu vou pegar esse prompt e vou testar.
+
+20
+00:00:46,920 --> 00:00:48,160
+Justamente ele também.
+
+21
+00:00:49,200 --> 00:00:49,800
+Para a gente ver.
+
+22
+00:00:50,340 --> 00:00:52,000
+Esse aqui é um designer que eu acompanho,
+
+23
+00:00:52,000 --> 00:00:52,960
+eu gosto pra caramba.
+
+24
+00:00:53,800 --> 00:00:54,800
+Vamos testar aqui.
+
+25
+00:00:57,580 --> 00:00:58,420
+Vamos lá,
+
+26
+00:00:58,420 --> 00:01:01,240
+de imagem
+
+27
+00:01:01,240 --> 00:01:04,740
+vamos lá
+
+28
+00:01:04,740 --> 00:01:08,480
+enquanto ele gera
+
+29
+00:01:08,480 --> 00:01:12,140
+vamos continuar ver aqui
+
+30
+00:01:12,140 --> 00:01:15,080
+ele pegou até o
+
+31
+00:01:15,080 --> 00:01:18,800
+realmente ele pegou
+
+32
+00:01:18,800 --> 00:01:22,180
+tem um pessoal que
+
+33
+00:01:22,180 --> 00:01:25,960
+que pegou
+
+34
+00:01:25,960 --> 00:01:28,240
+livros
+
+35
+00:01:28,240 --> 00:01:30,280
+e o Xant APT realmente pegou
+
+36
+00:01:30,280 --> 00:01:33,760
+até o ID do livro
+
+37
+00:01:33,760 --> 00:01:35,360
+ISBN
+
+38
+00:01:35,360 --> 00:01:37,740
+como se fosse o código de barras do livro
+
+39
+00:01:37,740 --> 00:01:39,560
+meio assustador
+
+40
+00:01:39,560 --> 00:01:43,680
+mas vamos ver se vai sair alguma coisa
+
+41
+00:01:43,680 --> 00:01:47,960
+eu estou impressionado mesmo
+
+42
+00:01:47,960 --> 00:01:50,180
+porque o Nano Banana já é muito bom
+
+43
+00:01:50,180 --> 00:01:53,480
+agora a gente vai conseguir fazer criativos
+
+44
+00:01:53,480 --> 00:01:54,380
+ou anúncios
+
+45
+00:01:54,380 --> 00:01:55,620
+ou posts
+
+46
+00:01:55,620 --> 00:01:58,600
+de uma forma meio assustadora.
+
+47
+00:01:59,440 --> 00:02:01,180
+Queria até mostrar para vocês enquanto isso.
+
+48
+00:02:02,060 --> 00:02:04,400
+Eu ajudei um amigo.
+
+49
+00:02:06,320 --> 00:02:09,360
+Coitado, ele não tinha nada de post.
+
+50
+00:02:10,520 --> 00:02:11,960
+Olha só aqui, deu para fazer.
+
+51
+00:02:16,900 --> 00:02:18,000
+Esse aqui é ok.
+
+52
+00:02:18,720 --> 00:02:21,280
+Mas esse foi 100% com IA.
+
+53
+00:02:21,980 --> 00:02:23,300
+Eu não fiz nada, nada, nada.
+
+54
+00:02:23,300 --> 00:02:25,860
+esse também
+
+55
+00:02:25,860 --> 00:02:28,820
+com o GPT ou com o
+
+56
+00:02:28,820 --> 00:02:29,460
+Nanobanana?
+
+57
+00:02:30,160 --> 00:02:31,320
+esse aqui foi com o Nanobanana
+
+58
+00:02:31,320 --> 00:02:34,160
+mas olha que legal
+
+59
+00:02:34,160 --> 00:02:36,280
+reze conosco a novena
+
+60
+00:02:36,280 --> 00:02:38,320
+e olha só
+
+61
+00:02:38,320 --> 00:02:40,720
+olha que bonitinho
+
+62
+00:02:40,720 --> 00:02:41,960
+realmente
+
+63
+00:02:41,960 --> 00:02:44,300
+tudo isso
+
+64
+00:02:44,300 --> 00:02:46,120
+eu não editei nada
+
+65
+00:02:46,120 --> 00:02:48,460
+não fiz nada
+
+66
+00:02:48,460 --> 00:02:50,540
+além de pedir
+
+67
+00:02:50,540 --> 00:02:53,020
+para adaptar um
+
+68
+00:02:53,300 --> 00:02:54,780
+Essa aqui era de São José.
+
+69
+00:02:55,420 --> 00:02:57,400
+Vou mostrar a referência para vocês.
+
+70
+00:03:01,320 --> 00:03:04,880
+Então você só mandou o texto, a referência e ele desenvolveu isso?
+
+71
+00:03:05,860 --> 00:03:06,720
+Não, eu mandei isso aqui.
+
+72
+00:03:07,720 --> 00:03:15,080
+Eu peguei de São José, que foi uma novena de São José que eles fizeram.
+
+73
+00:03:15,080 --> 00:03:19,040
+E eu gostei da referência do carrossel.
+
+74
+00:03:19,820 --> 00:03:21,280
+Vou pegar aqui para vocês.
+
+75
+00:03:23,300 --> 00:03:25,680
+Ah, hoje começa no São José Operário.
+
+76
+00:03:26,080 --> 00:03:27,100
+Foi bom que você me lembrou.
+
+77
+00:03:27,480 --> 00:03:28,000
+Boa.
+
+78
+00:03:29,740 --> 00:03:32,940
+Aí, ó, vamos ver se vocês acharem.
+
+79
+00:03:33,620 --> 00:03:34,140
+Me fala.
+
+80
+00:03:36,260 --> 00:03:38,960
+Mas eu baixei, eu também consigo mostrar no...
+
+81
+00:03:42,960 --> 00:03:44,240
+Tá quase.
+
+82
+00:03:45,180 --> 00:03:45,540
+Aqui.
+
+83
+00:03:46,540 --> 00:03:46,980
+Não.
+
+84
+00:03:49,300 --> 00:03:50,360
+Tá quase.
+
+85
+00:03:50,840 --> 00:03:51,440
+Aqui, ó.
+
+86
+00:03:51,440 --> 00:03:53,320
+essa
+
+87
+00:03:53,320 --> 00:03:54,820
+olha
+
+88
+00:03:54,820 --> 00:03:56,560
+foi essa referência
+
+89
+00:03:56,560 --> 00:03:58,640
+reze conosco a novena de São José
+
+90
+00:03:58,640 --> 00:04:00,640
+primeiro post, certo?
+
+91
+00:04:01,440 --> 00:04:02,440
+o nosso, peraí
+
+92
+00:04:02,440 --> 00:04:14,126
+reze conosco a novena de Santa Rita de C refer n sabemos que muitas vezes Voc come e n consegue terminar
+
+93
+00:04:14,966 --> 00:04:15,886
+Mesma coisa aqui.
+
+94
+00:04:18,166 --> 00:04:19,066
+Consegue terminar.
+
+95
+00:04:22,346 --> 00:04:23,286
+Mudando as cores.
+
+96
+00:04:24,806 --> 00:04:26,446
+E mudando a estrutura também.
+
+97
+00:04:26,986 --> 00:04:27,506
+Então mudou.
+
+98
+00:04:29,506 --> 00:04:30,826
+A estrutura.
+
+99
+00:04:33,286 --> 00:04:34,506
+Mudou a estrutura.
+
+100
+00:04:34,506 --> 00:04:36,106
+mas seguiu a mesma ideia
+
+101
+00:04:36,106 --> 00:04:38,846
+tipo assim, praticamente copiou
+
+102
+00:04:38,846 --> 00:04:42,486
+você foi mandando os prints, Lucas?
+
+103
+00:04:42,666 --> 00:04:43,746
+você colocou o link
+
+104
+00:04:43,746 --> 00:04:46,406
+não, isso foi um workflow no Cloud
+
+105
+00:04:46,406 --> 00:04:50,306
+então aqui, eu vou mostrar pra vocês
+
+106
+00:04:50,306 --> 00:04:53,706
+e isso foi muito bom
+
+107
+00:04:53,706 --> 00:04:57,546
+mas isso dá pra você fazer com tudo
+
+108
+00:04:57,546 --> 00:05:00,306
+foi aquele que você mostrou numa aula a ver?
+
+109
+00:05:01,506 --> 00:05:02,986
+eu, sim
+
+110
+00:05:02,986 --> 00:05:06,026
+Mas eu fiz uma adaptação, tá?
+
+111
+00:05:06,886 --> 00:05:08,186
+Deixa eu só pegar aqui.
+
+112
+00:05:10,786 --> 00:05:11,486
+Santa Rita.
+
+113
+00:05:12,326 --> 00:05:12,646
+Sei.
+
+114
+00:05:14,566 --> 00:05:15,086
+Intaclomi.
+
+115
+00:05:15,466 --> 00:05:16,386
+Pocnovena.
+
+116
+00:05:16,806 --> 00:05:17,426
+S7.
+
+117
+00:05:18,706 --> 00:05:19,206
+Pronto.
+
+118
+00:05:21,926 --> 00:05:22,346
+Tá bom.
+
+119
+00:05:22,666 --> 00:05:23,806
+Vou mostrar aqui pra vocês.
+
+120
+00:05:23,806 --> 00:05:24,446
+Pera aí.
+
+121
+00:05:32,986 --> 00:05:37,546
+Vai ficar bem pequeno.
+
+122
+00:05:37,986 --> 00:05:38,406
+Vou aumentar.
+
+123
+00:05:43,546 --> 00:05:44,066
+Boa.
+
+124
+00:05:44,426 --> 00:05:45,406
+A gente tem aqui, ó.
+
+125
+00:05:45,586 --> 00:05:49,106
+Eu peguei referências.
+
+126
+00:05:50,646 --> 00:05:52,266
+Então tem, por exemplo, aqui, ó.
+
+127
+00:05:53,146 --> 00:05:56,606
+Ele baixa diretamente do Instagram.
+
+128
+00:05:56,766 --> 00:05:57,966
+Você só manda o link do Instagram.
+
+129
+00:05:59,246 --> 00:06:00,026
+E ele pega aqui.
+
+130
+00:06:01,746 --> 00:06:02,406
+A referência.
+
+131
+00:06:02,406 --> 00:06:09,326
+eu extraí os dados
+
+132
+00:06:09,326 --> 00:06:10,926
+do que eu ia fazer
+
+133
+00:06:10,926 --> 00:06:12,726
+então eu extraí os dados da novena
+
+134
+00:06:12,726 --> 00:06:15,366
+tinha um pdf
+
+135
+00:06:15,366 --> 00:06:16,346
+com esses dados
+
+136
+00:06:16,346 --> 00:06:18,906
+que está até aqui
+
+137
+00:06:18,906 --> 00:06:24,706
+paróquia Santa Rita
+
+138
+00:06:24,706 --> 00:06:25,966
+novena
+
+139
+00:06:25,966 --> 00:06:27,786
+aí tem todos os dados
+
+140
+00:06:27,786 --> 00:06:29,146
+dia da festa
+
+141
+00:06:29,146 --> 00:06:31,306
+foi um pdf que a paróquia lá fez
+
+142
+00:06:32,406 --> 00:06:41,286
+E aí, estrutura, estruturei com a tabela dos nove dias, programação da festa, roteiro da profissão.
+
+143
+00:06:42,686 --> 00:06:50,906
+Aí, eu usei justamente a skill de Image Generator, que está no AI Builders, que é gerar imagens com o nono banana.
+
+144
+00:06:52,846 --> 00:06:58,526
+E aí, justamente aqui, sem referência no design genérico.
+
+145
+00:06:58,526 --> 00:07:03,306
+Eu busquei do Instagram, perfis católicos, como minha biblioteca católica.
+
+146
+00:07:03,806 --> 00:07:06,526
+Baixei os carrosséis pelo próprio Cláudio.
+
+147
+00:07:07,186 --> 00:07:08,346
+Analisar os padrões.
+
+148
+00:07:08,526 --> 00:07:09,346
+Então, o que eu peguei?
+
+149
+00:07:09,446 --> 00:07:14,746
+Texto gigante, mínimo de palavras, imagem respira, hierarquia, editorial.
+
+150
+00:07:16,006 --> 00:07:17,346
+E esse é o passo-chave.
+
+151
+00:07:17,446 --> 00:07:18,666
+Você manda a referência visual.
+
+152
+00:07:18,826 --> 00:07:20,146
+Então, eu mando essa imagem aqui.
+
+153
+00:07:22,986 --> 00:07:24,626
+Isso tem como você colocar no prompt.
+
+154
+00:07:24,626 --> 00:07:30,106
+É como se você mandasse a imagem no prompt do contexto.
+
+155
+00:07:30,526 --> 00:07:35,746
+Crie um post do Instagram 4x5 vertical, que é o modelo 4x5 do Instagram.
+
+156
+00:07:37,266 --> 00:07:42,106
+Use essa referência como estilo de design, tipografia, layout, qualidade.
+
+157
+00:07:42,966 --> 00:07:43,786
+Aí você pode mandar.
+
+158
+00:07:44,266 --> 00:07:45,286
+E o texto exato.
+
+159
+00:07:45,666 --> 00:07:48,146
+Aí você vai colocar o texto para mudar.
+
+160
+00:07:49,066 --> 00:07:50,626
+Se tiver um estilo específico.
+
+161
+00:07:51,446 --> 00:07:52,866
+E aí, justamente isso.
+
+162
+00:07:52,866 --> 00:07:54,226
+conteúdo, eu tenho
+
+163
+00:07:54,226 --> 00:07:57,206
+as referências, estilo, fundo
+
+164
+00:07:57,206 --> 00:07:58,106
+e o prompt
+
+165
+00:07:58,106 --> 00:07:59,946
+e aí eu
+
+166
+00:07:59,946 --> 00:08:02,066
+qual que é o modelo
+
+167
+00:08:02,066 --> 00:08:03,966
+texto para imagem
+
+168
+00:08:03,966 --> 00:08:06,746
+e aí, cara, mandei essa
+
+169
+00:08:06,746 --> 00:08:08,946
+referência visual, escrevi
+
+170
+00:08:08,946 --> 00:08:10,266
+o estilo em palavras
+
+171
+00:08:10,266 --> 00:08:12,306
+e o Gemini é muito bom
+
+172
+00:08:12,306 --> 00:08:14,126
+em replicar
+
+173
+00:08:14,126 --> 00:08:27,552
+ent disso aqui a gente teve todo o processo ent ficou muito bom eu fiquei muito impressionado e a mesma coisa do creative post
+
+174
+00:08:27,552 --> 00:08:28,712
+tá Vic, praticamente
+
+175
+00:08:28,712 --> 00:08:31,672
+mas o Gemini é muito bom
+
+176
+00:08:31,672 --> 00:08:33,072
+pra pegar esses padrões
+
+177
+00:08:33,072 --> 00:08:35,892
+olha aqui que fenomenal
+
+178
+00:08:35,892 --> 00:08:37,372
+a única diferença
+
+179
+00:08:37,372 --> 00:08:39,772
+é exatamente
+
+180
+00:08:39,772 --> 00:08:41,952
+e assim foi voltado pra Santa Rita
+
+181
+00:08:41,952 --> 00:08:43,212
+então
+
+182
+00:08:43,212 --> 00:08:45,452
+ele já tem o contexto
+
+183
+00:08:45,452 --> 00:08:47,812
+já tem imagem de referência
+
+184
+00:08:47,812 --> 00:08:49,612
+também de Santa Rita que eu tinha feito
+
+185
+00:08:49,612 --> 00:08:51,772
+foi só pegar referência
+
+186
+00:08:51,772 --> 00:08:53,332
+e aí eu fiz 40
+
+187
+00:08:53,332 --> 00:08:54,152
+posts
+
+188
+00:08:54,152 --> 00:08:57,412
+em
+
+189
+00:08:57,412 --> 00:08:58,672
+uma hora
+
+190
+00:08:58,672 --> 00:09:01,432
+olha esse aqui que lindo
+
+191
+00:09:01,432 --> 00:09:04,092
+22 de maio
+
+192
+00:09:04,092 --> 00:09:05,812
+sexta-feira festa Santa Rita de Caça
+
+193
+00:09:05,812 --> 00:09:07,552
+missas, todas as missas aqui
+
+194
+00:09:07,552 --> 00:09:09,292
+aí depois procissão
+
+195
+00:09:09,292 --> 00:09:10,972
+colocou até a
+
+196
+00:09:10,972 --> 00:09:12,512
+sequência da rua.
+
+197
+00:09:12,932 --> 00:09:14,292
+Domingos Brata, Lavas,
+
+198
+00:09:14,292 --> 00:09:16,232
+colocou a rua.
+
+199
+00:09:16,232 --> 00:09:18,772
+Eu acho que contratava a Pascom aqui da paróquia.
+
+200
+00:09:19,692 --> 00:09:20,752
+Mas ele já tem
+
+201
+00:09:20,752 --> 00:09:22,412
+tudo isso aqui. Você tem que
+
+202
+00:09:22,412 --> 00:09:23,392
+contratar o Claudio.
+
+203
+00:09:25,772 --> 00:09:26,612
+Olha aqui,
+
+204
+00:09:26,712 --> 00:09:28,432
+que coisa linda. Você vai
+
+205
+00:09:28,432 --> 00:09:30,192
+fazendo com cuidado.
+
+206
+00:09:32,352 --> 00:09:32,812
+E você foi
+
+207
+00:09:32,812 --> 00:09:34,892
+mandando referência para todos, Lucas?
+
+208
+00:09:35,552 --> 00:09:36,772
+Não, esses aqui eu fiz
+
+209
+00:09:36,772 --> 00:09:38,812
+com HTML, eu fiz
+
+210
+00:09:38,812 --> 00:09:40,132
+com outras referências, mas
+
+211
+00:09:40,132 --> 00:09:42,352
+vou ser sincero, sim
+
+212
+00:09:42,352 --> 00:09:44,892
+vou mostrar aqui
+
+213
+00:09:44,892 --> 00:09:47,332
+inclusive as outras referências que eu tinha
+
+214
+00:09:47,332 --> 00:09:48,892
+vou mostrar aqui
+
+215
+00:09:48,892 --> 00:09:52,932
+então eu tinha feito a análise
+
+216
+00:09:52,932 --> 00:09:54,152
+de vários outros reels
+
+217
+00:09:54,152 --> 00:09:56,252
+peguei esse aqui
+
+218
+00:09:56,252 --> 00:09:58,392
+que eu gostei
+
+219
+00:09:58,392 --> 00:10:00,132
+peguei esse aqui
+
+220
+00:10:00,132 --> 00:10:01,512
+que eu gostei
+
+221
+00:10:01,512 --> 00:10:03,512
+peguei esse aqui
+
+222
+00:10:03,512 --> 00:10:05,612
+que eu gostei
+
+223
+00:10:05,612 --> 00:10:07,472
+peguei esse aqui
+
+224
+00:10:07,472 --> 00:10:08,952
+esse aqui
+
+225
+00:10:08,952 --> 00:10:12,912
+é só minerar no Instagram
+
+226
+00:10:12,912 --> 00:10:14,412
+tipo 10 posts
+
+227
+00:10:14,412 --> 00:10:15,772
+que você vai ter
+
+228
+00:10:15,772 --> 00:10:19,372
+templates infinitos, seguindo uma consistência
+
+229
+00:10:19,372 --> 00:10:21,072
+você vai adaptar a sua cor
+
+230
+00:10:21,072 --> 00:10:21,872
+texto
+
+231
+00:10:21,872 --> 00:10:24,892
+e pedir variações, como a gente fez
+
+232
+00:10:24,892 --> 00:10:25,532
+em outra aula
+
+233
+00:10:25,532 --> 00:10:28,212
+mas é isso
+
+234
+00:10:28,212 --> 00:10:32,852
+você vai gerando algumas referências
+
+235
+00:10:32,852 --> 00:10:34,652
+por exemplo, essa aqui imagem
+
+236
+00:10:34,652 --> 00:10:36,112
+foi gerada inicialmente
+
+237
+00:10:36,112 --> 00:10:38,712
+aí gera algumas cenas
+
+238
+00:10:38,712 --> 00:10:40,432
+se você quiser, mas gente
+
+239
+00:10:40,432 --> 00:10:42,172
+esse aqui ficou lindo, olha só
+
+240
+00:10:42,172 --> 00:10:44,772
+dias V2 eu acho que foi
+
+241
+00:10:44,772 --> 00:10:48,472
+olha que bonitinho
+
+242
+00:10:48,472 --> 00:10:50,652
+que gracinha
+
+243
+00:10:50,652 --> 00:10:54,432
+imagina, isso assim
+
+244
+00:10:54,432 --> 00:10:56,252
+realmente dá pra vender
+
+245
+00:10:56,252 --> 00:10:58,352
+chegar assim, muito doido
+
+246
+00:10:58,352 --> 00:11:00,632
+aqui, peraí
+
+247
+00:11:00,632 --> 00:11:02,552
+é durante o noveno, essa V3 aqui
+
+248
+00:11:02,552 --> 00:11:04,552
+olha que lindo
+
+249
+00:11:04,552 --> 00:11:10,292
+Aí dia 2
+
+250
+00:11:10,292 --> 00:11:12,192
+Seguindo o mesmo padrão, aquarela
+
+251
+00:11:12,192 --> 00:11:14,832
+E é uma arte
+
+252
+00:11:14,832 --> 00:11:16,312
+Que pra fazer pelo Photoshop
+
+253
+00:11:16,312 --> 00:11:17,292
+Não é tão simples não
+
+254
+00:11:17,292 --> 00:11:18,572
+Não é simples
+
+255
+00:11:18,572 --> 00:11:21,692
+Olha
+
+256
+00:11:21,692 --> 00:11:24,172
+Essa aquarela aqui
+
+257
+00:11:24,172 --> 00:11:25,032
+Exatamente
+
+258
+00:11:25,032 --> 00:11:29,012
+Esse shadowzinho
+
+259
+00:11:29,012 --> 00:11:30,112
+Com aquarela
+
+260
+00:11:30,112 --> 00:11:32,712
+Eu fiquei impressionado
+
+261
+00:11:32,712 --> 00:11:36,952
+realmente
+
+262
+00:11:36,952 --> 00:11:40,152
+eu fiz três estilos
+
+263
+00:11:40,152 --> 00:11:41,732
+só porque eu estava querendo testar
+
+264
+00:11:41,732 --> 00:11:43,712
+fiz esse estilo aqui também
+
+265
+00:11:43,712 --> 00:11:47,112
+e também fiz
+
+266
+00:11:47,112 --> 00:11:48,812
+o estilo padrãozão
+
+267
+00:11:48,812 --> 00:11:50,552
+que foi mais simples
+
+268
+00:11:50,552 --> 00:11:52,632
+esse aqui é muito simples de fazer
+
+269
+00:11:52,632 --> 00:11:56,612
+porque esse já não é com o nano banana
+
+270
+00:11:56,612 --> 00:11:57,832
+esse aqui é com HTML
+
+271
+00:11:57,832 --> 00:12:00,532
+você gera a imagem de fundo com o nano banana
+
+272
+00:12:00,532 --> 00:12:02,132
+mas isso aqui é como se fosse código
+
+273
+00:12:02,132 --> 00:12:03,352
+que você edita só o texto.
+
+274
+00:12:03,852 --> 00:12:06,112
+Então dá para ver aqui.
+
+275
+00:12:06,592 --> 00:12:08,212
+Esses posts de Twitter, sabe?
+
+276
+00:12:08,252 --> 00:12:09,532
+Que tem a imagem e tal.
+
+277
+00:12:09,732 --> 00:12:10,132
+É isso.
+
+278
+00:12:11,812 --> 00:12:12,912
+É muito fácil de fazer.
+
+279
+00:12:15,332 --> 00:12:16,972
+E é impressionante.
+
+280
+00:12:18,252 --> 00:12:20,452
+E agora com o nosso querido aqui.
+
+281
+00:12:20,572 --> 00:12:21,292
+Vamos ver como é que ficou.
+
+282
+00:12:21,552 --> 00:12:22,412
+Olha que doideira.
+
+283
+00:12:25,152 --> 00:12:34,458
+Fez identidade visual inteira J pegou Os hacks Os c de cor
+
+284
+00:12:34,458 --> 00:12:37,858
+Você tem noção do que é isso?
+
+285
+00:12:38,178 --> 00:12:39,978
+Isso aqui a gente pagava 3 mil reais
+
+286
+00:12:39,978 --> 00:12:41,058
+Para um designer fazer
+
+287
+00:12:41,058 --> 00:12:42,658
+É isso que eu estou pensando
+
+288
+00:12:42,658 --> 00:12:46,178
+Olha isso
+
+289
+00:12:46,178 --> 00:12:47,118
+Que doideira
+
+290
+00:12:47,118 --> 00:12:50,298
+E muitos não entregavam
+
+291
+00:12:50,298 --> 00:12:51,298
+Com esse detalhamento
+
+292
+00:12:51,298 --> 00:12:52,978
+Exatamente
+
+293
+00:12:52,978 --> 00:12:55,398
+olha isso, crie
+
+294
+00:12:55,398 --> 00:12:56,738
+um
+
+295
+00:12:56,738 --> 00:12:59,618
+kit, um brand kit
+
+296
+00:12:59,618 --> 00:13:01,578
+multi páginas pra uma
+
+297
+00:13:01,578 --> 00:13:03,678
+empresa que
+
+298
+00:13:03,678 --> 00:13:04,918
+se chama YoYoYo
+
+299
+00:13:04,918 --> 00:13:07,178
+deveria ser
+
+300
+00:13:07,178 --> 00:13:09,498
+playful, futurística, vibrante
+
+301
+00:13:09,498 --> 00:13:11,518
+e com design voltado
+
+302
+00:13:11,518 --> 00:13:13,138
+pro futuro, misturando energia
+
+303
+00:13:13,138 --> 00:13:14,898
+e uma ideia de
+
+304
+00:13:14,898 --> 00:13:16,758
+brincadeira, de lucidez
+
+305
+00:13:16,758 --> 00:13:19,058
+no produto com a sofisticação
+
+306
+00:13:19,058 --> 00:13:20,018
+de uma
+
+307
+00:13:20,018 --> 00:13:23,178
+marca criativa
+
+308
+00:13:23,178 --> 00:13:24,978
+premium de tecnologia
+
+309
+00:13:24,978 --> 00:13:26,578
+Bold
+
+310
+00:13:26,578 --> 00:13:28,938
+simplesmente foi uma
+
+311
+00:13:28,938 --> 00:13:31,578
+eu só dei o comando
+
+312
+00:13:31,578 --> 00:13:35,498
+eu não falei nada mais
+
+313
+00:13:35,498 --> 00:13:36,638
+é como assim
+
+314
+00:13:36,638 --> 00:13:38,578
+português, entendeu?
+
+315
+00:13:38,678 --> 00:13:41,078
+você fala português, o cara fez até mockup de
+
+316
+00:13:41,078 --> 00:13:43,138
+olha isso aqui
+
+317
+00:13:43,138 --> 00:13:45,438
+esse prompt foi seu?
+
+318
+00:13:46,158 --> 00:13:47,238
+não, foi do
+
+319
+00:13:47,238 --> 00:13:50,738
+Felipe Rocha
+
+320
+00:13:50,738 --> 00:13:53,258
+desse designer aqui
+
+321
+00:13:53,258 --> 00:13:54,838
+que eu gosto muito
+
+322
+00:13:54,838 --> 00:13:59,818
+é muito
+
+323
+00:13:59,818 --> 00:14:02,938
+impressionante
+
+324
+00:14:02,938 --> 00:14:06,398
+eu peguei
+
+325
+00:14:06,398 --> 00:14:09,198
+essa imagem, mas eu peguei só o prompt dele
+
+326
+00:14:09,198 --> 00:14:10,458
+eu copiei esse prompt aqui
+
+327
+00:14:10,458 --> 00:14:12,818
+para ver qual
+
+328
+00:14:12,818 --> 00:14:13,598
+ia ser
+
+329
+00:14:13,598 --> 00:14:18,058
+aí, ele falou a mesma coisa aqui
+
+330
+00:14:18,058 --> 00:14:20,538
+ele pegou até o código
+
+331
+00:14:20,538 --> 00:14:22,598
+hex certo
+
+332
+00:14:22,598 --> 00:14:28,198
+impressionante
+
+333
+00:14:28,198 --> 00:14:29,178
+então
+
+334
+00:14:29,178 --> 00:14:34,358
+a gente realmente está
+
+335
+00:14:34,358 --> 00:14:35,858
+tem que aproveitar isso
+
+336
+00:14:35,858 --> 00:14:37,318
+nossa senhora
+
+337
+00:14:37,318 --> 00:14:39,478
+entenda-se
+
+338
+00:14:39,478 --> 00:14:41,418
+para Felipe e Vic
+
+339
+00:14:41,418 --> 00:14:43,198
+isso
+
+340
+00:14:43,198 --> 00:14:45,038
+é criar um processo
+
+341
+00:14:45,038 --> 00:14:46,798
+básico que vai
+
+342
+00:14:46,798 --> 00:14:49,298
+fazer over delivery
+
+343
+00:14:49,298 --> 00:14:50,218
+para os clientes, entendeu?
+
+344
+00:14:50,538 --> 00:14:53,298
+No sentido de que você pode pegar
+
+345
+00:14:53,298 --> 00:14:55,458
+qualquer cliente
+
+346
+00:14:55,458 --> 00:14:57,198
+e com
+
+347
+00:14:57,198 --> 00:14:57,838
+workflow,
+
+348
+00:14:57,838 --> 00:14:58,358
+com
+
+349
+00:14:58,358 --> 00:15:01,978
+pequenos detalhes
+
+350
+00:15:01,978 --> 00:15:03,538
+ou resumo do que o cliente faz,
+
+351
+00:15:04,318 --> 00:15:05,358
+você vai conseguir fazer
+
+352
+00:15:05,358 --> 00:15:07,638
+vários posts inspirados
+
+353
+00:15:07,638 --> 00:15:10,238
+ou pegar posts antigos desse cliente
+
+354
+00:15:10,238 --> 00:15:10,718
+e criar
+
+355
+00:15:10,718 --> 00:15:13,138
+post com esse
+
+356
+00:15:13,138 --> 00:15:14,798
+workflow
+
+357
+00:15:14,798 --> 00:15:16,338
+só experimental
+
+358
+00:15:16,338 --> 00:15:17,858
+mesma coisa
+
+359
+00:15:17,858 --> 00:15:20,498
+no Workana
+
+360
+00:15:20,498 --> 00:15:23,278
+é muito fácil pegar qualquer coisa
+
+361
+00:15:23,278 --> 00:15:23,738
+dessas
+
+362
+00:15:23,738 --> 00:15:27,598
+ou fazer para uma comunidade
+
+363
+00:15:27,598 --> 00:15:28,618
+como a Vicky falou
+
+364
+00:15:28,618 --> 00:15:31,038
+eu estou impressionado
+
+365
+00:15:31,038 --> 00:15:33,458
+com o que a gente está tendo de resultado
+
+366
+00:15:33,458 --> 00:15:35,098
+isso aqui realmente
+
+367
+00:15:35,098 --> 00:15:35,938
+me pegou
+
+368
+00:15:35,938 --> 00:15:38,398
+eu vou querer fazer isso para uma comunidade também
+
+369
+00:15:38,398 --> 00:15:40,658
+que eu vou ter que fazer uns trabalhos
+
+370
+00:15:40,658 --> 00:15:42,098
+é voluntário, mas
+
+371
+00:15:42,098 --> 00:15:44,158
+sempre se aprende, né?
+
+372
+00:15:44,998 --> 00:15:45,598
+É isso.
+
+373
+00:15:45,878 --> 00:15:47,278
+Serve para praticar.
+
+374
+00:15:48,298 --> 00:15:49,858
+Eu vou querer fazer isso.
+
+375
+00:15:50,718 --> 00:15:52,698
+É só pegar uma referência como essa
+
+376
+00:15:52,698 --> 00:15:56,218
+que você vai conseguir fazer melhor do que
+
+377
+00:15:56,218 --> 00:15:57,198
+o próprio designer.
+
+378
+00:16:00,258 --> 00:16:01,738
+Ah, isso está muito bom.
+
+379
+00:16:02,278 --> 00:16:02,838
+Nossa.
+
+380
+00:16:03,318 --> 00:16:05,738
+É sério, gente. Isso aqui tem que aproveitar.
+
+381
+00:16:05,798 --> 00:16:06,598
+Até que eu partilho uma coisa.
+
+382
+00:16:06,598 --> 00:16:08,858
+tem um amigo meu que tem uma
+
+383
+00:16:08,858 --> 00:16:11,078
+produtora audiovisual
+
+384
+00:16:11,078 --> 00:16:13,378
+e aí o foco dele é gravação de vídeos
+
+385
+00:16:13,378 --> 00:16:15,398
+e ele tava refazendo o site
+
+386
+00:16:15,398 --> 00:16:16,098
+da produtora
+
+387
+00:16:16,098 --> 00:16:18,418
+sem o centro cloud code
+
+388
+00:16:18,418 --> 00:16:20,178
+aqueles elementos, Lucas
+
+389
+00:16:20,178 --> 00:16:23,278
+dinâmicos do site, quando você passa o mouse
+
+390
+00:16:23,278 --> 00:16:25,238
+que é bom massa, ele tava colocando também
+
+391
+00:16:25,238 --> 00:16:26,798
+eu passei pelo site das skills
+
+392
+00:16:26,798 --> 00:16:28,858
+e ele ficou
+
+393
+00:16:28,858 --> 00:16:31,018
+fascinado em conseguir montar isso
+
+394
+00:16:31,018 --> 00:16:33,098
+com custo baixíssimo, que é só
+
+395
+00:16:33,098 --> 00:16:34,418
+da assinatura que ele faz
+
+396
+00:16:34,418 --> 00:16:36,458
+do jeito dele
+
+397
+00:16:36,458 --> 00:16:38,738
+e rápido, um dia para entregar.

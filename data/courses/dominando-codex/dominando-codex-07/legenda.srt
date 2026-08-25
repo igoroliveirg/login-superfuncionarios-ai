@@ -1,0 +1,1763 @@
+1
+00:00:00,000 --> 00:00:04,419
+Então vamos falar do que eu acho que é o diferencial do Codex.
+
+2
+00:00:05,040 --> 00:00:12,320
+Tanto é que foi a primeira coisa que eu vi o Claude Code copiar da OpenAI em questão de agente de código.
+
+3
+00:00:12,880 --> 00:00:16,219
+Primeira coisa que foi escrachada, e é isso aí, goal.
+
+4
+00:00:16,699 --> 00:00:19,899
+Ou seja, metas. Ele vai trabalhar com objetivos.
+
+5
+00:00:20,519 --> 00:00:22,839
+E é uma coisa muito mais do que você consegue imaginar.
+
+6
+00:00:23,339 --> 00:00:27,760
+Eu vou explicar aqui e realmente já te digo que isso aqui mudou.
+
+7
+00:00:27,760 --> 00:00:29,859
+a forma e a qualidade
+
+8
+00:00:29,859 --> 00:00:32,380
+e o resultado dos agentes de código
+
+9
+00:00:32,380 --> 00:00:33,960
+para te entregar realmente
+
+10
+00:00:33,960 --> 00:00:35,899
+um resultado absurdo
+
+11
+00:00:35,899 --> 00:00:37,840
+vamos que vamos, o que é isso?
+
+12
+00:00:38,299 --> 00:00:39,659
+qual que é a premissa?
+
+13
+00:00:40,500 --> 00:00:41,719
+a gente vai tirar você
+
+14
+00:00:41,719 --> 00:00:44,399
+nós, do meio de um loop
+
+15
+00:00:44,399 --> 00:00:46,399
+até aí tudo bem
+
+16
+00:00:46,399 --> 00:00:48,079
+tudo que a gente falou
+
+17
+00:00:48,079 --> 00:00:49,979
+até aqui, o Codex
+
+18
+00:00:49,979 --> 00:00:51,700
+ele ia lidar com
+
+19
+00:00:51,700 --> 00:00:54,399
+a gente descreve, o agente executa
+
+20
+00:00:54,399 --> 00:00:55,479
+a gente vai revisar
+
+21
+00:00:55,479 --> 00:00:57,579
+a gente vai pedir ajuste e repete
+
+22
+00:00:57,579 --> 00:01:00,520
+cada interação depende da gente dizer
+
+23
+00:01:00,520 --> 00:01:02,939
+continua, não muda tal coisa
+
+24
+00:01:02,939 --> 00:01:04,319
+o gol
+
+25
+00:01:04,319 --> 00:01:06,859
+é diferente, ele muda
+
+26
+00:01:06,859 --> 00:01:08,840
+isso, ele vai deixar o Codex
+
+27
+00:01:08,840 --> 00:01:10,400
+trabalhando de forma
+
+28
+00:01:10,400 --> 00:01:12,420
+mais autônoma, ele vai
+
+29
+00:01:12,420 --> 00:01:14,480
+executar, ele vai avaliar o próprio
+
+30
+00:01:14,480 --> 00:01:16,540
+resultado contra um critério
+
+31
+00:01:16,540 --> 00:01:18,420
+ou seja, ele vai ver o resultado, se aquilo
+
+32
+00:01:18,420 --> 00:01:20,640
+é satisfatório ou não, e ele vai
+
+33
+00:01:20,640 --> 00:01:22,120
+continuar nisso até
+
+34
+00:01:22,120 --> 00:01:24,519
+bater, até ele conseguir atingir
+
+35
+00:01:24,519 --> 00:01:26,959
+esse objetivo ou desistir
+
+36
+00:01:26,959 --> 00:01:27,840
+e te explicar.
+
+37
+00:01:29,140 --> 00:01:30,260
+Então, vamos lá.
+
+38
+00:01:30,959 --> 00:01:32,519
+Só para deixar claro o mecanismo.
+
+39
+00:01:33,480 --> 00:01:36,200
+O modo de objetivo é um loop.
+
+40
+00:01:36,640 --> 00:01:40,980
+Ele vai executar, vai pontuar, vai checar e vai continuar.
+
+41
+00:01:42,040 --> 00:01:44,159
+A peça central é essa.
+
+42
+00:01:45,000 --> 00:01:48,019
+E o que eu acho que é legal é isso aqui.
+
+43
+00:01:48,480 --> 00:01:50,079
+Checagem do escolhe.
+
+44
+00:01:50,319 --> 00:01:51,739
+Igual um jogo de futebol.
+
+45
+00:01:51,739 --> 00:01:54,620
+Você vai saber se o seu time está ganhando ou não pelo placar.
+
+46
+00:01:54,620 --> 00:02:00,900
+e o goal, que é o objetivo, ele vai precisar de ter um score, que é um placar.
+
+47
+00:02:01,500 --> 00:02:07,859
+Se você tiver um objetivo vago, genérico, ele não vai conseguir ter critério,
+
+48
+00:02:07,920 --> 00:02:09,659
+não vai conseguir saber se está ganhando ou não.
+
+49
+00:02:10,520 --> 00:02:18,180
+Então, dentro de qualquer chat com o Codex, você vai conseguir digitar o goal.
+
+50
+00:02:18,180 --> 00:02:21,219
+Vai ser barra goal, do jeito que está aqui, barra goal.
+
+51
+00:02:21,219 --> 00:02:25,680
+E aí você vai pedir qual é o seu resultado, o seu objetivo.
+
+52
+00:02:25,900 --> 00:02:28,860
+Por exemplo, eu quero reduzir o tempo de leitura do meu artigo,
+
+53
+00:02:29,560 --> 00:02:33,639
+minha aula, que seria o nome do arquivo que tem a sua aula, em 30%.
+
+54
+00:02:33,639 --> 00:02:38,319
+Sem retirar nenhuma das cinco ideias principais, nem mudar o tom.
+
+55
+00:02:39,400 --> 00:02:42,520
+Então o Codex vai entender isso e ele já vai entender o quê?
+
+56
+00:02:43,060 --> 00:02:44,379
+Ele quer reduzir o tempo de leitura.
+
+57
+00:02:45,099 --> 00:02:46,659
+Então é resumir o conteúdo.
+
+58
+00:02:47,379 --> 00:02:47,860
+Boa.
+
+59
+00:02:47,860 --> 00:02:51,919
+sem retirar nenhuma das 5 ideias principais, nem mudar o tom.
+
+60
+00:02:52,360 --> 00:02:54,819
+Ou seja, eu tenho muito claramente qual é o meu objetivo.
+
+61
+00:02:55,360 --> 00:02:57,719
+Não é simplesmente resumo o meu artigo.
+
+62
+00:02:58,139 --> 00:03:01,479
+Então ele vai entrar em loop, vai fazer a mudança, vai verificar,
+
+63
+00:03:01,840 --> 00:03:05,740
+vai medir o ganho e vai decidir se continuar ou parar.
+
+64
+00:03:05,740 --> 00:03:09,259
+E quando ele terminar, o resultado vai cair no seu inbox.
+
+65
+00:03:09,500 --> 00:03:13,560
+Então, dentro desses loops, durante todo o processo,
+
+66
+00:03:13,699 --> 00:03:15,599
+ele vai ter como se fosse uma caixa de entrada
+
+67
+00:03:15,599 --> 00:03:18,120
+em que ele vai receber o resultado.
+
+68
+00:03:18,460 --> 00:03:23,300
+E aí no final das contas ele vai decidir se continua, se ele atingiu o objetivo ou se não.
+
+69
+00:03:23,439 --> 00:03:26,599
+Se realmente deu algum problema grave e aí você precisa de se envolver.
+
+70
+00:03:27,479 --> 00:03:33,599
+Mas enquanto isso, desde você falar para ele qual é o seu objetivo até ele acabar,
+
+71
+00:03:33,759 --> 00:03:34,800
+você pode ir tomar um café.
+
+72
+00:03:35,240 --> 00:03:36,219
+A verdade é essa.
+
+73
+00:03:37,039 --> 00:03:41,000
+Então, para você ter um resultado satisfatório,
+
+74
+00:03:41,900 --> 00:03:45,340
+o que eu uso desde quando lançou a função experimental, que ainda é experimental,
+
+75
+00:03:45,599 --> 00:03:47,840
+São três coisinhas, tá bom?
+
+76
+00:03:47,939 --> 00:03:52,680
+Se faltar uma, não necessariamente vai falhar, mas ele tem mais chances de dar errado.
+
+77
+00:03:53,300 --> 00:03:53,900
+Qual que é a primeira?
+
+78
+00:03:55,360 --> 00:03:59,620
+Cara, primeira coisa, a gente precisa de entender o que a gente está pedindo.
+
+79
+00:04:00,539 --> 00:04:07,180
+Então, é muito importante que você coloque alguma regra ou algum número, algum tipo de especificidade.
+
+80
+00:04:07,620 --> 00:04:08,860
+Igual a gente colocou aqui.
+
+81
+00:04:09,500 --> 00:04:11,520
+O que é errado? Ah, melhora meu artigo.
+
+82
+00:04:11,520 --> 00:04:14,080
+Cara, pelo amor de Deus, né?
+
+83
+00:04:14,080 --> 00:04:24,459
+A gente já entende que se você quer deixar o agente trabalhando por uma hora e meia ou mais, por várias horas, só melhorar o artigo, isso é muito vago.
+
+84
+00:04:25,259 --> 00:04:25,639
+Entende?
+
+85
+00:04:26,079 --> 00:04:28,860
+É a mesma coisa de eu pedir para o estagiário melhora o meu artigo.
+
+86
+00:04:29,699 --> 00:04:32,399
+Ele vai achar o que ele bem entender, entendeu?
+
+87
+00:04:32,560 --> 00:04:34,459
+Não necessariamente vai melhorar para você.
+
+88
+00:04:35,360 --> 00:04:36,319
+Um padrão, o que seria?
+
+89
+00:04:36,759 --> 00:04:39,220
+Cara, reduz o tempo de leitura do meu artigo em 30%.
+
+90
+00:04:39,220 --> 00:04:41,660
+Ou seja, você não quer muito, você não quer pouco.
+
+91
+00:04:41,660 --> 00:04:43,740
+Você quer um meio termo, 30%.
+
+92
+00:04:43,740 --> 00:04:45,860
+sem retirar nenhuma das 5 ideias principais.
+
+93
+00:04:46,000 --> 00:04:48,720
+É ótimo, 30%, com uma regra de proteção,
+
+94
+00:04:49,220 --> 00:04:51,779
+deixar essas ideias intactas e com um escopo claro.
+
+95
+00:04:52,160 --> 00:04:52,879
+É um artigo só.
+
+96
+00:04:53,259 --> 00:04:56,379
+Então, ele vai conseguir pelo menos ter um pouquinho mais de noção.
+
+97
+00:04:56,500 --> 00:05:07,922
+Ent por favor para usar o gol e n ficar frustrado cara seja espec Coloque padr e antepadr o que voc quer ou o que voc n quer que vai ajudar muito
+
+98
+00:05:08,461 --> 00:05:09,201
+Segunda coisa.
+
+99
+00:05:10,961 --> 00:05:16,541
+Boa, se você tem um negócio muito grande, por exemplo, eu quero adequar um artigo que você fez
+
+100
+00:05:16,541 --> 00:05:23,422
+e você tem 200 regras para ele seguir, de acordo com a formatação de um congresso que você vai dar.
+
+101
+00:05:23,422 --> 00:05:27,781
+não tem como medir se está conforme ou não
+
+102
+00:05:27,781 --> 00:05:28,961
+você tem que ser específico
+
+103
+00:05:28,961 --> 00:05:30,242
+você vai ter que criar uma lista
+
+104
+00:05:30,242 --> 00:05:32,081
+com essas 200 regras
+
+105
+00:05:32,081 --> 00:05:33,161
+é o que eu faria
+
+106
+00:05:33,161 --> 00:05:35,141
+e cada uma com um item
+
+107
+00:05:35,141 --> 00:05:38,201
+e aí o objetivo, o goal dele vai ser o que?
+
+108
+00:05:38,322 --> 00:05:40,242
+marcar esses 200 itens com x
+
+109
+00:05:40,242 --> 00:05:43,661
+conforme ele consegue verificar cada regra
+
+110
+00:05:43,661 --> 00:05:46,942
+então cada regra sozinha pode ser vaga
+
+111
+00:05:46,942 --> 00:05:48,562
+mas o agente vai conseguir raciocinar
+
+112
+00:05:48,562 --> 00:05:51,482
+se ele pensar de uma em uma
+
+113
+00:05:51,482 --> 00:05:54,661
+é muito mais fácil a gente quebrar
+
+114
+00:05:54,661 --> 00:05:56,521
+e ter um plano para ele
+
+115
+00:05:56,521 --> 00:05:58,661
+seguir e marcar
+
+116
+00:05:58,661 --> 00:06:00,882
+como feito de forma sequencial e lógica
+
+117
+00:06:00,882 --> 00:06:02,422
+do que eu ter
+
+118
+00:06:02,422 --> 00:06:03,901
+só um padrão para ele seguir
+
+119
+00:06:03,901 --> 00:06:05,982
+quando eu estou fazendo uma coisa desse tipo
+
+120
+00:06:05,982 --> 00:06:08,221
+e eu vou mostrar na prática para vocês em alguns minutos
+
+121
+00:06:08,221 --> 00:06:10,501
+segundo ingrediente
+
+122
+00:06:10,501 --> 00:06:14,762
+cada tentativa do seu agente
+
+123
+00:06:14,762 --> 00:06:16,362
+do Codex precisa de ser barata
+
+124
+00:06:16,362 --> 00:06:18,581
+então se cada teste
+
+125
+00:06:18,581 --> 00:06:20,401
+que você quiser que ele faça vai demorar
+
+126
+00:06:20,401 --> 00:06:22,122
+uma hora, acabou.
+
+127
+00:06:23,001 --> 00:06:24,001
+Quanto mais rápido
+
+128
+00:06:24,001 --> 00:06:25,822
+esse ciclo de tentativa
+
+129
+00:06:25,822 --> 00:06:28,101
+e de teste, mais
+
+130
+00:06:28,101 --> 00:06:29,942
+ele vai conseguir testar
+
+131
+00:06:29,942 --> 00:06:31,322
+mais ideias. Então,
+
+132
+00:06:32,581 --> 00:06:33,802
+se você quer,
+
+133
+00:06:34,161 --> 00:06:35,922
+por exemplo, fazer
+
+134
+00:06:35,922 --> 00:06:38,001
+o processamento de 200 mil
+
+135
+00:06:38,001 --> 00:06:39,021
+artigos que seja,
+
+136
+00:06:39,901 --> 00:06:40,901
+começa com 5.
+
+137
+00:06:42,581 --> 00:06:43,262
+Começa
+
+138
+00:06:43,262 --> 00:06:44,802
+tentando
+
+139
+00:06:44,802 --> 00:06:48,062
+acertar antes do que pedir uma coisa
+
+140
+00:06:48,062 --> 00:06:49,901
+da sua cabeça. Por exemplo, eu quero
+
+141
+00:06:49,901 --> 00:06:52,641
+eu formatar, como eu falei, 200 artigos, por exemplo.
+
+142
+00:06:53,622 --> 00:06:56,562
+Formata um primeiro, cria um padrão muito claro,
+
+143
+00:06:57,422 --> 00:07:00,182
+pede um parágrafo, por exemplo, antes do texto concreto.
+
+144
+00:07:01,122 --> 00:07:04,922
+Por favor, pensem que se você vai gastar, de novo,
+
+145
+00:07:05,322 --> 00:07:07,882
+10 horas que o seu agente vai ficar trabalhando,
+
+146
+00:07:07,982 --> 00:07:09,841
+você quer que ele trabalhe na coisa do jeito certo.
+
+147
+00:07:09,841 --> 00:07:12,461
+Então, valida antes, certo?
+
+148
+00:07:12,822 --> 00:07:15,482
+Não acha que vai dar certo simplesmente porque você pediu.
+
+149
+00:07:16,002 --> 00:07:16,802
+Valida antes.
+
+150
+00:07:17,362 --> 00:07:19,521
+Então, faz um pequeno teste, entende?
+
+151
+00:07:19,901 --> 00:07:23,901
+Porque se der certo, aí você consegue fazer para mais e deixar ele trabalhando sozinho.
+
+152
+00:07:24,201 --> 00:07:28,922
+Mas se você colocar tudo de uma vez, pode ser que ele faça tudo de um jeito que você não queria.
+
+153
+00:07:29,362 --> 00:07:32,302
+Então você vai gastar muito mais e vai dar errado.
+
+154
+00:07:32,721 --> 00:07:35,002
+Não sei se você entendeu isso.
+
+155
+00:07:35,002 --> 00:07:39,262
+Mas se você quer, por exemplo, mudar o design do seu site inteiro.
+
+156
+00:07:39,721 --> 00:07:41,182
+Começa com ele mudando.
+
+157
+00:07:41,822 --> 00:07:44,442
+Uma página controlada com você.
+
+158
+00:07:45,182 --> 00:07:46,362
+Valida se ficou bom.
+
+159
+00:07:46,762 --> 00:07:47,601
+Faz melhorias.
+
+160
+00:07:47,802 --> 00:07:48,942
+Vai interagindo com ele.
+
+161
+00:07:48,942 --> 00:07:53,221
+E aí com isso, no final desse resultado, você fala, olha, perfeito, era isso que eu queria.
+
+162
+00:07:53,742 --> 00:08:00,362
+A gente vai ter que aplicar esse mesmo padrão agora para as outras e todas as páginas do meu aplicativo, por exemplo.
+
+163
+00:08:00,721 --> 00:08:03,622
+Então, uma coisa, tenha clareza.
+
+164
+00:08:03,742 --> 00:08:05,942
+A mesma coisa vai fazer uma documentação do seu código.
+
+165
+00:08:06,541 --> 00:08:10,802
+Faz uma documentação de uma coisa do seu código, depois faz dele inteiro.
+
+166
+00:08:11,401 --> 00:08:13,521
+É um exemplo, tá pessoal?
+
+167
+00:08:13,682 --> 00:08:15,401
+Então, tenham em mente isso.
+
+168
+00:08:15,401 --> 00:08:17,442
+testem antes
+
+169
+00:08:17,442 --> 00:08:19,802
+depois, aí sim
+
+170
+00:08:19,802 --> 00:08:22,201
+fiquem tranquilos em deixar ele fazer
+
+171
+00:08:22,201 --> 00:08:23,021
+com tudo
+
+172
+00:08:23,021 --> 00:08:25,521
+então isso aqui é bem importante
+
+173
+00:08:25,521 --> 00:08:27,762
+e a terceira coisa
+
+174
+00:08:27,762 --> 00:08:29,382
+tem três arquivos
+
+175
+00:08:29,382 --> 00:08:32,201
+que o agente vai usar para não esquecer
+
+176
+00:08:32,201 --> 00:08:32,721
+o que ele fez
+
+177
+00:08:32,721 --> 00:08:34,902
+a primeira delas
+
+178
+00:08:34,902 --> 00:08:37,601
+eu recomendaria que você tivesse
+
+179
+00:08:37,601 --> 00:08:39,201
+o plano
+
+180
+00:08:39,201 --> 00:08:41,522
+que é um arquivo
+
+181
+00:08:41,522 --> 00:08:43,422
+que vai conter
+
+182
+00:08:43,422 --> 00:08:45,981
+qual é a direção desse agente, qual é a meta dele.
+
+183
+00:08:46,942 --> 00:08:52,322
+Não precisa necessariamente de chamar plano, mas eu gosto de usar.
+
+184
+00:08:52,841 --> 00:08:58,802
+Da mesma forma que o seu agente vai ter outras duas files, arquivos,
+
+185
+00:08:59,261 --> 00:09:02,261
+que vão lidar com os experimentos que ele fez.
+
+186
+00:09:03,741 --> 00:09:08,042
+Desde a tentativa, com o título, o que era a hipótese, o que ele pensou e o resultado.
+
+187
+00:09:08,042 --> 00:09:31,402
+Tá certo? Nenhum desses três arquivos, seja de planejamento para que ele coloque a direção dele, nem experimentos que ele vai colocar, as tentativas que ele fez, nem as notas que durante o objetivo Go ele vai trazer o pensamento em tempo real, nenhum desses três arquivos o seu agente vai criar por padrão, tá bom?
+
+188
+00:09:31,402 --> 00:09:46,141
+Só que eu vou entregar para vocês uma habilidade que eu desenvolvi a partir de outra, que eu uso há muito tempo, que se chama GoCraft.
+
+189
+00:09:46,361 --> 00:09:49,601
+E aí ele vai incluir essa instrução de forma automática.
+
+190
+00:09:51,022 --> 00:09:52,522
+A gente está chegando, eu vou te explicar.
+
+191
+00:09:52,782 --> 00:10:08,683
+Ent ele vai manter essas tr coisas seja o plano geral sejam os experimentos que ele fizer seja o pensamento dele em tempo real que voc vai conseguir consultar se alguma coisa der errado Ou se voc quiser acompanhar mesmo Que uma coisa que eu gosto S tr coisinhas a
+
+192
+00:10:08,683 --> 00:10:10,283
+Que mudam bastante a experiência.
+
+193
+00:10:10,604 --> 00:10:12,623
+Que você tem dentro do Codex.
+
+194
+00:10:12,823 --> 00:10:14,083
+Com o comando go.
+
+195
+00:10:15,203 --> 00:10:15,903
+E aí.
+
+196
+00:10:16,823 --> 00:10:18,043
+Uma dica extra.
+
+197
+00:10:18,923 --> 00:10:19,783
+É o problema.
+
+198
+00:10:19,964 --> 00:10:21,604
+Se você der.
+
+199
+00:10:23,403 --> 00:10:24,703
+Uma meta vaga.
+
+200
+00:10:25,783 --> 00:10:26,264
+O agente.
+
+201
+00:10:26,264 --> 00:10:28,003
+às vezes ele pode presumir que completou.
+
+202
+00:10:28,063 --> 00:10:30,364
+Já aconteceu várias vezes que eu dava um objetivo para ele
+
+203
+00:10:30,364 --> 00:10:32,083
+e ele terminava em 5 minutos.
+
+204
+00:10:32,183 --> 00:10:34,384
+Eu falei, uai, gente, mas ele fez tudo em 5 minutos?
+
+205
+00:10:34,464 --> 00:10:35,464
+Aí eu vi qual era o problema.
+
+206
+00:10:35,923 --> 00:10:37,003
+Porque eu deixei muito vago.
+
+207
+00:10:37,604 --> 00:10:40,224
+Qual foi o resultado? Como que eu consegui consertar isso?
+
+208
+00:10:40,623 --> 00:10:42,823
+Eu dei métrica, primeira coisa.
+
+209
+00:10:43,123 --> 00:10:46,224
+Eu dei um número e dei também uma limitação para ele.
+
+210
+00:10:46,303 --> 00:10:48,583
+Ou seja, não faça isso.
+
+211
+00:10:49,003 --> 00:10:49,364
+Entendeu?
+
+212
+00:10:49,703 --> 00:10:51,923
+E faça isso e atinja isso.
+
+213
+00:10:53,144 --> 00:10:53,903
+Outro problema.
+
+214
+00:10:53,903 --> 00:10:57,244
+eu fiz a mesma coisa, deixei vago
+
+215
+00:10:57,244 --> 00:10:59,604
+e ele funcionou por muito tempo
+
+216
+00:10:59,604 --> 00:11:01,043
+e não gerou resultado nenhum
+
+217
+00:11:01,043 --> 00:11:02,624
+eu falei, ué, mas você não fez nada?
+
+218
+00:11:02,703 --> 00:11:05,644
+eu fiz, só que ele fez uma coisa vaga
+
+219
+00:11:05,644 --> 00:11:07,043
+não tinha nenhum critério
+
+220
+00:11:07,043 --> 00:11:09,464
+pra ele me entregar o resultado
+
+221
+00:11:09,464 --> 00:11:11,624
+entende? não tinha os 30%
+
+222
+00:11:11,624 --> 00:11:13,063
+da página que a gente falou no começo
+
+223
+00:11:13,063 --> 00:11:15,364
+então ele resumia, mas tirava
+
+224
+00:11:15,364 --> 00:11:17,083
+três palavras, por exemplo, e você falou
+
+225
+00:11:17,083 --> 00:11:19,063
+ué, mas você trabalhou esse tempo todo
+
+226
+00:11:19,063 --> 00:11:21,303
+pra mudar três palavras aqui direito
+
+227
+00:11:21,303 --> 00:11:23,364
+tô dando um exemplo chulo aqui
+
+228
+00:11:23,364 --> 00:11:26,104
+mas é interessante você dar de novo métrica
+
+229
+00:11:26,104 --> 00:11:28,183
+e ter um checklist
+
+230
+00:11:28,183 --> 00:11:30,183
+e a última coisa
+
+231
+00:11:30,183 --> 00:11:31,703
+que é um problema
+
+232
+00:11:31,703 --> 00:11:33,344
+por exemplo
+
+233
+00:11:33,344 --> 00:11:36,583
+você não pedir testes
+
+234
+00:11:36,583 --> 00:11:38,224
+então ele pode
+
+235
+00:11:38,224 --> 00:11:39,903
+fazer por exemplo
+
+236
+00:11:39,903 --> 00:11:41,344
+todo o
+
+237
+00:11:41,344 --> 00:11:43,943
+o seu objetivo
+
+238
+00:11:43,943 --> 00:11:45,884
+ele pode tentar completar
+
+239
+00:11:45,884 --> 00:11:46,764
+para ele funcionou
+
+240
+00:11:46,764 --> 00:11:50,364
+só que ao resolver uma coisa ele quebrou outra coisa
+
+241
+00:11:50,364 --> 00:11:51,203
+e você não sabe porque
+
+242
+00:11:51,203 --> 00:11:55,104
+que ao resolver a primeira página, a segunda ficou toda bagunçada.
+
+243
+00:11:55,183 --> 00:11:55,624
+Por que será?
+
+244
+00:11:56,984 --> 00:12:01,744
+Porque ele burlou alguma coisa e você não viu.
+
+245
+00:12:02,203 --> 00:12:05,903
+Então ele modificou um teste e deu problema.
+
+246
+00:12:06,663 --> 00:12:08,644
+Então, o ponto é esse.
+
+247
+00:12:09,043 --> 00:12:12,384
+Tenha essa clareza de ser específico mesmo.
+
+248
+00:12:12,543 --> 00:12:15,384
+Gaste um tempo bom fazendo a sua gol.
+
+249
+00:12:16,884 --> 00:12:19,144
+E tem uma muleta aqui que eu vou mostrar para vocês,
+
+250
+00:12:19,563 --> 00:12:21,124
+que é justamente essa virada aqui.
+
+251
+00:12:21,203 --> 00:12:25,003
+Você não precisa de escrever o Go sozinho.
+
+252
+00:12:25,844 --> 00:12:30,744
+Esses três ingredientes que eu dei e essa estrutura que tem seis seções,
+
+253
+00:12:30,964 --> 00:12:32,923
+tem limite de caracteres para você escrever,
+
+254
+00:12:33,663 --> 00:12:36,403
+tudo isso é muita coisa para você acertar.
+
+255
+00:12:37,503 --> 00:12:37,864
+Eu sei.
+
+256
+00:12:38,543 --> 00:12:42,683
+E por isso que é melhor pedir para o modelo escrever o objetivo dele.
+
+257
+00:12:43,443 --> 00:12:47,224
+Provavelmente ele vai escrever um prompt melhor do que você.
+
+258
+00:12:47,903 --> 00:12:49,823
+O ponto é que você tem que participar disso.
+
+259
+00:12:49,823 --> 00:12:52,683
+Você tem que dar a direção, você tem que dar o toque
+
+260
+00:12:52,683 --> 00:12:54,283
+Você tem que dar o cheirinho
+
+261
+00:12:54,283 --> 00:12:56,644
+Que realmente é só você que vai conseguir dar
+
+262
+00:12:56,644 --> 00:13:00,203
+E por isso eu fiz a GoCraft
+
+263
+00:13:00,203 --> 00:13:03,683
+É uma skill instalável que você vai conseguir instalar
+
+264
+00:13:03,683 --> 00:13:04,764
+Aqui embaixo
+
+265
+00:13:04,764 --> 00:13:06,203
+Você vai conseguir entrar aqui
+
+266
+00:13:06,203 --> 00:13:09,903
+GitHub.com.br LucasGrow.co.ex.go.craft
+
+267
+00:13:09,903 --> 00:13:14,024
+E aí você vai conseguir instalar e pedir uma coisa
+
+268
+00:13:14,024 --> 00:13:18,423
+Por exemplo, eu quero reduzir o tempo de carregamento do meu dashboard em 30%
+
+269
+00:13:18,423 --> 00:13:19,943
+sem quebrar os testes
+
+270
+00:13:19,943 --> 00:13:22,323
+isso aqui é uma coisa técnica que eu coloquei
+
+271
+00:13:22,323 --> 00:13:24,984
+mas não mexe, por exemplo, em autenticação e pagamento
+
+272
+00:13:24,984 --> 00:13:26,663
+e o Codex vai conseguir
+
+273
+00:13:26,663 --> 00:13:27,583
+escrever
+
+274
+00:13:27,583 --> 00:13:30,624
+o objetivo, o Go
+
+275
+00:13:30,624 --> 00:13:32,264
+perfeitamente
+
+276
+00:13:32,264 --> 00:13:34,823
+então, com isso
+
+277
+00:13:34,823 --> 00:13:36,543
+lá dentro vocês vão ver
+
+278
+00:13:36,543 --> 00:13:37,823
+vou clicar aqui
+
+279
+00:13:37,823 --> 00:13:40,903
+e você vai cair justamente no repositório
+
+280
+00:13:40,903 --> 00:13:42,984
+que é só instalar
+
+281
+00:13:42,984 --> 00:13:43,663
+ok?
+
+282
+00:13:44,844 --> 00:13:47,323
+tá aqui, o original é este aqui
+
+283
+00:13:47,323 --> 00:13:48,803
+caso você queira
+
+284
+00:13:48,803 --> 00:13:50,543
+do Goalcraft
+
+285
+00:13:50,543 --> 00:13:53,524
+e eu adaptei para português
+
+286
+00:13:53,524 --> 00:13:55,683
+e adicionei algumas coisas que na minha
+
+287
+00:13:55,683 --> 00:13:57,884
+experiência são bons
+
+288
+00:13:57,884 --> 00:13:59,923
+só para vocês saberem
+
+289
+00:13:59,923 --> 00:14:00,364
+também
+
+290
+00:14:00,364 --> 00:14:03,224
+foi baseado na minha experiência que eu tenho
+
+291
+00:14:03,224 --> 00:14:05,724
+com Goals e com
+
+292
+00:14:05,724 --> 00:14:07,604
+o Chris, que é um cara que trabalha
+
+293
+00:14:07,604 --> 00:14:09,303
+na OpenAI, tá? Então
+
+294
+00:14:09,303 --> 00:14:11,703
+foi com base em coisas reais, tá pessoal?
+
+295
+00:14:11,703 --> 00:14:13,303
+que eu fiz essas modificações
+
+296
+00:14:13,303 --> 00:14:15,604
+então com isso vocês vão conseguir ter
+
+297
+00:14:15,604 --> 00:14:17,683
+o GoCraft e
+
+298
+00:14:17,683 --> 00:14:19,823
+é só invocar
+
+299
+00:14:19,823 --> 00:14:21,803
+vocês já sabem como trabalhar com skills
+
+300
+00:14:21,803 --> 00:14:23,984
+justamente cifrão GoCraft
+
+301
+00:14:23,984 --> 00:14:25,884
+e vai dar certo
+
+302
+00:14:25,884 --> 00:14:28,183
+pronto, só pra fechar
+
+303
+00:14:28,183 --> 00:14:30,004
+tem uma coisinha
+
+304
+00:14:30,004 --> 00:14:31,203
+que eu queria mostrar pra vocês
+
+305
+00:14:31,203 --> 00:14:33,563
+que é legal, quem postou
+
+306
+00:14:33,563 --> 00:14:35,484
+foi justamente o Tolly Bear
+
+307
+00:14:35,484 --> 00:14:37,083
+ele tem o GoBuddy
+
+308
+00:14:37,083 --> 00:14:39,063
+que você vai conseguir ver isso
+
+309
+00:14:39,063 --> 00:14:41,344
+de forma interativa, não que seja
+
+310
+00:14:41,344 --> 00:14:43,024
+essencial, eu mesmo não uso
+
+311
+00:14:43,024 --> 00:14:49,083
+porque modifica um pouquinho do processo do gol mas eu quero mostrar pra vocês que existe e é
+
+312
+00:14:49,083 --> 00:14:54,364
+possível é bonitinho e fica legal pra você acompanhar tá bom então vai ter literalmente
+
+313
+00:14:54,364 --> 00:15:12,846
+esse cara que mapeia o c o que um juiz do trabalho o worker que o trabalhador e o que recebe a confirma entrega ele testa e valida E a fica bem parecido com isso aqui mesmo eu vou mostrar para voc aqui na pr t bom
+
+314
+00:15:13,206 --> 00:15:14,625
+Então, o que eu fiz?
+
+315
+00:15:15,025 --> 00:15:20,966
+Eu entrei aqui e coloquei, eu preciso desenvolver uma goal para executar o plano que eu tinha feito, entende?
+
+316
+00:15:20,966 --> 00:15:23,346
+use o GoalCraft para transformar
+
+317
+00:15:23,346 --> 00:15:25,206
+isso num Goal e com isso
+
+318
+00:15:25,206 --> 00:15:27,005
+use e faça aqui npx
+
+319
+00:15:27,005 --> 00:15:28,985
+GoalBuddy com a skill
+
+320
+00:15:28,985 --> 00:15:30,285
+GoalPrep
+
+321
+00:15:30,285 --> 00:15:33,105
+BoardLocalHOST funcione, tão simples
+
+322
+00:15:33,105 --> 00:15:35,285
+quanto isso, e aí ele usou
+
+323
+00:15:35,285 --> 00:15:36,985
+GoalCraft e deixou
+
+324
+00:15:36,985 --> 00:15:38,745
+o GoalBuddy operacional
+
+325
+00:15:38,745 --> 00:15:41,025
+ele está aqui, como vocês conseguem ver
+
+326
+00:15:41,025 --> 00:15:42,485
+ele está o GoalBuddy
+
+327
+00:15:42,485 --> 00:15:44,765
+e é um contrato de conteúdo
+
+328
+00:15:44,765 --> 00:15:47,005
+eu quero padronizar o conteúdo em um
+
+329
+00:15:47,005 --> 00:15:48,765
+aplicativo que eu estou fazendo
+
+330
+00:15:48,765 --> 00:15:50,566
+e aqui ele tem
+
+331
+00:15:50,566 --> 00:15:51,826
+todo o to do
+
+332
+00:15:51,826 --> 00:15:52,985
+então ele tem
+
+333
+00:15:52,985 --> 00:15:54,966
+todos aqui
+
+334
+00:15:54,966 --> 00:15:57,885
+todos os processos
+
+335
+00:15:57,885 --> 00:15:59,446
+certo? e aí com isso
+
+336
+00:15:59,446 --> 00:16:02,105
+eu pedi pra ele e ele fez o goal
+
+337
+00:16:02,105 --> 00:16:03,566
+como vocês conseguem ver aqui
+
+338
+00:16:03,566 --> 00:16:05,925
+esse aqui é a goal
+
+339
+00:16:05,925 --> 00:16:07,946
+tá completa aqui
+
+340
+00:16:07,946 --> 00:16:10,326
+e pra que eu faça com que ela funcione
+
+341
+00:16:10,326 --> 00:16:11,946
+é isto daqui
+
+342
+00:16:11,946 --> 00:16:13,925
+que ele já me colocou aqui
+
+343
+00:16:13,925 --> 00:16:15,245
+já fez o goal
+
+344
+00:16:15,245 --> 00:16:17,125
+é só eu vim aqui colar
+
+345
+00:16:17,125 --> 00:16:19,326
+barra goal follow
+
+346
+00:16:19,326 --> 00:16:21,905
+ou siga esse documento
+
+347
+00:16:21,905 --> 00:16:24,305
+e pronto
+
+348
+00:16:24,305 --> 00:16:26,805
+já está funcionando
+
+349
+00:16:26,805 --> 00:16:28,125
+com isso
+
+350
+00:16:28,125 --> 00:16:29,966
+ele vai marcar aqui
+
+351
+00:16:29,966 --> 00:16:31,686
+sent as goal
+
+352
+00:16:31,686 --> 00:16:33,405
+e já vai começar a trabalhar
+
+353
+00:16:33,405 --> 00:16:34,525
+eu vou conseguir ver
+
+354
+00:16:34,525 --> 00:16:36,566
+ele trabalhando aqui
+
+355
+00:16:36,566 --> 00:16:38,466
+de forma real
+
+356
+00:16:38,466 --> 00:16:39,566
+como que funciona
+
+357
+00:16:39,566 --> 00:16:41,086
+e aí vocês vão conseguir
+
+358
+00:16:41,086 --> 00:16:43,805
+acompanhar aqui quais são as tarefas
+
+359
+00:16:43,805 --> 00:16:45,166
+que ele vai trabalhar
+
+360
+00:16:45,166 --> 00:16:47,125
+e ele já está em progresso aqui
+
+361
+00:16:47,125 --> 00:16:48,706
+você já consegue ver que está em progresso
+
+362
+00:16:48,706 --> 00:16:53,326
+Eu posso aumentar aqui, por exemplo, a minha visualização.
+
+363
+00:16:54,365 --> 00:16:57,826
+E ele vai ficar daquele jeito do Kanban, que seria um do lado do outro aqui.
+
+364
+00:16:57,966 --> 00:17:00,485
+Como está em uma visualização pequena, não vai aparecer.
+
+365
+00:17:01,405 --> 00:17:03,545
+Mas eu consigo ver um em cima do outro aqui.
+
+366
+00:17:04,286 --> 00:17:07,085
+Dá para ver que ele está em progresso com essa daqui.
+
+367
+00:17:07,526 --> 00:17:12,145
+E eu vejo os detalhes e estou entendendo perfeitamente como ele está funcionando.
+
+368
+00:17:12,205 --> 00:17:13,145
+Já está no Judge.
+
+369
+00:17:13,865 --> 00:17:17,705
+Então, já tem todas as tarefas aqui e ele fica atualizando.
+
+370
+00:17:18,526 --> 00:17:20,346
+Então fica bem legal de ver.
+
+371
+00:17:21,246 --> 00:17:23,085
+Não sei se isso ficou claro, mas ele já está trabalhando.
+
+372
+00:17:23,185 --> 00:17:24,625
+Eu consigo ver que isso aqui está na fila.
+
+373
+00:17:25,306 --> 00:17:27,425
+E que ele já está trabalhando nessa tarefa aqui.
+
+374
+00:17:27,726 --> 00:17:28,006
+Certo?
+
+375
+00:17:28,405 --> 00:17:29,165
+E já está funcionando.
+
+376
+00:17:29,965 --> 00:17:32,046
+Então com isso, só para vocês terem essa noção.
+
+377
+00:17:32,185 --> 00:17:33,385
+E funciona bem legal.
+
+378
+00:17:34,465 --> 00:17:36,145
+E só para a gente fechar.
+
+379
+00:17:37,026 --> 00:17:38,925
+Tem três mecanismos que a gente viu até aqui.
+
+380
+00:17:38,925 --> 00:17:39,726
+Que são diferentes.
+
+381
+00:17:39,885 --> 00:17:42,306
+Que eu acho que são importantes para você ter distinção.
+
+382
+00:17:42,786 --> 00:17:45,526
+Ah Lucas, qual é a diferença do Go e do Plan Mode?
+
+383
+00:17:46,185 --> 00:17:46,865
+Cara, está aqui.
+
+384
+00:17:47,705 --> 00:17:49,205
+Com a automação, tá aqui.
+
+385
+00:17:50,205 --> 00:17:51,125
+Quando que ele dispara?
+
+386
+00:17:51,185 --> 00:17:53,825
+O plan mode, ele vai te ajudar a criar um plano só.
+
+387
+00:17:55,026 --> 00:17:55,346
+Certo?
+
+388
+00:17:56,185 --> 00:17:58,665
+O goal, você vai dar um comando e ele vai começar a trabalhar.
+
+389
+00:17:58,945 --> 00:18:01,006
+E vai sozinho.
+
+390
+00:18:02,006 --> 00:18:04,806
+Não que você não possa usar o plan mode pra criar uma goal.
+
+391
+00:18:05,306 --> 00:18:06,365
+Pra depois usar o goal.
+
+392
+00:18:06,885 --> 00:18:12,105
+Você pode usar o plan mode pra planejar qual vai ser pra fazer o que o goalcraft faz.
+
+393
+00:18:12,185 --> 00:18:12,726
+E é perfeito.
+
+394
+00:18:13,266 --> 00:18:13,865
+Não tem problema.
+
+395
+00:18:14,546 --> 00:18:15,346
+Só que são diferentes.
+
+396
+00:18:15,346 --> 00:18:18,346
+Da mesma forma que uma automação, ela roda sozinha no horário agendado.
+
+397
+00:18:19,065 --> 00:18:20,185
+Quem que executa cada um?
+
+398
+00:18:20,746 --> 00:18:24,486
+O plan mode vai ser executado depois de você aprovar.
+
+399
+00:18:25,726 --> 00:18:28,105
+Então ele vai fazer junto com você, você aprova.
+
+400
+00:18:29,246 --> 00:18:31,246
+O goal, o agente fica trabalhando sozinho.
+
+401
+00:18:32,065 --> 00:18:34,266
+A automação, o agente vai fazer sem você também.
+
+402
+00:18:35,405 --> 00:18:39,105
+Mas não é em loop, é uma automação, uma coisa pontual, um fluxo de automação.
+
+403
+00:18:40,145 --> 00:18:41,306
+Quando que ele vai parar?
+
+404
+00:18:41,766 --> 00:18:43,585
+O plan mode vai parar quando ele fizer o plano.
+
+405
+00:18:43,585 --> 00:18:46,546
+o Goal, quando ele tiver
+
+406
+00:18:46,546 --> 00:18:48,266
+o resultado, o critério que você deu
+
+407
+00:18:48,266 --> 00:18:49,865
+a automação
+
+408
+00:18:49,865 --> 00:18:52,385
+quando ela terminar, o fluxo quando ele
+
+409
+00:18:52,385 --> 00:18:54,165
+terminar, a automação
+
+410
+00:18:54,165 --> 00:18:56,346
+acabou, início, meio e fim
+
+411
+00:18:56,346 --> 00:18:58,726
+o Plan Mode é bom pra você
+
+412
+00:18:58,726 --> 00:19:00,825
+desenvolver o Brainstorm de uma tarefa nova
+
+413
+00:19:00,825 --> 00:19:02,585
+o Goal é pra você conseguir
+
+414
+00:19:02,585 --> 00:19:04,625
+cara, é otimização?
+
+415
+00:19:04,786 --> 00:19:06,605
+é, perfeito, mas o Goal
+
+416
+00:19:06,605 --> 00:19:07,665
+é muito mais que isso, né
+
+417
+00:19:07,665 --> 00:19:10,246
+o Goal realmente é um fluxo agente
+
+418
+00:19:10,246 --> 00:19:12,625
+e a automação é boa pra ser
+
+419
+00:19:12,625 --> 00:19:14,365
+recorrente. Então,
+
+420
+00:19:14,965 --> 00:19:16,385
+cara, dá pra usar os três,
+
+421
+00:19:16,565 --> 00:19:18,665
+é pra usar os três. Você pode
+
+422
+00:19:18,665 --> 00:19:20,565
+usar o plan mode pra discutir a abordagem
+
+423
+00:19:20,565 --> 00:19:21,965
+e depois usar o Go, igual eu falei.
+
+424
+00:19:22,766 --> 00:19:24,705
+Então, é pra você usar e abusar. E com isso
+
+425
+00:19:24,705 --> 00:19:26,246
+a gente fecha o Go.
+
+426
+00:19:27,445 --> 00:19:28,405
+Agora nós vamos
+
+427
+00:19:28,405 --> 00:19:30,705
+para a próxima, que eu vou falar um pouco mais
+
+428
+00:19:30,705 --> 00:19:32,645
+sobre o meu workflow dentro do
+
+429
+00:19:32,645 --> 00:19:33,425
+Codex.
+
+430
+00:19:34,546 --> 00:19:36,726
+Aqui, você tá pronto pra rodar Go
+
+431
+00:19:36,726 --> 00:19:38,605
+de verdade. E vai saber
+
+432
+00:19:38,605 --> 00:19:40,685
+responder, pelo menos deveria. Por que
+
+433
+00:19:40,685 --> 00:19:41,865
+que Go precisa de critério?
+
+434
+00:19:42,625 --> 00:19:47,526
+Quais são os três arquivos que você pode ter para acompanhar o Go com os agentes?
+
+435
+00:19:48,665 --> 00:19:50,486
+E quais são os papéis dentro do Kanban?
+
+436
+00:19:51,286 --> 00:19:52,346
+Se você quiser usar o Kanban.
+
+437
+00:19:52,885 --> 00:19:54,965
+E qual é a diferença de Go, Plan Mode e Automation?
+
+438
+00:19:55,786 --> 00:19:57,506
+Com isso, vamos para a próxima aula.
+
+439
+00:19:57,905 --> 00:20:02,226
+E eu espero que você teste, use e abuse de Go, porque faz muita diferença.
+
+440
+00:20:02,645 --> 00:20:03,365
+É muito bom mesmo.
+
+441
+00:20:03,905 --> 00:20:05,065
+Um grande abraço e até daqui a pouco.

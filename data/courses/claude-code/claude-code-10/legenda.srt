@@ -1,0 +1,319 @@
+1
+00:00:00,220 --> 00:00:05,900
+Então, pessoal, vamos lá como comprar um domínio para ter o seu site e configurar na Cloudflare.
+
+2
+00:00:06,400 --> 00:00:10,060
+Então, a primeira coisa é entrar no godaddy.com.
+
+3
+00:00:10,400 --> 00:00:15,720
+Você pode usar outro, tá? Você pode usar o NameTip, você pode usar o Registro.br, você pode usar qualquer um que você quiser.
+
+4
+00:00:15,859 --> 00:00:19,260
+Eu vou usar a GoDaddy porque eu acho prático e super fácil.
+
+5
+00:00:20,059 --> 00:00:21,140
+E os preços são bons também.
+
+6
+00:00:21,399 --> 00:00:26,339
+Então, você vai digitar o seu nome, por exemplo, mrclaws.com
+
+7
+00:00:26,339 --> 00:00:30,339
+E aí você vai querer comprar.
+
+8
+00:00:31,500 --> 00:00:34,380
+E aí, no caso, esse domínio pertence a mim.
+
+9
+00:00:35,060 --> 00:00:36,179
+Mas o que aconteceria?
+
+10
+00:00:36,299 --> 00:00:40,420
+Você poderia colocar outro nome.
+
+11
+00:00:41,280 --> 00:00:43,060
+E aí tem aqui Mr. Clouds.
+
+12
+00:00:43,840 --> 00:00:44,659
+Horrível, né?
+
+13
+00:00:44,740 --> 00:00:46,359
+Mas posso colocar aqui.
+
+14
+00:00:47,100 --> 00:00:48,859
+E você vai em Obter.
+
+15
+00:00:50,359 --> 00:00:52,500
+Ok, foi adicionado ao seu carrinho.
+
+16
+00:00:53,200 --> 00:00:54,079
+Boa escolha, continue.
+
+17
+00:00:54,079 --> 00:00:57,240
+Foi adicionado.
+
+18
+00:00:57,460 --> 00:01:03,960
+Isso aqui pode deixar a R$3,00 por mês, mas de qualquer forma você vai continuar para o carrinho de compras.
+
+19
+00:01:04,480 --> 00:01:11,939
+Sobre a quantidade de anos, quantos anos você vai comprar para o seu domínio, isso não importa tanto.
+
+20
+00:01:12,379 --> 00:01:17,439
+Você pode comprar um, dois, três, quatro, cinco, vai debitar no seu cartão de crédito se você colocar cartão de crédito.
+
+21
+00:01:18,640 --> 00:01:22,219
+E aí, por exemplo, eu posso colocar dois anos.
+
+22
+00:01:22,219 --> 00:01:34,767
+e a eu vou pagar por dois anos R com a prote de dom Voc pode tirar tirando R
+
+23
+00:01:35,627 --> 00:01:40,267
+A proteção é boa, mas pode comprar o domínio.
+
+24
+00:01:40,746 --> 00:01:47,246
+Tem alguns especialistas aqui, web designers, que vão saber explicar até com mais detalhes aqui.
+
+25
+00:01:47,246 --> 00:01:57,647
+Mas pronto, sendo que você comprou, depois de comprar, pronto, finaliza a compra, você vai passar o seu cartão, obviamente, e vai aparecer uma página como essa aqui.
+
+26
+00:01:58,427 --> 00:02:08,586
+Eu fui muito inteligente, né, então eu comprei sem gravar, mas vocês vão chegar nessa página, vocês vão clicar em continuar, vai receber uma cópia, obviamente.
+
+27
+00:02:09,407 --> 00:02:15,467
+E aí você não precisa preocupar nada aqui não, tá? Você pode escrever qualquer coisa e continuar.
+
+28
+00:02:15,467 --> 00:02:18,146
+E pronto, aí você chega nisso aqui.
+
+29
+00:02:18,467 --> 00:02:19,326
+Não preocupa.
+
+30
+00:02:19,986 --> 00:02:21,287
+Pode clicar em domínio? Pode.
+
+31
+00:02:21,426 --> 00:02:22,146
+Clica em domínio.
+
+32
+00:02:23,187 --> 00:02:23,907
+Não preocupa.
+
+33
+00:02:24,046 --> 00:02:26,847
+Agora a gente vai para Cloudflare.
+
+34
+00:02:27,486 --> 00:02:29,426
+DNS, mas vamos para Cloudflare.
+
+35
+00:02:30,306 --> 00:02:34,106
+Dentro da Cloudflare, a gente vai clicar aqui.
+
+36
+00:02:34,306 --> 00:02:38,967
+Você pode pesquisar domains, que seria domínios.
+
+37
+00:02:40,467 --> 00:02:42,187
+Vai chegar nessa página aqui.
+
+38
+00:02:43,146 --> 00:02:45,086
+Claro, você precisa ter uma conta na Cloudflare.
+
+39
+00:02:45,086 --> 00:03:06,374
+E a voc vai clicar em onboard a domain Pronto A voc vai colocar o nome do seu dom aqui E a vai clicar em continuar Em continuar voc vai cair naquela p que eu estava antes que justamente esta aqui
+
+40
+00:03:06,374 --> 00:03:10,054
+E ele vai falar que não tem o que?
+
+41
+00:03:10,314 --> 00:03:16,153
+O DNS, que são os name servers, os nomes dos servidores.
+
+42
+00:03:16,153 --> 00:03:23,554
+Então, a partir disso, você precisa direcionar esse domínio para Cloudflare, que nós vamos utilizar aqui.
+
+43
+00:03:24,354 --> 00:03:29,133
+É o método que eu recomendo para você usar para começar já com muita facilidade.
+
+44
+00:03:29,814 --> 00:03:33,213
+Então, a partir disso, o que a gente vai fazer?
+
+45
+00:03:34,514 --> 00:03:37,334
+A gente vai importar o DNS.
+
+46
+00:03:37,334 --> 00:03:41,473
+O que a gente vai fazer?
+
+47
+00:03:41,473 --> 00:03:47,734
+A gente vai ter que adicionar os name servers.
+
+48
+00:03:48,054 --> 00:03:50,493
+Vou continuar para ativação.
+
+49
+00:03:51,374 --> 00:03:55,653
+E ele vai já localizar que o seu registrador é GoDaddy.
+
+50
+00:03:56,314 --> 00:04:00,234
+E aí eu preciso de pegar esses códigos aqui.
+
+51
+00:04:00,913 --> 00:04:02,133
+Não preocupa.
+
+52
+00:04:03,133 --> 00:04:04,494
+Vai copiar o primeiro.
+
+53
+00:04:05,494 --> 00:04:06,074
+Pitches.
+
+54
+00:04:06,674 --> 00:04:07,354
+Vai vir aqui.
+
+55
+00:04:08,614 --> 00:04:09,774
+Servidores de nome.
+
+56
+00:04:09,774 --> 00:04:10,734
+Em DNS.
+
+57
+00:04:11,473 --> 00:04:15,234
+E vai alterar servidor de nome.
+
+58
+00:04:15,854 --> 00:04:37,740
+E a voc vai clicar usar a meu servidor de nome E vai colocar pitches E no de baixo Todd Ent copiei vim aqui Todd salvei salvou os editores depois continuar e confirmar confirmar minha identidade no
+
+59
+00:04:37,740 --> 00:04:47,281
+caso aqui pedi uma confirmação de identidade, vou colocar o code 437 077, verificando com
+
+60
+00:04:47,281 --> 00:04:47,781
+código.
+
+61
+00:04:50,401 --> 00:04:51,300
+Deu certo.
+
+62
+00:04:51,980 --> 00:04:53,701
+Sucesso! Sua solicitação
+
+63
+00:04:53,701 --> 00:04:55,641
+está em andamento. Antes demorava muito,
+
+64
+00:04:55,740 --> 00:04:56,480
+agora é super rápido.
+
+65
+00:04:57,920 --> 00:04:59,341
+Eu posso clicar aí
+
+66
+00:04:59,341 --> 00:05:01,600
+em eu atualizei meus name servers.
+
+67
+00:05:02,161 --> 00:05:02,800
+Eu atualizei.
+
+68
+00:05:03,320 --> 00:05:04,901
+E vou voltar para o Mr.
+
+69
+00:05:05,581 --> 00:05:07,380
+Floss. E aí,
+
+70
+00:05:08,161 --> 00:05:09,081
+depois que eu vim aqui
+
+71
+00:05:09,081 --> 00:05:10,841
+em domínio de novo,
+
+72
+00:05:11,281 --> 00:05:12,320
+daqui a pouquinho,
+
+73
+00:05:12,740 --> 00:05:13,961
+vai aparecer
+
+74
+00:05:13,961 --> 00:05:16,521
+ele ativado.
+
+75
+00:05:16,521 --> 00:05:23,721
+Eu posso entrar aqui e fazer, posso check name servers now.
+
+76
+00:05:25,060 --> 00:05:27,000
+Ele está chegando.
+
+77
+00:05:27,161 --> 00:05:31,021
+Então, daqui a alguns minutos ele já vai aparecer como ativo.
+
+78
+00:05:31,680 --> 00:05:35,761
+Então, em domínios, daqui a pouco ele vai aparecer como ativo.
+
+79
+00:05:36,701 --> 00:05:45,800
+Então, com isso, você tem praticamente já o seu domínio pronto para a gente construir as coisas dentro dele.
+
+80
+00:05:45,800 --> 00:05:47,440
+Fechou? É isso aí

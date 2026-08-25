@@ -1,0 +1,311 @@
+1
+00:00:00,000 --> 00:00:13,500
+Hoje nós vamos falar sobre como você pode produzir vídeos, filmes, então do zero, com inteligência artificial, com algumas skills que eu criei.
+
+2
+00:00:13,500 --> 00:00:23,160
+Então a primeira coisa, queria dar só essa introdução com o vídeo final que eu produzi usando essa skill que você vai ter na sua mão hoje.
+
+3
+00:00:23,920 --> 00:00:25,079
+E foi esse aqui.
+
+4
+00:00:30,000 --> 00:00:33,100
+Eu venci com os meus até o Getsemane.
+
+5
+00:00:34,420 --> 00:00:37,960
+Chegou a hora em que o filho do homem haveria de morrer.
+
+6
+00:00:39,000 --> 00:00:41,159
+Todos estavam devastados.
+
+7
+00:00:41,920 --> 00:00:44,240
+Simão sentia que tinha feito pouco.
+
+8
+00:00:45,340 --> 00:00:48,880
+Mas eu os lembrava de tudo o que já tínhamos vivido.
+
+9
+00:00:52,020 --> 00:00:55,280
+Quando chegamos, subi ao monte.
+
+10
+00:00:56,320 --> 00:00:58,179
+Os meus ficaram reunidos.
+
+11
+00:00:58,179 --> 00:01:04,620
+E aí, passando.
+
+12
+00:01:28,180 --> 00:01:36,900
+com tudo isso e foi muito bom né ficou existe realmente aqui para mim
+
+13
+00:01:44,900 --> 00:02:01,929
+Qual a disponibilidade. Entãoão com isso você vão ter acesso ao framework para fazer vão nesse estilo
+
+14
+00:02:02,668 --> 00:02:06,909
+Então, primeira coisa, nós vamos começar com o sistema.
+
+15
+00:02:06,909 --> 00:02:13,588
+São seis skills que você vai ter acesso para conseguir desenvolver do começo até o fim de um vídeo como esse.
+
+16
+00:02:14,188 --> 00:02:17,209
+E a gente vai seguir o framework de produção de cinema mesmo.
+
+17
+00:02:17,528 --> 00:02:19,688
+A gente vai ter a direção com o briefing.
+
+18
+00:02:20,229 --> 00:02:27,808
+A gente vai ter o conceito, que vão ser os shortlists, cada uma das cenas, o storyboard com o roteiro.
+
+19
+00:02:28,748 --> 00:02:35,209
+A gente vai ter o elenco, então a gente vai entrevistar o cast com os personagens.
+
+20
+00:02:35,209 --> 00:02:42,028
+vai criar os looks desses personagens, usar as vozes.
+
+21
+00:02:42,609 --> 00:02:51,209
+E depois a gente vai gerar os frames, que são os shots de cada cena, o primeiro corte.
+
+22
+00:02:52,389 --> 00:02:58,049
+E aí a gente vai animar esses frames para gerar o vídeo de fato.
+
+23
+00:02:58,049 --> 00:03:04,848
+E depois a gente vai usar o post, que vai ser justamente a sequenciação.
+
+24
+00:03:04,949 --> 00:03:06,829
+E eu vou usar o cap cut nesse cenário.
+
+25
+00:03:07,389 --> 00:03:10,889
+Então, a gente pegou esse exemplo.
+
+26
+00:03:11,408 --> 00:03:12,769
+Vocês já sabem qual é.
+
+27
+00:03:13,949 --> 00:03:17,949
+E eu usei 21x9, que é esse mais ultra-wide.
+
+28
+00:03:18,688 --> 00:03:34,657
+10 personagens que eu criei com identidade E a narração eu fiz em primeira pessoa como você viram usei o Eleven Labs O Google est chegando forte com os modelos de voz também mas nesse caso eu usei o Eleven Labs
+
+29
+00:03:34,937 --> 00:03:37,717
+E a edição eu fiz no CapCut.
+
+30
+00:03:38,457 --> 00:03:40,038
+Então, vamos lá.
+
+31
+00:03:40,937 --> 00:03:44,758
+Já falei das 6 skills, aqui é só um detalhamento, se quiser pode pausar e ler.
+
+32
+00:03:45,437 --> 00:03:47,517
+E aqui a gente vai pela primeira.
+
+33
+00:03:47,517 --> 00:03:53,318
+A primeira é justamente uma de exploração.
+
+34
+00:03:53,457 --> 00:03:56,117
+Ela vai te fazer todas as perguntas, entende?
+
+35
+00:03:56,538 --> 00:04:03,258
+Então, você vai colocar a sua ideia, o seu texto de fonte para fazer o vídeo, uma reflexão, uma URL.
+
+36
+00:04:04,177 --> 00:04:06,297
+Simplesmente quero fazer filme sobre tal coisa.
+
+37
+00:04:06,538 --> 00:04:11,758
+E aí, ela vai interagir com você e vai gerar esse arquivo aqui, que é o Brief.
+
+38
+00:04:12,358 --> 00:04:20,117
+Vai ser um documento curto, com o tom, sobre o aspecto, os personagens, toda a sua narrativa.
+
+39
+00:04:20,497 --> 00:04:22,397
+Por que você está querendo fazer isso?
+
+40
+00:04:22,397 --> 00:04:24,117
+uma visão mais
+
+41
+00:04:24,117 --> 00:04:27,098
+nesse estilo que eu vou mostrar aqui
+
+42
+00:04:27,098 --> 00:04:28,697
+então ele vai fazer
+
+43
+00:04:28,697 --> 00:04:30,437
+várias perguntas por vez
+
+44
+00:04:30,437 --> 00:04:32,577
+e é isso
+
+45
+00:04:32,577 --> 00:04:34,837
+depois de aprovar esse briefing
+
+46
+00:04:34,837 --> 00:04:35,757
+a gente vai ter
+
+47
+00:04:35,757 --> 00:04:37,677
+esse exemplo aqui
+
+48
+00:04:37,677 --> 00:04:38,817
+por exemplo
+
+49
+00:04:38,817 --> 00:04:42,117
+uma narrativa, uma versão condensada
+
+50
+00:04:42,117 --> 00:04:43,697
+para ter 8 minutos
+
+51
+00:04:43,697 --> 00:04:45,478
+21 por 9
+
+52
+00:04:45,478 --> 00:04:46,997
+o Tom vai ser
+
+53
+00:04:46,997 --> 00:04:49,877
+se inspirar na paixão de Cristo
+
+54
+00:04:49,877 --> 00:04:51,257
+com Dickens
+
+55
+00:04:51,257 --> 00:04:52,637
+que é outro diretor
+
+56
+00:04:52,637 --> 00:04:56,158
+ele vai trazer a estrutura
+
+57
+00:04:56,158 --> 00:04:58,237
+de como que a gente vai ter as cenas
+
+58
+00:04:58,237 --> 00:05:00,257
+quais são os motivos visuais
+
+59
+00:05:00,257 --> 00:05:03,237
+luz, sangue com o traço
+
+60
+00:05:03,237 --> 00:05:26,047
+tudo isso aqui vai estar no seu brief e com isso a gente vai para o conceito para o roteiro de fato porque a gente já tem a ideia a gente vai para o roteiro para a parte pr E com isso a gente vai com ele com o texto com a narrativa para gerar a tabela dos shots dos filmes e a descrição de cada
+
+61
+00:05:27,047 --> 00:05:35,047
+E a gente também vai definir quais vão ser os modelos de inteligência artificial que a gente vai usar em cada ponto.
+
+62
+00:05:35,047 --> 00:05:38,167
+E aí a gente vem, esse aqui é um exemplo de shot list.
+
+63
+00:05:38,766 --> 00:05:41,787
+1.1, tudo vai ser numerado até o número 1.
+
+64
+00:05:42,667 --> 00:05:45,107
+Uma caminhada noturna, o primeiro shot vai ser o quê?
+
+65
+00:05:45,227 --> 00:05:49,547
+11 homens caminhando, exatamente, porque Judas já foi embora.
+
+66
+00:05:50,247 --> 00:05:54,887
+Tocha, luz alta, som de passos, áudio de passos.
+
+67
+00:05:55,547 --> 00:06:04,526
+Aí cena 1.2, a gente vai ser 35 milímetros, Jesus de costas, tônica vinho, narração.
+
+68
+00:06:05,047 --> 00:06:09,206
+Então com esse shot list a gente vai seguindo.
+
+69
+00:06:10,706 --> 00:06:18,646
+E aí eu defino já por padrão que eu vou animar esses shots com o Kling Standard.
+
+70
+00:06:19,327 --> 00:06:20,447
+Que fica mais barato.
+
+71
+00:06:21,727 --> 00:06:23,327
+Eu vou pagar mais caro.
+
+72
+00:06:23,406 --> 00:06:26,406
+Eu posso fazer com o Seedance, que é outro modelo.
+
+73
+00:06:26,547 --> 00:06:28,406
+Eu posso usar o Kling Pro também.
+
+74
+00:06:29,447 --> 00:06:31,287
+Mas são bem mais caros, tá pessoal?
+
+75
+00:06:31,287 --> 00:06:34,987
+Pra gente fazer um vídeo de 8 minutos vai ficar absurdamente mais caro.
+
+76
+00:06:35,047 --> 00:06:41,887
+Se você está fazendo vídeo de 15, 30 segundos, aí ótimo, vocês podem usar o Seedance ou o Kling.
+
+77
+00:06:42,747 --> 00:06:52,107
+Mas como eu estava fazendo curta-metragem, eu quis priorizar um pouco mais a economia e o resultado não ficou ruim.
+
+78
+00:06:52,107 --> 00:06:55,627
+Eu testei com todos eles e eu gostei do resultado do Standard.

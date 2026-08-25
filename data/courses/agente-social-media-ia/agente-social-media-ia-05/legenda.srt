@@ -1,0 +1,639 @@
+1
+00:00:00,003 --> 00:00:02,443
+e aí vamos lá, o que eu vou querer que ele faça aqui
+
+2
+00:00:02,443 --> 00:00:10,523
+é preciso que você gere os posts relativos às oito referências
+
+3
+00:00:10,523 --> 00:00:12,463
+para o perfil da Builders
+
+4
+00:00:12,463 --> 00:00:17,143
+tenha em mente justamente que a linguagem tem que ser em português
+
+5
+00:00:17,143 --> 00:00:19,223
+seria a única adequação
+
+6
+00:00:19,223 --> 00:00:24,963
+além de considerar a marca, o design MD
+
+7
+00:00:24,963 --> 00:00:26,843
+que deve ser adaptado ao nosso
+
+8
+00:00:26,843 --> 00:00:39,326
+e no mais isto faremos os primeiros oito posts da Builders aqui E a eu estou dando um exemplo para voc t pessoal E a dei o Enter e vamos ver a m acontecer
+
+9
+00:00:39,906 --> 00:00:41,486
+E aqui, enquanto isso, ele está pensando, né?
+
+10
+00:00:41,526 --> 00:00:42,826
+Mas a gente vai ver isso.
+
+11
+00:00:43,406 --> 00:00:46,646
+E é justamente, eu baixei as oito, são oito carrosséis mesmo.
+
+12
+00:00:46,966 --> 00:00:49,386
+Então você consegue ver aqui um exemplo de post,
+
+13
+00:00:49,746 --> 00:00:52,626
+outro exemplo de post, outro exemplo de post.
+
+14
+00:00:52,626 --> 00:00:57,346
+Então aqui tem vários exemplos de post, certo?
+
+15
+00:00:57,366 --> 00:01:03,226
+e não estão na identidade visual da Builders, que é preto, branco e amarelo.
+
+16
+00:01:04,226 --> 00:01:09,706
+Então, a partir disso, ele vai criar tudo o que é preciso para gerar esses posts.
+
+17
+00:01:10,306 --> 00:01:12,566
+E aqui ele já começou e carregou o contexto.
+
+18
+00:01:12,986 --> 00:01:18,246
+Olha só, ele pegou o contexto, não tem referências igual a gente tem para Santa Rita,
+
+19
+00:01:18,306 --> 00:01:21,086
+que eu mostrei aqui, que a gente tem pages, certo?
+
+20
+00:01:21,746 --> 00:01:25,106
+A gente não tem aqui, a gente só tem o design, então ele já está falando, olha, está vazio.
+
+21
+00:01:25,106 --> 00:01:27,466
+então não tem PNG de âncora visual da marca
+
+22
+00:01:27,466 --> 00:01:29,986
+para os slides isso não pesa
+
+23
+00:01:29,986 --> 00:01:31,406
+para os slides
+
+24
+00:01:31,406 --> 00:01:33,326
+direção de capa, ele carrega
+
+25
+00:01:33,326 --> 00:01:35,546
+os tokens da marca no prompt, ou seja, ele vai criar
+
+26
+00:01:35,546 --> 00:01:37,666
+com base no prompt, se você tiver uma marca
+
+27
+00:01:37,666 --> 00:01:39,686
+e já tiver posts, você pode colocar
+
+28
+00:01:39,686 --> 00:01:41,286
+aqui e vai ficar perfeito
+
+29
+00:01:41,286 --> 00:01:43,286
+e aí, beleza
+
+30
+00:01:43,286 --> 00:01:45,626
+aqui está ótimo, então como tratar o conteúdo
+
+31
+00:01:45,626 --> 00:01:47,826
+de cada um dos 8 posts, localizar fiel
+
+32
+00:01:47,826 --> 00:01:51,726
+é aqui
+
+33
+00:01:51,726 --> 00:01:54,886
+eu vou colocar assim
+
+34
+00:01:54,886 --> 00:01:56,746
+Cara, vamos manter
+
+35
+00:01:56,746 --> 00:01:59,226
+Você quer usar
+
+36
+00:01:59,226 --> 00:02:01,486
+Como você quer rodar a produção dos oito
+
+37
+00:02:01,486 --> 00:02:02,746
+Um a um, aprovando
+
+38
+00:02:02,746 --> 00:02:03,366
+Aí eu vou
+
+39
+00:02:03,366 --> 00:02:06,206
+Já mandar aqui pra ele fazer um a um
+
+40
+00:02:06,206 --> 00:02:07,646
+Só pra gente ver esse resultado
+
+41
+00:02:07,646 --> 00:02:09,546
+Eu não vou mandar pra ele fazer todos
+
+42
+00:02:09,546 --> 00:02:11,826
+Eu sempre sugiro que você faça um primeiro
+
+43
+00:02:11,826 --> 00:02:13,466
+Validor vai fazer com outros
+
+44
+00:02:13,466 --> 00:02:17,506
+Mas aqui é de forma fácil
+
+45
+00:02:17,506 --> 00:02:19,446
+Então ele já vai criando a lista de tarefas aqui
+
+46
+00:02:19,446 --> 00:02:20,246
+Justamente
+
+47
+00:02:20,246 --> 00:02:24,086
+Já tá criando a lista de tarefas pra todos os oito posts
+
+48
+00:02:24,086 --> 00:02:26,666
+e ele já está começando o trabalho.
+
+49
+00:02:27,166 --> 00:02:30,926
+E para vocês verem, esse primeiro aqui são 13 slides, então é muita coisa.
+
+50
+00:02:31,786 --> 00:02:33,846
+Ele está analisando cada uma das fotos.
+
+51
+00:02:34,106 --> 00:02:35,646
+Ele tem um processo mesmo, tá?
+
+52
+00:02:36,286 --> 00:02:41,766
+E aí com isso, a gente vai realmente já criar.
+
+53
+00:02:42,386 --> 00:02:44,306
+Então só para vocês verem, é esse carrossel aqui.
+
+54
+00:02:45,406 --> 00:02:47,006
+Ele é bem grande mesmo.
+
+55
+00:02:49,186 --> 00:02:52,046
+Realmente não é uma coisa simples,
+
+56
+00:02:52,046 --> 00:02:55,906
+mas eu vejo que vai dar certo.
+
+57
+00:02:56,246 --> 00:02:58,666
+Então, ele vai analisar e tem todo um processo.
+
+58
+00:02:58,806 --> 00:03:01,286
+Você pode explorar esse processo, perguntar para ele como é que funciona,
+
+59
+00:03:01,506 --> 00:03:03,346
+mudar alguma coisa que você queira.
+
+60
+00:03:04,186 --> 00:03:06,946
+E aí, com isso, nós vamos já criar.
+
+61
+00:03:07,366 --> 00:03:11,306
+Eu vou pausar aqui só para voltar quando estiver finalizando.
+
+62
+00:03:12,106 --> 00:03:14,886
+Então, pronto. Ele me fez uma pergunta aqui se ele queria usar HTML
+
+63
+00:03:14,886 --> 00:03:21,586
+e eu falei não, é para usar realmente o nosso querido Google.
+
+64
+00:03:22,046 --> 00:03:28,686
+Ele teve um erro aqui com a API da OpenAI, porque provavelmente essa API que eu coloquei aqui é isso aí.
+
+65
+00:03:28,946 --> 00:03:29,766
+Eu estou com esse problema.
+
+66
+00:03:30,326 --> 00:03:32,966
+E ele vai usar o Gemini, que é do Google Nano Banana.
+
+67
+00:03:33,206 --> 00:03:33,886
+Não tem problema nenhum.
+
+68
+00:03:34,426 --> 00:03:41,566
+Eu até prefiro para imagens um pouco mais complexas, que precisam de muitas referências.
+
+69
+00:03:42,686 --> 00:03:44,266
+Mas aqui, tanto faz.
+
+70
+00:03:44,366 --> 00:03:46,126
+As duas iam gerar outputs muito bons.
+
+71
+00:03:46,466 --> 00:03:48,446
+E é muito simples, na real.
+
+72
+00:03:48,446 --> 00:03:50,046
+vocês vão ver que
+
+73
+00:03:50,046 --> 00:03:52,206
+é muito de gosto
+
+74
+00:03:52,206 --> 00:03:54,526
+e a marca vai evoluindo
+
+75
+00:03:54,526 --> 00:03:56,526
+o bom de ter isso aqui
+
+76
+00:03:56,526 --> 00:03:58,406
+e não usar qualquer outro aplicativo
+
+77
+00:03:58,406 --> 00:03:59,746
+é porque você vai ter um processo
+
+78
+00:03:59,746 --> 00:04:02,686
+e que funcionando, fazendo um post
+
+79
+00:04:02,686 --> 00:04:04,546
+que você gosta, ele vai realmente
+
+80
+00:04:04,546 --> 00:04:06,366
+aprendendo ao longo do tempo
+
+81
+00:04:06,366 --> 00:04:08,386
+então a gente vai melhorando
+
+82
+00:04:08,386 --> 00:04:10,186
+os erros, os acertos
+
+83
+00:04:10,186 --> 00:04:12,386
+e as referências
+
+84
+00:04:12,386 --> 00:04:14,166
+o que funciona, o que não funciona
+
+85
+00:04:14,166 --> 00:04:15,886
+e vocês vão ver que
+
+86
+00:04:15,886 --> 00:04:18,126
+é uma coisa maravilhosa
+
+87
+00:04:18,126 --> 00:04:26,246
+Depois de ter criado, vocês vão simplesmente fazer e vai ficar pronto.
+
+88
+00:04:26,466 --> 00:04:30,906
+Ele até gerou a primeira aqui, só que ele gerou no temp.
+
+89
+00:04:31,526 --> 00:04:35,366
+E é realmente, essa é a minha identidade da Builders.
+
+90
+00:04:35,906 --> 00:04:37,406
+Eu só ia ajustar.
+
+91
+00:04:38,046 --> 00:04:39,126
+Que eu vou falar...
+
+92
+00:04:40,306 --> 00:04:42,646
+Cara, acho que você não seguiu perfeitamente a identidade.
+
+93
+00:04:42,646 --> 00:04:46,046
+É mais branco, não é tão sépia o tom.
+
+94
+00:04:46,046 --> 00:04:49,346
+e não temos esse laranja, é mais amarelo mesmo.
+
+95
+00:04:49,886 --> 00:04:50,866
+Bem Apple Notes.
+
+96
+00:04:51,066 --> 00:04:54,186
+Branco, preto e esse amarelo bem forte.
+
+97
+00:04:54,406 --> 00:04:54,726
+Entende?
+
+98
+00:04:55,426 --> 00:04:57,426
+E aí, por exemplo, estou dando esse exemplo.
+
+99
+00:04:58,266 --> 00:05:00,826
+E aí ele já tem o Brand Kit.
+
+100
+00:05:00,826 --> 00:05:04,806
+Eu poderia até colocar novos Brand Kits.
+
+101
+00:05:05,706 --> 00:05:09,666
+E isso acontece porque eu não coloquei aqui dentro, dentro do Brand Kit,
+
+102
+00:05:09,826 --> 00:05:11,506
+referência de posts da Builders.
+
+103
+00:05:11,906 --> 00:05:13,906
+Então eu vou colocar um para vocês verem a diferença
+
+104
+00:05:13,906 --> 00:05:15,546
+depois dessa pequena ajuste aqui também.
+
+105
+00:05:16,046 --> 00:05:17,386
+Então eu já tinha criado.
+
+106
+00:05:18,346 --> 00:05:19,786
+Vou mostrar aqui para vocês.
+
+107
+00:05:20,926 --> 00:05:21,666
+Esse aqui é um exemplo.
+
+108
+00:05:22,466 --> 00:05:26,266
+Só para vocês entenderem como que eu tinha feito da Builders.
+
+109
+00:05:26,786 --> 00:05:27,846
+Aqui outro exemplo.
+
+110
+00:05:29,326 --> 00:05:30,506
+Então deixa eu ver aqui.
+
+111
+00:05:30,566 --> 00:05:31,426
+Kv2, vamos ver.
+
+112
+00:05:31,506 --> 00:05:33,726
+Provavelmente não deu certo porque ele não usou minha referência.
+
+113
+00:05:34,066 --> 00:05:34,906
+Mas ficou bem melhor.
+
+114
+00:05:35,286 --> 00:05:35,646
+Olha só.
+
+115
+00:05:36,386 --> 00:05:36,906
+Olha só.
+
+116
+00:05:38,026 --> 00:05:38,846
+Está no caminho, hein?
+
+117
+00:05:39,806 --> 00:05:40,646
+Está no caminho.
+
+118
+00:05:42,266 --> 00:05:43,126
+Eu gostei.
+
+119
+00:05:43,826 --> 00:05:44,566
+Gostei demais.
+
+120
+00:05:44,566 --> 00:05:46,226
+ele inclusive pode manter e ajustar
+
+121
+00:05:46,226 --> 00:05:48,566
+considere meu último comentário
+
+122
+00:05:48,566 --> 00:05:50,666
+acima sobre os slides
+
+123
+00:05:50,666 --> 00:05:52,526
+de referência, e a gente vai criando
+
+124
+00:05:52,526 --> 00:05:54,566
+estou mostrando esse processo completamente
+
+125
+00:05:54,566 --> 00:05:56,646
+orgânico aqui para vocês, se a palavra fosse essa
+
+126
+00:05:56,646 --> 00:05:58,306
+para mostrar como
+
+127
+00:05:58,306 --> 00:06:00,646
+que a gente vai realmente adaptando
+
+128
+00:06:00,646 --> 00:06:02,626
+aqui ele acabou de dizer, que ele se
+
+129
+00:06:02,626 --> 00:06:04,486
+corrige, então corrige
+
+130
+00:06:04,486 --> 00:06:06,446
+design MD, que tinha
+
+131
+00:06:06,446 --> 00:06:08,486
+algum errinho, e aqui
+
+132
+00:06:08,486 --> 00:06:09,346
+também a voz
+
+133
+00:06:09,346 --> 00:06:12,606
+tem que arrastar
+
+134
+00:06:12,606 --> 00:06:13,766
+o builders, e eu acho que
+
+135
+00:06:13,766 --> 00:06:22,226
+E um dos problemas foi que realmente esse processo de criar a identidade visual da sua marca, ele é um dos principais.
+
+136
+00:06:22,546 --> 00:06:27,086
+Veja, por exemplo, dentro da paróquia em que isso foi colocado, a gente tem aqui o Pages.
+
+137
+00:06:27,746 --> 00:06:28,426
+Veja os posts.
+
+138
+00:06:28,626 --> 00:06:29,926
+Vou mostrar os posts para vocês.
+
+139
+00:06:32,266 --> 00:06:32,946
+Outputs.
+
+140
+00:06:33,086 --> 00:06:34,586
+Vamos na final.
+
+141
+00:06:35,886 --> 00:06:36,506
+Olha que beleza.
+
+142
+00:06:36,506 --> 00:06:38,866
+ele está usando um processo
+
+143
+00:06:38,866 --> 00:06:40,946
+que mantém consistência total
+
+144
+00:06:40,946 --> 00:06:41,466
+entre
+
+145
+00:06:41,466 --> 00:06:44,646
+postagens.
+
+146
+00:06:45,086 --> 00:06:46,146
+Então, olha só.
+
+147
+00:06:47,606 --> 00:06:48,706
+Deixa eu pegar essa aqui.
+
+148
+00:06:50,166 --> 00:06:51,466
+Você vai ver que a identidade visual
+
+149
+00:06:51,466 --> 00:06:54,066
+ela usa desse dourado e usa do roxo também.
+
+150
+00:06:54,166 --> 00:06:55,266
+Por isso que está misturado.
+
+151
+00:06:55,366 --> 00:06:56,886
+Então, a gente pode ver aqui, por exemplo,
+
+152
+00:06:57,766 --> 00:06:58,486
+a mesma coisa.
+
+153
+00:06:59,486 --> 00:07:00,426
+Mesma coisa.
+
+154
+00:07:00,766 --> 00:07:01,646
+E usa essa aqui.
+
+155
+00:07:02,366 --> 00:07:03,526
+E aí a gente consegue ter
+
+156
+00:07:03,526 --> 00:07:15,089
+outras refer como essa aqui Ent com isso a gente tem realmente a estrutura e eu estou mostrando aqui de um perfil mais maduro mas voc v ver que vai
+
+157
+00:07:15,089 --> 00:07:21,969
+ficar perfeito e vai ficar muito bom mesmo é só acabar aqui então ele está
+
+158
+00:07:21,969 --> 00:07:29,649
+dizendo que é o sistema visual da builders é pronto e ele vai no processo
+
+159
+00:07:29,649 --> 00:07:36,489
+processo aqui e gerar a a versão final né então pronto ele acabou de criar aqui dentro do brand
+
+160
+00:07:36,489 --> 00:07:46,029
+kit do kit de marca já o lugar para ficar as referências tá que ajuda bastante olha aí que

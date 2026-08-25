@@ -1,0 +1,251 @@
+1
+00:00:00,003 --> 00:00:03,763
+Então, eu acabei de digitar Cloud e ele está carregado, certo?
+
+2
+00:00:04,443 --> 00:00:06,363
+Então, a primeira coisa que eu vou fazer.
+
+3
+00:00:06,823 --> 00:00:09,563
+A gente já tem a nossa marca aqui, Builders.
+
+4
+00:00:10,623 --> 00:00:12,203
+E o que eu fiz?
+
+5
+00:00:12,203 --> 00:00:14,343
+Eu baixei algumas referências já para a gente testar.
+
+6
+00:00:14,583 --> 00:00:16,203
+E eu vou pegar mais uma referência.
+
+7
+00:00:16,483 --> 00:00:18,743
+Eu vou pegar essa referência aqui, que é do próprio cloud.
+
+8
+00:00:19,263 --> 00:00:19,543
+Certo?
+
+9
+00:00:20,443 --> 00:00:21,623
+Então, o que eu vou fazer?
+
+10
+00:00:22,123 --> 00:00:22,723
+Pegar o link.
+
+11
+00:00:23,143 --> 00:00:23,803
+Eu vou pegar...
+
+12
+00:00:23,803 --> 00:00:25,023
+Posso pegar de qualquer jeito, tá?
+
+13
+00:00:25,383 --> 00:00:26,123
+Peguei o link aqui.
+
+14
+00:00:26,843 --> 00:00:28,943
+Então, depois disso, volto.
+
+15
+00:00:29,603 --> 00:00:30,603
+E vou colocar aqui.
+
+16
+00:00:30,603 --> 00:00:34,323
+Baixe este post para o perfil Bios.
+
+17
+00:00:35,403 --> 00:00:37,423
+E aí, só para vocês verem isso em ação.
+
+18
+00:00:38,203 --> 00:00:40,003
+Ele vai usar o Cobalt.
+
+19
+00:00:40,643 --> 00:00:42,783
+Que é justamente aquele que baixa do Instagram.
+
+20
+00:00:42,783 --> 00:00:44,923
+então aqui gente
+
+21
+00:00:44,923 --> 00:00:47,323
+se vocês não viram, mas a gente tem a skill
+
+22
+00:00:47,323 --> 00:00:49,103
+do social media
+
+23
+00:00:49,103 --> 00:00:50,983
+então por isso que é o agente que vai trabalhar
+
+24
+00:00:50,983 --> 00:00:52,943
+dentro do
+
+25
+00:00:52,943 --> 00:00:54,403
+repositório pra vocês
+
+26
+00:00:54,403 --> 00:00:56,883
+já tem a skill, ele trabalha
+
+27
+00:00:56,883 --> 00:00:59,043
+com tudo que ele
+
+28
+00:00:59,043 --> 00:00:59,863
+precisa aqui dentro
+
+29
+00:00:59,863 --> 00:01:03,003
+então, ele já está usando justamente
+
+30
+00:01:03,003 --> 00:01:04,083
+aqui
+
+31
+00:01:04,083 --> 00:01:07,243
+e baixou um carrossel de 8 fotos
+
+32
+00:01:07,243 --> 00:01:07,783
+e um vídeo
+
+33
+00:01:07,783 --> 00:01:11,163
+e ele baixou com o cobalt
+
+34
+00:01:11,163 --> 00:01:13,103
+ou cobalt, e aqui ele já está
+
+35
+00:01:13,103 --> 00:01:14,163
+inserindo
+
+36
+00:01:14,163 --> 00:01:17,163
+já já, baixou o carrossel
+
+37
+00:01:17,163 --> 00:01:18,783
+baixou certinho, exatamente
+
+38
+00:01:18,783 --> 00:01:19,843
+é um carrossel do Antropic
+
+39
+00:01:19,843 --> 00:01:21,823
+é salvar como referência
+
+40
+00:01:21,823 --> 00:01:24,583
+então ele vai salvar aqui como referência, quer ver?
+
+41
+00:01:25,123 --> 00:01:26,763
+3, 2, 1
+
+42
+00:01:26,763 --> 00:01:27,983
+e
+
+43
+00:01:27,983 --> 00:01:29,723
+cadê, cadê, cadê?
+
+44
+00:01:30,523 --> 00:01:32,403
+pronto, já criou aqui
+
+45
+00:01:32,403 --> 00:01:34,523
+então onde é que estamos? perfil
+
+46
+00:01:34,523 --> 00:01:36,843
+builders, que eu estou criando um post
+
+47
+00:01:36,843 --> 00:01:39,103
+para perfil builders, e a gente tem referências
+
+48
+00:01:39,103 --> 00:01:41,443
+eu criei uma referência, tá?
+
+49
+00:01:41,543 --> 00:01:44,063
+eu poderia simplesmente já ir pra post
+
+50
+00:01:44,063 --> 00:01:45,223
+mas eu estou criando referência
+
+51
+00:01:45,223 --> 00:01:48,323
+e aqui a gente tem justamente o post que a gente acabou de ver
+
+52
+00:01:48,323 --> 00:01:49,223
+certo?
+
+53
+00:01:50,223 --> 00:01:50,703
+certo!
+
+54
+00:01:51,603 --> 00:01:52,083
+pronto!
+
+55
+00:01:52,843 --> 00:01:55,103
+e aí, só pra vocês verem aqui, ele está gerando índice
+
+56
+00:01:55,103 --> 00:01:57,243
+então como eu peguei referências
+
+57
+00:01:57,243 --> 00:01:59,983
+você pode pegar, por exemplo, vários posts de uma marca
+
+58
+00:01:59,983 --> 00:02:01,863
+e baixá-los
+
+59
+00:02:01,863 --> 00:02:03,903
+e usar todos eles como referência
+
+60
+00:02:03,903 --> 00:02:05,443
+e aí com isso
+
+61
+00:02:05,443 --> 00:02:07,723
+ele vai saber quando usar cada modelo
+
+62
+00:02:07,723 --> 00:02:09,063
+pra criar um post pra você
+
+63
+00:02:09,063 --> 00:02:11,903
+certo? então ele acabou de salvar como referência

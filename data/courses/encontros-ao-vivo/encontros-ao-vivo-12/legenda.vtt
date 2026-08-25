@@ -1,0 +1,1417 @@
+WEBVTT
+
+1
+00:00:00.973 --> 00:00:01.793
+Então vamos começar com o skill.
+
+2
+00:00:02.293 --> 00:00:03.873
+Eu vou usar exemplo aqui.
+
+3
+00:00:04.833 --> 00:00:06.113
+Eu já vou explicar pouco da.
+
+4
+00:00:06.113 --> 00:00:07.513
+dinâmica do VS Code com o skill.
+
+5
+00:00:08.273 --> 00:00:10.373
+E a gente vai usar as três coisas ao mesmo tempo.
+
+6
+00:00:10.993 --> 00:00:12.413
+Mas eu vou fazer devagar.
+
+7
+00:00:12.573 --> 00:00:14.473
+Vocês podem me parar.
+
+8
+00:00:14.853 --> 00:00:16.433
+Igual a Larissa outra vez falou.
+
+9
+00:00:16.533 --> 00:00:17.673
+Nossa, eu não queria te interromper.
+
+10
+00:00:17.773 --> 00:00:18.513
+Pode interromper.
+
+11
+00:00:19.493 --> 00:00:22.113
+Isso aqui é muito importante que vocês estejam comigo.
+
+12
+00:00:23.733 --> 00:00:24.193
+Boa.
+
+13
+00:00:25.513 --> 00:00:27.753
+Vocês estão conseguindo ver a tela?
+
+14
+00:00:28.793 --> 00:00:29.253
+Sim.
+
+15
+00:00:30.234 --> 00:00:34.194
+Beleza, então vou trazer pra cá pra baixo.
+
+16
+00:00:35.834 --> 00:00:52.234
+No VS Code, vocês entenderam que VS Code é uma coisa, aplicativo, e eu posso terminal aqui do meu computador, mas isso aqui não é o VS Code, não é aqui que eu vou trabalhar.
+
+17
+00:00:52.554 --> 00:00:54.934
+Isso aqui tá certo pra todo mundo ou não?
+
+18
+00:00:55.174 --> 00:00:55.774
+Alguém tem dúvida?
+
+19
+00:00:56.614 --> 00:00:59.334
+Boa.
+
+20
+00:01:00.137 --> 00:01:02.077
+Esse aqui é o terminal do computador.
+
+21
+00:01:02.497 --> 00:01:03.657
+Eu não estou dentro do VS Code.
+
+22
+00:01:04.357 --> 00:01:07.917
+E aqui a dinâmica de terminal, de pasta.
+
+23
+00:01:08.317 --> 00:01:09.837
+Acho que está claro para todo mundo.
+
+24
+00:01:10.817 --> 00:01:15.417
+Mas, quando eu abro o VS Code, eu vou colocar uma nova...
+
+25
+00:01:15.417 --> 00:01:16.477
+Acabei de abrir.
+
+26
+00:01:16.837 --> 00:01:17.977
+Não fiz nada.
+
+27
+00:01:19.457 --> 00:01:26.017
+O VS Code vai abrir de acordo com uma pasta do meu computador.
+
+28
+00:01:26.357 --> 00:01:33.133
+Então, se eu clicar aqui, Eu tenho os meus projetos.
+
+29
+00:01:34.893 --> 00:01:39.953
+E dentro dos projetos eu tenho aqui toda...
+
+30
+00:01:39.953 --> 00:01:42.733
+Cada uma dessas pastas é repositório no GitHub.
+
+31
+00:01:44.533 --> 00:01:46.133
+Até aqui tudo bem?
+
+32
+00:01:47.853 --> 00:01:48.333
+Boa.
+
+33
+00:01:48.873 --> 00:01:53.773
+Quando eu seleciono essa pasta, eu vou abrir o quê?
+
+34
+00:01:54.633 --> 00:01:55.973
+O meu projeto GitHub.
+
+35
+00:01:56.113 --> 00:01:58.873
+É como se eu tivesse clonado o.
+
+36
+00:01:58.873 --> 00:02:00.593
+meu projeto do GitHub.
+
+37
+00:02:02.422 --> 00:02:03.302
+e aberto.
+
+38
+00:02:04.002 --> 00:02:04.022
+Então,
+
+39
+00:02:05.842 --> 00:02:11.342
+eu vou abrir aqui de novo, porque provavelmente está aberto na outra aba, eu vou abrir outro aqui só.
+
+40
+00:02:12.762 --> 00:02:16.042
+Eu vou começar uma nova, então vamos lá, projetos.
+
+41
+00:02:16.222 --> 00:02:18.382
+Eu vou colocar nova, exemplo.
+
+42
+00:02:20.782 --> 00:02:26.042
+E criei aqui e acabei de criar, acabei de entrar.
+
+43
+00:02:28.410 --> 00:02:38.130
+Então, isso é muito importante, por mais que seja uma coisa muito óbvia, porque o que eu estou vendo aqui está sendo salvo no meu computador.
+
+44
+00:02:39.950 --> 00:02:43.030
+Então, eu acabei de criar uma pasta.
+
+45
+00:02:43.030 --> 00:02:45.050
+que se chama exemplo.
+
+46
+00:02:46.470 --> 00:02:50.210
+E aí, com isso, se eu for vir em projetos, eu tenho uma pasta.
+
+47
+00:02:50.210 --> 00:02:51.050
+que se chama exemplo.
+
+48
+00:02:54.228 --> 00:03:00.508
+Então, o que eu fizer aqui no VS Code, necessariamente, vai estar salvo no meu computador.
+
+49
+00:03:01.188 --> 00:03:05.448
+Se eu criar arquivo aqui, por exemplo, isso aqui é outra coisa, né?
+
+50
+00:03:05.548 --> 00:03:13.048
+Clicamos aqui, abre o explorador de arquivos, de folders de arquivos.
+
+51
+00:03:13.108 --> 00:03:14.688
+É como se tivesse entrado aqui dentro.
+
+52
+00:03:15.308 --> 00:03:16.667
+Não tem nada.
+
+53
+00:03:17.048 --> 00:03:18.627
+Da mesma forma que aqui, não tem nada.
+
+54
+00:03:19.548 --> 00:03:25.308
+E eu posso criar arquivo ou uma pasta, E quando eu criei uma.
+
+55
+00:03:25.308 --> 00:03:29.988
+pasta, por exemplo, prd.md, eu criei uma.
+
+56
+00:03:29.988 --> 00:03:33.588
+pasta markdown, que é uma pasta de.
+
+57
+00:03:33.588 --> 00:03:36.568
+texto, e o que aconteceu na pasta.
+
+58
+00:03:36.568 --> 00:03:38.608
+já está salvo aqui no meu computador.
+
+59
+00:03:40.448 --> 00:03:42.108
+O que eu quero que esteja claro.
+
+60
+00:03:42.108 --> 00:03:46.048
+para vocês, quando você fecha, fechei o.
+
+61
+00:03:46.048 --> 00:03:48.328
+VS Code, ainda está salvo no meu computador.
+
+62
+00:03:50.028 --> 00:03:58.243
+Então, não se preocupem em trabalhar e perder, porque se eu clicar em exemplo.
+
+63
+00:03:58.243 --> 00:04:01.683
+de novo, cai aqui, está salvo o PRD.
+
+64
+00:04:03.603 --> 00:04:04.643
+Primeira coisa.
+
+65
+00:04:05.703 --> 00:04:15.323
+E aí, uma coisa que eu vi, não sei se está claro para todo mundo, mas nós trabalhamos com o terminal dentro dessa pasta, porque é o nosso projeto.
+
+66
+00:04:16.503 --> 00:04:19.443
+E aí a gente precisa de clicar no terminal.
+
+67
+00:04:19.643 --> 00:04:24.683
+Posso abrir por aqui Mas eu sempre abro por aqui.
+
+68
+00:04:25.083 --> 00:04:27.883
+Tem esse botãozinho aqui embaixo de problemas.
+
+69
+00:04:28.783 --> 00:04:31.323
+É só clicar e vir em terminal.
+
+70
+00:04:32.143 --> 00:04:33.803
+E aí a gente já está aqui nosso terminal.
+
+71
+00:04:34.743 --> 00:04:38.403
+É aqui que é o lugar que o Cloud vai trabalhar dentro do projeto exemplo.
+
+72
+00:04:39.283 --> 00:04:39.643
+Certo?
+
+73
+00:04:40.563 --> 00:04:48.543
+E quando eu lanço aqui o Cloud, eu vou fazer mudanças.
+
+74
+00:04:48.943 --> 00:04:51.303
+Mas ainda não está conectado no meu GitHub.
+
+75
+00:04:55.256 --> 00:04:59.096
+Então assim, o meu computador é uma coisa local.
+
+76
+00:04:59.436 --> 00:05:03.036
+Pra eu salvar projeto, se o meu computador explodir, eu perdi o exemplo.
+
+77
+00:05:04.776 --> 00:05:14.356
+Então se eu tô construindo projeto há 30 dias, há 3 meses, e eu não tô salvando ele na nuvem, se o meu computador explodir, eu vou perder ele.
+
+78
+00:05:15.436 --> 00:05:18.036
+Por isso que a gente usa o GitHub.
+
+79
+00:05:18.736 --> 00:05:23.016
+Pra controlar as versões e o salvamento.
+
+80
+00:05:23.096 --> 00:05:24.296
+Assim, principalmente.
+
+81
+00:05:25.884 --> 00:05:29.464
+E aí, com isso, eu posso pedir para o Claudio.
+
+82
+00:05:30.924 --> 00:05:35.804
+Pode iniciar, por favor, o meu projeto no GitHub com o nome de exemplo?
+
+83
+00:05:37.704 --> 00:05:43.044
+Em homenagem a Matheus, eu poderia colocar o exemplo Matheus, porque eu vou fazer.
+
+84
+00:05:43.044 --> 00:05:45.484
+o projeto do Rius.
+
+85
+00:05:46.424 --> 00:05:48.604
+Então, o que ele está fazendo aqui?
+
+86
+00:05:48.684 --> 00:05:51.184
+Ele está já conectado à minha conta do GitHub.
+
+87
+00:05:52.580 --> 00:05:55.760
+E isso, se não estiver conectado, é só pedir.
+
+88
+00:05:56.380 --> 00:05:58.400
+Eu me conecto com o Github, ele.
+
+89
+00:05:58.400 --> 00:06:02.720
+vai abrir no navegador e você vai conectar com a sua conta do Github.
+
+90
+00:06:02.960 --> 00:06:03.980
+Aqui dentro.
+
+91
+00:06:04.960 --> 00:06:09.340
+Eu não precisei de fazer nada, só tem esse arquivo aqui, ele já está conectado.
+
+92
+00:06:10.580 --> 00:06:10.780
+Sim.
+
+93
+00:06:11.380 --> 00:06:16.620
+E ele vai criar na minha conta github.com.lucasgro, exemplo.
+
+94
+00:06:16.860 --> 00:06:17.960
+Pronto, está criado.
+
+95
+00:06:19.901 --> 00:06:22.681
+Então, se eu entrar no meu GitHub,
+
+96
+00:06:23.641 --> 00:06:25.721
+eu vou ver exatamente o que?
+
+97
+00:06:27.881 --> 00:06:29.021
+Essa pasta.
+
+98
+00:06:33.641 --> 00:06:34.861
+Vou ver aqui agora.
+
+99
+00:06:35.941 --> 00:06:36.681
+Só pra ficar muito...
+
+100
+00:06:36.681 --> 00:06:42.921
+Isso aqui é básico que eu sofri muito no começo pra fazer.
+
+101
+00:06:43.421 --> 00:06:44.641
+Aqui, exemplo.
+
+102
+00:06:45.941 --> 00:06:47.501
+Aqui tem uma...
+
+103
+00:06:47.863 --> 00:06:51.483
+Não tem nada ainda, eu não fiz nenhum commit, eu só criei o repositório.
+
+104
+00:06:52.523 --> 00:06:53.403
+Não tem nem isso aqui.
+
+105
+00:06:54.023 --> 00:06:56.463
+Então eu vou colocar aqui teste.
+
+106
+00:06:57.483 --> 00:07:00.423
+Escrevi, está não salvo.
+
+107
+00:07:00.823 --> 00:07:04.623
+Eu clico no Ctrl S, por exemplo, já está salvo.
+
+108
+00:07:06.043 --> 00:07:08.923
+E aí, pode falar Vicky.
+
+109
+00:07:10.123 --> 00:07:15.803
+Para quem está construindo dentro do template que você liberou, a gente precisa salvar da mesma forma?
+
+110
+00:07:16.023 --> 00:07:20.292
+Ou ele já está Por estar externa, como a gente pegou do seu GitHub.
+
+111
+00:07:21.112 --> 00:07:22.212
+A gente tem que salvar o nosso.
+
+112
+00:07:23.452 --> 00:07:24.312
+Exatamente.
+
+113
+00:07:25.112 --> 00:07:29.232
+O meu template, ele não vai aceitar mudanças que você fizer.
+
+114
+00:07:30.472 --> 00:07:31.712
+No GitHub.
+
+115
+00:07:32.012 --> 00:07:35.172
+Não vai ficar Lucas Grodoc, Vitória, atualizou aqui no template, não.
+
+116
+00:07:35.252 --> 00:07:42.192
+Você vai usar o template para construir o seu aplicativo.
+
+117
+00:07:42.812 --> 00:07:44.472
+Então...
+
+118
+00:07:45.558 --> 00:07:48.778
+Vou dar exatamente esse exemplo aqui.
+
+119
+00:07:49.078 --> 00:07:54.758
+Então, vim aqui, New Window, vamos usar o template.
+
+120
+00:07:56.458 --> 00:07:59.858
+Cloudflare Builder, tá aqui.
+
+121
+00:08:01.298 --> 00:08:06.078
+Eu posso tanto clicar aqui e usar.
+
+122
+00:08:06.078 --> 00:08:14.378
+esse template, criar novo repositório, que é o caminho recomendado, ou eu posso pegar aqui e clonar como qualquer outro.
+
+123
+00:08:16.288 --> 00:08:19.988
+Com isso, eu vou clicar em clonar.
+
+124
+00:08:19.988 --> 00:08:23.228
+o repositório, CTRL V, ou CMD V no Mac.
+
+125
+00:08:23.788 --> 00:08:24.248
+Clonei.
+
+126
+00:08:24.908 --> 00:08:26.248
+Você gostaria de abrir?
+
+127
+00:08:26.688 --> 00:08:26.788
+Sim.
+
+128
+00:08:28.168 --> 00:08:29.488
+Ele acabou de abrir aqui.
+
+129
+00:08:31.348 --> 00:08:33.748
+E aí, eu posso colocar o cloud.
+
+130
+00:08:35.289 --> 00:08:37.849
+E aí, pra salvar no meu GitHub, eu vou pedir.
+
+131
+00:08:38.769 --> 00:08:48.729
+Preciso que salve este repositório com o nome de XPTO ABC no meu GitHub.
+
+132
+00:08:50.069 --> 00:08:58.569
+A Ana tá falando que ela não sabia disso.
+
+133
+00:08:59.469 --> 00:09:04.473
+E aí, eu Você vai trocar o.
+
+134
+00:09:04.473 --> 00:09:06.633
+nome, vou verificar qual é o remote,
+
+135
+00:09:06.893 --> 00:09:09.333
+ou seja, ele está sabendo que veio.
+
+136
+00:09:09.333 --> 00:09:12.213
+de template, e aí ele vai.
+
+137
+00:09:12.213 --> 00:09:16.473
+ter que agora salvar como novo.
+
+138
+00:09:17.073 --> 00:09:19.773
+Então ele está criando aqui o XPTO ABC.
+
+139
+00:09:21.753 --> 00:09:26.593
+Quando eu clicar criar, ele deu.
+
+140
+00:09:26.593 --> 00:09:30.553
+problema, é porque eu já tinha esse problema.
+
+141
+00:09:34.233 --> 00:09:35.013
+Pronto, agora vai.
+
+142
+00:09:35.173 --> 00:09:35.493
+Pronto.
+
+143
+00:09:36.733 --> 00:09:40.413
+Agora pode fazer o...
+
+144
+00:09:40.413 --> 00:09:45.133
+O push, o que é?
+
+145
+00:09:45.213 --> 00:09:48.773
+O commit é você salvar...
+
+146
+00:09:48.773 --> 00:09:50.253
+É, ele já tinha feito o push.
+
+147
+00:09:51.033 --> 00:09:53.173
+Então quando eu abri aqui...
+
+148
+00:09:53.173 --> 00:09:54.253
+Esse aqui é o template.
+
+149
+00:09:54.593 --> 00:09:58.213
+Então é como se você pegou documento, copiou o documento pra sua conta.
+
+150
+00:09:58.953 --> 00:10:01.513
+Tipo, pegou Google Docs, fez a cópia.
+
+151
+00:10:03.427 --> 00:10:08.127
+E aí, com isso, você vai ter a mudança de propriedade.
+
+152
+00:10:08.387 --> 00:10:09.647
+Agora o documento é seu.
+
+153
+00:10:10.707 --> 00:10:12.067
+E você muda o nome.
+
+154
+00:10:14.467 --> 00:10:17.487
+Então, aqui tá XPTO ABC.
+
+155
+00:10:18.827 --> 00:10:22.547
+E aí, a partir daqui, esse repositório é seu.
+
+156
+00:10:23.467 --> 00:10:26.287
+E aí, aqui, você vai salvar a sua versão, né?
+
+157
+00:10:26.407 --> 00:10:26.947
+Pode falar.
+
+158
+00:10:27.707 --> 00:10:30.907
+Eu não mudei o nome, mas não afeta nada não, né?
+
+159
+00:10:31.997 --> 00:10:35.437
+Não, não afeta nada, tanto que esteja na sua conta.
+
+160
+00:10:36.317 --> 00:10:38.737
+Depois eu fico em pânico de estar mudando a coisa do...
+
+161
+00:10:38.737 --> 00:10:40.887
+Não, mas você não vai conseguir mudar alguma coisa.
+
+162
+00:10:40.887 --> 00:10:41.777
+Eu vou conseguir, claro.
+
+163
+00:10:43.577 --> 00:10:45.597
+Então, assim...
+
+164
+00:10:45.597 --> 00:10:53.177
+A partir disso, ele já identifica, e aqui eu vou mostrar a segunda coisa do GitHub, que é o Source Control.
+
+165
+00:10:56.457 --> 00:10:58.597
+Eu acabei de...
+
+166
+00:11:00.684 --> 00:11:06.304
+colocar aqui no XPTEL ABC, mas vejam que eu não mudei o nome da pasta.
+
+167
+00:11:08.104 --> 00:11:11.444
+E, normalmente, isso pode gerar problema.
+
+168
+00:11:12.844 --> 00:11:14.604
+Eu sempre recomendo você manter o nome.
+
+169
+00:11:14.604 --> 00:11:19.484
+da pasta, por isso que aqui é mais fácil, dentro do Cloudflare Builder, que.
+
+170
+00:11:19.484 --> 00:11:27.984
+é o nosso template, clicar em usar esse template.
+
+171
+00:11:30.283 --> 00:11:33.643
+Que é melhor do que simplesmente ficar aberto, né?
+
+172
+00:11:33.723 --> 00:11:35.103
+Assim como XPTO ABC.
+
+173
+00:11:35.603 --> 00:11:39.463
+E aqui no seu computador vai estar com outro nome que é o nome Cloudflare Builder.
+
+174
+00:11:40.203 --> 00:11:44.343
+Eu recomendo que você entre e mude.
+
+175
+00:11:44.343 --> 00:11:45.063
+o nome da pasta.
+
+176
+00:11:45.423 --> 00:11:47.263
+Só pra ficar claro, né?
+
+177
+00:11:47.983 --> 00:11:49.243
+Sem problema nenhum.
+
+178
+00:11:50.343 --> 00:11:51.803
+Mas isso tá...
+
+179
+00:11:51.803 --> 00:11:53.483
+Tá ok ou ficou confuso?
+
+180
+00:11:54.903 --> 00:11:56.683
+Tá, ok.
+
+181
+00:11:58.312 --> 00:12:01.032
+Eu vou fechar aqui para continuar o nosso exemplo.
+
+182
+00:12:03.572 --> 00:12:07.252
+Então, eu vou...
+
+183
+00:12:07.252 --> 00:12:09.592
+Acabei de criar o exemplo.
+
+184
+00:12:10.212 --> 00:12:13.332
+Eu tenho aqui na minha pasta, exemplo, isso aqui.
+
+185
+00:12:13.652 --> 00:12:15.912
+Eu consigo ver aqui o PRD.
+
+186
+00:12:17.012 --> 00:12:19.232
+E aí eu vou pedir sim, quero.
+
+187
+00:12:21.032 --> 00:12:23.172
+Ele falou para inicializar o git.
+
+188
+00:12:24.941 --> 00:12:26.241
+e conectar ao remote.
+
+189
+00:12:28.301 --> 00:12:37.401
+E aí, ele inicializou, ou seja, aquele repositório exemplo aqui, ele não tem nada.
+
+190
+00:12:37.401 --> 00:12:39.921
+de código, ele inicializou.
+
+191
+00:12:41.141 --> 00:12:44.501
+Agora, faz o primeiro commit e push.
+
+192
+00:12:45.881 --> 00:12:54.281
+Commit é salvou isso aqui como uma versão, e ele está dizendo que essa é a mensagem do commit.
+
+193
+00:12:55.232 --> 00:12:57.212
+Então, ele está falando que aqui, eu.
+
+194
+00:12:57.212 --> 00:13:01.072
+acabei de adicionar o PRD e comitei.
+
+195
+00:13:01.072 --> 00:13:03.952
+com adicionar o PRD.
+
+196
+00:13:04.232 --> 00:13:07.012
+E aí, dei Enter.
+
+197
+00:13:08.252 --> 00:13:10.192
+Vejam que aqui já salvou.
+
+198
+00:13:10.852 --> 00:13:16.712
+Eu consigo ver que já está salvo, porque não tem nada aqui.
+
+199
+00:13:16.972 --> 00:13:18.112
+Eu vou mostrar isso daqui a pouco.
+
+200
+00:13:18.932 --> 00:13:24.612
+E aí, vou fazer Push, ou seja, no meu remoto, no GitHub, não tem nada.
+
+201
+00:13:26.535 --> 00:13:30.035
+Eu salvei essa versão no Git local,
+
+202
+00:13:30.335 --> 00:13:34.615
+ou seja, esse PRD tá salvo pra.
+
+203
+00:13:34.615 --> 00:13:43.595
+que se eu ligar o computador outro dia e por acaso eu ter perdido alguma coisa ou quiser reverter pra esse estado aqui, ele já vai conseguir.
+
+204
+00:13:45.015 --> 00:13:50.195
+O Git é a versão.
+
+205
+00:13:50.795 --> 00:13:55.035
+E aí você precisa de colocar essa versão na nuvem, que é salvar no GitHub.
+
+206
+00:13:57.365 --> 00:13:59.485
+e a nuvem é remota então você.
+
+207
+00:13:59.485 --> 00:14:04.145
+tem que localmente tá salvo localmente eu.
+
+208
+00:14:04.145 --> 00:14:08.165
+vou conseguir ver aqui que ele tem.
+
+209
+00:14:08.165 --> 00:14:13.805
+esse prd salvo mas eu preciso de.
+
+210
+00:14:13.805 --> 00:14:17.005
+salvar no lugar que eu consigo acessar.
+
+211
+00:14:17.005 --> 00:14:18.885
+sempre então.
+
+212
+00:14:24.264 --> 00:14:25.224
+Não, calma.
+
+213
+00:14:25.464 --> 00:14:28.304
+E aí, com isso eu faço o push pro remote.
+
+214
+00:14:28.944 --> 00:14:34.644
+E aí, quando eu faço o push pro remote, ele já aparece aqui.
+
+215
+00:14:35.704 --> 00:14:35.924
+Quer ver?
+
+216
+00:14:37.564 --> 00:14:39.064
+Pronto.
+
+217
+00:14:39.284 --> 00:14:40.124
+Já tem o PRD.
+
+218
+00:14:41.004 --> 00:14:43.044
+E aí eu tenho o PRD com teste.
+
+219
+00:14:44.324 --> 00:14:47.064
+Até aqui tudo bem?
+
+220
+00:14:48.884 --> 00:14:50.384
+Revisando.
+
+221
+00:14:50.884 --> 00:14:51.384
+Revisando.
+
+222
+00:14:52.184 --> 00:14:53.144
+Criei código.
+
+223
+00:14:54.048 --> 00:14:54.968
+Oxalá.
+
+224
+00:14:56.748 --> 00:14:59.308
+Não salvei.
+
+225
+00:14:59.948 --> 00:15:05.248
+Mas ele identifica que eu tenho uma mudança não salva.
+
+226
+00:15:08.028 --> 00:15:09.768
+Aí o que eu preciso fazer é salvar.
+
+227
+00:15:10.468 --> 00:15:14.448
+Eu posso tanto clicar aqui, como salvar.
+
+228
+00:15:14.448 --> 00:15:16.428
+todos, quanto dar Ctrl S.
+
+229
+00:15:16.548 --> 00:15:17.048
+Salvei.
+
+230
+00:15:17.928 --> 00:15:18.388
+Salvei.
+
+231
+00:15:19.008 --> 00:15:21.268
+Se eu entrar aqui,
+
+232
+00:15:23.276 --> 00:15:24.176
+Vai aparecer já,
+
+233
+00:15:25.076 --> 00:15:25.916
+porque está no meu computador.
+
+234
+00:15:26.016 --> 00:15:28.096
+Eu salvei no meu computador.
+
+235
+00:15:28.676 --> 00:15:36.696
+Agora, quando eu vejo isso aqui, do lado, é que eu vejo que tem.
+
+236
+00:15:36.696 --> 00:15:41.016
+uma mudança que eu fiz no meu computador, mas que não está conectada nas versões do Git.
+
+237
+00:15:42.076 --> 00:15:45.936
+Então, o Git precisa de saber que eu mudei.
+
+238
+00:15:46.833 --> 00:15:49.793
+E eu quero explicar pra ele por que eu mudei.
+
+239
+00:15:50.293 --> 00:15:52.693
+Se eu, por exemplo, escrevi errado aqui.
+
+240
+00:15:53.273 --> 00:15:53.833
+Salvei.
+
+241
+00:15:56.733 --> 00:15:59.773
+Oxalá, não era pra aparecer essa segunda linha.
+
+242
+00:16:00.813 --> 00:16:03.773
+E, por acaso, eu salvei no GitHub.
+
+243
+00:16:04.653 --> 00:16:10.393
+Então, faça o commit das mudanças não salvas.
+
+244
+00:16:10.933 --> 00:16:12.733
+Como é que eu sei que tem mudança não salva?
+
+245
+00:16:12.813 --> 00:16:14.953
+Quando tem qualquer número aqui.
+
+246
+00:16:16.618 --> 00:16:17.518
+no Source Control.
+
+247
+00:16:18.598 --> 00:16:20.678
+Vocês vão conseguir, as mudanças são essas.
+
+248
+00:16:21.878 --> 00:16:26.238
+E ele está dizendo M, é que esse arquivo PRD foi alterado.
+
+249
+00:16:26.698 --> 00:16:28.798
+E se eu clicar aqui, ele vai.
+
+250
+00:16:28.798 --> 00:16:30.538
+me mostrar o que eu adicionei.
+
+251
+00:16:33.738 --> 00:16:34.558
+Estão entendendo ou não?
+
+252
+00:16:36.018 --> 00:16:40.978
+E aí com isso, eu vou fazer, faça o comitê das mudanças não salvas.
+
+253
+00:16:42.285 --> 00:16:47.085
+E aí com isso ele já vai identificar que tem essa mudança aqui.
+
+254
+00:16:48.045 --> 00:16:51.485
+Ele viu que tem só commit.
+
+255
+00:16:52.385 --> 00:16:55.905
+E aí ele já gera a mensagem pra mim.
+
+256
+00:16:56.485 --> 00:16:59.985
+Aqui ele fala ó, eu atualizei o conteúdo do PRD.
+
+257
+00:17:01.825 --> 00:17:02.745
+Exatamente.
+
+258
+00:17:04.145 --> 00:17:05.465
+Sumiu.
+
+259
+00:17:06.365 --> 00:17:08.705
+É porque eu salvei no git local.
+
+260
+00:17:10.938 --> 00:17:16.338
+Se der algum problema, eu vou conseguir reverter essa mudança.
+
+261
+00:17:16.658 --> 00:17:18.498
+E eu vou saber o que eu estou revertendo.
+
+262
+00:17:19.178 --> 00:17:23.678
+Se eu criei projeto maravilhoso, salvei, estava funcionando perfeitamente.
+
+263
+00:17:24.198 --> 00:17:27.418
+Aí eu criei negócio quebrou o projeto inteiro, ficou tudo errado.
+
+264
+00:17:27.818 --> 00:17:31.078
+Mas eu salvei a versão certa, eu consigo voltar nela rapidinho.
+
+265
+00:17:32.538 --> 00:17:37.778
+Então, eu posso literalmente fazer assim, reverta.
+
+266
+00:17:37.778 --> 00:17:40.958
+a minha última mudança.
+
+267
+00:17:42.918 --> 00:17:47.118
+Ou reverta o meu último git, meu último commit.
+
+268
+00:17:47.898 --> 00:17:49.138
+E ele vai reverter.
+
+269
+00:17:49.958 --> 00:17:50.918
+E olha só o que vai acontecer.
+
+270
+00:17:52.278 --> 00:17:54.978
+Ele já me mostra o que ele apagou e reverteu.
+
+271
+00:17:56.018 --> 00:17:58.338
+Então eu consigo voltar para o teste sem problema.
+
+272
+00:18:01.091 --> 00:18:06.591
+E ele está mostrando aqui duas mudanças porque ele primeiro mostra eu sei o.
+
+273
+00:18:06.591 --> 00:18:09.991
+que eu adicionei e eu sei o que eu tirei.
+
+274
+00:18:11.391 --> 00:18:20.031
+Isso é muito importante que vocês entenderem porque o pessoal que fala em VibeCoding começa a construir os aplicativos, eu incluso,
+
+275
+00:18:20.211 --> 00:18:21.931
+todos inclusos, a gente começa a construir.
+
+276
+00:18:21.931 --> 00:18:27.571
+os aplicativos e às vezes está fazendo tanta coisa ao mesmo tempo, está com.
+
+277
+00:18:27.571 --> 00:18:31.615
+cinco abas de cloud trabalhando, E você.
+
+278
+00:18:31.615 --> 00:18:34.515
+não tem controle nenhum do que está sendo feito.
+
+279
+00:18:35.535 --> 00:18:36.575
+Com o Git você tem.
+
+280
+00:18:37.475 --> 00:18:41.435
+E você vai conseguir salvar o seu progresso.
+
+281
+00:18:41.995 --> 00:18:43.655
+Vai conseguir saber o que você mudou.
+
+282
+00:18:44.255 --> 00:18:46.675
+E conseguir reverter o que você não...
+
+283
+00:18:46.675 --> 00:18:48.455
+Começou a dar problema.
+
+284
+00:18:48.595 --> 00:18:51.375
+Nossa senhora, eu criei monte de funcionalidade aqui e deu problema.
+
+285
+00:18:52.355 --> 00:18:56.855
+Cara, tá tranquilo porque duas horas atrás eu salvei a versão que estava perfeita.
+
+286
+00:18:57.295 --> 00:18:59.975
+Eu consegui voltar e construir a funcionalidade do Git certo.
+
+287
+00:19:01.335 --> 00:19:02.295
+Isso é muito importante.
+
+288
+00:19:04.095 --> 00:19:04.935
+Alguém tá com dúvida?
+
+289
+00:19:06.015 --> 00:19:06.415
+Eu tô.
+
+290
+00:19:07.035 --> 00:19:12.195
+Não na sequência, mas não ficou claro a diferença entre o commit e o push.
+
+291
+00:19:12.435 --> 00:19:18.015
+Eu entendi que o commit ele salva localmente e o push ele salva no GitHub, ou não?
+
+292
+00:19:19.175 --> 00:19:19.735
+É isso aí.
+
+293
+00:19:21.415 --> 00:19:23.895
+O commit, o que é commit?
+
+294
+00:19:24.675 --> 00:19:28.495
+Você comitou, é como você se comprometeu com aquela versão.
+
+295
+00:19:29.583 --> 00:19:33.023
+Então, eu acabei de colocar...
+
+296
+00:19:33.023 --> 00:19:34.823
+Eu comitei...
+
+297
+00:19:34.823 --> 00:19:37.083
+Eu me comprometi com uma versão.
+
+298
+00:19:38.883 --> 00:19:41.003
+E eu posso, por exemplo...
+
+299
+00:19:41.003 --> 00:19:42.203
+Hoje eu vou fechar aqui.
+
+300
+00:19:43.003 --> 00:19:43.923
+Eu estou no PRD.
+
+301
+00:19:45.303 --> 00:19:47.783
+E eu posso...
+
+302
+00:19:47.783 --> 00:19:50.503
+Faça o commit das mudanças explicando o que aconteceu.
+
+303
+00:19:51.723 --> 00:19:56.583
+E ele vai fazer o commit agora.
+
+304
+00:19:56.583 --> 00:19:58.983
+do que não está salvo.
+
+305
+00:20:00.701 --> 00:20:02.001
+É porque eu tenho que salvar.
+
+306
+00:20:02.421 --> 00:20:05.021
+Ele não consegue saber que eu fiz.
+
+307
+00:20:05.021 --> 00:20:07.001
+uma mudança se eu não dar salvo.
+
+308
+00:20:07.301 --> 00:20:10.881
+Se eu salvar agora.
+
+309
+00:20:12.201 --> 00:20:13.521
+Eu acho que ele vai entender.
+
+310
+00:20:15.461 --> 00:20:17.141
+não, ele já está fazendo push.
+
+311
+00:20:17.681 --> 00:20:20.440
+Faça o commit das mudanças.
+
+312
+00:20:21.161 --> 00:20:23.380
+Porque tem uma mudança aqui.
+
+313
+00:20:25.181 --> 00:20:28.841
+Ele vai fazer o commit, ele vai salvar isso aqui localmente.
+
+314
+00:20:31.159 --> 00:20:33.280
+O PUSH, o que significa?
+
+315
+00:20:33.500 --> 00:20:36.699
+Eu vou dar PUSH, eu vou empurrar.
+
+316
+00:20:36.699 --> 00:20:41.380
+essa mudança pra nuvem.
+
+317
+00:20:42.040 --> 00:20:55.060
+Pra que se meu computador explodir ou se eu for começar o projeto de outro lugar, se eu quiser ter outra pessoa usando, se eu quiser usar de qualquer lugar e ter a versão salva, eu preciso de ter isso salvo na nuvem.
+
+318
+00:20:56.000 --> 00:20:58.159
+E aí eu faço PUSH.
+
+319
+00:20:59.038 --> 00:21:02.038
+Aqui não tem slags, e olha o que vai acontecer.
+
+320
+00:21:02.498 --> 00:21:05.458
+Quando eu fizer o push.
+
+321
+00:21:05.458 --> 00:21:06.598
+eu vou salvar lá fora.
+
+322
+00:21:07.958 --> 00:21:10.298
+Pra eu ficar tranquilo.
+
+323
+00:21:11.738 --> 00:21:13.038
+E olha o que vai acontecer.
+
+324
+00:21:15.643 --> 00:21:19.923
+E aí dentro do GitHub, como que você vê 4 commits.
+
+325
+00:21:20.283 --> 00:21:21.143
+Sim, foram 4.
+
+326
+00:21:22.123 --> 00:21:24.623
+E você vai conseguir ver que primeiro.
+
+327
+00:21:24.623 --> 00:21:30.483
+a gente colocou teste, depois a gente.
+
+328
+00:21:30.483 --> 00:21:33.483
+adicionou.
+
+329
+00:21:35.243 --> 00:21:40.903
+teste ochala, depois a gente tirou.
+
+330
+00:21:40.903 --> 00:21:43.383
+e voltou só pra teste.
+
+331
+00:21:45.191 --> 00:21:49.351
+E depois a gente adicionou o slugs.
+
+332
+00:21:50.051 --> 00:21:51.811
+Tá claro agora?
+
+333
+00:21:53.211 --> 00:21:56.851
+Commit ele pode estar na sua máquina ou na nuvem.
+
+334
+00:21:57.331 --> 00:21:59.491
+Pra estar na nuvem você tem que dar o push.
+
+335
+00:22:01.591 --> 00:22:03.991
+E pra salvar é Ctrl S né que diz?
+
+336
+00:22:04.471 --> 00:22:06.791
+Isso, no caso no Mac é Cmd.
+
+337
+00:22:06.791 --> 00:22:07.111
+S.
+
+338
+00:22:09.231 --> 00:22:11.671
+Ou, aqui dentro, se eu fizer.
+
+339
+00:22:11.671 --> 00:22:18.559
+uma mudança, por exemplo isso aqui, eu vejo em documentos eu sempre fico nessa aba aqui tá pessoal de documento você.
+
+340
+00:22:18.559 --> 00:22:21.039
+vai explorar os arquivos que você tem.
+
+341
+00:22:21.039 --> 00:22:27.319
+e aí com isso ele mostra o que não está salvo sempre que tem uma coisa não salva e você pode.
+
+342
+00:22:27.319 --> 00:22:30.769
+salvar aqui ele já salva Mas por.
+
+343
+00:22:30.769 --> 00:22:31.749
+padrão ele já salva.
+
+344
+00:22:32.749 --> 00:22:34.349
+Podem ficar tranquilos.
+
+345
+00:22:34.509 --> 00:22:37.309
+O cloud sempre cria files e ele salva.
+
+346
+00:22:37.509 --> 00:22:37.849
+Entende?
+
+347
+00:22:38.609 --> 00:22:39.989
+Já que você não vai escrever muita.
+
+348
+00:22:39.989 --> 00:22:42.969
+coisa, então você não precisa se preocupar.
+
+349
+00:22:43.529 --> 00:22:44.809
+Mas é claro que se você for.
+
+350
+00:22:44.809 --> 00:22:47.929
+escrever é só dar Cmd-S ou Ctrl-S.
+
+351
+00:22:47.929 --> 00:22:48.689
+que você vai salvar.
+
+352
+00:22:49.309 --> 00:22:50.489
+Ou clicar no botãozinho aqui.
+
+353
+00:22:50.549 --> 00:22:51.809
+O cloud já salva por padrão.
+
+354
+00:22:53.329 --> 00:22:55.000
+Até aqui estamos na mesma linha?

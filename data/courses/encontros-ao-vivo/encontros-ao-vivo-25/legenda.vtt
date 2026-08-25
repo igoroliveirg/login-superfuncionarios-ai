@@ -1,0 +1,1762 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.660
+caça e local, você não paga nada e ele vai funcionar para o seu código inteiro de texto.
+
+00:00:08.260 --> 00:00:12.660
+Esse código aí que está aí embaixo, basicamente,
+
+00:00:13.160 --> 00:00:18.760
+você vai instalar isso para poder permitir que o Cloud Code use esse QMD, seria isso?
+
+00:00:18.760 --> 00:00:23.040
+É, você vai instalar o QMD, que é o que está falando assim,
+
+00:00:23.040 --> 00:00:30.900
+e depois ele vai primeiro adicionar, vai se conectar com o seu arquivo,
+
+00:00:30.960 --> 00:00:33.080
+essa ferramenta vai se conectar com o seu repositório,
+
+00:00:34.560 --> 00:00:39.060
+e aí você vai rodar esse comando aqui, que é qmdupdate, qmdambit.
+
+00:00:39.160 --> 00:00:42.260
+O Cloud Code vai rodar para você, executar esses comandos,
+
+00:00:43.040 --> 00:00:46.220
+mas ele vai fazer a indexação toda do banco de dados.
+
+00:00:46.220 --> 00:00:50.060
+Aí depois sim disso, de indexar tudo, é como se ele processasse
+
+00:00:50.060 --> 00:00:52.100
+seu banco de dados de texto
+
+00:00:52.100 --> 00:00:54.340
+completo, aí você vai fazer
+
+00:00:54.340 --> 00:00:55.020
+o que você falou.
+
+00:00:56.300 --> 00:00:58.120
+Mandar o Cláudio usar o QMD,
+
+00:00:58.240 --> 00:00:58.640
+ele vai usar.
+
+00:01:00.020 --> 00:01:01.660
+Você pode colocar na memória, né?
+
+00:01:01.660 --> 00:01:03.960
+Para fazer buscas, utilize o QMD
+
+00:01:03.960 --> 00:01:05.880
+e ele vai usar por padrão também.
+
+00:01:06.720 --> 00:01:06.940
+Entendi.
+
+00:01:08.560 --> 00:01:09.420
+Foi claro?
+
+00:01:09.880 --> 00:01:10.400
+Sim.
+
+00:01:10.400 --> 00:01:11.120
+Boa.
+
+00:01:14.580 --> 00:01:17.420
+Sem o QMD
+
+00:01:17.420 --> 00:01:18.280
+já funciona bem,
+
+00:01:18.400 --> 00:01:19.200
+com o grepe,
+
+00:01:19.200 --> 00:01:22.200
+que é essa ferramenta que se usa para busca.
+
+00:01:22.960 --> 00:01:25.120
+Vocês já devem ter visto o Cloud Code usar,
+
+00:01:25.400 --> 00:01:28.840
+grep ou heap, grep.
+
+00:01:29.860 --> 00:01:32.240
+São duas ferramentas de busca,
+
+00:01:32.360 --> 00:01:35.040
+como se fosse o Ctrl F que a gente usa dentro do arquivo.
+
+00:01:35.180 --> 00:01:38.380
+Ctrl F para buscar um texto dentro de um PDF.
+
+00:01:39.440 --> 00:01:41.560
+É a mesma coisa aqui dentro do código.
+
+00:01:42.840 --> 00:01:44.800
+Pode falar, Alisson.
+
+00:01:49.200 --> 00:01:52.200
+Não sei se...
+
+00:01:53.760 --> 00:01:58.140
+Se não for assim, pode falar, Filipão, e falar, Vicky.
+
+00:01:58.440 --> 00:02:01.260
+Boa. Olha a queda dela, que ela só voltou.
+
+00:02:03.280 --> 00:02:04.460
+Não, é, pode falar.
+
+00:02:06.360 --> 00:02:08.000
+Desculpa, não vou conseguir falar agora.
+
+00:02:08.580 --> 00:02:09.020
+Tranquilo.
+
+00:02:09.080 --> 00:02:09.980
+Tranquilo, tranquilo.
+
+00:02:10.500 --> 00:02:16.160
+Irmão, só uma dúvida realmente sobre a forma com que a obsidian é alimentada.
+
+00:02:16.160 --> 00:02:19.140
+esse monte de arquivos
+
+00:02:19.140 --> 00:02:21.160
+são arquivos que você atinge no seu computador?
+
+00:02:21.700 --> 00:02:21.900
+não
+
+00:02:21.900 --> 00:02:23.840
+não necessariamente?
+
+00:02:24.260 --> 00:02:24.720
+não, não, não
+
+00:02:24.720 --> 00:02:27.680
+95% não
+
+00:02:27.680 --> 00:02:31.440
+você salva dentro do Obsidian
+
+00:02:31.440 --> 00:02:33.620
+ele não é uma interface de visualização
+
+00:02:33.620 --> 00:02:34.480
+eu salvo
+
+00:02:34.480 --> 00:02:36.880
+eu vou dar um exemplo aqui
+
+00:02:36.880 --> 00:02:37.840
+então
+
+00:02:37.840 --> 00:02:41.620
+isso aqui é o meu repositório
+
+00:02:41.620 --> 00:02:45.300
+então é uma pasta dentro do meu computador
+
+00:02:45.300 --> 00:02:45.900
+certo?
+
+00:02:46.160 --> 00:02:50.080
+Eu uso essa pasta como minha base de conhecimento,
+
+00:02:50.180 --> 00:02:51.940
+mas é como se fosse um projeto que você tenha.
+
+00:02:53.800 --> 00:02:54.440
+Entendi.
+
+00:02:54.440 --> 00:03:00.520
+E aí eu criei, suponhamos que vocês tenham uma skill
+
+00:03:00.520 --> 00:03:07.380
+de salvar um artigo do Twitter ou uma página da web.
+
+00:03:11.140 --> 00:03:13.840
+E aí você vai, ou uma extensão que vai estar conectada,
+
+00:03:13.840 --> 00:03:20.240
+Vamos supor que você abriu o Cloud Code nesse projeto do VS Code.
+
+00:03:21.420 --> 00:03:31.240
+E aí você vai simplesmente mandar o link lá e o Cloud Code vai usar a sua skill para extrair e transformar em um arquivo de texto aquela página da internet.
+
+00:03:32.800 --> 00:03:33.400
+Exemplo.
+
+00:03:34.800 --> 00:03:37.640
+Então, eu faço isso, mas com tudo.
+
+00:03:37.780 --> 00:03:42.280
+Então, por exemplo, eu pego uma aula, transcrevo e coloco a transcrição.
+
+00:03:42.280 --> 00:03:49.480
+E aí isso vai tornando, quer dizer, vai construindo minha base de conhecimento.
+
+00:03:49.600 --> 00:03:54.200
+Eu posso exportar uma conversa do WhatsApp e processá-la com o Cloud Code.
+
+00:03:54.320 --> 00:03:59.480
+Então, olha, me ajuda a processar essa conversa, separe por dia ou por semana ou por acontecimentos
+
+00:03:59.480 --> 00:04:04.440
+e vamos criar uma pasta só para essa conversa do WhatsApp aqui.
+
+00:04:04.620 --> 00:04:06.280
+Ele vai processar...
+
+00:04:06.820 --> 00:04:08.460
+Travei?
+
+00:04:09.820 --> 00:04:10.320
+Não, não.
+
+00:04:10.320 --> 00:04:13.880
+Ele vai processar essa conversa inteira para você
+
+00:04:13.880 --> 00:04:15.700
+E vai criar arquivos
+
+00:04:15.700 --> 00:04:17.520
+Por exemplo, acontecimentos
+
+00:04:17.520 --> 00:04:18.800
+Com a conversa com o Felipe
+
+00:04:18.800 --> 00:04:21.160
+Lugares, fotos
+
+00:04:21.160 --> 00:04:22.580
+Que seja áudios
+
+00:04:22.580 --> 00:04:26.040
+E aí isso vai salvar dentro do seu repositório
+
+00:04:26.040 --> 00:04:27.640
+Como se fosse um projeto dentro do seu computador
+
+00:04:27.640 --> 00:04:29.960
+E isso já vai estar sincronizado com o GitHub
+
+00:04:29.960 --> 00:04:31.740
+E também com o seu Obsidian
+
+00:04:31.740 --> 00:04:33.560
+Então
+
+00:04:33.560 --> 00:04:36.300
+Para mim eu uso o GitHub
+
+00:04:36.300 --> 00:04:38.960
+Como a ponte de sincronizar tudo
+
+00:04:38.960 --> 00:04:41.640
+então eu faço
+
+00:04:41.640 --> 00:04:44.000
+no meu projeto, sincronizo
+
+00:04:44.000 --> 00:04:46.420
+e eu posso usar de qualquer lugar
+
+00:04:46.420 --> 00:04:49.620
+de forma efetiva
+
+00:04:49.620 --> 00:04:53.900
+é uma interface
+
+00:04:53.900 --> 00:04:56.260
+de armazenamento
+
+00:04:56.260 --> 00:04:57.700
+de pastas e informações
+
+00:04:57.700 --> 00:05:00.180
+que dá salva dentro do seu computador
+
+00:05:00.180 --> 00:05:01.540
+como no seu diretório do computador
+
+00:05:01.540 --> 00:05:04.100
+isso, só que não vai ficar
+
+00:05:04.100 --> 00:05:05.060
+só no meu computador
+
+00:05:05.060 --> 00:05:05.500
+porque
+
+00:05:05.500 --> 00:05:07.420
+exatamente
+
+00:05:07.420 --> 00:05:09.720
+Boa, Brava
+
+00:05:09.720 --> 00:05:12.740
+Antes dessa pergunta
+
+00:05:12.740 --> 00:05:14.660
+No início era a minha também
+
+00:05:14.660 --> 00:05:16.020
+Então assim, por exemplo
+
+00:05:16.020 --> 00:05:18.740
+Material que a gente hoje salva no Drive
+
+00:05:18.740 --> 00:05:19.920
+Direciona para o Drive
+
+00:05:19.920 --> 00:05:21.920
+Ao invés de ir para lá, você puxa aqui
+
+00:05:21.920 --> 00:05:24.140
+Esqueci o nome da ferramenta de novo
+
+00:05:24.140 --> 00:05:26.060
+Mas eu sei qual que é agora, só esqueci o nome
+
+00:05:26.060 --> 00:05:28.140
+E aí você deixa aqui
+
+00:05:28.140 --> 00:05:29.920
+E dela você já puxa para o GitHub
+
+00:05:29.920 --> 00:05:32.120
+E aí esse processo de levar para o GitHub
+
+00:05:32.120 --> 00:05:34.460
+Você faz direto nela ou vai pelo Cloud Code?
+
+00:05:34.780 --> 00:05:36.600
+Não, vou pelo Cloud Code 100%
+
+00:05:37.440 --> 00:05:40.440
+A ingestão de qualquer documento, que é isso aqui,
+
+00:05:41.300 --> 00:05:44.120
+o que você falou de Drive?
+
+00:05:44.780 --> 00:05:46.420
+O Drive seria exatamente isso aqui.
+
+00:05:47.080 --> 00:05:48.140
+Recursos cruz.
+
+00:05:49.640 --> 00:05:54.020
+Você que vai determinar quais são os recursos que têm que ser processados
+
+00:05:54.020 --> 00:05:55.560
+para o seu conhecimento.
+
+00:05:57.300 --> 00:06:01.000
+Então, pode ser um artigo, pode ser um arquivo,
+
+00:06:01.000 --> 00:06:05.500
+pode ser um repositório, podem ser imagens,
+
+00:06:05.500 --> 00:06:09.500
+Pode ser um texto PDF, um arquivo, o que você quiser.
+
+00:06:09.960 --> 00:06:11.840
+Igual você falou, pode ser um drive inteiro.
+
+00:06:13.180 --> 00:06:17.120
+Sei que vai ter que compilar ou escolher inicialmente.
+
+00:06:17.620 --> 00:06:20.360
+Pode fazer de forma automática, pegar o drive inteiro.
+
+00:06:20.520 --> 00:06:25.220
+Pode, mas pode pegar todas as transcrições no Fireflies, por exemplo,
+
+00:06:25.400 --> 00:06:27.440
+e fazer essa ingestão de forma automática.
+
+00:06:27.580 --> 00:06:28.180
+Pode, né?
+
+00:06:28.320 --> 00:06:32.860
+Eu costumo fazer de forma mais demorada porque eu quero ter um resultado bom.
+
+00:06:32.860 --> 00:06:38.240
+Então eu reviso pelo menos umas três para depois deixar automático.
+
+00:06:38.240 --> 00:07:02.757
+Mas voc vai processar para que se tenha a cria de folders de conceitos E toda vez que voc trouxer um arquivo novo vai ter um processo para ele atualizar Ah uma nova pessoa Ah uma correla com uma pessoa que j existe
+
+00:07:03.437 --> 00:07:04.697
+Ah, é um processo novo.
+
+00:07:05.237 --> 00:07:06.817
+Ah, isso tem a ver com tal setor.
+
+00:07:06.817 --> 00:07:10.737
+Ah, isso aqui tem a ver com, suponhamos,
+
+00:07:10.857 --> 00:07:20.197
+isso a LLM que vai fazer com a sua parte que seria.
+
+00:07:20.197 --> 00:07:28.577
+consumir e ver esse processo criando e também adequar.
+
+00:07:28.697 --> 00:07:34.217
+Então, por exemplo, você vê que a LLM criou ou processou 10 calls de venda, suponhamos.
+
+00:07:35.877 --> 00:07:39.617
+E aí você viu que ficou muito bom, só que faltou uma informação,
+
+00:07:39.617 --> 00:07:45.557
+que ela não extraiu qual foi o produto ofertado e se teve oferta nessa call de vendas.
+
+00:07:45.557 --> 00:07:50.677
+e aí você vai falar, nossa, eu vi que teve essa falha
+
+00:07:50.677 --> 00:07:56.717
+e eu preciso de ter uma tag só para as calls que tiveram venda
+
+00:07:56.717 --> 00:07:58.657
+ou que eu ofertei um produto.
+
+00:07:59.917 --> 00:08:03.777
+Então você vai ter que criar realmente essa convenção
+
+00:08:03.777 --> 00:08:10.757
+e aí ele vai ter o index com quais calls tiveram venda ou não.
+
+00:08:10.757 --> 00:08:16.757
+Ele vai criar, vai analisar as calls de novo e vai classificar uma tag.
+
+00:08:16.977 --> 00:08:20.397
+Suponhamos, nessa call aqui teve venda.
+
+00:08:20.757 --> 00:08:24.117
+E aí você vai ter o índex com calls que tiveram venda.
+
+00:08:25.277 --> 00:08:33.157
+Então, quando você perguntar quais são as objeções em calls que a gente não tem venda,
+
+00:08:33.777 --> 00:08:34.417
+ele vai conseguir.
+
+00:08:34.417 --> 00:08:43.377
+Então, eu pego o material bruto, eu processo eles com o Cloud Code.
+
+00:08:43.777 --> 00:08:47.817
+O Cloud Code vai processar esse material bruto e vai organizar ele,
+
+00:08:48.657 --> 00:08:53.757
+criar as entidades, os conceitos, as correlações.
+
+00:08:54.597 --> 00:09:00.377
+E depois eu vou interagindo com isso e melhorando isso
+
+00:09:00.377 --> 00:09:03.077
+para um processo que quando eu colocar uma nova Call de Vendas,
+
+00:09:03.077 --> 00:09:04.937
+ele já vai
+
+00:09:04.937 --> 00:09:07.637
+no processo de ingestão
+
+00:09:07.637 --> 00:09:09.017
+que eu preciso
+
+00:09:09.017 --> 00:09:10.917
+não sei se ficou claro
+
+00:09:10.917 --> 00:09:13.457
+e para usar de forma prática
+
+00:09:13.457 --> 00:09:15.017
+Lucas, igual esse exemplo que você trouxe
+
+00:09:15.017 --> 00:09:17.097
+me diga que dá calça
+
+00:09:17.097 --> 00:09:18.777
+quais são as objeções
+
+00:09:18.777 --> 00:09:20.317
+isso você utiliza
+
+00:09:20.317 --> 00:09:24.057
+o Obsidian combinado com o Cloud Code
+
+00:09:24.057 --> 00:09:26.017
+ou nele você já consegue fazer a busca
+
+00:09:26.017 --> 00:09:29.177
+eu uso
+
+00:09:29.177 --> 00:09:30.457
+o Cloud
+
+00:09:30.457 --> 00:09:31.577
+eu Lucas
+
+00:09:31.577 --> 00:09:34.017
+eu uso 100%
+
+00:09:34.017 --> 00:09:35.437
+cloud code
+
+00:09:35.437 --> 00:09:38.357
+ou codex, o agente de código
+
+00:09:38.357 --> 00:09:39.837
+dentro do meu repositório
+
+00:09:39.837 --> 00:09:42.277
+mas eu quero
+
+00:09:42.277 --> 00:09:43.497
+explorar, utilizar
+
+00:09:43.497 --> 00:09:45.157
+eu uso o Obsidian só como
+
+00:09:45.157 --> 00:09:47.537
+um visualizador hoje
+
+00:09:47.537 --> 00:09:49.477
+eu quero melhorar isso
+
+00:09:49.477 --> 00:09:51.617
+eu quero aprender sobre isso também
+
+00:09:51.617 --> 00:09:55.717
+mas o conceito é o mesmo
+
+00:09:55.717 --> 00:09:56.137
+sabe?
+
+00:09:57.137 --> 00:09:57.397
+tipo
+
+00:09:57.397 --> 00:10:00.257
+eu já tenho
+
+00:10:00.257 --> 00:10:02.277
+o pedaço dos dois mundos.
+
+00:10:02.437 --> 00:10:04.377
+Eu já tenho a memória, eu já tenho
+
+00:10:04.377 --> 00:10:06.477
+as skills, eu já tenho o QMD
+
+00:10:06.477 --> 00:10:08.537
+e sou eu
+
+00:10:08.537 --> 00:10:10.497
+a pessoa que escreve tudo, que organiza
+
+00:10:10.497 --> 00:10:12.677
+os index. A proposta
+
+00:10:12.677 --> 00:10:13.117
+que
+
+00:10:13.117 --> 00:10:16.417
+vocês vão conseguir aplicar
+
+00:10:16.417 --> 00:10:18.677
+é justamente de que
+
+00:10:18.677 --> 00:10:22.177
+o Cloud Code,
+
+00:10:22.317 --> 00:10:23.817
+no caso a LLM,
+
+00:10:25.337 --> 00:10:28.577
+faça isso de forma um pouco mais automática.
+
+00:10:30.257 --> 00:10:33.857
+Porque hoje eu faço tudo guiado manualmente.
+
+00:10:35.597 --> 00:10:36.817
+Basicamente, eu acho que eu entendi.
+
+00:10:36.997 --> 00:10:39.997
+Basicamente, Vic, o Cloud Code, você vai anotando no seu caderno,
+
+00:10:40.077 --> 00:10:40.737
+tudo aleatório.
+
+00:10:40.817 --> 00:10:42.357
+Uma página aqui, outra página ali.
+
+00:10:42.817 --> 00:10:45.217
+Quando você usa Obsidian, é como se você tivesse um livro mesmo.
+
+00:10:45.597 --> 00:10:47.057
+Ele organiza tudo bonitinho.
+
+00:10:47.177 --> 00:10:48.777
+Então, você sabe onde procurar as coisas.
+
+00:10:49.177 --> 00:10:51.057
+Como se fosse um bloco de notas organizado.
+
+00:10:51.977 --> 00:10:52.657
+É o que eu entendi.
+
+00:10:52.817 --> 00:10:56.197
+É, assim, isso já vai estar no VS Code, né?
+
+00:10:57.437 --> 00:10:58.317
+Então, Obsidian...
+
+00:10:58.317 --> 00:10:59.337
+É mais friendly, né?
+
+00:10:59.337 --> 00:10:59.837
+Para ver.
+
+00:10:59.837 --> 00:11:01.517
+Exatamente, é isso aí
+
+00:11:01.517 --> 00:11:02.717
+Exatamente
+
+00:11:02.717 --> 00:11:04.737
+E assim, tem algumas skills
+
+00:11:04.737 --> 00:11:06.697
+E que o Obsidian tem
+
+00:11:06.697 --> 00:11:09.037
+E ele já tem um mecanismo de busca
+
+00:11:09.037 --> 00:11:10.017
+Como vocês viram aqui
+
+00:11:10.017 --> 00:11:11.897
+O gráfico de correlações
+
+00:11:11.897 --> 00:11:13.497
+Ele já funciona muito bem com isso
+
+00:11:13.497 --> 00:11:17.277
+Ele vai potencializar a eficiência
+
+00:11:17.277 --> 00:11:18.077
+Do sistema
+
+00:11:18.077 --> 00:11:21.117
+Mas a ideia aqui
+
+00:11:21.117 --> 00:11:22.837
+É uma Wikipedia sua
+
+00:11:22.837 --> 00:11:25.297
+Eu estava mostrando isso aqui
+
+00:11:25.297 --> 00:11:26.457
+Antes de vocês entrarem
+
+00:11:26.457 --> 00:11:28.597
+Em que a gente teria o Index
+
+00:11:28.597 --> 00:11:31.077
+a gente teria backlinks
+
+00:11:31.077 --> 00:11:33.417
+como se fosse links
+
+00:11:33.417 --> 00:11:34.977
+dentro de arquivos
+
+00:11:34.977 --> 00:11:37.097
+e aí ia ter
+
+00:11:37.097 --> 00:11:41.597
+os dados, eles vão ser criados
+
+00:11:41.597 --> 00:11:43.277
+ao longo do tempo, se você trabalha com
+
+00:11:43.277 --> 00:11:45.357
+ligação de venda, você vai ter
+
+00:11:45.357 --> 00:11:47.477
+pastas diferentes de alguém
+
+00:11:47.477 --> 00:11:48.337
+que trabalha com
+
+00:11:48.337 --> 00:11:51.477
+sucesso do cliente, se você quer fazer
+
+00:11:51.477 --> 00:11:53.377
+uma pessoal sua, não vai ter
+
+00:11:53.377 --> 00:11:54.237
+nada a ver com
+
+00:11:54.237 --> 00:11:57.317
+alguém que está criando para a empresa
+
+00:11:57.317 --> 00:12:02.317
+Então, isso você vai criar as suas pastas dos seus domínios.
+
+00:12:04.737 --> 00:12:07.777
+E aí, é esse arquivo aqui.
+
+00:12:08.317 --> 00:12:17.217
+Primeiro, em gestão, eu posso colocar um artigo, uma página da web, uma conversa de WhatsApp, o que for.
+
+00:12:18.857 --> 00:12:20.037
+Absorva esse conhecimento.
+
+00:12:20.037 --> 00:12:27.457
+então o Cloud Code ou um workflow que você tiver, ele vai ler, vai entender o significado,
+
+00:12:27.537 --> 00:12:29.877
+vai integrar isso dentro do seu conhecimento.
+
+00:12:30.637 --> 00:12:33.297
+Se precisar de criar uma pasta, ele vai criar só para aquilo.
+
+00:12:33.837 --> 00:12:36.097
+Se precisar de criar só um arquivo, ele vai.
+
+00:12:37.577 --> 00:12:43.477
+Vai lidar com você ou lidar com ele mesmo para raciocinar, né?
+
+00:12:43.577 --> 00:12:48.777
+Assim, cara, esse arquivo aqui de call de vendas, como é que ele funciona?
+
+00:12:48.777 --> 00:12:52.117
+ele já tem alguma coisa
+
+00:12:52.117 --> 00:12:53.837
+na nossa wikipedia aqui dentro
+
+00:12:53.837 --> 00:12:54.697
+sobre isso
+
+00:12:54.697 --> 00:12:57.937
+e aí ele vai ter algumas perguntas
+
+00:12:57.937 --> 00:12:59.777
+vai quebrar
+
+00:12:59.777 --> 00:13:01.457
+e vai adicionar
+
+00:13:01.457 --> 00:13:01.917
+então
+
+00:13:01.917 --> 00:13:05.957
+é mais ou menos isso
+
+00:13:05.957 --> 00:13:07.257
+é um sistema que
+
+00:13:07.257 --> 00:13:09.517
+vocês vão ver aqui que é bem simples
+
+00:13:09.517 --> 00:13:10.757
+de fazer
+
+00:13:10.757 --> 00:13:13.717
+eu estou pensando de começar
+
+00:13:13.717 --> 00:13:16.057
+um novo limpíssimo
+
+00:13:16.057 --> 00:13:17.757
+porque esse meu aqui está gigantesco
+
+00:13:17.757 --> 00:13:20.077
+para ficar muito mais...
+
+00:13:20.077 --> 00:13:21.757
+Vamos olhar para esse processo aí, então, viu?
+
+00:13:22.157 --> 00:13:24.337
+Porque essa organização já está muito boa.
+
+00:13:25.097 --> 00:13:27.797
+Não, isso aqui vai ficar muito mais.
+
+00:13:28.137 --> 00:13:30.477
+Vocês vão ficar assustados com o que vocês vão construir
+
+00:13:30.477 --> 00:13:33.357
+com esse processo aqui que estou compartilhando,
+
+00:13:33.457 --> 00:13:38.817
+porque ele já tem toda a documentação da ingestão.
+
+00:13:40.497 --> 00:13:45.317
+Então, já tem aqui como que cada entrada vai virar um arquivo
+
+00:13:45.317 --> 00:13:47.037
+com data e o ID.
+
+00:13:47.757 --> 00:14:00.434
+com uma formata qual foi o tempo o que uma nota um texto uma mensagem de texto um e e as tags
+
+00:14:02.714 --> 00:14:11.354
+E aí, assim, isso aqui é um pouco mais complexo, mas o ponto é que eu estou querendo chegar nisso aqui.
+
+00:14:11.354 --> 00:14:17.614
+é o... cadê?
+
+00:14:20.914 --> 00:14:22.354
+cadê? cadê? cadê? cadê?
+
+00:14:23.354 --> 00:14:24.354
+aqui, ó
+
+00:14:24.354 --> 00:14:30.174
+pessoas, projetos, lugares, eventos, empresas
+
+00:14:30.174 --> 00:14:32.814
+ou empresas que você tem
+
+00:14:32.814 --> 00:14:33.614
+valeu, Daniel
+
+00:14:33.614 --> 00:14:37.314
+grupo 2
+
+00:14:37.314 --> 00:14:40.174
+são comuns, né? que você vai poder usar
+
+00:14:40.174 --> 00:14:47.174
+filosofia de vida ou filosofia de trabalho, padrões seus para o agente sempre adicionar,
+
+00:14:47.894 --> 00:14:50.754
+tensões, se são situações que estão em aberto.
+
+00:14:52.094 --> 00:14:53.914
+Enfim, isso aqui são sugestões.
+
+00:14:55.514 --> 00:15:00.854
+E aqui tem as descrições que vocês vão poder já se inspirar.
+
+00:15:01.974 --> 00:15:03.814
+O índex, como é que ele funciona.
+
+00:15:05.254 --> 00:15:07.054
+O QMD, que já vai funcionar.
+
+00:15:07.054 --> 00:15:10.634
+E a ideia que o Paulo que já usa, por exemplo, o Penclor,
+
+00:15:11.254 --> 00:15:12.874
+ou o Greg também, que já usa,
+
+00:15:13.454 --> 00:15:16.754
+você vai conseguir já ter um workflow
+
+00:15:16.754 --> 00:15:19.574
+para tudo que você adicionar na sua base de conhecimento.
+
+00:15:19.734 --> 00:15:25.654
+Então, de manhã, ele vai fazer uma revisão do que foi adicionado.
+
+00:15:25.994 --> 00:15:28.314
+O que a gente falou de sonhar é isso,
+
+00:15:28.574 --> 00:15:30.194
+ver os arquivos que foram adicionados,
+
+00:15:30.254 --> 00:15:32.954
+o que aconteceu no dia, na teoria.
+
+00:15:33.954 --> 00:15:36.534
+E, a partir disso, criar novas conexões
+
+00:15:36.534 --> 00:15:43.154
+ou rever alguma tag, ou ver uma contradição entre dois conceitos no seu banco de dados.
+
+00:15:44.854 --> 00:15:47.454
+E aí tem esses comandos aqui.
+
+00:15:47.714 --> 00:15:50.154
+Então, isso aqui já está pronto para vocês usarem.
+
+00:15:51.074 --> 00:15:58.214
+Para converter dados brutos em entradas dentro do seu conhecimento,
+
+00:16:01.254 --> 00:16:04.354
+compilar entradas brutas que você fez,
+
+00:16:04.354 --> 00:16:09.514
+como você pode fazer perguntas para a sua base de dados
+
+00:16:09.514 --> 00:16:13.874
+como você pode auditar ou enriquecer um artigo
+
+00:16:13.874 --> 00:16:15.834
+tudo isso aqui já está pronto para usar
+
+00:16:15.834 --> 00:16:17.714
+ficou bem interessante
+
+00:16:17.714 --> 00:16:23.554
+que é o que eu estava mostrando antes de vocês entrarem
+
+00:16:23.554 --> 00:16:26.474
+que esse amigo aqui fez
+
+00:16:26.474 --> 00:16:33.934
+pronto, vocês estão vendo né
+
+00:16:33.934 --> 00:16:36.694
+até isso aqui
+
+00:16:36.694 --> 00:16:38.074
+é justamente
+
+00:16:38.074 --> 00:16:40.374
+o que a gente estava falando mais cedo
+
+00:16:40.374 --> 00:16:42.294
+esse cara só fez uma interface
+
+00:16:42.294 --> 00:16:43.574
+para o que seria
+
+00:16:43.574 --> 00:16:45.974
+o banco de dados dele
+
+00:16:45.974 --> 00:16:48.114
+que eu achei bem interessante
+
+00:16:48.114 --> 00:16:48.614
+inclusive
+
+00:16:48.614 --> 00:16:51.994
+mas eu vou passando aqui
+
+00:16:51.994 --> 00:16:54.674
+ele pegou o conceito
+
+00:16:54.674 --> 00:16:57.374
+e olha que legal
+
+00:16:57.374 --> 00:16:59.774
+as empresas
+
+00:16:59.774 --> 00:17:01.874
+tem todas as empresas aqui
+
+00:17:01.874 --> 00:17:03.634
+conceitos
+
+00:17:03.634 --> 00:17:04.954
+audiências
+
+00:17:04.954 --> 00:17:09.594
+os amigos dele, por exemplo
+
+00:17:09.594 --> 00:17:10.454
+é uma pessoa
+
+00:17:10.454 --> 00:17:13.334
+esse aqui é o que a pessoa é?
+
+00:17:13.494 --> 00:17:15.634
+não, é o que a pessoa significa para ele
+
+00:17:15.634 --> 00:17:17.314
+entende?
+
+00:17:18.174 --> 00:17:20.014
+então tem uma definição
+
+00:17:20.014 --> 00:17:21.554
+bem interessante, já pegou por exemplo
+
+00:17:21.554 --> 00:17:23.274
+uma conversa inteira do whatsapp dele
+
+00:17:23.274 --> 00:17:25.054
+já criou aqui, como que começou
+
+00:17:25.054 --> 00:17:27.274
+como que desenvolveu
+
+00:17:27.274 --> 00:17:29.134
+e aí se o
+
+00:17:29.134 --> 00:17:31.234
+cloud vai conseguir consultar isso aqui
+
+00:17:31.234 --> 00:17:32.194
+wiki query
+
+00:17:32.194 --> 00:17:36.174
+que é usar uma pesquisa no seu próprio banco de dados.
+
+00:17:38.054 --> 00:17:41.094
+E ele vai conseguir usar o índex, igual a gente falou,
+
+00:17:43.714 --> 00:17:50.714
+ler as files necessárias e vai responder.
+
+00:17:50.714 --> 00:17:55.114
+Então, de forma muito efetiva e sem gastar muito token.
+
+00:17:55.934 --> 00:17:57.174
+Nossa, isso é fantástico.
+
+00:17:58.034 --> 00:18:00.634
+Lucas, desculpa, não levantei a mão.
+
+00:18:00.634 --> 00:18:04.314
+eu estava pensando para o Claudio
+
+00:18:04.314 --> 00:18:06.074
+que é advogado, colocar ali
+
+00:18:06.074 --> 00:18:08.214
+as legislações todas pertinentes
+
+00:18:08.214 --> 00:18:10.434
+os casos que ele já analisou
+
+00:18:10.434 --> 00:18:12.394
+todos os clientes que ele teve
+
+00:18:12.394 --> 00:18:14.314
+nossa, isso é uma ferramentíssima
+
+00:18:15.154 --> 00:18:16.674
+imagine exportar
+
+00:18:16.674 --> 00:18:17.914
+todas as conversas do WhatsApp
+
+00:18:17.914 --> 00:18:20.234
+e processar elas porque é um dado dele
+
+00:18:20.234 --> 00:18:22.014
+como que exporta?
+
+00:18:22.094 --> 00:18:23.354
+desculpa, ignorância
+
+00:18:23.354 --> 00:18:25.454
+em configurações
+
+00:18:25.454 --> 00:18:28.234
+claro, ele pode conectar numa API
+
+00:18:28.234 --> 00:18:29.914
+e exportar, mas eu prefiro fazer isso aqui
+
+00:18:29.914 --> 00:18:32.034
+no próprio WhatsApp mesmo. Vai em configurações
+
+00:18:32.034 --> 00:18:36.014
+e exportar as conversas que teve com o chat
+
+00:18:36.014 --> 00:18:36.694
+GPT também.
+
+00:18:37.734 --> 00:18:39.514
+Se vocês não fizeram isso, eu deveria.
+
+00:18:39.914 --> 00:18:41.554
+Ah, não. Se é só pelo WhatsApp,
+
+00:18:41.934 --> 00:18:43.674
+eu olho, não preciso explicar.
+
+00:18:45.134 --> 00:18:45.714
+Mas é
+
+00:18:45.714 --> 00:18:47.914
+storage, aí você pode só...
+
+00:18:48.734 --> 00:18:49.634
+Storage, não.
+
+00:18:50.094 --> 00:18:50.514
+Desculpa.
+
+00:18:52.894 --> 00:18:53.454
+Chats
+
+00:18:53.454 --> 00:18:55.194
+e
+
+00:18:55.194 --> 00:18:59.314
+exportar chat.
+
+00:18:59.314 --> 00:18:59.734
+Aqui, ó.
+
+00:18:59.914 --> 00:19:03.854
+Aí você vai selecionar e exportar.
+
+00:19:03.974 --> 00:19:06.874
+Só uma última coisinha.
+
+00:19:07.294 --> 00:19:10.614
+Então, você tem um diretório com várias pastas, é isso?
+
+00:19:11.234 --> 00:19:13.874
+É, pensa que fosse um projeto do GitHub,
+
+00:19:13.874 --> 00:19:18.894
+que fosse, suponhamos, Larissa Wiki.
+
+00:19:19.434 --> 00:19:20.294
+Wiki Larissa.
+
+00:19:21.714 --> 00:19:26.654
+E lá dentro você vai ter, igual essa estrutura aqui,
+
+00:19:26.654 --> 00:19:28.474
+só para ficar claro também
+
+00:19:28.474 --> 00:19:30.054
+que aí vai ficar bem
+
+00:19:30.054 --> 00:19:33.934
+acho que todo mundo deve estar se perguntando isso
+
+00:19:33.934 --> 00:19:35.734
+que é justamente isso aqui
+
+00:19:35.734 --> 00:19:43.654
+e o QMD é só nesse projeto
+
+00:19:43.654 --> 00:19:48.614
+é, o QMD vai ser no Wiki Larissa inteiro
+
+00:19:48.614 --> 00:19:52.774
+mas você pode instalar e usar em qualquer repositório
+
+00:19:52.774 --> 00:19:53.514
+da mesma forma
+
+00:19:53.514 --> 00:19:55.194
+qual que é o ponto?
+
+00:19:55.194 --> 00:19:56.794
+você vai ter
+
+00:19:56.794 --> 00:19:58.714
+o seu projeto
+
+00:19:58.714 --> 00:20:01.274
+aí você vai ter o índex
+
+00:20:01.274 --> 00:20:01.974
+master
+
+00:20:01.974 --> 00:20:04.074
+e aí você vai ter
+
+00:20:04.074 --> 00:20:05.934
+as subpastas
+
+00:20:05.934 --> 00:20:08.634
+e aí tem as sugestões aqui de subpastas
+
+00:20:08.634 --> 00:20:09.694
+que você pode ter
+
+00:20:09.694 --> 00:20:12.494
+que normalmente se tem
+
+00:20:12.494 --> 00:20:14.374
+por exemplo
+
+00:20:14.374 --> 00:20:16.634
+grupo mídia, grupo trabalho
+
+00:20:16.634 --> 00:20:18.974
+grupo narrativa, grupo vida pessoal
+
+00:20:18.974 --> 00:20:19.854
+grupo core
+
+00:20:19.854 --> 00:20:22.994
+então você pode ter
+
+00:20:22.994 --> 00:20:25.054
+a pasta core
+
+00:20:25.054 --> 00:20:27.814
+Aí lá dentro vai ter pessoas, projetos
+
+00:20:27.814 --> 00:20:30.054
+Dessa forma
+
+00:20:30.054 --> 00:20:33.354
+E vai ter na raiz do repositório
+
+00:20:33.354 --> 00:20:34.814
+O índex geral
+
+00:20:34.814 --> 00:20:37.374
+Da mesma forma que aqui
+
+00:20:37.374 --> 00:20:39.774
+Vou dar um exemplo da Valtorta
+
+00:20:39.774 --> 00:20:41.434
+Porque está bem organizadinho
+
+00:20:41.434 --> 00:20:53.391
+Olha s Ou do Ormose Tem muita gente que conhece o Ormose Ent deixa eu pegar o Ormose para mudar um pouco Cad
+
+00:20:54.551 --> 00:20:55.051
+Offer.
+
+00:20:55.751 --> 00:20:56.151
+Offer.
+
+00:20:56.691 --> 00:20:57.211
+Olha só.
+
+00:20:57.331 --> 00:20:57.971
+Tem o index.
+
+00:20:58.171 --> 00:20:59.591
+É igualzinho eu falei com vocês.
+
+00:20:59.951 --> 00:21:00.311
+Olha só.
+
+00:21:00.311 --> 00:21:05.091
+Então, tem aqui os capítulos, títulos, sessão.
+
+00:21:06.071 --> 00:21:07.051
+Então, tem tudo aqui.
+
+00:21:08.611 --> 00:21:11.231
+E aí, eu tenho todos os capítulos.
+
+00:21:11.231 --> 00:21:18.431
+e eu tenho o livro, sessão, título, capítulo, as propriedades de todos os capítulos
+
+00:21:18.431 --> 00:21:22.351
+com as imagens interpretadas.
+
+00:21:23.811 --> 00:21:25.351
+E aí eu vejo...
+
+00:21:27.391 --> 00:21:29.211
+Esse aqui é só o front matter.
+
+00:21:30.331 --> 00:21:31.351
+Mas aí eu tenho...
+
+00:21:32.231 --> 00:21:33.831
+Suponhamos, isso aqui é de um livro, né?
+
+00:21:34.751 --> 00:21:35.351
+Mas eu poderia ter...
+
+00:21:36.131 --> 00:21:40.391
+Suponhamos, igual o da Valtorta aqui, que para mim é a maior referência de todas.
+
+00:21:40.391 --> 00:21:44.051
+que, cara, eu consigo criar uma skill
+
+00:21:44.051 --> 00:21:49.091
+para trabalhar dentro de um livro
+
+00:21:49.091 --> 00:21:51.551
+que vai funcionar de forma efetiva.
+
+00:21:51.771 --> 00:21:52.751
+É um negócio muito louco.
+
+00:21:53.671 --> 00:21:56.931
+Vai pesquisar, pensa bem, com o comando do Cloud,
+
+00:21:57.471 --> 00:22:06.771
+se tivesse que pesquisar 600 mil linhas de código e ser efetivo.
+
+00:22:06.931 --> 00:22:07.811
+Não vai dar certo.
+
+00:22:07.811 --> 00:22:09.691
+mas se você cria
+
+00:22:09.691 --> 00:22:12.171
+um índex
+
+00:22:12.171 --> 00:22:15.111
+correlações
+
+00:22:15.111 --> 00:22:16.891
+se eu perguntar
+
+00:22:16.891 --> 00:22:19.371
+Mateus 18.1 já vai saber qual que é
+
+00:22:19.371 --> 00:22:20.711
+o capítulo
+
+00:22:20.711 --> 00:22:23.691
+já fica perfeito
+
+00:22:23.691 --> 00:22:25.051
+para ele usar, é a mesma coisa
+
+00:22:25.051 --> 00:22:26.391
+para a nossa vida
+
+00:22:26.391 --> 00:22:28.491
+nossa, muito bom
+
+00:22:28.491 --> 00:22:31.431
+é muito doido, isso aqui é realmente
+
+00:22:31.431 --> 00:22:34.271
+todo mundo tinha que ter
+
+00:22:34.271 --> 00:22:34.531
+sabe
+
+00:22:34.531 --> 00:22:39.571
+pode falar, Riachão
+
+00:22:39.571 --> 00:22:43.531
+Fala pessoal, boa noite
+
+00:22:43.531 --> 00:22:45.331
+boa noite Farid, desculpa
+
+00:22:45.331 --> 00:22:48.011
+tá fazendo a pergunta aí no meio
+
+00:22:48.011 --> 00:22:49.251
+acabei chegando atrasado
+
+00:22:49.251 --> 00:22:52.471
+a pergunta da Larissa
+
+00:22:52.471 --> 00:22:53.891
+me lembrou uma coisa que você me falou
+
+00:22:53.891 --> 00:22:54.611
+um tempo atrás
+
+00:22:54.611 --> 00:22:57.351
+que eu tentei até fazer aqui
+
+00:22:57.351 --> 00:22:57.851
+mas eu
+
+00:22:57.851 --> 00:23:01.271
+não soube, vamos falar assim
+
+00:23:01.271 --> 00:23:03.951
+você um dia falou pra mim
+
+00:23:03.951 --> 00:23:07.991
+Cara, já que você está usando o chat GPT já faz muito tempo,
+
+00:23:08.091 --> 00:23:10.031
+você tem alguns agentes aí dentro do chat GPT,
+
+00:23:10.171 --> 00:23:12.391
+você tem uma inteligência de negócio dentro do chat GPT,
+
+00:23:13.151 --> 00:23:15.951
+sobe essas conversas para dentro do cloud.
+
+00:23:16.271 --> 00:23:16.511
+Legal.
+
+00:23:17.051 --> 00:23:19.431
+Chegamos num ponto em que podemos subir para dentro do cloud,
+
+00:23:19.551 --> 00:23:21.931
+nesse modelo de GitHub, ou no Obsidian,
+
+00:23:21.931 --> 00:23:26.351
+caso seja mais simples de fazer essa criação ali
+
+00:23:26.351 --> 00:23:28.131
+para ter mais na mão tudo isso.
+
+00:23:29.331 --> 00:23:33.231
+O processo de puxar as conversas do chat GPT
+
+00:23:33.231 --> 00:23:35.391
+é integração
+
+00:23:35.391 --> 00:23:37.771
+ou é de fato puxar as conversas?
+
+00:23:37.871 --> 00:23:39.851
+Porque eu, quando preciso de um conversa com o outro,
+
+00:23:40.031 --> 00:23:41.651
+eu fico dando Ctrl-C e Ctrl-V
+
+00:23:41.651 --> 00:23:42.671
+de um lado para o outro.
+
+00:23:43.411 --> 00:23:46.691
+Eu colo o que o chat de EPT fala,
+
+00:23:46.831 --> 00:23:48.151
+daí eu copio e colo para o Cloud
+
+00:23:48.151 --> 00:23:49.351
+e falo...
+
+00:23:49.351 --> 00:23:51.691
+Estou entendendo o que você está falando,
+
+00:23:51.811 --> 00:23:53.271
+e aí o ponto é,
+
+00:23:53.591 --> 00:23:55.231
+isso aí eu acho que você tinha que fazer hoje.
+
+00:23:55.751 --> 00:23:56.731
+Tá, beleza.
+
+00:23:56.731 --> 00:23:58.451
+Você entra no chat de EPT,
+
+00:23:58.891 --> 00:24:01.211
+vai em configurações
+
+00:24:01.211 --> 00:24:02.871
+na sua conta,
+
+00:24:03.231 --> 00:24:05.271
+vai em, se eu não me engano,
+
+00:24:05.451 --> 00:24:07.051
+é data controls,
+
+00:24:07.191 --> 00:24:08.851
+que seria o controle de dados,
+
+00:24:08.911 --> 00:24:10.971
+ou dados, e aí
+
+00:24:10.971 --> 00:24:12.611
+você vai exportar
+
+00:24:12.611 --> 00:24:15.151
+tudo o que você já
+
+00:24:15.151 --> 00:24:17.131
+conversou com o chat GPT
+
+00:24:17.131 --> 00:24:18.911
+como um zip, vai chegar no seu e-mail.
+
+00:24:20.271 --> 00:24:21.131
+Vai chegar um zip
+
+00:24:21.131 --> 00:24:23.051
+tipo conversas ou conversations,
+
+00:24:23.251 --> 00:24:24.971
+eu já exportei isso,
+
+00:24:25.051 --> 00:24:27.051
+todo mundo deveria ter esse
+
+00:24:27.051 --> 00:24:28.991
+export, porque é a sua inteligência.
+
+00:24:30.071 --> 00:24:30.831
+E aí,
+
+00:24:30.831 --> 00:24:33.871
+esse zip
+
+00:24:33.871 --> 00:24:36.071
+é gigantesco
+
+00:24:36.071 --> 00:24:37.151
+gigantesco
+
+00:24:37.151 --> 00:24:40.711
+você vai criar um repositório
+
+00:24:40.711 --> 00:24:42.811
+ou usar o seu repositório de conhecimento
+
+00:24:42.811 --> 00:24:44.771
+e você vai precisar de
+
+00:24:44.771 --> 00:24:46.851
+processar
+
+00:24:46.851 --> 00:24:48.511
+todos esses dados para que primeiro
+
+00:24:48.511 --> 00:24:50.191
+ele organize por conversa
+
+00:24:50.191 --> 00:24:52.111
+quebre cada conversa em um arquivo
+
+00:24:52.111 --> 00:24:55.411
+entenda o que você mandou e qual foi o resultado
+
+00:24:55.411 --> 00:24:58.351
+veja as maiores conversas
+
+00:24:58.351 --> 00:25:00.211
+veja os prompts que você usou
+
+00:25:00.211 --> 00:25:02.251
+muitas vezes. Então, com
+
+00:25:02.251 --> 00:25:04.131
+isso, é como se você
+
+00:25:04.131 --> 00:25:06.171
+jogasse todo o seu conhecimento do chat
+
+00:25:06.171 --> 00:25:06.711
+de IPT
+
+00:25:06.711 --> 00:25:09.831
+dentro do Cloud Code, ou dentro
+
+00:25:09.831 --> 00:25:12.271
+principalmente, dentro da sua máquina,
+
+00:25:12.451 --> 00:25:13.791
+que é o seu conhecimento agora,
+
+00:25:14.511 --> 00:25:16.211
+e você vai processar isso,
+
+00:25:16.411 --> 00:25:18.351
+seja com o Cloud Code, seja com o Codex,
+
+00:25:18.451 --> 00:25:20.251
+mas de forma inteligente. Então, o que você quer
+
+00:25:20.251 --> 00:25:21.231
+extrair da sua conversa?
+
+00:25:22.091 --> 00:25:24.411
+Você quer extrair quais foram as melhores
+
+00:25:24.411 --> 00:25:26.311
+conversas, quais foram
+
+00:25:26.311 --> 00:25:28.371
+os agentes que você mais usou, porque vai lá,
+
+00:25:28.371 --> 00:25:30.331
+vai estar, qual agente que você usou,
+
+00:25:31.331 --> 00:25:32.471
+quais foram os prontos
+
+00:25:32.471 --> 00:25:34.371
+que você usou, aí você vai selecionar
+
+00:25:34.371 --> 00:25:36.391
+quais foram as maiores conversas, porque provavelmente
+
+00:25:36.391 --> 00:25:37.931
+foram as melhores, e aí você vai
+
+00:25:37.931 --> 00:25:40.091
+analisar elas,
+
+00:25:40.251 --> 00:25:41.151
+você vai poder criar
+
+00:25:41.151 --> 00:25:44.051
+os seus agentes dentro do
+
+00:25:44.051 --> 00:25:46.331
+VS Code, usando essas conversas
+
+00:25:46.331 --> 00:25:48.571
+de referência, você vai conseguir
+
+00:25:48.571 --> 00:25:51.771
+fazer tudo, ele vai
+
+00:25:51.771 --> 00:25:53.831
+ler cada uma das conversas,
+
+00:25:53.991 --> 00:25:55.531
+você vai ingerir
+
+00:25:55.531 --> 00:25:57.811
+as suas conversas, ele vai
+
+00:25:57.811 --> 00:25:59.351
+dividir cada uma
+
+00:25:59.351 --> 00:26:02.551
+e ele vai criar um MD
+
+00:26:02.551 --> 00:26:04.811
+que seria um markdown por conversa
+
+00:26:04.811 --> 00:26:06.031
+ou por dia, sei lá
+
+00:26:06.031 --> 00:26:08.211
+eu faria por conversa
+
+00:26:08.211 --> 00:26:09.711
+com
+
+00:26:09.711 --> 00:26:12.111
+index também, tal dia
+
+00:26:12.111 --> 00:26:15.111
+tal conversa
+
+00:26:15.111 --> 00:26:16.831
+aí você vai ter um arquivo
+
+00:26:16.831 --> 00:26:17.411
+por conversa
+
+00:26:17.411 --> 00:26:19.231
+e aí você vai usar
+
+00:26:19.231 --> 00:26:22.751
+o cloud code ou qualquer que você quiser
+
+00:26:22.751 --> 00:26:25.051
+para entender o que significou
+
+00:26:25.051 --> 00:26:26.451
+cada uma dessas conversas
+
+00:26:26.451 --> 00:26:28.331
+se é pessoal, se foi de business
+
+00:26:28.331 --> 00:26:31.171
+ele vai taguear essas conversas
+
+00:26:31.171 --> 00:26:32.771
+ele vai
+
+00:26:32.771 --> 00:26:35.091
+separar os prontos
+
+00:26:35.091 --> 00:26:36.931
+então, cara, vai identificar
+
+00:26:36.931 --> 00:26:38.671
+os seus projetos, vai decisão
+
+00:26:38.671 --> 00:26:40.791
+padrão de pensamento, como que você
+
+00:26:40.791 --> 00:26:42.831
+conversa, então você vai poder
+
+00:26:42.831 --> 00:26:44.311
+processar com
+
+00:26:44.311 --> 00:26:46.391
+o Cloud Code
+
+00:26:46.391 --> 00:26:48.151
+qual que é o seu tom de voz com
+
+00:26:48.151 --> 00:26:50.311
+uma skill de voice DNA
+
+00:26:50.311 --> 00:26:53.051
+e aí, cara, você vai ter
+
+00:26:53.051 --> 00:26:53.651
+tipo assim
+
+00:26:53.651 --> 00:26:57.871
+o seu...
+
+00:26:57.871 --> 00:26:59.731
+Ele vai criar artigos que vão
+
+00:26:59.731 --> 00:27:01.531
+se interligar. Então,
+
+00:27:02.091 --> 00:27:04.091
+meses ou anos de conversa vai virar
+
+00:27:04.091 --> 00:27:06.171
+um conhecimento organizado, em vez de um
+
+00:27:06.171 --> 00:27:08.171
+chat ou histórico de chat.
+
+00:27:08.171 --> 00:27:09.391
+Sim, sim.
+
+00:27:09.671 --> 00:27:11.131
+E você vai falar, caramba!
+
+00:27:11.811 --> 00:27:12.291
+Não, mano.
+
+00:27:13.471 --> 00:27:15.911
+Pra eu acessar e pra ele acessar vai ficar mais fácil
+
+00:27:15.911 --> 00:27:17.271
+pra todo mundo. Eu vou fazer isso.
+
+00:27:17.271 --> 00:27:19.771
+Isso é um conhecimento que
+
+00:27:19.771 --> 00:27:25.171
+você não vai conseguir de nenhum outro jeito
+
+00:27:25.171 --> 00:27:27.411
+não é a memória do chat
+
+00:27:27.411 --> 00:27:28.711
+que vai fazer isso
+
+00:27:28.711 --> 00:27:31.351
+show, mano, perfeito, obrigado
+
+00:27:31.351 --> 00:27:33.331
+recomendaria que todo mundo
+
+00:27:33.331 --> 00:27:35.051
+fizesse isso, e eu não devia ir de casa
+
+00:27:35.051 --> 00:27:37.331
+do caramba, se você exportar
+
+00:27:37.331 --> 00:27:39.051
+todas as conversas do chat de pt
+
+00:27:39.051 --> 00:27:40.911
+e do cloud code
+
+00:27:40.911 --> 00:27:43.311
+deve ter até repositório
+
+00:27:43.311 --> 00:27:44.771
+para isso, que tipo

@@ -1,0 +1,1335 @@
+1
+00:00:03,252 --> 00:00:18,032
+Então é uma coisa muito específica num processo que eu desenhei, com as ferramentas que eu coloquei, pra ele conseguir extrair texto, imagem, os frames todos e correlacionar e fazer playbook de Reels.
+
+2
+00:00:18,792 --> 00:00:20,652
+Então, deixa eu pegar aqui exemplo.
+
+3
+00:00:22,372 --> 00:00:24,352
+Tá aqui.
+
+4
+00:00:26,137 --> 00:00:26,477
+Boa.
+
+5
+00:00:27,737 --> 00:00:28,617
+Vamos ver se vai abrir.
+
+6
+00:00:30,537 --> 00:00:31,477
+Acho que vai.
+
+7
+00:00:32,297 --> 00:00:33,237
+Esse aqui, por exemplo.
+
+8
+00:00:38,077 --> 00:00:40,197
+TikTok famoso.
+
+9
+00:00:44,677 --> 00:00:47,237
+Beleza.
+
+10
+00:00:48,057 --> 00:00:48,917
+vídeo viral padrão.
+
+11
+00:00:49,557 --> 00:00:50,197
+Copiei.
+
+12
+00:00:51,517 --> 00:00:55,628
+E aí, dentro do repositório, Isso, olha.
+
+13
+00:00:55,628 --> 00:00:56,748
+só, é processo.
+
+14
+00:00:57,048 --> 00:00:58,908
+Pensem como processo pra vocês.
+
+15
+00:01:00,308 --> 00:01:01,608
+Por exemplo...
+
+16
+00:01:02,519 --> 00:01:04,259
+Tem gente que faz.
+
+17
+00:01:04,259 --> 00:01:06,439
+relatório, tem gente que faz, por exemplo,
+
+18
+00:01:06,919 --> 00:01:09,719
+tipo design específico.
+
+19
+00:01:09,859 --> 00:01:12,939
+Tem gente que faz isso que eu vou fazer agora.
+
+20
+00:01:13,419 --> 00:01:16,659
+Usando o Cloud, eu já tenho o.
+
+21
+00:01:16,659 --> 00:01:22,859
+meu Reels aqui, Reels Playbook para este ultra detalhado.
+
+22
+00:01:23,379 --> 00:01:29,599
+Eu não sei se a Hacker API, que é a que ele usa para baixar o vídeo, vai dar certo, mas olha só.
+
+23
+00:01:33,316 --> 00:01:39,036
+ai ele ta no processo, ele vai usar a skill não sei como é.
+
+24
+00:01:39,036 --> 00:01:55,616
+que vai funcionar, mas ele provavelmente já criou ele já criou aqui dentro de playbooks instagram playbooks, já colocou o diretório que é a pasta desse Reels e.
+
+25
+00:01:55,616 --> 00:01:57,596
+ele vai usar, ele ta usando.
+
+26
+00:01:57,596 --> 00:01:59,256
+comando aqui pra usar a skill do.
+
+27
+00:01:59,256 --> 00:02:04,585
+playbook e ele nem ta usando só.
+
+28
+00:02:04,585 --> 00:02:06,005
+a skill, aqui ele está usando.
+
+29
+00:02:06,005 --> 00:02:08,805
+processo, se vocês conseguirem CTRL-O eu vejo.
+
+30
+00:02:08,805 --> 00:02:20,325
+todo o processo aqui ele está pegando o metadata aí ele está baixando o vídeo aí está deletando o original vídeo.
+
+31
+00:02:20,325 --> 00:02:29,005
+baixando baixou, pegando os frames está no processo de pegar o vídeo inteiro e.
+
+32
+00:02:29,005 --> 00:02:37,161
+aí já vamos ver que já está mostrando as coisas aqui, eu já consigo ver o vídeo aqui Já tá aqui com o áudio.
+
+33
+00:02:38,421 --> 00:02:42,721
+Quer dizer, pro Claudio fazer isso sem essa skill, ele não ia conseguir fazer.
+
+34
+00:02:43,841 --> 00:02:47,621
+Aí, 164 segundos de vídeo, 329 frames.
+
+35
+00:02:49,141 --> 00:02:52,141
+Vou começar com o escaneamento do hook.
+
+36
+00:02:52,141 --> 00:02:54,421
+e todas as mudanças de cena.
+
+37
+00:02:55,381 --> 00:02:56,561
+Aí ele tá lendo o que?
+
+38
+00:02:56,721 --> 00:02:57,281
+Os frames.
+
+39
+00:02:57,481 --> 00:03:02,381
+Olha que doideira, ele pegou todos os frames aqui e ele tá vendo quando.
+
+40
+00:03:02,381 --> 00:03:04,481
+que mudou a cena do vídeo.
+
+41
+00:03:05,808 --> 00:03:15,328
+Então, ele está lendo, nesse caso aqui, com o próprio Cloud API, ele está.
+
+42
+00:03:15,328 --> 00:03:21,268
+lendo essas imagens para interpretar bem o vídeo.
+
+43
+00:03:21,888 --> 00:03:29,828
+Quando essa skill roda, Lucas, ela consome muitos tokens por já ter toda a estrutura e só precisar trabalhar ou não?
+
+44
+00:03:30,708 --> 00:03:34,708
+Ela consome menos tokens do que se você fizesse o processo todo manualmente.
+
+45
+00:03:35,693 --> 00:03:44,133
+Mas aqui ela está funcionando, na teoria, ela funcionaria com uma API externa que seria mais barata.
+
+46
+00:03:44,253 --> 00:03:50,253
+Eu usaria o Gemini 2.5 Flash, por exemplo, aqui, para interpretar as imagens e.
+
+47
+00:03:50,253 --> 00:03:51,813
+não usaria o meu Cloud Code.
+
+48
+00:03:53,873 --> 00:03:54,473
+E olha só.
+
+49
+00:03:55,893 --> 00:03:57,013
+Respondi a pergunta?
+
+50
+00:03:58,113 --> 00:03:59,133
+Sim, sim.
+
+51
+00:03:59,413 --> 00:03:59,653
+Boa.
+
+52
+00:03:59,753 --> 00:04:01,213
+Olha, está lendo todas aqui.
+
+53
+00:04:02,930 --> 00:04:08,050
+Leu dez frames, dez, dez, já leu quarenta frames aqui.
+
+54
+00:04:08,890 --> 00:04:12,050
+Isso aqui pra fazer na munheca?
+
+55
+00:04:12,830 --> 00:04:15,910
+Nossa, demorava muito tempo.
+
+56
+00:04:16,930 --> 00:04:21,990
+E aí Matheus, não sei se Matheus tá aí ainda, mas ele já pegou a transcrição.
+
+57
+00:04:24,090 --> 00:04:33,008
+Esse TikTok é famoso, com o timestamp e faz referência ao frame de acordo com o tempo.
+
+58
+00:04:33,308 --> 00:04:40,308
+Então, cara, ele tá criando aqui playbook maravilhoso, assim.
+
+59
+00:04:40,588 --> 00:04:42,048
+Eu nunca vi nada parecido.
+
+60
+00:04:42,628 --> 00:04:44,148
+Fique, a gente que já fez isso.
+
+61
+00:04:44,148 --> 00:04:47,128
+aqui demais, quanto tempo que demorava pra fazer?
+
+62
+00:04:49,028 --> 00:04:50,188
+Não tem explicação.
+
+63
+00:04:50,768 --> 00:04:56,868
+Você tinha que usar o transcriptor pra transcrever o áudio, tinha que analisar, tinha que interpretar, tinha que pegar, criar docs.
+
+64
+00:04:58,432 --> 00:05:00,112
+Cara, isso aqui é...
+
+65
+00:05:00,112 --> 00:05:01,812
+Eu faço mais do que dia inteiro.
+
+66
+00:05:02,072 --> 00:05:02,632
+Que isso?
+
+67
+00:05:02,932 --> 00:05:03,412
+Dias.
+
+68
+00:05:04,452 --> 00:05:06,092
+Pra fazer documento com várias, né?
+
+69
+00:05:06,492 --> 00:05:07,872
+E aí agora já tá criando.
+
+70
+00:05:08,412 --> 00:05:09,292
+O playbook.
+
+71
+00:05:10,412 --> 00:05:11,112
+E...
+
+72
+00:05:11,112 --> 00:05:13,612
+Vamos só, enquanto isso, ver o vídeo de novo.
+
+73
+00:05:14,252 --> 00:05:17,252
+Pra vocês verem como é que vai ficar fiel ou não ao vídeo.
+
+74
+00:05:19,172 --> 00:05:20,072
+Tão escutando o som?
+
+75
+00:05:20,552 --> 00:05:21,492
+Quando tocar aqui?
+
+76
+00:05:23,592 --> 00:05:25,212
+Tá sem som aqui.
+
+77
+00:05:25,612 --> 00:05:27,132
+Vai tá sem som o vídeo.
+
+78
+00:05:29,515 --> 00:05:29,735
+Onde?
+
+79
+00:05:29,895 --> 00:05:30,335
+aqui, né?
+
+80
+00:05:32,015 --> 00:05:34,835
+É, continua sem som.
+
+81
+00:05:35,015 --> 00:05:36,615
+É por causa do microfone, amor.
+
+82
+00:05:37,835 --> 00:05:42,095
+Eu acho que não toca o som do...
+
+83
+00:05:42,095 --> 00:05:43,915
+Eu acho que na hora de compartilhar.
+
+84
+00:05:43,915 --> 00:05:46,075
+você tem que marcar a compartilhação, não tem alguma coisa assim?
+
+85
+00:05:46,355 --> 00:05:48,895
+Tá, acho que tem sim.
+
+86
+00:05:50,415 --> 00:05:50,835
+É assim.
+
+87
+00:05:52,915 --> 00:05:55,375
+É assim, né?
+
+88
+00:05:57,848 --> 00:05:59,708
+Só mais imigrante senegalês que trabalhava.
+
+89
+00:05:59,708 --> 00:06:01,028
+em uma fábrica na Itália.
+
+90
+00:06:01,088 --> 00:06:03,208
+Ele não tinha cidadania italiana em 2020.
+
+91
+00:06:03,328 --> 00:06:05,648
+Depois da pandemia, a fábrica fechou e ele foi demitido.
+
+92
+00:06:05,688 --> 00:06:09,088
+Foi quando ele começou a fazer vídeos pro TikTok, reagindo a Lifehacks.
+
+93
+00:06:09,468 --> 00:06:10,168
+O diferencial?
+
+94
+00:06:10,228 --> 00:06:11,668
+Ele nunca falou uma palavra.
+
+95
+00:06:11,788 --> 00:06:14,028
+Só aquela cara, gesto com os ombros e pronto.
+
+96
+00:06:14,437 --> 00:06:15,217
+sucesso global.
+
+97
+00:06:15,377 --> 00:06:17,237
+Mas o que acabou de acontecer com ele é assustador.
+
+98
+00:06:17,297 --> 00:06:21,337
+Essa semana ele acabou de vender a empresa dele para Rich Sparkle Holdings, uma.
+
+99
+00:06:21,337 --> 00:06:21,917
+empresa de Hong Kong.
+
+100
+00:06:21,977 --> 00:06:25,857
+O valor, 975 milhões de dólares.
+
+101
+00:06:26,017 --> 00:06:29,437
+Só que essa venda não incluiu só a marca dele e contratos comerciais.
+
+102
+00:06:29,537 --> 00:06:35,717
+Incluiu também o Face ID dele, o Voice ID e até a sua personalidade e modelos comportamentais.
+
+103
+00:06:35,837 --> 00:06:40,717
+Traduzindo, isso significa que a empresa que comprou ele agora pode criar clone digital perfeito.
+
+104
+00:06:40,817 --> 00:06:44,417
+avatar de IA com a cara, a voz e os gestos do Kevin.
+
+105
+00:06:44,423 --> 00:06:46,043
+E aqui vem a parte mais insana da história.
+
+106
+00:06:46,203 --> 00:06:51,003
+O contrato permite que a empresa use esse avatar para criar conteúdo infinito.
+
+107
+00:06:51,163 --> 00:06:53,903
+Lives de vendas, 24 horas por dia, 7 dias por semana.
+
+108
+00:06:53,963 --> 00:06:56,243
+E-commerce em vários idiomas o tempo inteiro.
+
+109
+00:06:56,303 --> 00:07:00,443
+O cara que nunca falou uma palavra agora pode vender para todos os idiomas do mundo sem parar.
+
+110
+00:07:00,543 --> 00:07:01,923
+E isso é caso inédito.
+
+111
+00:07:02,003 --> 00:07:03,983
+Deu pra pegar a ideia, né?
+
+112
+00:07:05,543 --> 00:07:06,103
+Boa.
+
+113
+00:07:06,923 --> 00:07:07,743
+E é vídeo muito bom.
+
+114
+00:07:08,703 --> 00:07:11,163
+E aí, com isso, vamos ver.
+
+115
+00:07:12,824 --> 00:07:14,704
+O que aconteceu?
+
+116
+00:07:15,444 --> 00:07:18,924
+Vamos criar o playbook e vamos ver.
+
+117
+00:07:20,864 --> 00:07:21,964
+Vamos ver.
+
+118
+00:07:23,364 --> 00:07:26,024
+406 linhas de playbook.
+
+119
+00:07:27,904 --> 00:07:31,144
+Decupagem de 164 segundos.
+
+120
+00:07:32,064 --> 00:07:32,964
+Já foi, né?
+
+121
+00:07:33,764 --> 00:07:35,284
+Aí, olha só.
+
+122
+00:07:37,175 --> 00:07:41,935
+28 cenas, cortes por minuto, 10 cortes,
+
+123
+00:07:42,115 --> 00:08:04,888
+duração de média de cena 6 segundos, cena mais longa 12, cena mais curta 0,5, tipo dominante talking head, split screen, hook, capturar com banner amarelo mais split intro de ia vai trabalhar no lugar dele backstory origem do cab ou.
+
+124
+00:08:04,888 --> 00:08:06,648
+seja isso aqui é hook com.
+
+125
+00:08:06,648 --> 00:08:12,448
+a introdução isso aqui é o backstory essa aqui é a pandemia cliffhanger o.
+
+126
+00:08:12,448 --> 00:08:14,728
+que aconteceu assustador a venda para.
+
+127
+00:08:14,728 --> 00:08:17,768
+rich sparkle 975 milhões que inclui face.
+
+128
+00:08:17,768 --> 00:08:29,324
+id clone digital lives caso inédito projeção 4 bilhões vs mr beach sem presença pergunta retórica lição E aí tem decupagem frame a frame.
+
+129
+00:08:29,544 --> 00:08:31,544
+Acho que vocês não estão entendendo o que é isso aqui.
+
+130
+00:08:32,004 --> 00:08:33,524
+Olha aqui que loucura.
+
+131
+00:08:33,804 --> 00:08:35,244
+Isso aqui poderia ser vendido.
+
+132
+00:08:35,544 --> 00:08:36,104
+De tão bom.
+
+133
+00:08:36,964 --> 00:08:38,004
+Mostra a cena.
+
+134
+00:08:38,524 --> 00:08:39,244
+Por que funciona.
+
+135
+00:08:39,364 --> 00:08:39,924
+Split screen.
+
+136
+00:08:40,064 --> 00:08:41,144
+Cria curiosidade imediata.
+
+137
+00:08:41,244 --> 00:08:41,824
+Quem é esse cara?
+
+138
+00:08:42,324 --> 00:08:43,144
+Banner amarelo.
+
+139
+00:08:44,464 --> 00:08:45,224
+Quebra de padrão.
+
+140
+00:08:45,964 --> 00:08:47,284
+Vender o rosto pro muiá.
+
+141
+00:08:47,484 --> 00:08:48,644
+Gancho irresistível.
+
+142
+00:08:49,584 --> 00:08:50,884
+Legendas palavra a palavra.
+
+143
+00:08:51,004 --> 00:08:52,124
+Mantém a leitura ativa.
+
+144
+00:08:53,304 --> 00:08:54,384
+Olha o que é isso.
+
+145
+00:08:55,897 --> 00:08:57,097
+Uai, vende, Lucas?
+
+146
+00:08:57,937 --> 00:09:01,297
+Isso aqui é vendível, eu tô querendo ensinar pra vocês, entendeu?
+
+147
+00:09:01,457 --> 00:09:02,857
+Eu quero que vocês fiquem ricos.
+
+148
+00:09:03,697 --> 00:09:05,457
+Intro.
+
+149
+00:09:06,577 --> 00:09:07,217
+layout.
+
+150
+00:09:07,617 --> 00:09:09,857
+E pensa agora vocês vão ficar malucos.
+
+151
+00:09:09,957 --> 00:09:13,757
+Com esse playbook aqui, e com gerando.
+
+152
+00:09:13,757 --> 00:09:19,477
+vídeo com inteligência artificial, você vai conseguir replicar esse vídeo colocando o Lula pra falar ao invés desse cara.
+
+153
+00:09:19,777 --> 00:09:20,517
+Com a voz do Lula.
+
+154
+00:09:21,277 --> 00:09:23,357
+De tão detalhista que você vai conseguir fazer.
+
+155
+00:09:24,415 --> 00:09:26,775
+Porque você tem a imagem de exemplo,
+
+156
+00:09:27,675 --> 00:09:30,195
+você tem todo o elemento e detalhe.
+
+157
+00:09:30,275 --> 00:09:32,915
+Isso aqui eu nunca vi ninguém fazer nada parecido.
+
+158
+00:09:33,415 --> 00:09:36,335
+Mas é uma coisa...
+
+159
+00:09:36,335 --> 00:09:39,535
+Cara, assim, é impressionante.
+
+160
+00:09:39,675 --> 00:09:41,635
+E aí quando você quer fazer, por.
+
+161
+00:09:41,635 --> 00:09:46,715
+exemplo, playbook repetido com outro personagem,
+
+162
+00:09:46,895 --> 00:09:48,855
+com outro caso, é só falar, usa.
+
+163
+00:09:48,855 --> 00:09:52,515
+o playbook e replica a mesma estrutura.
+
+164
+00:09:52,595 --> 00:09:55,889
+Pra mim, adaptando pra isso e isso.
+
+165
+00:09:56,049 --> 00:09:56,609
+E ele faz.
+
+166
+00:09:58,509 --> 00:10:02,649
+Então, assim, eu tô querendo mostrar pra vocês que isso é uma skill.
+
+167
+00:10:04,149 --> 00:10:05,009
+Entendem?
+
+168
+00:10:05,669 --> 00:10:07,449
+É a capacidade de eu gerar.
+
+169
+00:10:07,449 --> 00:10:09,469
+output desse aqui comando.
+
+170
+00:10:09,549 --> 00:10:10,309
+O que eu mandei, gente?
+
+171
+00:10:10,369 --> 00:10:11,809
+Eu mandei só o link do Rails.
+
+172
+00:10:15,429 --> 00:10:19,629
+Então, é...
+
+173
+00:10:20,879 --> 00:10:22,419
+E pra criar, como é que foi?
+
+174
+00:10:22,779 --> 00:10:27,699
+Eu fui fazendo esse processo, tive que bater a cabeça, fiz, fiz...
+
+175
+00:10:27,699 --> 00:10:30,999
+Cheguei no que eu queria e falei, criei skill, só.
+
+176
+00:10:32,159 --> 00:10:35,919
+E é isso que vocês conseguem usar quando vocês usam boas skills.
+
+177
+00:10:37,439 --> 00:10:42,579
+Então, tipo, o que eu queria compartilhar.
+
+178
+00:10:42,579 --> 00:10:44,899
+com vocês é pra...
+
+179
+00:10:44,899 --> 00:10:46,419
+Greg, você viu o output ou não?
+
+180
+00:10:48,199 --> 00:10:49,839
+Vi não, vi não.
+
+181
+00:10:49,939 --> 00:10:50,599
+Caiu bem na hora.
+
+182
+00:10:51,170 --> 00:10:51,930
+Olha aqui.
+
+183
+00:10:56,910 --> 00:10:59,910
+Isso.
+
+184
+00:11:01,730 --> 00:11:03,790
+aqui foi com só aquele vídeo.
+
+185
+00:11:03,870 --> 00:11:06,030
+Eu só mandei o link daquele vídeo usando o main skill.
+
+186
+00:11:07,950 --> 00:11:18,350
+Todas as métricas, duração, total de cenas, corte por minuto, quantos cortes que tem no vídeo, quanto que dura cada cena em média, quanto durou a cena mais longa, quanto durou a cena mais curta, qual que é a estrutura geral.
+
+187
+00:11:19,110 --> 00:11:20,630
+Hook, como que ele usa.
+
+188
+00:11:22,017 --> 00:11:25,717
+Beleza, decupagem frame a frame, hook, layout,
+
+189
+00:11:25,957 --> 00:11:29,157
+split screen, 50% vertical, cabe acima ou.
+
+190
+00:11:29,157 --> 00:11:33,277
+nelson abaixo, shot top, cabe na cozinha, reagindo no live hack, que é.
+
+191
+00:11:33,277 --> 00:11:39,017
+vídeo belezado, banner, amarelo centro, no preto.
+
+192
+00:11:39,017 --> 00:11:43,397
+bold, tiktok é famoso, vendeu o rosto pro miar, palavra, porque que funciona, com.
+
+193
+00:11:43,397 --> 00:11:49,397
+o print, a intro, o layout, isso pro vídeo inteiro.
+
+194
+00:11:52,477 --> 00:11:56,597
+Então assim, eu tava falando pro pessoal...
+
+195
+00:11:56,597 --> 00:11:57,277
+Ele tem limite?
+
+196
+00:11:57,397 --> 00:11:59,457
+Se a pessoa mandar vídeo mais longo?
+
+197
+00:11:59,997 --> 00:12:00,997
+Não tem limite.
+
+198
+00:12:01,477 --> 00:12:05,477
+Eu faço com vídeo do YouTube, eu faço com vídeo do Twitter, eu faço com vídeo do Reels.
+
+199
+00:12:05,837 --> 00:12:07,797
+Esse aqui é focado em Reels, porque.
+
+200
+00:12:07,797 --> 00:12:13,737
+se você perceber, esse, essa skill de Reels, eu usei pra quê?
+
+201
+00:12:15,781 --> 00:12:33,701
+para olhar para a edição, eu preciso pegar os mínimos segundos de edição então ele consegue pegar todos os detalhes de cada cena e consegue mostrar, por exemplo, que eu sei em 6 a 14 segundos nos frames de 13 a 28,
+
+202
+00:12:33,841 --> 00:12:35,161
+que eu tenho os frames aqui de.
+
+203
+00:12:35,161 --> 00:12:39,181
+13 por exemplo, 13 a 28.
+
+204
+00:12:40,942 --> 00:12:41,102
+Olha.
+
+205
+00:12:41,102 --> 00:12:41,922
+o 12 como é que tá.
+
+206
+00:12:42,262 --> 00:12:42,782
+Transição.
+
+207
+00:12:43,162 --> 00:12:45,122
+13 a 28.
+
+208
+00:12:45,622 --> 00:12:46,982
+29 já é.
+
+209
+00:12:49,242 --> 00:12:50,982
+não, já deu ..
+
+210
+00:12:50,982 --> 00:12:52,422
+Ele chegou mais perto, né?
+
+211
+00:12:54,162 --> 00:12:58,062
+Mas o frame de 13 a 28...
+
+212
+00:12:58,062 --> 00:13:00,482
+Ele tá contando a backstory do Cabbie.
+
+213
+00:13:00,602 --> 00:13:01,762
+Fullscreen Nelson.
+
+214
+00:13:02,622 --> 00:13:04,642
+Close-up levemente enquadrado à direita.
+
+215
+00:13:05,802 --> 00:13:06,782
+Legenda de...
+
+216
+00:13:06,782 --> 00:13:08,442
+O que você faz com isso depois?
+
+217
+00:13:09,382 --> 00:13:10,362
+É, e que é o ponto.
+
+218
+00:13:10,996 --> 00:13:15,716
+Isso aqui eu consigo ter playbook perfeito de vídeo que viralizou pra caramba.
+
+219
+00:13:17,256 --> 00:13:19,476
+Então eu posso usar esse playbook aqui.
+
+220
+00:13:19,476 --> 00:13:24,316
+pra adaptar pro meu perfil, pro meu tom de voz.
+
+221
+00:13:24,976 --> 00:13:27,296
+Eu posso usar outro expert, por exemplo.
+
+222
+00:13:27,296 --> 00:13:29,596
+o MrBeast, pegar caso dele e.
+
+223
+00:13:29,596 --> 00:13:31,216
+falar, usa esse playbook aqui.
+
+224
+00:13:31,921 --> 00:13:36,721
+E eu preciso que você faça adapte com o MrBeast nesse cenário.
+
+225
+00:13:37,181 --> 00:13:39,921
+Ele vai usar toda a estrutura viral.
+
+226
+00:13:39,921 --> 00:13:42,081
+que funcionou com esse cara.
+
+227
+00:13:42,461 --> 00:13:48,881
+Com split screen, com as transições, como faz a legenda, qual a cor pro MrBeast.
+
+228
+00:13:49,381 --> 00:13:54,981
+E eu vou conseguir gravar ou ter vídeo desse perfeito.
+
+229
+00:13:58,145 --> 00:13:58,545
+Entendeu?
+
+230
+00:13:59,585 --> 00:14:02,485
+Eu consigo fazer esse playbook aqui com.
+
+231
+00:14:02,485 --> 00:14:11,345
+60 vídeos virais, com 600 vídeos virais e criar o dicionário do que você.
+
+232
+00:14:11,345 --> 00:14:13,945
+deve fazer e o que você não deve fazer para viralizar.
+
+233
+00:14:14,805 --> 00:14:20,485
+Porque eu vou ter 600 vídeos analisando.
+
+234
+00:14:20,485 --> 00:14:23,185
+os cinco primeiros segundos para ver o que eles têm em comum.
+
+235
+00:14:24,865 --> 00:14:28,718
+Eu posso pegar esses 600 vídeos e.
+
+236
+00:14:28,718 --> 00:14:46,018
+fazer playbook de checklist de viralização baseado em 600 conteúdos e eu posso, por exemplo, separar o que é talking head, que é esse que a pessoa fala pra câmera, do que é vídeo que tem coisa satisfatória.
+
+237
+00:14:46,878 --> 00:14:51,478
+Eu posso separar, eu crio megazord, entendeu?
+
+238
+00:14:51,698 --> 00:14:58,127
+Isso aqui é a ponta do iceberg eu posso jogar 600 links de Instagram.
+
+239
+00:14:58,127 --> 00:15:00,307
+e pedir pra ele processar com o.
+
+240
+00:15:00,307 --> 00:15:02,567
+script, todos eles, vai ficar dia.
+
+241
+00:15:02,567 --> 00:15:07,647
+rodando em paralelo, se o computador aguentar,
+
+242
+00:15:08,287 --> 00:15:12,827
+mas aí você tem, com uma skill boa, você tem a confiança de fazer isso.
+
+243
+00:15:13,867 --> 00:15:17,507
+Eu só mandei o link e ele.
+
+244
+00:15:17,507 --> 00:15:21,247
+me devolveu do jeito que eu gosto de receber.
+
+245
+00:15:22,667 --> 00:15:25,207
+Nem o criador tinha dado detalhes.
+
+246
+00:15:25,743 --> 00:15:28,683
+Exatamente, exatamente esse é o ponto.
+
+247
+00:15:28,783 --> 00:15:40,283
+Mas beleza, aí você tem uma fórmula, mas essa fórmula não é output definitivo ainda na prática.
+
+248
+00:15:40,463 --> 00:15:43,463
+O output definitivo é o use postado.
+
+249
+00:15:43,943 --> 00:15:45,703
+Sim, exatamente.
+
+250
+00:15:46,403 --> 00:15:49,862
+A gente tem esse gargalo, né?
+
+251
+00:15:49,863 --> 00:15:53,443
+Se você tem uma pessoa pra gravar, aí tem que disparar pra uma esteira.
+
+252
+00:15:53,543 --> 00:15:57,622
+Se não tem uma pessoa pra gravar, tem como fazer esse vídeo?
+
+253
+00:15:59,282 --> 00:16:00,202
+tem como você...
+
+254
+00:16:00,202 --> 00:16:03,302
+é isso que eu tava falando isso aqui é playbook.
+
+255
+00:16:03,302 --> 00:16:10,962
+pode ser por si só produto que você vende por exemplo só esse.
+
+256
+00:16:10,962 --> 00:16:16,406
+output aqui Analisei 600 vídeos virais e eu descobri isso.
+
+257
+00:16:17,006 --> 00:16:19,746
+E você vai poder reutilizar todos os meus playbooks.
+
+258
+00:16:20,546 --> 00:16:24,666
+Mas, obviamente, dependendo do seu propósito, você.
+
+259
+00:16:24,666 --> 00:16:25,826
+vai ter que ter outras skills.
+
+260
+00:16:26,286 --> 00:16:27,326
+Você vai ter que ter outro framework.
+
+261
+00:16:28,046 --> 00:16:39,486
+Se eu que sou o expert e eu vou gravar, eu posso tanto me usar ou criar framework para me clonar como avatar e ter workflow que vai me gravar falando o roteiro.
+
+262
+00:16:40,178 --> 00:16:45,638
+E eu vou só substituir, por exemplo, ou colocar dentro do vídeo a minha cara.
+
+263
+00:16:46,278 --> 00:16:52,398
+Ou, igual a outra forma, com o pessoal, de acordo com o que você quiser, você consegue substituir o Nelson falando,
+
+264
+00:16:53,218 --> 00:16:55,918
+usar a voz do Lula e colocar.
+
+265
+00:16:55,918 --> 00:17:01,598
+o Lula pra falar nas cenas que o Nelson tá falando.
+
+266
+00:17:02,398 --> 00:17:03,398
+Substituir a pessoa.
+
+267
+00:17:04,258 --> 00:17:06,938
+Mas aí já é mais complexo, né?
+
+268
+00:17:07,018 --> 00:17:08,818
+São passos.
+
+269
+00:17:10,030 --> 00:17:13,030
+Tem.
+
+270
+00:17:15,630 --> 00:17:16,290
+uma dúvida.
+
+271
+00:17:17,630 --> 00:17:20,470
+O mundo de skill, né?
+
+272
+00:17:21,170 --> 00:17:27,930
+Qual que é a forma mais fácil de eu descobrir uma que vai funcionar para o meu projeto?
+
+273
+00:17:28,230 --> 00:17:29,770
+Ou ele puxa automático?
+
+274
+00:17:29,910 --> 00:17:31,250
+Como é que funciona isso?
+
+275
+00:17:31,950 --> 00:17:38,890
+Eu sei que você explicou na última aula, mas eu ainda não pus em prática, então ainda não estabeleci muito bem.
+
+276
+00:17:39,393 --> 00:17:40,273
+Não, tá tranquilo.
+
+277
+00:17:40,953 --> 00:17:41,913
+E perfeito.
+
+278
+00:17:42,613 --> 00:17:44,253
+Você vai ter a sua biblioteca de skill.
+
+279
+00:17:46,273 --> 00:17:50,313
+Então, por exemplo, eu tenho muitas aqui dentro.
+
+280
+00:17:52,403 --> 00:17:56,543
+E dentro do Lucas Notes, que é esse aqui, eu tenho algumas que são.
+
+281
+00:17:56,543 --> 00:18:00,283
+específicas do Lucas Notes.
+
+282
+00:18:01,083 --> 00:18:06,663
+Então, eu já criei aqui uma skill de transformar Markdown em PDF.
+
+283
+00:18:07,543 --> 00:18:11,543
+Eu já criei uma aqui de funcionar bem com Fireflies.
+
+284
+00:18:12,923 --> 00:18:15,383
+Essa do Reels eu criei aqui.
+
+285
+00:18:16,383 --> 00:18:20,648
+E aí, dentro do Essas foram o que eu criei.
+
+286
+00:18:20,908 --> 00:18:30,128
+Então, toda vez que eu falar num chat nessa pasta, eu vou pedir uma.
+
+287
+00:18:30,128 --> 00:18:32,848
+coisa e ele já vai pela memória,
+
+288
+00:18:33,048 --> 00:18:35,588
+porque isso aqui é cloud, é.
+
+289
+00:18:35,588 --> 00:18:41,388
+arquivo cloud, que está falando, escanei.
+
+290
+00:18:41,388 --> 00:18:46,828
+este arquivo para entender skills relevantes baseadas em uma tarefa.
+
+291
+00:18:49,492 --> 00:19:06,592
+Então, com esse cloud dentro de skills, eu consigo fazer com que o meu cloud ele sempre consiga escanear esse repositório e saber que quando eu falar o.
+
+292
+00:19:06,592 --> 00:19:11,192
+que eu salvei no X nessa semana, ele já vai usar essa skill.
+
+293
+00:19:13,893 --> 00:19:18,533
+Onde eu falar, faz uma aula desse Twitter, ou extrai o vídeo desse post,
+
+294
+00:19:19,193 --> 00:19:20,013
+que vai usar essa.
+
+295
+00:19:21,873 --> 00:19:26,833
+Pra fazer uma engenharia reversa de vídeo do YouTube, vai usar essa.
+
+296
+00:19:27,353 --> 00:19:31,573
+Pro Reels, essa aqui, é uma coisa particular, igual o Greg falou.
+
+297
+00:19:32,093 --> 00:19:35,453
+Eu posso baixar milhão de skills.
+
+298
+00:19:35,453 --> 00:19:38,293
+e achar que eu sou o máximo e vai ficar pior o seu trabalho.
+
+299
+00:19:39,033 --> 00:19:44,208
+Mas tem coisas específicas, que vale a pena você testar.
+
+300
+00:19:45,388 --> 00:19:51,008
+Por exemplo, estamos aqui nas Skills da.
+
+301
+00:19:51,008 --> 00:19:54,968
+Antropic, por exemplo, Recursos, Skills, aí tem aqui Antropic.
+
+302
+00:19:56,508 --> 00:20:00,928
+E eu vou ver aqui quais são os Skills aqui dentro.
+
+303
+00:20:02,008 --> 00:20:04,888
+Eu vejo que tem uma de Documentos,
+
+304
+00:20:04,928 --> 00:20:09,568
+eu falo, pô, que interessante, eu trabalho com documento e eu quero saber o que faz.
+
+305
+00:20:10,728 --> 00:20:12,928
+Então eu vejo a skill aqui.
+
+306
+00:20:14,168 --> 00:20:19,708
+Criar, ler, editar ou manipular documento Word.
+
+307
+00:20:19,888 --> 00:20:20,508
+Olha, legal.
+
+308
+00:20:21,608 --> 00:20:23,168
+Então aí vale a pena você testar.
+
+309
+00:20:24,808 --> 00:20:31,148
+Você pode baixar essa skill, Docs, e testar.
+
+310
+00:20:31,808 --> 00:20:33,828
+Se você gostou, legal.
+
+311
+00:20:34,893 --> 00:20:36,693
+se você quiser mudar alguma coisa você.
+
+312
+00:20:36,693 --> 00:20:40,153
+pede muda essa skill e ele vai.
+
+313
+00:20:40,153 --> 00:20:47,253
+mudar para que por exemplo ele além de ler ele vai sempre criar uma.
+
+314
+00:20:47,253 --> 00:20:57,173
+cópia em markdown para você vai fazer isso né então e a gente eu.
+
+315
+00:20:57,173 --> 00:20:59,033
+sou muito a favor daquele negócio né.
+
+316
+00:20:59,033 --> 00:20:59,693
+experimenta.
+
+317
+00:21:01,454 --> 00:21:04,194
+não vale a pena eu falar e sentar num lugar e falar eu.
+
+318
+00:21:04,194 --> 00:21:05,954
+não vou usar skill de outras pessoas.
+
+319
+00:21:05,954 --> 00:21:10,074
+já usou experimenta quebra a cara se.
+
+320
+00:21:10,074 --> 00:21:11,374
+for ruim você não usa mais se.
+
+321
+00:21:11,374 --> 00:21:15,194
+for bom legal se for bom o.
+
+322
+00:21:15,194 --> 00:21:17,834
+bastante vai usar se não for bom.
+
+323
+00:21:17,834 --> 00:21:21,594
+o bastante dá pra melhorar igual aquela.
+
+324
+00:21:21,594 --> 00:21:23,474
+do youtube eu não vou usar já.
+
+325
+00:21:23,474 --> 00:21:25,914
+sei olha que negócio ali é.
+
+326
+00:21:25,914 --> 00:21:30,118
+pum Mas, que a Anthropic, que é.
+
+327
+00:21:30,118 --> 00:21:36,898
+a criadora do Cloud Code, criou e deixou aqui, tem 75 mil likes, eu posso considerar usar.
+
+328
+00:21:37,878 --> 00:21:40,918
+Então, eu entro aqui e vou explorando.
+
+329
+00:21:42,058 --> 00:21:44,198
+Eu sugeriria que vocês fizessem isso.
+
+330
+00:21:45,198 --> 00:21:46,658
+De verdade, assim.
+
+331
+00:21:47,338 --> 00:21:47,958
+Perfeito.
+
+332
+00:21:48,138 --> 00:21:53,238
+Agora já concretizou mais na minha cabeça aqui.
+
+333
+00:21:54,518 --> 00:21:55,078
+Fechou.
+
+334
+00:21:55,418 --> 00:22:00,000
+E assim, É importante...

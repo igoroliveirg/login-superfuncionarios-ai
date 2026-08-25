@@ -1,0 +1,1048 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.460
+Pronto pessoal, vamos clonar o Calendly pela experiência.
+
+00:00:04.460 --> 00:00:15.140
+Eu gostei desse repositório, eu vi que ele funciona com o Cloudflare e a experiência que ele permite ter aqui é exatamente o que eu estou buscando.
+
+00:00:16.340 --> 00:00:19.120
+É igual o Calendly mesmo.
+
+00:00:19.900 --> 00:00:21.040
+Então com isso o que a gente vai fazer?
+
+00:00:21.180 --> 00:00:24.900
+Clicar em usar esse template, criar um novo repositório.
+
+00:00:25.420 --> 00:00:27.680
+Você vai dar o nome do repositório aqui.
+
+00:00:27.680 --> 00:00:32.680
+E aí depois é só clicar em criar repositório.
+
+00:00:33.600 --> 00:00:38.300
+Com isso, vocês vão ter uma coisa bem parecida com isso aqui.
+
+00:00:38.760 --> 00:00:45.680
+Eu dei o nome de Calendlue, que foi gerado a partir do CloudMid, como vocês conseguem ver.
+
+00:00:46.300 --> 00:00:49.700
+E eu tenho toda a estrutura aqui.
+
+00:00:50.980 --> 00:00:54.840
+A partir disso, eu vou pegar o code, copiar o code.
+
+00:00:54.840 --> 00:00:59.880
+Vou abrir uma nova seção aqui dentro do Visual Studio Code.
+
+00:01:00.880 --> 00:01:01.840
+E vou clonar.
+
+00:01:02.960 --> 00:01:06.980
+E vou colar o link aqui.
+
+00:01:07.660 --> 00:01:08.480
+E ele vai clonar.
+
+00:01:08.660 --> 00:01:10.840
+Eu vou escolher a pasta que eu quero copiar esse repositório.
+
+00:01:11.940 --> 00:01:13.260
+E ele vai abrir para mim.
+
+00:01:13.760 --> 00:01:14.760
+Aqui bonitinho.
+
+00:01:15.200 --> 00:01:16.280
+Como vocês conseguem ver.
+
+00:01:16.920 --> 00:01:18.240
+Estou atrapalhando um pouco.
+
+00:01:18.660 --> 00:01:18.980
+Pronto.
+
+00:01:19.880 --> 00:01:20.920
+Ele já está aqui.
+
+00:01:21.200 --> 00:01:23.920
+A primeira coisa que eu faço quando eu abro um repositório.
+
+00:01:23.920 --> 00:01:25.340
+é o que?
+
+00:01:25.880 --> 00:01:26.520
+Claudio
+
+00:01:26.520 --> 00:01:29.280
+com o Claudio aqui dentro
+
+00:01:29.280 --> 00:01:30.140
+eu vou perguntar
+
+00:01:30.140 --> 00:01:32.940
+você entende do que se trata esse repositório?
+
+00:01:33.120 --> 00:01:33.580
+por favor
+
+00:01:33.580 --> 00:01:35.980
+para me responder
+
+00:01:35.980 --> 00:01:38.600
+faça uma pesquisa na estrutura
+
+00:01:38.600 --> 00:01:40.040
+entenda as dependências
+
+00:01:40.040 --> 00:01:41.840
+o que precisa, o que não
+
+00:01:41.840 --> 00:01:44.520
+para que ele de fato consiga funcionar
+
+00:01:44.520 --> 00:01:46.560
+e eu consiga utilizar ele
+
+00:01:46.560 --> 00:01:48.920
+de forma factível
+
+00:01:48.920 --> 00:01:49.920
+e prática
+
+00:01:49.920 --> 00:01:52.900
+eu vou deixar ele trabalhar
+
+00:01:52.900 --> 00:01:57.600
+para mim e vou colocar no plan mode. Então ele vai criar um plano para explorar esse
+
+00:01:57.600 --> 00:02:03.300
+repositório. Vou esperar, daqui a pouco a gente volta. Como vocês conseguem ver, estou
+
+00:02:03.300 --> 00:02:11.860
+deixando aqui só para explorar a estrutura do repo e vou dar Ctrl O e Ctrl E para ver
+
+00:02:11.860 --> 00:02:19.780
+os detalhes e mostrar para vocês de forma muito rápida aqui. Sim, Ctrl O, olha só
+
+00:02:19.780 --> 00:02:20.600
+o que ele está fazendo.
+
+00:02:22.120 --> 00:02:23.520
+Ele criou um prompt
+
+00:02:23.520 --> 00:02:25.240
+explorar esse repositório
+
+00:02:25.240 --> 00:02:27.460
+para entender o que ele é.
+
+00:02:28.180 --> 00:02:30.140
+Estrutura de diretório, dependências,
+
+00:02:30.580 --> 00:02:31.180
+text-tech,
+
+00:02:31.720 --> 00:02:33.560
+configuration, current state,
+
+00:02:34.660 --> 00:02:34.900
+enfim,
+
+00:02:35.500 --> 00:02:36.500
+be very thorough.
+
+00:02:37.720 --> 00:02:39.580
+Enfim, beleza, né?
+
+00:02:39.820 --> 00:02:41.160
+Eu vou deixar aqui.
+
+00:02:41.680 --> 00:02:42.540
+Daqui a pouco a gente volta.
+
+00:02:43.500 --> 00:02:45.180
+Pronto, ele acabou o plano aqui.
+
+00:02:45.800 --> 00:02:46.580
+E ele já diz,
+
+00:02:47.100 --> 00:02:49.280
+Cloud Meet é um clone open source
+
+00:02:49.280 --> 00:02:52.140
+do Calendly que roda inteiramente na Cloudflare.
+
+00:02:52.640 --> 00:02:56.680
+Ele agenda reuniões self-hosted completo e production ready.
+
+00:02:57.300 --> 00:03:00.340
+Então ele fala que está usando Svelte e Taywind,
+
+00:03:01.200 --> 00:03:05.840
+Backend com Cloudflare Workers, D1 para banco de dados,
+
+00:03:06.560 --> 00:03:09.940
+Cache com Key Values, que seria o Cloudflare KV,
+
+00:03:09.940 --> 00:03:14.500
+e aí a autenticação com Google e Microsoft, opcional,
+
+00:03:15.060 --> 00:03:17.480
+com Deploy em Cloudflare Pages.
+
+00:03:17.480 --> 00:03:25.340
+ou seja, dentro da Cloudflare, super, super tranquilo.
+
+00:03:25.780 --> 00:03:30.540
+E a gente tem as features já implementadas, ele consegue ter o Booking público,
+
+00:03:31.240 --> 00:03:36.140
+integração do Google Calendar, autocriação de Google Meet,
+
+00:03:37.500 --> 00:03:41.760
+dashboard admin, perfil, tipo de evento, disponibilidade, bookings,
+
+00:03:41.760 --> 00:03:45.760
+e-mail de confirmação, cancelamento e lembrete, reagendamento,
+
+00:03:45.760 --> 00:03:47.680
+Chrome Worker para lembrates
+
+00:03:47.680 --> 00:03:49.840
+E 8 migrations
+
+00:03:49.840 --> 00:03:51.840
+E 90 arquivos de código
+
+00:03:51.840 --> 00:03:53.520
+O que precisa?
+
+00:03:54.020 --> 00:03:55.020
+Conta da Cloudflare
+
+00:03:55.020 --> 00:03:57.320
+Cloud Console
+
+00:03:57.320 --> 00:04:00.840
+No Google, para você conseguir ter acesso ao Google
+
+00:04:00.840 --> 00:04:02.560
+E-mail do Google
+
+00:04:02.560 --> 00:04:03.500
+Vai ser o admin
+
+00:04:03.500 --> 00:04:05.820
+Segredo para sessões
+
+00:04:05.820 --> 00:04:08.760
+O URL que você vai usar para fazer o deploy
+
+00:04:08.760 --> 00:04:09.720
+Do seu aplicativo
+
+00:04:09.720 --> 00:04:11.160
+Opcional
+
+00:04:11.160 --> 00:04:14.040
+Isso aqui para lembrates
+
+00:04:14.040 --> 00:04:15.280
+E isso aqui para e-mail
+
+00:04:15.280 --> 00:04:22.500
+E aí, para rodar localmente, a gente vai ter que fazer a instalação run do SQLite.
+
+00:04:23.020 --> 00:04:28.280
+E aí a gente vai conseguir ver localmente e depois a gente aplica.
+
+00:04:28.460 --> 00:04:31.560
+Então, está falando que é real e funcional.
+
+00:04:32.420 --> 00:04:32.900
+Perfeito?
+
+00:04:33.260 --> 00:04:38.220
+Então, com isso, eu quero sim que ele faça algo específico com o repositório.
+
+00:04:39.220 --> 00:04:44.280
+Eu pretendo mudar algumas coisas, mas eu vou tentar mudar o mínimo possível para que funcione.
+
+00:04:45.280 --> 00:05:04.048
+Eu vou criar dentro do forbuilders ent vou colocar por exemplo meet que o nosso dom que j est na Cloudflare Vou usar aqui as vari que eu preciso para que funcione
+
+00:05:05.688 --> 00:05:08.828
+E aí com isso, eu disse, eu quero personalizar, sim.
+
+00:05:09.148 --> 00:05:12.668
+Me diga tudo o que eu preciso fornecer a você para que isso esteja em produção.
+
+00:05:13.948 --> 00:05:18.828
+Seja a minha conta do Cloudflare, na minha conta, no meu domínio personalizado, por favor.
+
+00:05:18.828 --> 00:05:22.728
+me mande o que é necessário
+
+00:05:22.728 --> 00:05:24.908
+vou te entregar e eu espero que você
+
+00:05:24.908 --> 00:05:28.048
+com qualquer ajuda que precisar da minha parte
+
+00:05:28.048 --> 00:05:31.328
+desenvolva e faça o deploy do
+
+00:05:31.328 --> 00:05:33.528
+aplicativo
+
+00:05:33.528 --> 00:05:37.128
+para que eu consiga visualizar em um domínio
+
+00:05:37.128 --> 00:05:39.108
+real em produção
+
+00:05:39.108 --> 00:05:42.308
+e com isso eu acabei de gravar
+
+00:05:42.308 --> 00:05:45.288
+e eu vou jogar para ele e vou esperar
+
+00:05:45.288 --> 00:05:46.548
+o que ele vai dizer
+
+00:05:46.548 --> 00:05:50.508
+Beleza, aí ele me fez algumas perguntas
+
+00:05:50.508 --> 00:05:51.068
+Vamos lá
+
+00:05:51.068 --> 00:05:52.568
+O que ele vai precisar?
+
+00:05:53.548 --> 00:05:55.408
+Cloudflare Account ID
+
+00:05:55.408 --> 00:05:57.668
+Deixa eu só permitir isso aqui
+
+00:05:57.668 --> 00:05:59.168
+Account ID
+
+00:05:59.168 --> 00:06:02.128
+API Token e Domínio Personalizado
+
+00:06:02.128 --> 00:06:03.468
+Depois
+
+00:06:03.468 --> 00:06:04.968
+No Google Cloud
+
+00:06:04.968 --> 00:06:07.348
+E aí, as mesmas coisas
+
+00:06:07.348 --> 00:06:09.288
+E-mail do Google
+
+00:06:09.288 --> 00:06:11.308
+E recomendado
+
+00:06:11.308 --> 00:06:13.428
+O que ele vai fazer pra mim?
+
+00:06:13.428 --> 00:06:15.168
+Vai gerar o Secret e Chrome
+
+00:06:15.168 --> 00:06:16.848
+configura o Wrangler
+
+00:06:16.848 --> 00:06:19.628
+que tem a ver com a conexão que tem com a Cloudflare
+
+00:06:19.628 --> 00:06:22.188
+vai fazer o deploy via CLI
+
+00:06:22.188 --> 00:06:23.948
+vai criar o D1
+
+00:06:23.948 --> 00:06:25.228
+database
+
+00:06:25.228 --> 00:06:27.268
+e KV namespace
+
+00:06:27.268 --> 00:06:29.368
+vai gerar o banco de dados
+
+00:06:29.368 --> 00:06:32.248
+com os dados e vai configurar
+
+00:06:32.248 --> 00:06:33.748
+o domínio
+
+00:06:33.748 --> 00:06:35.308
+dentro do Cloudflare Pages
+
+00:06:35.308 --> 00:06:38.068
+para fazer o deploy do Chrome de Lambrets
+
+00:06:38.068 --> 00:06:39.648
+e aí eu vou
+
+00:06:39.648 --> 00:06:41.648
+responder ele aqui, qual que eu vou usar?
+
+00:06:41.728 --> 00:06:42.808
+um subdomínio
+
+00:06:42.808 --> 00:06:45.348
+só o Google Calendar
+
+00:06:45.348 --> 00:06:49.148
+outro serviço
+
+00:06:49.148 --> 00:06:50.108
+vou usar o Resend
+
+00:06:50.108 --> 00:06:52.648
+e vou responder aqui
+
+00:06:52.648 --> 00:06:55.168
+então ele fez essas perguntas interativas
+
+00:06:55.168 --> 00:06:57.168
+e eu posso forçar que ele faça
+
+00:06:57.168 --> 00:06:58.508
+essas perguntas interativas
+
+00:06:58.508 --> 00:07:00.908
+em uma ferramenta que o Cloud tem
+
+00:07:00.908 --> 00:07:02.448
+e aí ele vai
+
+00:07:02.448 --> 00:07:04.028
+vou colocar aqui
+
+00:07:04.028 --> 00:07:08.008
+Meet for Builders AI
+
+00:07:08.008 --> 00:07:10.408
+Resend
+
+00:07:10.408 --> 00:07:13.668
+Bom, já respondi para eles
+
+00:07:13.668 --> 00:07:17.388
+E agora vamos ver o que ele vai fazer
+
+00:07:17.388 --> 00:07:21.228
+Pronto, então ele fez esse plano
+
+00:07:21.228 --> 00:07:25.588
+De fazer deploy para o meet.forbuilders.ai
+
+00:07:25.588 --> 00:07:29.408
+E aí ele colocou todas as dependências aqui
+
+00:07:29.408 --> 00:07:31.848
+E o que eu deveria enviar
+
+00:07:31.848 --> 00:07:34.088
+Então ele colocou tudo que eu deveria enviar aqui
+
+00:07:34.088 --> 00:07:35.988
+E pronto
+
+00:07:35.988 --> 00:07:38.368
+Até aqui tudo bem
+
+00:07:38.368 --> 00:07:41.788
+sim, e aí a gente descendo aqui
+
+00:07:41.788 --> 00:07:45.728
+ele já está no processo de produção
+
+00:07:45.728 --> 00:07:48.068
+de fazer o deploy
+
+00:07:48.068 --> 00:07:52.668
+e aí ele está fazendo aqui
+
+00:07:52.668 --> 00:07:57.108
+ele está perguntando qual é o e-mail que deveria ser usado como admin e-mail
+
+00:07:57.108 --> 00:08:00.448
+então é isso aqui mesmo
+
+00:08:00.448 --> 00:08:01.668
+lucas.gru.doc
+
+00:08:01.668 --> 00:08:05.708
+eu colocaria for builders
+
+00:08:05.708 --> 00:08:08.628
+e submit
+
+00:08:08.628 --> 00:08:10.288
+no reply
+
+00:08:10.288 --> 00:08:12.188
+arroba for builders.ai
+
+00:08:12.188 --> 00:08:14.588
+pronto, e aí ele conseguiu fazer
+
+00:08:14.588 --> 00:08:16.688
+tudo que precisava, só faltou
+
+00:08:16.688 --> 00:08:18.808
+personalizar o domínio, o que eu fiz?
+
+00:08:19.088 --> 00:08:20.928
+eu venho aqui, Cloudflare
+
+00:08:20.928 --> 00:08:22.748
+e pesquiso worker
+
+00:08:22.748 --> 00:08:24.068
+e aí eu vi
+
+00:08:24.068 --> 00:08:26.748
+workers e pages, e vocês vão conseguir
+
+00:08:26.748 --> 00:08:28.828
+ver que aqui dentro a gente já
+
+00:08:28.828 --> 00:08:30.928
+tem aqui CloudMeet
+
+00:08:30.928 --> 00:08:33.248
+com isso eu vou entrar em CloudMeet
+
+00:08:33.248 --> 00:08:35.028
+custom domains
+
+00:08:35.028 --> 00:08:38.048
+e vou colocar aqui embaixo o domínio que eu quero.
+
+00:08:39.368 --> 00:08:41.028
+Então, eu vou colocar...
+
+00:08:41.028 --> 00:08:43.608
+Ele já colocou, pelo que eu entendi.
+
+00:08:45.348 --> 00:08:50.928
+E ele só vai precisar de verificar esse CNAME,
+
+00:08:51.248 --> 00:08:53.468
+que seria essa estrutura.
+
+00:08:54.668 --> 00:09:00.228
+Então, a partir disso, ele está verificando,
+
+00:09:00.368 --> 00:09:01.488
+mas já vai funcionar hoje.
+
+00:09:01.488 --> 00:09:04.888
+Por exemplo, se eu clicar aqui, por exemplo, deve funcionar.
+
+00:09:05.028 --> 00:09:18.268
+Ah, está funcionando mesmo. E aí, login com o Google, eu tenho que configurar, sempre lembre de configurar o R.I., que seria a URL lá no Google Console.
+
+00:09:18.908 --> 00:09:27.548
+Eu vou fazer aqui, então, Cloud Console, e aí com isso eu vou entrar aqui dentro.
+
+00:09:27.548 --> 00:09:31.728
+Dentro das credenciais
+
+00:09:31.728 --> 00:09:33.428
+Eu vou entrar aqui no for builders
+
+00:09:33.428 --> 00:09:36.108
+Que foi a credencial que eu usei
+
+00:09:36.108 --> 00:09:37.628
+E eu vou ter que adicionar
+
+00:09:37.628 --> 00:09:38.908
+Aqui
+
+00:09:38.908 --> 00:09:40.688
+A mesma coisa
+
+00:09:40.688 --> 00:09:42.908
+Do for builders
+
+00:09:42.908 --> 00:09:44.068
+Então eu vou ter que colocar
+
+00:09:44.068 --> 00:09:47.828
+Meet.forbuilders
+
+00:09:47.828 --> 00:09:48.888
+E aqui em cima
+
+00:09:48.888 --> 00:09:58.776
+Tamb vou ter que colocar Meet Meet a com isso eu vou salvar Ok
+
+00:09:59.736 --> 00:10:00.576
+Voltando lá.
+
+00:10:01.436 --> 00:10:03.456
+E eu achei mais fácil fazer isso aqui.
+
+00:10:03.596 --> 00:10:06.616
+Entrar no Custom Domains e adicionar.
+
+00:10:06.856 --> 00:10:09.816
+Então com isso eu vou adicionar aqui e vai realmente funcionar.
+
+00:10:10.456 --> 00:10:13.956
+Já vai configurar esse DNS aqui.
+
+00:10:13.956 --> 00:10:16.796
+Que era o que eu deveria fazer da outra forma.
+
+00:10:16.896 --> 00:10:18.316
+Aqui ele está fazendo de forma automática.
+
+00:10:18.316 --> 00:10:19.996
+E ele vai verificar
+
+00:10:19.996 --> 00:10:24.216
+Com isso eu posso recarregar aqui
+
+00:10:24.216 --> 00:10:26.876
+Vocês vão ver que provavelmente já vai estar funcionando
+
+00:10:26.876 --> 00:10:29.636
+E ainda está aí
+
+00:10:29.636 --> 00:10:34.236
+Mas de qualquer forma eu vou usar esse link aqui
+
+00:10:34.236 --> 00:10:35.996
+Meet.forbuilders.ai
+
+00:10:35.996 --> 00:10:37.996
+E vou conseguir entrar
+
+00:10:37.996 --> 00:10:39.776
+Ó, já está funcionando
+
+00:10:39.776 --> 00:10:43.016
+E aqui deu esse mesmo problema
+
+00:10:43.016 --> 00:10:53.036
+eu tenho que ir lá no desenvolvedor e atualizar agora o RI e vai funcionar.
+
+00:10:53.036 --> 00:10:59.876
+Verificar... Ah, esse aqui já está funcionando. Não é esse, é o outro.
+
+00:10:59.876 --> 00:11:07.776
+Com isso venho no for builders e vou adicionar aqui.
+
+00:11:07.776 --> 00:11:10.456
+No caso aqui não, né?
+
+00:11:10.496 --> 00:11:11.176
+Vou usar aqui.
+
+00:11:13.336 --> 00:11:14.456
+E vou salvar.
+
+00:11:15.076 --> 00:11:16.336
+Eu tinha colocado com o Google.
+
+00:11:17.176 --> 00:11:18.136
+Agora vai funcionar.
+
+00:11:18.276 --> 00:11:18.476
+Quer ver?
+
+00:11:19.316 --> 00:11:20.396
+Recarregando a página.
+
+00:11:21.236 --> 00:11:21.576
+Vamos lá.
+
+00:11:22.656 --> 00:11:23.076
+Espera aí.
+
+00:11:26.436 --> 00:11:27.456
+Vou usar aqui.
+
+00:11:27.916 --> 00:11:28.896
+Vai dar certo agora.
+
+00:11:31.076 --> 00:11:33.516
+E aí, vou confirmar que sou eu mesmo.
+
+00:11:37.776 --> 00:11:39.776
+1, 3, 2, 1 e...
+
+00:11:48.756 --> 00:11:49.776
+Ah...
+
+00:11:51.456 --> 00:11:52.196
+Deu outro erro.
+
+00:11:53.296 --> 00:11:54.596
+E aí vou resolver esse erro.
+
+00:11:54.696 --> 00:11:56.296
+Copiei, joguei aqui no Cloud.
+
+00:11:56.516 --> 00:11:59.396
+Vamos ver o que ele vai colocar para mim.
+
+00:11:59.396 --> 00:12:14.156
+Então vou testem o Outfansoli, aí eu vou adicionar esse usuário aqui.
+
+00:12:14.156 --> 00:12:19.076
+Ah tá, esse é o admin email.
+
+00:12:19.076 --> 00:12:20.076
+Ok.
+
+00:12:20.076 --> 00:12:22.956
+Então, e era isso aqui.
+
+00:12:22.956 --> 00:12:24.836
+Nunca tinha dado esse erro pra mim.
+
+00:12:24.836 --> 00:12:38.096
+tinha que vir para consent e com isso eu vou ter que adicionar um user de teste aqui dentro.
+
+00:12:38.096 --> 00:12:42.896
+E eu coloquei voltar para o teste aqui, no caso eu coloquei em produção, vamos ver se
+
+00:12:42.896 --> 00:12:45.276
+agora vai funcionar.
+
+00:12:45.276 --> 00:12:54.596
+Voltando aqui, deu certinho, estou fazendo login.
+
+00:12:54.596 --> 00:13:04.016
+selecionar tudo e aí eu tenho meu perfil já deu certo posso criar um calendário
+
+00:13:04.016 --> 00:13:11.816
+está conectado com o google calendar eu posso colocar google calendar e salvar
+
+00:13:11.816 --> 00:13:21.656
+aqui dentro então voltando agora parece que a gente já tem eu tenho booking page
+
+00:13:21.656 --> 00:13:32.096
+e aí eu posso criar um tipo de evento colocar com lucas e aí vou colocar 30
+
+00:13:32.096 --> 00:13:44.416
+minutos vou colocar é deixar 30 minutos para exploração exclusiva para alunos
+
+00:13:44.416 --> 00:13:54.416
+eu vou colocar aqui uma imagem de fundo, escolhi aqui, eu adicionei a capa aqui e
+
+00:13:54.416 --> 00:14:01.176
+vou colocar para ele checar a viabilidade e é isso aí. Então vou colocar
+
+00:14:01.176 --> 00:14:11.416
+create, ele está criando, vamos ver se vai funcionar e parece que teve um tipo
+
+00:14:11.416 --> 00:14:16.136
+de evento que teve problema aqui de criação, não sei porque ele teve tipo de problema.
+
+00:14:17.096 --> 00:14:20.496
+Deixa eu inspecionar para ver se tem algum erro.
+
+00:14:23.496 --> 00:14:24.256
+Válido.
+
+00:14:25.256 --> 00:14:26.196
+Deixa eu tirar isso aqui.
+
+00:14:27.196 --> 00:14:28.056
+Vamos ver se funcionou.
+
+00:14:28.716 --> 00:14:29.336
+Funcionou.
+
+00:14:29.916 --> 00:14:30.976
+Sem link.
+
+00:14:31.796 --> 00:14:32.836
+E aí, beleza.
+
+00:14:33.636 --> 00:14:34.796
+Vamos ver a página.
+
+00:14:35.596 --> 00:14:36.716
+Aí, pessoal, está aqui.
+
+00:14:37.536 --> 00:14:38.116
+Google Meet.
+
+00:14:39.016 --> 00:14:40.336
+No horário de Cabo Verde.
+
+00:14:41.416 --> 00:15:00.304
+ele n est funcional ainda mas j est no passo n J est funcional aqui apesar de n estar 100 conectado ele j est funcional agora vou explorar como eu posso garantir que ele
+
+00:15:00.304 --> 00:15:05.424
+funcione então deixa eu ver se eu consigo
+
+00:15:05.424 --> 00:15:14.424
+ele está com uma dificuldade de checar o meu calendar o que é estranho então por
+
+00:15:14.424 --> 00:15:23.684
+exemplo aqui está dando um erro eu vou copiar esse aqui ele está com o erro de
+
+00:15:23.684 --> 00:15:35.484
+pegar no calendar não sei porque e aqui eu poderia colocar o brasil brasilia
+
+00:15:35.484 --> 00:15:43.204
+time e eu posso colocar monday tuesday wednesday quarta quinta e sexta de
+
+00:15:43.204 --> 00:15:55.744
+9 às 17 e save e isso aqui tá ótimo né beleza agora isso aqui eu vou ter que
+
+00:15:55.744 --> 00:16:01.804
+resolver que eu vou fazer vou entrar pra cá vou colocar assim funcionou tá no ar
+
+00:16:01.804 --> 00:16:11.644
+só que agora eu vejo esse problema e aí pode me explicar ele conectou com o meu
+
+00:16:11.644 --> 00:16:23.344
+o google mas não está listando os calendários eu coloquei aí provavelmente o google mudou a
+
+00:16:23.344 --> 00:16:36.764
+api enfim é exatamente aqui porque pode ser isso né e aí voltar lá ele aparece conectado com como
+
+00:16:36.764 --> 00:16:44.444
+login só que ele está com dificuldade de checar os horários nas minhas agendas
+
+00:16:44.444 --> 00:16:53.264
+e eu tenho que descobrir porque então ele está explorando aqui eu acabei de ver que o endpoint
+
+00:16:53.264 --> 00:17:02.864
+existe então provavelmente o problema está sendo diferente eu vou ter que ir em apis biblioteca e
+
+00:17:02.864 --> 00:17:05.304
+Google Calendar e Enable.
+
+00:17:06.024 --> 00:17:07.684
+E aí, então, vamos fazer isso.
+
+00:17:08.244 --> 00:17:09.684
+Vamos vir aqui no Google.
+
+00:17:11.304 --> 00:17:13.824
+No outro Google.
+
+00:17:14.824 --> 00:17:16.224
+Vim em API.
+
+00:17:18.964 --> 00:17:21.024
+Aqui é APIs e serviços.
+
+00:17:21.584 --> 00:17:26.524
+E aí eu vou ter que, dentro de API, Biblioteca, Calendar.
+
+00:17:26.524 --> 00:17:28.344
+Tem que pesquisar Calendar.
+
+00:17:29.484 --> 00:17:32.324
+E aí, Google Calendar API.
+
+00:17:32.864 --> 00:17:38.324
+Com isso, vou ativar aqui dentro Enterprise API.
+
+00:17:39.224 --> 00:17:41.124
+Vou, vamos lá.
+
+00:17:42.984 --> 00:17:44.624
+Já foi, já foi, já foi.
+
+00:17:45.844 --> 00:17:46.204
+Deu.
+
+00:17:47.304 --> 00:17:49.644
+E vou ver a outra também.
+
+00:17:50.464 --> 00:17:51.644
+Porque realmente...
+
+00:17:54.404 --> 00:17:56.324
+Pode ser que tenha outra coisa aqui dentro.
+
+00:17:56.424 --> 00:17:57.044
+Tem que ver o que é.
+
+00:17:58.504 --> 00:17:58.884
+Ah, tá.
+
+00:18:01.124 --> 00:18:02.644
+Vou ativar de qualquer jeito.
+
+00:18:02.864 --> 00:18:05.784
+Porque vai que precisa.
+
+00:18:08.084 --> 00:18:09.764
+E aí com isso pessoal.
+
+00:18:09.944 --> 00:18:10.824
+Com elas ativas.
+
+00:18:11.064 --> 00:18:12.944
+Eu vou tentar fazer aqui.
+
+00:18:13.684 --> 00:18:14.484
+De novo.
+
+00:18:15.704 --> 00:18:16.424
+Calendars.
+
+00:18:18.104 --> 00:18:18.384
+Aí.
+
+00:18:18.944 --> 00:18:19.484
+Deu bom.
+
+00:18:19.684 --> 00:18:20.164
+Olha só.
+
+00:18:21.384 --> 00:18:22.064
+Estou aqui.
+
+00:18:23.504 --> 00:18:25.464
+Selecionando quais agendas.
+
+00:18:25.464 --> 00:18:26.424
+Que eu deveria.
+
+00:18:27.604 --> 00:18:28.284
+Considerar.
+
+00:18:28.364 --> 00:18:29.444
+E já está considerando.
+
+00:18:29.524 --> 00:18:30.144
+Olha que beleza.
+
+00:18:30.144 --> 00:18:33.584
+Vou salvar
+
+00:18:33.584 --> 00:18:36.024
+Eu acho que foi
+
+00:18:36.024 --> 00:18:36.924
+Deixa eu tentar
+
+00:18:36.924 --> 00:18:38.584
+Recarregar aqui
+
+00:18:38.584 --> 00:18:41.264
+Isso aí, tá salvo
+
+00:18:41.264 --> 00:18:42.804
+Boa
+
+00:18:42.804 --> 00:18:45.804
+Então, deixa eu ver isso aqui
+
+00:18:45.804 --> 00:18:47.884
+E aí pessoal, olha só que interessante
+
+00:18:47.884 --> 00:18:49.764
+Tem aqui
+
+00:18:49.764 --> 00:18:51.844
+E eu posso, por exemplo
+
+00:18:51.844 --> 00:18:54.064
+Quinta-feira, duas e meia da tarde
+
+00:18:54.064 --> 00:18:55.644
+Ana Júlia
+
+00:18:55.644 --> 00:18:57.984
+E-mail anajulia
+
+00:18:57.984 --> 00:18:59.664
+Arroba-brewdoc.com.br
+
+00:18:59.664 --> 00:19:01.664
+e vou testar
+
+00:19:01.664 --> 00:19:03.664
+e vou marcar um evento
+
+00:19:03.664 --> 00:19:05.664
+marquei um evento com o Lucas
+
+00:19:05.664 --> 00:19:07.664
+vamos ver se vai dar certo
+
+00:19:07.664 --> 00:19:09.664
+pronto, ótimo
+
+00:19:09.664 --> 00:19:11.664
+então vamos ver se aqui foi criado
+
+00:19:11.664 --> 00:19:13.664
+foi criado, pessoal
+
+00:19:13.664 --> 00:19:15.664
+está funcionando agora você tem o
+
+00:19:15.664 --> 00:19:17.664
+Calendly aí pronto
+
+00:19:17.664 --> 00:19:19.664
+para ser usado
+
+00:19:19.664 --> 00:19:21.664
+certo?
+
+00:19:21.664 --> 00:19:23.664
+é isso aí, maravilhoso
+
+00:19:23.664 --> 00:19:25.664
+se eu recarregar
+
+00:19:25.664 --> 00:19:27.664
+aqui, vamos ver se vai funcionar
+
+00:19:27.664 --> 00:19:29.664
+aparece Calcão Lucas, Ana Júlia
+
+00:19:29.664 --> 00:19:32.404
+Eu posso confirmar, mudar ou cancelar.
+
+00:19:33.364 --> 00:19:33.764
+Certo?
+
+00:19:34.424 --> 00:19:34.964
+Muito bom.
+
+00:19:36.824 --> 00:19:37.384
+Parabéns.
+
+00:19:37.844 --> 00:19:40.244
+Agora você não precisa mais de assinar o Calendly.
+
+00:19:40.604 --> 00:19:43.444
+Para mudar as configurações aqui dentro é um clique.
+
+00:19:44.084 --> 00:19:44.424
+Beleza?
+
+00:19:45.344 --> 00:19:45.884
+Tamo junto.
+
+00:19:46.264 --> 00:19:46.884
+Fiquem com Deus.
+
+00:19:47.684 --> 00:19:48.384
+Boa para a próxima.

@@ -1,0 +1,755 @@
+1
+00:00:00,000 --> 00:00:11,140
+Boa pessoal, vou dar aqui só uma dica prática para vocês porque o Matheus compartilhou com a gente esse Thumbnail Generator que é desse Tyler Germain.
+
+2
+00:00:11,680 --> 00:00:16,760
+E aí o que acontece? Ele compartilhou aqui e é interessante, não é? Legal.
+
+3
+00:00:17,120 --> 00:00:26,720
+Agora, o que ele não deveria ter colocado? O usuário dele do GitHub e tem também Cloud Thumbnails, certo?
+
+4
+00:00:26,720 --> 00:00:34,440
+Beleza, com isso o que a gente vai fazer? A gente que conhece o GitHub, vamos encontrar o arroba dele.
+
+5
+00:00:35,240 --> 00:00:41,400
+E aí com isso, eu poderia ter colocado só Tyler Germain aqui, ou por exemplo, Cloud Thumbnail.
+
+6
+00:00:41,780 --> 00:00:47,140
+Se eu coloquei Cloud Thumbnail, tem muitos projetos, a gente consegue ver alguns aqui.
+
+7
+00:00:47,140 --> 00:00:49,600
+Parece que se eu for colocar em
+
+8
+00:00:49,600 --> 00:00:51,600
+Updated
+
+9
+00:00:51,600 --> 00:00:53,620
+Vai ter alguns que são mais
+
+10
+00:00:53,620 --> 00:00:55,180
+Novos
+
+11
+00:00:55,180 --> 00:00:57,820
+Então dá pra ver assim, YouTube, thumbnail, generator
+
+12
+00:00:57,820 --> 00:00:58,980
+Tem vários aqui
+
+13
+00:00:58,980 --> 00:01:02,000
+Só que eu quero achar
+
+14
+00:01:02,000 --> 00:01:02,520
+O do Tyler
+
+15
+00:01:02,520 --> 00:01:05,520
+Então eu poderia ter colocado
+
+16
+00:01:05,520 --> 00:01:07,000
+Tyler Germain
+
+17
+00:01:07,000 --> 00:01:09,600
+E aí eu não tenho nada, certo?
+
+18
+00:01:09,840 --> 00:01:10,880
+Mas não é isso que eu quero
+
+19
+00:01:10,880 --> 00:01:12,900
+Eu poderia ter colocado Tyler Germain
+
+20
+00:01:12,900 --> 00:01:15,160
+E aí eu vou ver nada, não, não, não
+
+21
+00:01:15,160 --> 00:01:16,600
+A gente vai conseguir ver pelo código
+
+22
+00:01:16,600 --> 00:01:26,840
+Então a gente vai conseguir ver, por exemplo, pessoas aqui que usaram Tyler Germain dentro da estrutura, do código delas.
+
+23
+00:01:27,260 --> 00:01:32,020
+Então a gente consegue ver que existem algumas pessoas que estão usando, mas não tem nada de interessante.
+
+24
+00:01:33,120 --> 00:01:34,340
+Agora a gente vai em usuários aqui.
+
+25
+00:01:35,200 --> 00:01:37,300
+Então em usuários a gente vê que tem o Tyler.
+
+26
+00:01:37,520 --> 00:01:41,600
+Tem até um outro aqui, que provavelmente não deve ser ele, eu só vou entrar aqui para ver se ele tem atividade.
+
+27
+00:01:42,580 --> 00:01:44,480
+Realmente é uma pessoa que não tem atividade.
+
+28
+00:01:44,480 --> 00:01:46,120
+Então com certeza é esse aqui.
+
+29
+00:01:46,120 --> 00:01:48,820
+Eu falei que poderia ser o outro, porque às vezes tem dois perfis.
+
+30
+00:01:49,680 --> 00:01:56,720
+E aí ele está seguindo uma pessoa, que é o Jason Zou, vou colocar aqui, e tem um follower, que não importa.
+
+31
+00:01:57,500 --> 00:01:58,600
+O que importa é que ele está seguindo.
+
+32
+00:01:59,220 --> 00:02:14,561
+Eu vi que ele mesmo e eu vejo o Content Pipeline esse um dashboard de pipeline de conte para o YouTube dele e ele colocou p acho que foi sem querer provavelmente Agent Control dashboard de controle de agentes e Skill Pack
+
+33
+00:02:14,881 --> 00:02:16,481
+Então, olha, até mudou aqui.
+
+34
+00:02:17,221 --> 00:02:21,441
+Friday Labs, não sei o que é exatamente, mas eu vou entrar.
+
+35
+00:02:22,501 --> 00:02:24,341
+E eu consigo ver que é ativo.
+
+36
+00:02:24,841 --> 00:02:27,541
+O Tyler, ele fez um update 8 horas atrás.
+
+37
+00:02:27,541 --> 00:02:34,121
+E se eu clicar aqui, eu vou ver do que se trata, porque ele fez o upload na Vercel.
+
+38
+00:02:34,981 --> 00:02:41,041
+Então, ele está construindo uma interface, essa interface está toda disponível para nós.
+
+39
+00:02:42,141 --> 00:02:46,961
+Dá para ver que já tem a YouTube thumbnail aqui, e dá para ver como que funciona.
+
+40
+00:02:47,681 --> 00:02:51,641
+Ele está querendo até criar um marketplace de skills.
+
+41
+00:02:52,561 --> 00:02:56,101
+Então, eu pessoalmente achei interessante.
+
+42
+00:02:56,101 --> 00:02:58,621
+e gostaria de clonar
+
+43
+00:02:58,621 --> 00:03:00,761
+então dá pra ver também se você quiser só skill
+
+44
+00:03:00,761 --> 00:03:02,701
+dá pra entrar em skills, que a gente sabe que tem aqui
+
+45
+00:03:02,701 --> 00:03:04,621
+e a gente já viu
+
+46
+00:03:04,621 --> 00:03:05,661
+youtube thumbnails
+
+47
+00:03:05,661 --> 00:03:07,381
+e consigo até ver aqui
+
+48
+00:03:07,381 --> 00:03:10,581
+como que funciona, se eu quiser ler
+
+49
+00:03:10,581 --> 00:03:11,801
+é muito fácil
+
+50
+00:03:11,801 --> 00:03:13,841
+e ele tá
+
+51
+00:03:13,841 --> 00:03:16,781
+ele pergunta do tópico e audiência
+
+52
+00:03:16,781 --> 00:03:18,961
+gera 3 conceitos de thumbnail
+
+53
+00:03:18,961 --> 00:03:21,121
+pega a melhor
+
+54
+00:03:21,121 --> 00:03:22,721
+e gira
+
+55
+00:03:22,721 --> 00:03:25,201
+gera com open AI images
+
+56
+00:03:25,201 --> 00:03:28,261
+então tem a fórmula do thumbnail
+
+57
+00:03:28,261 --> 00:03:29,921
+aqui, output
+
+58
+00:03:29,921 --> 00:03:31,941
+só isso, nada
+
+59
+00:03:31,941 --> 00:03:32,861
+demais
+
+60
+00:03:32,861 --> 00:03:35,841
+então é bom a gente tomar cuidado também pra não
+
+61
+00:03:35,841 --> 00:03:37,701
+engolir tudo a seco
+
+62
+00:03:37,701 --> 00:03:39,881
+mas dá pra testar
+
+63
+00:03:39,881 --> 00:03:41,981
+e tá aqui, o que eu achei interessante é que
+
+64
+00:03:41,981 --> 00:03:43,621
+mais do que um
+
+65
+00:03:43,621 --> 00:03:45,421
+skill, isso aqui
+
+66
+00:03:45,421 --> 00:03:47,341
+se você for usar
+
+67
+00:03:47,341 --> 00:03:49,621
+você consegue ter essa
+
+68
+00:03:49,621 --> 00:03:51,761
+aplicação dele e fazer a sua, por exemplo
+
+69
+00:03:51,761 --> 00:03:53,001
+e eu achei legal assim
+
+70
+00:03:53,001 --> 00:03:54,821
+beleza que não tem nada de demais
+
+71
+00:03:54,821 --> 00:03:56,421
+mas eu achei legal.
+
+72
+00:03:57,141 --> 00:03:59,141
+Agora vamos explorar as outras coisas dele.
+
+73
+00:04:00,041 --> 00:04:01,381
+Ele tem o Content Dashboard,
+
+74
+00:04:01,521 --> 00:04:02,801
+que é um pipeline de dashboard
+
+75
+00:04:02,801 --> 00:04:04,981
+para o YouTube channel dele.
+
+76
+00:04:05,301 --> 00:04:06,001
+Então ele vai ter um
+
+77
+00:04:06,001 --> 00:04:16,582
+pipeline de conte A d pra ver que os v do YouTube dele t fazendo com isso aqui E a olha que interessante Cara ele fez cagada aqui
+
+78
+00:04:16,682 --> 00:04:17,542
+Deixou tudo aberto.
+
+79
+00:04:18,302 --> 00:04:19,922
+Claro que ele não incluiu
+
+80
+00:04:19,922 --> 00:04:21,782
+os segredos dele aqui, né?
+
+81
+00:04:21,962 --> 00:04:23,482
+Seria muito burro.
+
+82
+00:04:24,782 --> 00:04:25,182
+Mas,
+
+83
+00:04:25,602 --> 00:04:26,622
+tá aberto.
+
+84
+00:04:27,482 --> 00:04:29,462
+E a gente tem aqui, por exemplo, o aplicativo dele
+
+85
+00:04:29,462 --> 00:04:31,542
+com o dashboard, o login, o dashboard.
+
+86
+00:04:31,542 --> 00:04:33,082
+Eu já sei tudo que tem no dashboard dele.
+
+87
+00:04:33,082 --> 00:04:37,942
+tem tudo, o cara deixou tudo aqui
+
+88
+00:04:37,942 --> 00:04:39,682
+então daria, assim
+
+89
+00:04:39,682 --> 00:04:41,802
+se vocês quiserem é só vir aqui
+
+90
+00:04:41,802 --> 00:04:43,422
+copiar
+
+91
+00:04:43,422 --> 00:04:45,922
+e clonar no seu GitHub
+
+92
+00:04:45,922 --> 00:04:47,322
+que você vai ver tudo que ele fez
+
+93
+00:04:47,322 --> 00:04:49,062
+enfim, tá aí
+
+94
+00:04:49,062 --> 00:04:52,122
+ele tem o Agent Control também, ele tá usando o Vercell pra tudo
+
+95
+00:04:52,122 --> 00:04:53,942
+esse é um problema de Vibe Coding, hein pessoal
+
+96
+00:04:53,942 --> 00:04:56,382
+eu espero que vocês não sejam esse tipo de pessoa
+
+97
+00:04:56,382 --> 00:04:58,042
+aqui a gente tem
+
+98
+00:04:58,042 --> 00:04:59,482
+o time de agente deles
+
+99
+00:04:59,482 --> 00:05:01,462
+que aqui tá sem
+
+100
+00:05:01,462 --> 00:05:02,742
+tarefas
+
+101
+00:05:02,742 --> 00:05:05,802
+padrão, mas dá pra ver
+
+102
+00:05:05,802 --> 00:05:07,122
+tudo que ele tava fazendo, inclusive
+
+103
+00:05:07,122 --> 00:05:09,662
+é isso mesmo, TikTok Reel
+
+104
+00:05:09,662 --> 00:05:13,762
+ele se expôs
+
+105
+00:05:13,762 --> 00:05:14,942
+de um jeito absurdo
+
+106
+00:05:14,942 --> 00:05:17,442
+dá pra ver o que os agentes dele estão fazendo
+
+107
+00:05:17,442 --> 00:05:19,842
+aí gente, open claw aí, se você não tem cuidado
+
+108
+00:05:19,842 --> 00:05:21,502
+dá pra ver exatamente
+
+109
+00:05:21,502 --> 00:05:23,202
+o que que tá acontecendo
+
+110
+00:05:23,202 --> 00:05:24,962
+olha que loucura
+
+111
+00:05:24,962 --> 00:05:28,382
+highlights do agente da Laura dele
+
+112
+00:05:28,382 --> 00:05:31,422
+impressionante
+
+113
+00:05:31,422 --> 00:05:33,382
+Tyler
+
+114
+00:05:33,382 --> 00:05:34,682
+Kevin
+
+115
+00:05:34,682 --> 00:05:37,502
+olha que doideira
+
+116
+00:05:37,502 --> 00:05:39,482
+skill pack do Kevin
+
+117
+00:05:39,482 --> 00:05:44,402
+isso aí dá pra você só copiar e colar
+
+118
+00:05:44,402 --> 00:05:46,382
+e usar do jeito que vocês quiserem
+
+119
+00:05:46,382 --> 00:05:48,482
+mas olha que coisa maluca
+
+120
+00:05:48,482 --> 00:05:50,202
+agora vocês tem acesso a tudo
+
+121
+00:05:50,202 --> 00:05:51,102
+desse amigo
+
+122
+00:05:51,102 --> 00:05:52,182
+Tyler
+
+123
+00:05:52,182 --> 00:05:54,462
+se abriu pro mundo
+
+124
+00:05:54,462 --> 00:05:58,102
+e inclusive aí vou mostrar a segunda parte pra vocês
+
+125
+00:05:58,102 --> 00:05:59,602
+esse aqui é o perfil que ele tava seguindo
+
+126
+00:05:59,602 --> 00:06:02,462
+que eu acho interessante e eu sempre faço isso.
+
+127
+00:06:03,962 --> 00:06:05,422
+Eu vi qual o perfil que ele estava seguindo,
+
+128
+00:06:05,562 --> 00:06:08,562
+e esse Jason Zou é um perfil que ele estava seguindo.
+
+129
+00:06:08,562 --> 00:06:24,563
+Se vocês não viram se eu for em Tyler Germain nele aqui vou até abrir aqui para ficar mais bonito quem ele estava seguindo e eu fiquei curioso o cara mora em Sydney uma foto engraçada o que eu vou fazer eu vou ver quem esse cara
+
+130
+00:06:24,563 --> 00:06:25,723
+Jay-Z Design
+
+131
+00:06:25,723 --> 00:06:27,943
+e é interessante porque eu vejo que eles tem
+
+132
+00:06:27,943 --> 00:06:30,823
+ele tem, ele está mais ou menos ativo
+
+133
+00:06:30,823 --> 00:06:31,903
+eu consigo
+
+134
+00:06:31,903 --> 00:06:33,963
+colocar por estrelas aqui
+
+135
+00:06:33,963 --> 00:06:35,483
+ver o que mais tem estrela dele
+
+136
+00:06:35,483 --> 00:06:38,263
+mas é bem antigo, aí não compensa nem
+
+137
+00:06:38,263 --> 00:06:39,023
+ver
+
+138
+00:06:39,023 --> 00:06:42,103
+não sei porque é uma pessoa que está sendo seguida
+
+139
+00:06:42,103 --> 00:06:44,063
+mas tem
+
+140
+00:06:44,063 --> 00:06:45,643
+Awesome Cloud Skills
+
+141
+00:06:45,643 --> 00:06:47,523
+que são uma biblioteca de skills
+
+142
+00:06:47,523 --> 00:06:48,163
+para o seu agente
+
+143
+00:06:48,163 --> 00:06:50,023
+e vamos ver estrelas
+
+144
+00:06:50,023 --> 00:06:52,883
+tem coisa recente aqui
+
+145
+00:06:52,883 --> 00:06:54,783
+então
+
+146
+00:06:54,783 --> 00:06:56,663
+olha que interessante
+
+147
+00:06:56,663 --> 00:06:59,103
+esse aqui é um repositório que com o Cloud Code
+
+148
+00:06:59,103 --> 00:07:01,283
+se instala o Codex e aí você consegue delegar
+
+149
+00:07:01,283 --> 00:07:02,443
+tarefas para o Codex
+
+150
+00:07:02,443 --> 00:07:04,163
+eu vou favoritar
+
+151
+00:07:04,163 --> 00:07:06,923
+Figma MCP
+
+152
+00:07:06,923 --> 00:07:09,243
+que ele fez Jay-Z Design
+
+153
+00:07:09,243 --> 00:07:10,543
+enfim, até aí
+
+154
+00:07:10,543 --> 00:07:13,863
+dá pra explorar, eu sempre gosto de explorar
+
+155
+00:07:13,863 --> 00:07:14,543
+e aí
+
+156
+00:07:14,543 --> 00:07:16,963
+vamos lá, tem mais coisa, tem?
+
+157
+00:07:17,223 --> 00:07:17,503
+tem
+
+158
+00:07:17,503 --> 00:07:20,963
+dentro do Tyler, nós temos aqui
+
+159
+00:07:20,963 --> 00:07:23,023
+stars, são as estrelas
+
+160
+00:07:23,023 --> 00:07:24,903
+que ele deu, projetos que ele viu
+
+161
+00:07:24,903 --> 00:07:26,063
+de outras pessoas que ele gostou
+
+162
+00:07:26,063 --> 00:07:28,343
+então a gente tem muita coisa aqui dentro
+
+163
+00:07:28,343 --> 00:07:30,523
+que dá pra aproveitar
+
+164
+00:07:30,523 --> 00:07:32,443
+eu com certeza abriria
+
+165
+00:07:32,443 --> 00:07:34,723
+essa aqui
+
+166
+00:07:34,723 --> 00:07:35,823
+legal
+
+167
+00:07:35,823 --> 00:07:37,143
+type
+
+168
+00:07:37,143 --> 00:07:40,063
+tem algumas que são legais aqui
+
+169
+00:07:40,063 --> 00:07:42,043
+mas
+
+170
+00:07:42,043 --> 00:07:44,863
+eu ficaria só com o Sherlock
+
+171
+00:07:44,863 --> 00:07:45,463
+agora
+
+172
+00:07:45,463 --> 00:07:48,543
+e aí realmente dá pra você ver, por exemplo, de novo
+
+173
+00:07:48,543 --> 00:07:49,723
+projeto Sherlock
+
+174
+00:07:49,723 --> 00:07:52,503
+que dá pra ver, por exemplo, username
+
+175
+00:07:52,503 --> 00:07:54,723
+dentro de todos os lugares
+
+176
+00:07:54,723 --> 00:07:56,543
+e consegue mostrar
+
+177
+00:07:56,543 --> 00:07:57,583
+qual que é, enfim
+
+178
+00:07:57,583 --> 00:08:00,063
+eu exploraria esse aqui, com certeza
+
+179
+00:08:00,063 --> 00:08:02,543
+já dei um like, tem até um site
+
+180
+00:08:02,543 --> 00:08:04,563
+interessante que não está funcionando
+
+181
+00:08:04,563 --> 00:08:06,303
+por algum motivo, mas está aqui
+
+182
+00:08:06,303 --> 00:08:08,563
+então, quis fazer esse vídeo só pra mostrar pra vocês
+
+183
+00:08:08,563 --> 00:08:09,943
+qual que é o poder do GitHub
+
+184
+00:08:09,943 --> 00:08:12,743
+e qual que é o cuidado que você tem que tomar
+
+185
+00:08:12,743 --> 00:08:14,123
+para não deixar as suas coisas
+
+186
+00:08:14,123 --> 00:08:16,643
+como o Tyler deixou.
+
+187
+00:08:17,183 --> 00:08:18,303
+Não pode ficar aberto assim, né?
+
+188
+00:08:19,503 --> 00:08:20,923
+Enfim, fiquem com Deus.
+
+189
+00:08:21,143 --> 00:08:21,663
+Grande abraço.

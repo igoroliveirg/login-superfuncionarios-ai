@@ -1,0 +1,815 @@
+1
+00:00:00,000 --> 00:00:02,419
+Por muitos, a aula mais esperada.
+
+2
+00:00:03,200 --> 00:00:05,719
+Para outros, mais do mesmo.
+
+3
+00:00:06,240 --> 00:00:11,699
+Vamos a um momento em que o Codex ganha mãos.
+
+4
+00:00:11,980 --> 00:00:13,179
+E você vai ver isso em ação.
+
+5
+00:00:14,400 --> 00:00:19,440
+Vamos falar sobre imagens, browser e computer use.
+
+6
+00:00:20,179 --> 00:00:20,899
+O que é isso, Lucas?
+
+7
+00:00:21,839 --> 00:00:24,239
+A gente tem três funcionalidades.
+
+8
+00:00:25,140 --> 00:00:26,800
+E a primeira delas é a geração de imagem.
+
+9
+00:00:26,800 --> 00:00:35,799
+Então, se você já conhece, um dos melhores modelos, se não o melhor modelo para geração de imagens, é o GPT-Image 2.
+
+10
+00:00:36,939 --> 00:00:42,560
+E aí, com o Codex, você vai conseguir criar as imagens do zero dentro do chat.
+
+11
+00:00:42,979 --> 00:00:44,759
+Ele vai criar já dentro do seu computador.
+
+12
+00:00:45,200 --> 00:00:46,460
+Então, primeira coisa.
+
+13
+00:00:46,820 --> 00:00:48,619
+Segunda, Browser Use.
+
+14
+00:00:48,780 --> 00:00:53,560
+Ele vai conseguir lançar uma janela do Chrome, do Google Chrome mesmo.
+
+15
+00:00:54,200 --> 00:00:55,479
+E você vai ver ele trabalhando.
+
+16
+00:00:55,479 --> 00:00:58,219
+Por último, Computer Use
+
+17
+00:00:58,219 --> 00:01:00,719
+Ele vai conseguir realmente controlar o seu Mac
+
+18
+00:01:00,719 --> 00:01:02,359
+Seus aplicativos
+
+19
+00:01:02,359 --> 00:01:04,859
+De uma forma mais agêntica ainda
+
+20
+00:01:04,859 --> 00:01:06,900
+Então tudo isso é muito poderoso
+
+21
+00:01:06,900 --> 00:01:08,700
+Você vai conseguir desde pedir pra ele
+
+22
+00:01:08,700 --> 00:01:10,299
+Tocar uma playlist pra você
+
+23
+00:01:10,299 --> 00:01:11,980
+Até ele entrar no seu e-mail
+
+24
+00:01:11,980 --> 00:01:14,900
+Até ele entrar em algum tipo de aplicativo
+
+25
+00:01:14,900 --> 00:01:16,980
+Ou plataforma e te explicar como ela funciona
+
+26
+00:01:16,980 --> 00:01:19,200
+Ou até configurar uma coisa pra você
+
+27
+00:01:19,200 --> 00:01:21,599
+Que você queira ou tenha dúvida de configurar
+
+28
+00:01:21,599 --> 00:01:23,260
+Então é claro
+
+29
+00:01:23,260 --> 00:01:25,099
+Você não vai usar isso aqui pra tudo
+
+30
+00:01:25,099 --> 00:01:30,180
+é muito mais fácil, por exemplo, para um designer ou para qualquer pessoa
+
+31
+00:01:30,180 --> 00:01:37,400
+criar um post simples no Canva do que pedir para o agente ir no Canva e criar um post simples.
+
+32
+00:01:37,640 --> 00:01:39,060
+A não ser que você tenha muita dificuldade.
+
+33
+00:01:39,579 --> 00:01:41,760
+Da mesma forma, você não vai pedir para o agente abrir um e-mail.
+
+34
+00:01:42,500 --> 00:01:43,840
+Você vai abrir o seu próprio e-mail.
+
+35
+00:01:44,379 --> 00:01:45,159
+Por que eu estou falando isso?
+
+36
+00:01:45,620 --> 00:01:47,519
+Porque isso aqui consome bastante token.
+
+37
+00:01:48,260 --> 00:01:51,760
+Então, isso vai consumir o seu limite de tokens.
+
+38
+00:01:51,760 --> 00:01:57,920
+Se você usa um plano de 20, 100, até 200 dólares, ele consome mais tokens.
+
+39
+00:01:58,319 --> 00:02:01,939
+Se você usar muito, o plano de 20 dólares não vai dar para nada.
+
+40
+00:02:02,180 --> 00:02:05,340
+Então, guarda isso aqui para quando você realmente precisar de usar.
+
+41
+00:02:05,719 --> 00:02:05,900
+Ok?
+
+42
+00:02:06,519 --> 00:02:06,900
+Pronto.
+
+43
+00:02:07,959 --> 00:02:08,460
+Vamos lá.
+
+44
+00:02:09,080 --> 00:02:12,759
+E ele tendo acesso a tudo isso, é bom que você dê permissões.
+
+45
+00:02:13,719 --> 00:02:15,599
+Porque senão ele pode fazer alguma burrada.
+
+46
+00:02:15,960 --> 00:02:17,060
+E nós não queremos isso.
+
+47
+00:02:17,560 --> 00:02:18,500
+Então, primeira coisa.
+
+48
+00:02:18,800 --> 00:02:19,159
+Vamos lá.
+
+49
+00:02:19,159 --> 00:02:25,800
+O Codex já tem a skill de geração de imagem, você não precisa de plugin externo.
+
+50
+00:02:25,800 --> 00:02:46,209
+Ent suponhamos que a gente vem aqui dentro do pr Codex e a gente pode estar aqui e pode pedir para por favor gere uma imagem de uma thumbnail para este projeto do Hyperframes
+
+51
+00:02:46,788 --> 00:02:50,449
+Tem que ser formatada de forma adequada para o YouTube.
+
+52
+00:02:50,449 --> 00:03:00,669
+Então, pedindo isso aqui, só para mostrar para vocês, ele vai gerar a imagem da forma que a gente pediu, aqui mesmo, dentro do chat, dentro do seu computador.
+
+53
+00:03:01,169 --> 00:03:05,788
+Então, ele está usando o quê? A skill ImageGen. Eu não instalei, ela vem por padrão, tá?
+
+54
+00:03:06,308 --> 00:03:13,008
+E aí, ele já está aqui usando a skill da própria OpenAI, que é de geração de imagens, certo?
+
+55
+00:03:13,889 --> 00:03:17,709
+E com isso, pessoal, olha só, ele já gerou aqui, realmente, a thumbnail.
+
+56
+00:03:17,709 --> 00:03:19,429
+Ficou bem interessante
+
+57
+00:03:19,429 --> 00:03:21,709
+Claro que eu poderia ter colocado várias outras coisas
+
+58
+00:03:21,709 --> 00:03:23,229
+Mas ficou muito bom
+
+59
+00:03:23,229 --> 00:03:24,368
+Muito bom
+
+60
+00:03:24,368 --> 00:03:26,088
+Isso aqui já dá pra baixar
+
+61
+00:03:26,088 --> 00:03:28,049
+Dá pra você usar como você quiser
+
+62
+00:03:28,049 --> 00:03:30,368
+Então, primeiro, já temos aqui
+
+63
+00:03:30,368 --> 00:03:33,868
+A nossa primeira funcionalidade
+
+64
+00:03:33,868 --> 00:03:35,429
+Bem legal, não é não?
+
+65
+00:03:36,149 --> 00:03:37,028
+Vamos seguir
+
+66
+00:03:37,028 --> 00:03:39,229
+Isso, ele pode criar, por exemplo
+
+67
+00:03:39,229 --> 00:03:42,288
+Um mockup de um aplicativo
+
+68
+00:03:42,288 --> 00:03:42,908
+Ou de um site
+
+69
+00:03:42,908 --> 00:03:44,808
+Ele pode gerar a imagem
+
+70
+00:03:44,808 --> 00:03:46,808
+E aí, com essa imagem que ele gerou
+
+71
+00:03:46,808 --> 00:03:52,229
+ele pode ver a imagem e se você gostou dela, ele pode se inspirar nela, como aqui, né?
+
+72
+00:03:53,609 --> 00:03:56,568
+Foi criado um dashboard e também foi criado uma logo.
+
+73
+00:03:57,288 --> 00:04:00,188
+Então, com essa logo aqui, vejam que já está aqui dentro.
+
+74
+00:04:01,549 --> 00:04:04,889
+E também que o dashboard, ele vai ter esse mesmo comportamento.
+
+75
+00:04:05,169 --> 00:04:09,249
+Ou seja, é uma dica de gerar um conceito visual do que você quer,
+
+76
+00:04:09,389 --> 00:04:11,169
+seja para a sua página, o que seja.
+
+77
+00:04:11,169 --> 00:04:17,168
+Ele vai salvar essas imagens e vai, a partir disso, gerar um código que vai ser exatamente coerente.
+
+78
+00:04:18,228 --> 00:04:21,189
+Até utilizando mesmo o ícone que você gerou.
+
+79
+00:04:21,769 --> 00:04:22,389
+Então, boa dica.
+
+80
+00:04:23,548 --> 00:04:25,988
+E aí, a gente tem outra coisa.
+
+81
+00:04:26,728 --> 00:04:28,988
+A gente também consegue ver, e eu não sei se vocês viram.
+
+82
+00:04:29,809 --> 00:04:33,309
+Mas para visualizar dessa forma que eu fiz aqui, é muito simples.
+
+83
+00:04:33,988 --> 00:04:39,569
+Se a gente tem algum aplicativo, por exemplo, este aqui, que é o Real Time Translation.
+
+84
+00:04:39,569 --> 00:04:45,848
+Eu posso pedir para que ele faça com que esse aplicativo renderize.
+
+85
+00:04:46,728 --> 00:04:49,509
+E para que ele seja hospedado no meu computador.
+
+86
+00:04:49,769 --> 00:04:52,468
+E eu veja ele, dessa forma que eu mostrei para vocês.
+
+87
+00:04:53,009 --> 00:04:54,408
+Vocês viram no começo do curso também.
+
+88
+00:04:55,048 --> 00:04:58,408
+Mas que aqui ele vai conseguir fazer com que isso aconteça.
+
+89
+00:04:59,309 --> 00:05:20,218
+E voc vai visualizar aqui justamente no pr Codex o preview dele Ent aqui voc pode simplesmente pedir gere uma imagem de capa para a p principal e anexe nela por favor no header ent se eu pedir isso aqui ele vai gerar uma imagem e vai colocar
+
+90
+00:05:20,218 --> 00:05:27,778
+aqui dentro só para vocês entenderem como isso funciona e já carregou a skill de gerar imagens
+
+91
+00:05:27,778 --> 00:05:30,778
+Já gerou a imagem aqui pra gente
+
+92
+00:05:30,778 --> 00:05:32,798
+E olha só a mágica
+
+93
+00:05:32,798 --> 00:05:34,478
+Acontecendo
+
+94
+00:05:34,478 --> 00:05:37,737
+Vamos ver
+
+95
+00:05:37,737 --> 00:05:39,938
+A imagem já está aqui embaixo
+
+96
+00:05:39,938 --> 00:05:41,298
+Como vocês conseguem ver
+
+97
+00:05:41,298 --> 00:05:42,918
+Então esse é o poder
+
+98
+00:05:42,918 --> 00:05:45,438
+Do GPT
+
+99
+00:05:45,438 --> 00:05:47,598
+Codex, nosso querido
+
+100
+00:05:47,598 --> 00:05:49,757
+Só pra vocês verem
+
+101
+00:05:49,757 --> 00:05:51,098
+A aplicabilidade disso aí
+
+102
+00:05:51,098 --> 00:05:52,677
+Então vamos para os próximos
+
+103
+00:05:52,677 --> 00:05:55,637
+Agora que fizemos isso
+
+104
+00:05:55,637 --> 00:05:57,757
+Tá, não vou deixar de dizer.
+
+105
+00:05:58,077 --> 00:05:59,757
+Atalho, Command, Shift e B.
+
+106
+00:06:00,398 --> 00:06:02,458
+No Windows, Ctrl, Shift e B.
+
+107
+00:06:02,978 --> 00:06:05,458
+Ele vai mostrar esse preview.
+
+108
+00:06:06,218 --> 00:06:06,478
+Tá bom?
+
+109
+00:06:06,938 --> 00:06:08,338
+Claro que tem que rodar, né?
+
+110
+00:06:08,478 --> 00:06:12,838
+O agente precisa de executar e mostrar a navegação.
+
+111
+00:06:14,197 --> 00:06:15,658
+E aí, vamos para o próximo.
+
+112
+00:06:16,278 --> 00:06:17,978
+Temos agora o Browser Use.
+
+113
+00:06:19,017 --> 00:06:19,798
+Como é que isso funciona?
+
+114
+00:06:19,798 --> 00:06:25,617
+A gente vai conseguir mesmo aqui dentro, suponhamos, de uma nova janela.
+
+115
+00:06:25,637 --> 00:06:30,517
+Dentro eu posso usar, justamente, Browser Use, eu posso usar o plugin do Chrome.
+
+116
+00:06:32,197 --> 00:06:36,117
+Para você instalar, é simplesmente vir aqui no plugin e instalar o Chrome.
+
+117
+00:06:37,438 --> 00:06:41,878
+E aí com isso, eu posso fazer um exemplo aqui, mas vou apagar tudo só para mostrar para vocês.
+
+118
+00:06:42,538 --> 00:06:44,218
+É uma skill, que é Chrome.
+
+119
+00:06:45,538 --> 00:06:47,978
+Pode abrir o YouTube no Rick Asley, por favor.
+
+120
+00:06:48,278 --> 00:06:51,838
+E com isso, usando essa skill, vocês vão ver o que vai acontecer.
+
+121
+00:06:51,838 --> 00:06:54,257
+Ele vai abrir uma janela no meu Chrome.
+
+122
+00:06:54,257 --> 00:06:55,398
+abrir a janela
+
+123
+00:06:55,398 --> 00:06:58,358
+vocês vão ver que ele vai criar um grupo de
+
+124
+00:06:58,358 --> 00:07:00,237
+de trabalho
+
+125
+00:07:00,237 --> 00:07:02,257
+pra ficar evidente
+
+126
+00:07:02,257 --> 00:07:04,177
+e aí a gente vai acompanhar
+
+127
+00:07:04,177 --> 00:07:05,637
+ele mexendo
+
+128
+00:07:05,637 --> 00:07:08,517
+justamente na janela do Chrome
+
+129
+00:07:08,517 --> 00:07:10,798
+tem que instalar
+
+130
+00:07:10,798 --> 00:07:13,637
+a extensão
+
+131
+00:07:13,637 --> 00:07:14,998
+do Chrome
+
+132
+00:07:14,998 --> 00:07:16,938
+mas só pra vocês verem
+
+133
+00:07:16,938 --> 00:07:17,838
+aqui ó
+
+134
+00:07:17,838 --> 00:07:19,817
+ele acabou de abrir essa
+
+135
+00:07:19,817 --> 00:07:21,838
+essa
+
+136
+00:07:21,838 --> 00:07:26,838
+aba aqui, ele entrou no YouTube e pesquisou Rick Astley.
+
+137
+00:07:26,838 --> 00:07:35,838
+E vai entrar e já conseguiu, ele já marcou, já marcou que foi completa essa tarefa.
+
+138
+00:07:35,838 --> 00:07:49,666
+por esse plugin aqui nessa extens voc vai ver que ele est conectado muito simples s instalar a extens e a skill o plugin que a gente acabou de ver E quando voc pedir
+
+139
+00:07:49,666 --> 00:07:51,726
+ele vai conseguir fazer dessa forma.
+
+140
+00:07:52,086 --> 00:07:52,427
+Então,
+
+141
+00:07:53,367 --> 00:07:54,487
+está bem legal.
+
+142
+00:07:55,547 --> 00:07:56,706
+E aí você pode fechar isso aqui.
+
+143
+00:07:58,966 --> 00:07:59,286
+Então,
+
+144
+00:07:59,807 --> 00:08:01,687
+aberta no Chrome, YouTube, com busca
+
+145
+00:08:01,687 --> 00:08:02,766
+por Rick Aslan.
+
+146
+00:08:03,406 --> 00:08:04,567
+Então, tudo certo.
+
+147
+00:08:05,266 --> 00:08:07,826
+Outra forma, e aí a gente vai ver
+
+148
+00:08:07,826 --> 00:08:09,286
+o que é o nosso
+
+149
+00:08:09,286 --> 00:08:10,826
+computer use
+
+150
+00:08:10,826 --> 00:08:12,627
+é
+
+151
+00:08:12,627 --> 00:08:16,627
+é, isso aqui é uma coisa importante
+
+152
+00:08:16,627 --> 00:08:19,166
+que o pessoal fala, mas quase ninguém respeita
+
+153
+00:08:19,166 --> 00:08:21,086
+é que, às vezes você vai pedir
+
+154
+00:08:21,086 --> 00:08:22,786
+pra ele entrar num site, colocar uma senha
+
+155
+00:08:22,786 --> 00:08:24,747
+ou acessar, configurar uma senha
+
+156
+00:08:24,747 --> 00:08:26,987
+e a ideia
+
+157
+00:08:26,987 --> 00:08:27,887
+é que você
+
+158
+00:08:27,887 --> 00:08:30,987
+não permita que isso aconteça porque o conteúdo
+
+159
+00:08:30,987 --> 00:08:31,906
+vai virar contexto
+
+160
+00:08:31,906 --> 00:08:34,187
+ele vai manter isso dentro da memória dele
+
+161
+00:08:34,187 --> 00:08:35,547
+e pode ser que
+
+162
+00:08:35,547 --> 00:08:39,207
+Caia em mãos de quem você não queira
+
+163
+00:08:39,207 --> 00:08:40,126
+É bom ter esse cuidado
+
+164
+00:08:40,126 --> 00:08:43,326
+E o outro é o Computer Use
+
+165
+00:08:43,326 --> 00:08:45,027
+Computer Use
+
+166
+00:08:45,027 --> 00:08:46,626
+Como vocês viram em plugins aqui
+
+167
+00:08:46,626 --> 00:08:49,447
+Ele controla o seu Mac mesmo
+
+168
+00:08:49,447 --> 00:08:51,527
+Então você pode
+
+169
+00:08:51,527 --> 00:08:53,167
+Pedir qualquer coisa pra ele
+
+170
+00:08:53,167 --> 00:08:55,947
+Por exemplo, abra o Discord
+
+171
+00:08:55,947 --> 00:08:57,587
+Por favor
+
+172
+00:08:57,587 --> 00:08:59,567
+Como exemplo
+
+173
+00:08:59,567 --> 00:09:00,947
+E vamos ver o que acontece
+
+174
+00:09:00,947 --> 00:09:03,266
+Ele realmente está usando aqui
+
+175
+00:09:03,266 --> 00:09:04,087
+Os comandos
+
+176
+00:09:04,087 --> 00:09:06,947
+e está abrindo o Discord.
+
+177
+00:09:07,647 --> 00:09:09,246
+Olha que doideira.
+
+178
+00:09:09,307 --> 00:09:10,386
+Isso é o Computer Use.
+
+179
+00:09:10,846 --> 00:09:12,927
+Ele acabou de abrir o Discord.
+
+180
+00:09:13,687 --> 00:09:15,587
+Então é muito mais do que o Chrome.
+
+181
+00:09:16,807 --> 00:09:19,006
+E vocês conseguem ver qual é o poder disso.
+
+182
+00:09:20,167 --> 00:09:20,687
+Por isso,
+
+183
+00:09:21,167 --> 00:09:22,986
+onde você tiver uma tarefa,
+
+184
+00:09:23,047 --> 00:09:24,187
+por exemplo, abrir um aplicativo,
+
+185
+00:09:24,287 --> 00:09:25,266
+criar uma apresentação,
+
+186
+00:09:25,846 --> 00:09:27,506
+olhar para um slide que seja,
+
+187
+00:09:27,506 --> 00:09:30,307
+você vai ver isso aí acontecendo.
+
+188
+00:09:31,366 --> 00:09:33,647
+E uma coisa é interessante.
+
+189
+00:09:33,647 --> 00:09:37,746
+Para a gente usar o Computer Use, você precisa de realmente ter o plugin,
+
+190
+00:09:38,647 --> 00:09:41,647
+você precisa de dar permissão de gravação de tela e também permissão de acessibilidade.
+
+191
+00:09:42,326 --> 00:09:46,626
+Isso é muito fácil para quem está no Mac e vai ser bem tranquilo,
+
+192
+00:09:46,766 --> 00:09:52,826
+porque quando você instalar o Computer Use, ele já vai te pedir essas autorizações.
+
+193
+00:09:53,726 --> 00:09:58,486
+E aí você vai conceder a autorização dentro das suas configurações para o Codex.
+
+194
+00:09:59,187 --> 00:10:01,407
+No Windows, eu acredito que já funcione de primeira.
+
+195
+00:10:01,407 --> 00:10:02,447
+Então
+
+196
+00:10:02,447 --> 00:10:05,106
+Aqui ele já, olha só que legal
+
+197
+00:10:05,106 --> 00:10:07,106
+Ele consegue realmente
+
+198
+00:10:07,106 --> 00:10:09,027
+Tem muitas capacidades
+
+199
+00:10:09,027 --> 00:10:10,447
+E isso aqui fica muito acessível, não é?
+
+200
+00:10:10,846 --> 00:10:11,226
+Eu achei
+
+201
+00:10:11,226 --> 00:10:13,326
+Então espero que você use bem
+
+202
+00:10:13,326 --> 00:10:15,087
+E com moderação
+
+203
+00:10:15,087 --> 00:10:17,687
+Tanto o Chrome quanto o Computer Use
+
+204
+00:10:17,687 --> 00:10:18,366
+Fechou?

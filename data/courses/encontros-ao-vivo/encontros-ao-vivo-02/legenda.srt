@@ -1,0 +1,2691 @@
+1
+00:00:01,796 --> 00:00:07,356
+Começando então, agora, vamos dar início de verdade.
+
+2
+00:00:08,656 --> 00:00:13,596
+Qual vai ser a dinâmica dessa parte?
+
+3
+00:00:14,116 --> 00:00:21,396
+Eu preparei template de aplicativo que.
+
+4
+00:00:21,396 --> 00:00:24,676
+Eu já construí já tem bastante tempo, que eu venho construindo.
+
+5
+00:00:25,916 --> 00:00:27,396
+Vou disponibilizar para vocês.
+
+6
+00:00:28,468 --> 00:00:34,488
+E eu vou usar o que vocês têm ouvido, que é o VS Code e o Cloud Code.
+
+7
+00:00:34,988 --> 00:00:36,968
+E a partir disso, vou trazer esse.
+
+8
+00:00:36,968 --> 00:00:40,468
+Template e a gente vai clonar algum.
+
+9
+00:00:40,468 --> 00:00:44,208
+Aplicativo ou página que for definido aqui mesmo.
+
+10
+00:00:44,908 --> 00:00:47,228
+Eu não quis deixar nada preparado de.
+
+11
+00:00:47,228 --> 00:00:51,088
+Página ou aplicativo, porque eu queria fazer.
+
+12
+00:00:51,088 --> 00:00:54,228
+Uma coisa em conjunto, que a gente selecionasse em conjunto.
+
+13
+00:00:55,654 --> 00:00:58,374
+A Ana já até pensou em algumas coisas.
+
+14
+00:00:59,174 --> 00:01:01,194
+A gente pode colonar tanto uma página.
+
+15
+00:01:01,194 --> 00:01:07,934
+Ou aplicativo simples com esse template que eu tenho, usando o Cloud Code e o VS Code.
+
+16
+00:01:08,594 --> 00:01:10,714
+Então eu vou passar...
+
+17
+00:01:10,714 --> 00:01:11,714
+Vocês vão ver.
+
+18
+00:01:11,714 --> 00:01:14,373
+Isso, eu vou falando, vocês podem me interromper e perguntar.
+
+19
+00:01:15,454 --> 00:01:20,333
+E eu acho que em pouco tempo a gente já vai ter essa experiência.
+
+20
+00:01:20,494 --> 00:01:24,194
+Eu quero que vocês tenham familiaridade com.
+
+21
+00:01:24,612 --> 00:01:26,012
+O VS Code com o Cloud Code.
+
+22
+00:01:26,012 --> 00:01:37,931
+No terminal e entendam o básico para que vocês consigam realmente falar a mesma língua, vamos dizer assim, dessa interface.
+
+23
+00:01:43,552 --> 00:01:48,712
+Todo mundo entendeu aqui o que é o terminal?
+
+24
+00:01:49,931 --> 00:01:50,831
+Ou command line?
+
+25
+00:01:51,512 --> 00:01:51,931
+Ou shell?
+
+26
+00:01:52,712 --> 00:01:53,812
+Vamos ver a melhor explicação.
+
+27
+00:01:55,088 --> 00:01:56,608
+Eu não tinha entendido.
+
+28
+00:01:58,047 --> 00:01:58,748
+Vamos ver.
+
+29
+00:01:59,848 --> 00:02:01,348
+Em uma frase, o que seria o terminal?
+
+30
+00:02:04,708 --> 00:02:08,348
+É onde comanda tudo.
+
+31
+00:02:09,908 --> 00:02:11,008
+Bom, é uma linha de comando.
+
+32
+00:02:11,848 --> 00:02:12,568
+Mas de onde?
+
+33
+00:02:15,728 --> 00:02:18,468
+Seria a linha de comando do computador, né?
+
+34
+00:02:18,748 --> 00:02:21,208
+Exatamente.
+
+35
+00:02:21,588 --> 00:02:22,148
+Exatamente.
+
+36
+00:02:22,898 --> 00:02:25,198
+Então, acho que isso é bem importante.
+
+37
+00:02:25,198 --> 00:02:28,278
+Saber como se fosse WhatsApp do computador.
+
+38
+00:02:28,738 --> 00:02:30,658
+Você vai dar comando e ele vai.
+
+39
+00:02:30,658 --> 00:02:33,058
+Responder os comandos que você vai dar.
+
+40
+00:02:33,858 --> 00:02:36,798
+E essa é a interface que você tem com o seu próprio computador.
+
+41
+00:02:37,998 --> 00:02:41,258
+Então, o CloudFold é leve justamente porque.
+
+42
+00:02:41,258 --> 00:02:44,218
+É uma interface que já existe e.
+
+43
+00:02:44,218 --> 00:02:53,743
+O cloud usa as ferramentas ou os comandos que tem dentro desse terminal para conseguir conversar com o computador, seja dentro.
+
+44
+00:02:53,743 --> 00:02:57,303
+De projeto, seja dentro do seu computador todo.
+
+45
+00:02:57,643 --> 00:03:00,343
+Então, eu vou compartilhar a tela aqui.
+
+46
+00:03:00,943 --> 00:03:04,223
+Pra já começar a explicar na prática.
+
+47
+00:03:06,483 --> 00:03:12,943
+Pergunta aí o que eles querem, pra pessoas verem no chat, ser site, aplicativo?
+
+48
+00:03:13,103 --> 00:03:14,063
+é, eu quero isso aí.
+
+49
+00:03:14,203 --> 00:03:16,783
+A Ana deu a ideia de clonar.
+
+50
+00:03:16,783 --> 00:03:18,323
+O site da Força, tá ligado?
+
+51
+00:03:19,362 --> 00:03:25,602
+Mas dêem ideias que em cinco minutos a gente vai escolher qual que vai ser.
+
+52
+00:03:25,902 --> 00:03:28,322
+Podem dar ideias do que vai ser.
+
+53
+00:03:28,902 --> 00:03:37,202
+É porque, na minha mente, é muito irreal conseguir fazer site em cinco segundos, que é dinâmico, tem uma cópia legal e que...
+
+54
+00:03:37,202 --> 00:03:38,802
+Sabe aquela coisa que dá gosto de ver?
+
+55
+00:03:39,302 --> 00:03:41,922
+Porque, pra mim, sempre, por exemplo, o palco é design.
+
+56
+00:03:42,162 --> 00:03:45,682
+Eu nunca ia conseguir se eu não tivesse, por exemplo, repréz ou o que fosse.
+
+57
+00:03:46,564 --> 00:03:50,444
+E, enfim, eu falei pra ele que seria bom início simples e divertido.
+
+58
+00:03:51,364 --> 00:03:53,644
+Mas está aberto.
+
+59
+00:03:53,864 --> 00:03:56,704
+Pode jogar no chat aí enquanto eu vou falando.
+
+60
+00:03:57,364 --> 00:04:00,124
+A gente vai ver o que vai ter mais rotações.
+
+61
+00:04:00,224 --> 00:04:02,484
+Vai ser algum app simples.
+
+62
+00:04:03,124 --> 00:04:04,884
+Podem jogar as ideias aí que...
+
+63
+00:04:04,884 --> 00:04:05,204
+Vamos ver.
+
+64
+00:04:06,564 --> 00:04:10,564
+Mas essa aqui é a tela do VS Code.
+
+65
+00:04:11,264 --> 00:04:13,344
+É aqui que vocês vão passar 90%.
+
+66
+00:04:13,344 --> 00:04:14,284
+Do tempo, tá, pessoal?
+
+67
+00:04:16,011 --> 00:04:17,191
+De novo, é aqui que vocês vão.
+
+68
+00:04:17,191 --> 00:04:19,191
+Passar 90% do tempo.
+
+69
+00:04:19,991 --> 00:04:22,931
+E muita gente teve dúvida do que é isso aqui.
+
+70
+00:04:24,531 --> 00:04:27,951
+Esse cloudzinho, tem o símbolo do cloud aqui.
+
+71
+00:04:29,051 --> 00:04:30,211
+Clonar o Trello.
+
+72
+00:04:31,311 --> 00:04:35,211
+Ou esse símbolo aqui, que seria esse terminal.
+
+73
+00:04:37,431 --> 00:04:41,331
+Eu vi que a Larissa, ela abriu esse aqui também.
+
+74
+00:04:42,184 --> 00:04:44,164
+E tem o Cloud Code aqui e.
+
+75
+00:04:44,164 --> 00:04:47,084
+Eu poderia ter também o Cloud Code aqui.
+
+76
+00:04:47,544 --> 00:04:51,784
+Eu dei comando para o meu terminal, que é o meu computador, para abrir o Cloud.
+
+77
+00:04:52,584 --> 00:04:53,364
+Eu escrevi Cloud.
+
+78
+00:04:53,664 --> 00:04:54,424
+Esse é o comando.
+
+79
+00:04:54,964 --> 00:04:56,504
+E aí ele já entende que ele.
+
+80
+00:04:56,504 --> 00:04:59,124
+Precisa de abrir o Cloud dentro do terminal.
+
+81
+00:04:59,744 --> 00:05:01,344
+E o Cloud está instalado no meu computador.
+
+82
+00:05:01,604 --> 00:05:03,624
+Então, já abriu.
+
+83
+00:05:04,324 --> 00:05:05,804
+Tem essa diferença.
+
+84
+00:05:06,864 --> 00:05:10,604
+Tem esse Cloud que está lá em cima e esse Cloud que está aqui no terminal de baixo.
+
+85
+00:05:11,732 --> 00:05:15,132
+Alguém imagina qual que seja a diferença ou não?
+
+86
+00:05:18,032 --> 00:05:21,112
+A Larissa usou esse aqui, né?
+
+87
+00:05:21,612 --> 00:05:22,372
+Usei.
+
+88
+00:05:22,532 --> 00:05:24,892
+Foi muito demorado, eu fui para o outro que foi mais rápido.
+
+89
+00:05:25,512 --> 00:05:30,952
+Por acaso é que está no computador e o outro não está no computador?
+
+90
+00:05:31,092 --> 00:05:31,432
+Não, né?
+
+91
+00:05:32,652 --> 00:05:33,052
+É isso?
+
+92
+00:05:33,432 --> 00:05:34,352
+Mais ou menos.
+
+93
+00:05:34,692 --> 00:05:37,732
+Mas sim, a sua resposta está parcialmente certa.
+
+94
+00:05:38,614 --> 00:05:41,414
+Vocês vão ver que todos os desenvolvedores.
+
+95
+00:05:41,414 --> 00:05:43,974
+Mesmo que trabalham com Cloud Code usam.
+
+96
+00:05:43,974 --> 00:05:45,154
+Esse aqui de baixo.
+
+97
+00:05:46,674 --> 00:05:48,674
+Eu não sei se vocês conseguiram ver como que eu abri.
+
+98
+00:05:49,714 --> 00:05:51,214
+Quem está com a tela do VS.
+
+99
+00:05:51,214 --> 00:06:04,914
+Code é só clicar nessa parte aqui de baixo que eu acho bem fácil, tem atalho também, mas é só clicar nessa parte aqui de baixo que vocês vão cair numa tela assim e aí vocês veem aqui que está escrito terminal.
+
+100
+00:06:05,834 --> 00:06:07,754
+Eu não sei se está grande ou pequeno, eu vou aumentar pouco.
+
+101
+00:06:08,398 --> 00:06:09,878
+mas está escrito aqui terminal.
+
+102
+00:06:11,758 --> 00:06:15,978
+Então, esse é o terminal do seu computador que abriu nessa página.
+
+103
+00:06:16,738 --> 00:06:18,418
+Então, qual que é a diferença?
+
+104
+00:06:18,518 --> 00:06:22,878
+Só para vocês saberem, para que vocês usem esse aqui de baixo mesmo.
+
+105
+00:06:24,298 --> 00:06:27,358
+Esse aqui de cima é plugin.
+
+106
+00:06:28,658 --> 00:06:36,018
+É como se fosse aplicativo que esse outro aplicativo, que é o VS Code, que a gente acabou de abrir, tem.
+
+107
+00:06:37,963 --> 00:06:43,623
+Então é plugin feito para ser Nutella, entenda.
+
+108
+00:06:45,263 --> 00:06:49,983
+O do terminal é raiz, no.
+
+109
+00:06:49,983 --> 00:06:51,163
+Sentido de que ele não é.
+
+110
+00:06:51,163 --> 00:06:53,463
+Plugin, ele não tem limitações, ele trabalha.
+
+111
+00:06:53,463 --> 00:06:55,183
+Com a ferramenta como todo.
+
+112
+00:06:56,523 --> 00:06:58,883
+E aí tem detalhes sobre porque o.
+
+113
+00:06:58,883 --> 00:07:00,803
+Terminal tem mais capacidade.
+
+114
+00:07:02,230 --> 00:07:09,110
+Mas resumindo é isso, o do Terminal vai ter todas as capacidades que o Cloud Code pode te dar como Cloud Code.
+
+115
+00:07:10,210 --> 00:07:12,890
+E esse aqui, o do plugin, ele.
+
+116
+00:07:12,890 --> 00:07:14,930
+Tem essa limitação porque ele tem uma.
+
+117
+00:07:14,930 --> 00:07:19,670
+Interface bonitinha, ele não tem todas as capacidades que o Terminal tem.
+
+118
+00:07:19,950 --> 00:07:21,230
+Uma resposta dessa.
+
+119
+00:07:21,890 --> 00:07:22,650
+Pode falar.
+
+120
+00:07:24,522 --> 00:07:27,782
+Não vou te representar ali na hora que eu tava fazendo algumas coisas aqui também.
+
+121
+00:07:28,582 --> 00:07:29,882
+Peço desculpas aí.
+
+122
+00:07:30,642 --> 00:07:32,902
+Eu, cara, eu tô...
+
+123
+00:07:32,902 --> 00:07:33,582
+Nos últimos 10.
+
+124
+00:07:33,582 --> 00:07:35,362
+Dias aí eu tô parecendo cracudo.
+
+125
+00:07:35,362 --> 00:07:36,842
+Nesse negócio de Cloud Code, cara.
+
+126
+00:07:37,442 --> 00:07:41,422
+Tô trabalhando de noite nisso, só que eu fiz tudo aí em cima, né?
+
+127
+00:07:41,442 --> 00:07:44,302
+Dessa primeira opção que você mostrou.
+
+128
+00:07:44,862 --> 00:07:46,062
+Eu consigo...
+
+129
+00:07:46,062 --> 00:07:48,022
+Eles compartilham a...
+
+130
+00:07:48,022 --> 00:07:49,302
+Não só a mesma tecnologia, né?
+
+131
+00:07:49,302 --> 00:07:50,402
+Mas a mesma inteligência.
+
+132
+00:07:50,742 --> 00:07:53,642
+Por exemplo, se eu fico em cima, eu consigo passar pra baixo, ter algum problema.
+
+133
+00:07:56,044 --> 00:07:59,104
+Sim, então, a vantagem do terminal, tá, Lucas?
+
+134
+00:07:59,664 --> 00:08:02,424
+Primeiro, é o que eu falei das.
+
+135
+00:08:02,424 --> 00:08:06,024
+Features, não tem limitação de experiência.
+
+136
+00:08:06,264 --> 00:08:07,824
+Essa aí, você não fez errado não, tá?
+
+137
+00:08:08,264 --> 00:08:09,984
+Acho que pra você usar pela primeira.
+
+138
+00:08:09,984 --> 00:08:11,644
+Vez, não tem problema nenhum.
+
+139
+00:08:12,364 --> 00:08:19,504
+Agora você vai dar nível a mais, mas esse terminal vai funcionar em qualquer lugar.
+
+140
+00:08:20,260 --> 00:08:21,140
+A gente vai ver que a gente.
+
+141
+00:08:21,140 --> 00:08:27,360
+Vai usar o cloud dentro de VPS, a gente vai usar em servidor.
+
+142
+00:08:27,360 --> 00:08:33,520
+Remoto, e aí você não vai ter a facilidade desse plugin que é do VS Code ou do cursor.
+
+143
+00:08:34,620 --> 00:08:37,800
+Então a primeira coisa, ele funciona em qualquer lugar.
+
+144
+00:08:38,800 --> 00:08:43,106
+A segunda, ele não vai te prender dentro do VS Code.
+
+145
+00:08:45,486 --> 00:08:48,106
+É a mesma coisa de funcionar em.
+
+146
+00:08:48,106 --> 00:08:50,806
+Qualquer lugar, mas é justamente sobre as sessões.
+
+147
+00:08:52,066 --> 00:08:57,846
+Você consegue rodar ele e ele ficar rodando por muito tempo.
+
+148
+00:08:58,306 --> 00:09:01,588
+Hoje, Tem dia que eu durmo, deixo.
+
+149
+00:09:01,588 --> 00:09:03,748
+Ele trabalhando, eu acordo de manhã e.
+
+150
+00:09:03,748 --> 00:09:04,768
+Ele ainda está trabalhando.
+
+151
+00:09:05,808 --> 00:09:09,468
+E isso você não consegue fazer dentro do plugin.
+
+152
+00:09:10,368 --> 00:09:13,038
+Ele é muito mais leve também, e.
+
+153
+00:09:13,038 --> 00:09:19,188
+Dá pra você automatizar, dá pra você usar esse loop de comandos, dá pra você entrar dentro de workflows.
+
+154
+00:09:19,988 --> 00:09:32,820
+Então, eu aconselharia você utilizar o do terminal, porque ele vai ser o top level e você desde o começo já vai se familiarizar com as capacidades dele.
+
+155
+00:09:33,940 --> 00:09:36,620
+Mas você não fez errado, tá?
+
+156
+00:09:36,800 --> 00:09:40,240
+Eu acho que as aulas lá de.
+
+157
+00:09:40,240 --> 00:09:42,400
+Instalação nem fizeram diferença.
+
+158
+00:09:43,120 --> 00:09:45,460
+Mas você vai ver que é mais flexível.
+
+159
+00:09:46,340 --> 00:09:46,640
+Boa!
+
+160
+00:09:46,820 --> 00:09:50,840
+Eu já montei ele, eu tô com muita coisa pronta aqui, montada na última semana.
+
+161
+00:09:51,320 --> 00:09:52,360
+Eu fiz tudo pelo plugin.
+
+162
+00:09:52,887 --> 00:10:07,287
+Mas não está errado, agora você vai para o segundo nível Vai dar bom Mas é isso Enfim pessoal, agora seguindo.
+
+163
+00:10:07,287 --> 00:10:19,867
+A gente está com o Cloud aqui, mas eu não vou fazer nada com ele por agora Como eu falei para vocês, eu tenho template que eu construí E é template...
+
+164
+00:10:19,867 --> 00:10:22,247
+Alguém não conhece Cloudflare aqui?
+
+165
+00:10:26,029 --> 00:10:38,789
+Eu falei de forma breve, mas a Cloudflare é uma empresa gigantesca, unicórnio, e.
+
+166
+00:10:38,789 --> 00:10:47,429
+Ela é muito fácil para você construir uma aplicação, muito escalonável, e tipo assim.
+
+167
+00:10:47,509 --> 00:10:49,409
+Gastando no máximo 5 dólares por mês.
+
+168
+00:10:49,409 --> 00:10:50,969
+Com milhão de usuários.
+
+169
+00:10:51,289 --> 00:10:53,069
+Assim, é muito tranquilo.
+
+170
+00:10:53,468 --> 00:11:00,208
+E ela tem banco de dados, ela tem lugar para você fazer história de vídeo, de tudo.
+
+171
+00:11:00,268 --> 00:11:02,368
+Ela é muito versátil e ela é gigantesca.
+
+172
+00:11:03,120 --> 00:11:04,060
+E ela é muito segura.
+
+173
+00:11:04,920 --> 00:11:05,940
+Não sei se vocês conhecem.
+
+174
+00:11:06,620 --> 00:11:08,100
+Posso falar sobre isso depois.
+
+175
+00:11:09,160 --> 00:11:12,240
+Mas eu estou só falando da Cloudflare porque muita gente já viu.
+
+176
+00:11:12,340 --> 00:11:18,780
+Muita gente faz lançamento, inclusive, usa a Cloudflare para impedir hacking, etc.
+
+177
+00:11:19,980 --> 00:11:23,940
+E o meu template, o template que eu fiz, é construído em cima da Cloudflare.
+
+178
+00:11:24,480 --> 00:11:25,340
+Isso não importa muito.
+
+179
+00:11:25,680 --> 00:11:27,400
+Mas eu acho que era legal falar.
+
+180
+00:11:27,660 --> 00:11:30,020
+Porque você vai precisar de ter uma conta na Cloudflare.
+
+181
+00:11:31,420 --> 00:11:32,580
+E aí o template.
+
+182
+00:11:33,377 --> 00:11:38,937
+Lucas, uma dúvida rápida, aproveitando que você está falando de hospedagem.
+
+183
+00:11:39,977 --> 00:11:45,817
+Você utiliza uma terceira máquina para operacionalizar a sua infraestrutura?
+
+184
+00:11:46,197 --> 00:11:49,677
+Uma VPS, algo do tipo, ou você roda na sua própria máquina mesmo?
+
+185
+00:11:50,337 --> 00:11:53,617
+Eu uso VPS, mas de acordo com.
+
+186
+00:11:53,617 --> 00:11:58,427
+O projeto, por exemplo, na Cloudflare, ela.
+
+187
+00:11:58,427 --> 00:12:04,447
+Já dá toda a infraestrutura de servidor e de tudo pra você resolver tudo lá dentro.
+
+188
+00:12:05,807 --> 00:12:15,407
+Mas, pra coisas específicas, eu uso VPS e tem AWS, tem Vultr, tem várias provedoras, né?
+
+189
+00:12:15,527 --> 00:12:16,987
+Eu gosto de uma alemã que chama.
+
+190
+00:12:16,987 --> 00:12:19,607
+Hetzner, a gente vai falar dela daqui.
+
+191
+00:12:19,607 --> 00:12:21,047
+A pouco, Gregor, eu não sei pra.
+
+192
+00:12:21,047 --> 00:12:23,447
+Que você tá pensando nisso, mas pra.
+
+193
+00:12:23,447 --> 00:12:26,935
+Rodar full time, eu uso a retne.
+
+194
+00:12:26,935 --> 00:12:31,575
+E a cloudflare hoje seria isso mesmo.
+
+195
+00:12:31,795 --> 00:12:32,975
+Deixar full time, entendeu?
+
+196
+00:12:34,415 --> 00:12:42,172
+como ele acaba tendo acesso a outras coisas, limitar ao que ele tem acesso dentro da minha própria máquina E você.
+
+197
+00:12:42,172 --> 00:12:45,912
+Vai conseguir fazer isso de forma muito prática.
+
+198
+00:12:46,152 --> 00:12:48,752
+E a Hetzner você paga por volta.
+
+199
+00:12:48,752 --> 00:12:50,652
+De 4 dólares por mês.
+
+200
+00:12:50,712 --> 00:12:54,192
+Você vai ter 4 terabytes lá e.
+
+201
+00:12:54,192 --> 00:12:56,372
+Ele vai rodar full time com você.
+
+202
+00:12:56,952 --> 00:12:58,212
+Isso a gente vai entrar pouco.
+
+203
+00:12:58,212 --> 00:13:01,512
+Mais avançado, mas acho que semana que.
+
+204
+00:13:01,512 --> 00:13:04,672
+Vem você já está com isso funcional.
+
+205
+00:13:05,616 --> 00:13:11,536
+Obrigado, desculpe atrapalhar, adiantar o tópico, mas achei oportuno, obrigado.
+
+206
+00:13:12,136 --> 00:13:19,296
+Aqui a gente vai usar a Cloudflare, porque realmente, gente, eu já testei várias.
+
+207
+00:13:19,296 --> 00:13:21,416
+Coisas, tem Vercel, tem vários lugares para.
+
+208
+00:13:21,416 --> 00:13:25,096
+Você colocar o seu aplicativo, a sua.
+
+209
+00:13:25,096 --> 00:13:35,062
+Solução, e eu achei a Cloudflare a mais rápida, A mais intuitiva, super escalável e barata.
+
+210
+00:13:35,402 --> 00:13:36,762
+É muito boa mesmo.
+
+211
+00:13:37,082 --> 00:13:37,822
+Pela minha experiência.
+
+212
+00:13:38,622 --> 00:13:41,742
+Mas vocês vão ver que tem outros templates que dá pra você usar outros.
+
+213
+00:13:41,922 --> 00:13:44,202
+Enfim, recomendo vir aqui.
+
+214
+00:13:45,682 --> 00:13:47,082
+E aí, vamos lá.
+
+215
+00:13:48,002 --> 00:13:49,842
+Eu criei template.
+
+216
+00:13:50,082 --> 00:13:51,282
+E esse template está aqui.
+
+217
+00:13:51,622 --> 00:13:52,902
+Vou compartilhar com vocês.
+
+218
+00:13:53,922 --> 00:13:56,882
+E é o Cloudflare Builder.
+
+219
+00:13:58,603 --> 00:14:00,203
+Ele já tá público, enfim.
+
+220
+00:14:00,683 --> 00:14:03,023
+Mas...
+
+221
+00:14:03,023 --> 00:14:05,303
+Vocês entraram no GitHub, vocês criaram.
+
+222
+00:14:05,303 --> 00:14:07,323
+A conta que a Larissa falou de GitHub?
+
+223
+00:14:08,103 --> 00:14:08,763
+Sim.
+
+224
+00:14:09,563 --> 00:14:10,023
+Boa.
+
+225
+00:14:11,163 --> 00:14:14,843
+Então, o GitHub, pessoal, é tipo...
+
+226
+00:14:14,843 --> 00:14:15,063
+Vocês.
+
+227
+00:14:15,063 --> 00:14:16,503
+Conhecem o Department Bay ou não?
+
+228
+00:14:17,683 --> 00:14:18,183
+Sim.
+
+229
+00:14:18,863 --> 00:14:19,063
+Pronto.
+
+230
+00:14:19,163 --> 00:14:20,223
+O GitHub é como se fosse.
+
+231
+00:14:20,223 --> 00:14:22,843
+Department Bay legalizado pra código.
+
+232
+00:14:23,629 --> 00:14:25,269
+É legalizado, tá?
+
+233
+00:14:25,509 --> 00:14:26,749
+Então, você vai ficar tranquilo.
+
+234
+00:14:27,049 --> 00:14:33,009
+Tem algumas coisas que não são tão legais, mas na maioria é tudo dentro da lei.
+
+235
+00:14:33,649 --> 00:14:39,969
+E você tem como se fosse uma estrutura de repositórios aqui dentro que são.
+
+236
+00:14:39,969 --> 00:14:46,929
+Projetos de outras pessoas que você consegue usar e literalmente se apropriar e adaptar.
+
+237
+00:14:47,592 --> 00:14:48,232
+Para o seu uso.
+
+238
+00:14:49,372 --> 00:14:50,372
+Isso aqui realmente é assim.
+
+239
+00:14:50,872 --> 00:14:55,312
+Os outros, falei, 90% vai ser dentro do VS Code, uns 3% do seu.
+
+240
+00:14:55,312 --> 00:14:56,412
+Tempo vai ser no GitHub.
+
+241
+00:14:57,152 --> 00:15:00,812
+Se você gosta de explorar as possibilidades, enfim.
+
+242
+00:15:01,972 --> 00:15:05,952
+E aí eu criei esse template para a gente usar.
+
+243
+00:15:07,972 --> 00:15:09,132
+Até aqui tudo bem?
+
+244
+00:15:10,612 --> 00:15:11,272
+Estou falando.
+
+245
+00:15:14,652 --> 00:15:15,832
+Tudo certo.
+
+246
+00:15:16,392 --> 00:15:17,132
+Então vamos lá.
+
+247
+00:15:18,000 --> 00:15:23,940
+O VS Code tem uma opção aqui.
+
+248
+00:15:23,940 --> 00:15:27,680
+Que se chama Clone Git Repository.
+
+249
+00:15:28,060 --> 00:15:31,460
+Seria clonar repositório do GitHub.
+
+250
+00:15:32,660 --> 00:15:34,160
+O que significa isso?
+
+251
+00:15:34,560 --> 00:15:36,640
+Significa que você copiar toda a estrutura.
+
+252
+00:15:36,640 --> 00:15:39,820
+Que está lá, projeto, para cá.
+
+253
+00:15:40,480 --> 00:15:41,960
+E é isso que nós vamos fazer.
+
+254
+00:15:42,580 --> 00:15:43,960
+Como que a gente faz isso?
+
+255
+00:15:44,540 --> 00:15:49,486
+Pode clicar em código, E aí vai aparecer esse link aqui.
+
+256
+00:15:50,166 --> 00:15:51,726
+Então a gente copia esse link.
+
+257
+00:15:53,026 --> 00:16:04,886
+Lucas, eu tô visualizando aqui a interface que eu tô, e eu tô vendo também que no chat tem algumas pessoas que estão com uma interface diferente da que você tá usando no VS Studio.
+
+258
+00:16:05,166 --> 00:16:13,866
+Se você puder fechar o teu terminal e abrir de novo, do jeito que você geralmente faria, porque eu acho que ninguém tá nessa tela que você está.
+
+259
+00:16:14,566 --> 00:16:15,006
+Essa aqui?
+
+260
+00:16:15,586 --> 00:16:15,806
+É.
+
+261
+00:16:16,606 --> 00:16:16,966
+Tá.
+
+262
+00:16:17,822 --> 00:16:20,062
+Então, essa é a tela inicial.
+
+263
+00:16:20,722 --> 00:16:27,582
+Não sei se vocês viram, mas assim, cliquei no VSCode, nova janela.
+
+264
+00:16:28,202 --> 00:16:29,262
+É uma nova janela.
+
+265
+00:16:29,662 --> 00:16:32,622
+A nova janela vai ficar virgem desse jeito aqui.
+
+266
+00:16:33,462 --> 00:16:34,362
+No aplicativo.
+
+267
+00:16:35,322 --> 00:16:36,422
+É, no VSCode.
+
+268
+00:16:36,842 --> 00:16:37,082
+Isso.
+
+269
+00:16:38,562 --> 00:16:45,762
+Aproveitando a deixa do Riesh, é porque no meu, no caso, não aparece o cloud na parte superior.
+
+270
+00:16:46,071 --> 00:16:48,631
+Eu instalei o plugin.
+
+271
+00:16:49,091 --> 00:16:51,871
+Você não precisa instalar.
+
+272
+00:16:54,311 --> 00:16:57,891
+Vicky, eu abri e fechei e já veio com o plugin instalado.
+
+273
+00:16:57,951 --> 00:17:01,191
+Eu realmente não instalei, mas agora abriu do jeito que está o do Lucas.
+
+274
+00:17:01,591 --> 00:17:04,071
+Literalmente isso, abri com o nova janela.
+
+275
+00:17:04,551 --> 00:17:05,231
+Sem problema.
+
+276
+00:17:05,411 --> 00:17:06,251
+Agora vocês estão aqui?
+
+277
+00:17:06,811 --> 00:17:07,111
+Sim.
+
+278
+00:17:07,671 --> 00:17:07,991
+Boa.
+
+279
+00:17:08,851 --> 00:17:09,431
+Ótimo.
+
+280
+00:17:09,951 --> 00:17:10,751
+O que a gente faz?
+
+281
+00:17:10,991 --> 00:17:19,910
+Você pode tanto vir aqui, inclonar, git repository, ou vir aqui e pesquisar clone.
+
+282
+00:17:22,610 --> 00:17:26,450
+Deveria ter aqui.
+
+283
+00:17:30,710 --> 00:17:31,870
+É isso.
+
+284
+00:17:32,230 --> 00:17:36,210
+Eu tenho que colocar esse símbolo pra frente.
+
+285
+00:17:37,250 --> 00:17:40,050
+Mas nós vamos usar aqui, porque é óbvio.
+
+286
+00:17:40,270 --> 00:17:42,730
+Então, clonar git repository.
+
+287
+00:17:43,350 --> 00:17:44,350
+Aí ele me abre aqui.
+
+288
+00:17:44,678 --> 00:17:47,558
+Eu vou no Ctrl V, que eu.
+
+289
+00:17:47,558 --> 00:17:49,778
+Acabei de pegar do GitHub, e vou.
+
+290
+00:17:49,778 --> 00:17:51,778
+Clicar aqui em clonar.
+
+291
+00:17:52,858 --> 00:17:58,618
+Vocês vão ver que ele vai me colocar uma opção de escolher qual é a pasta que eu vou colocar esse projeto.
+
+292
+00:17:58,798 --> 00:17:59,038
+Por quê?
+
+293
+00:17:59,998 --> 00:18:02,298
+projeto é uma pasta dentro do seu computador.
+
+294
+00:18:03,038 --> 00:18:03,938
+Isso está claro para vocês?
+
+295
+00:18:05,598 --> 00:18:05,998
+Sim.
+
+296
+00:18:06,378 --> 00:18:06,718
+Boa.
+
+297
+00:18:07,358 --> 00:18:10,378
+Eu recomendo que vocês tenham uma pasta que se chama projetos.
+
+298
+00:18:11,078 --> 00:18:12,798
+Ou alguma coisa parecida.
+
+299
+00:18:13,112 --> 00:18:14,872
+Porque vocês vão entrar no projeto e.
+
+300
+00:18:14,872 --> 00:18:20,392
+Aí você vai conseguir selecionar como destino do repositório, certo?
+
+301
+00:18:20,692 --> 00:18:24,472
+Então, vou selecionar aqui, pum, ele vai abrir.
+
+302
+00:18:25,132 --> 00:18:26,832
+Você gostaria de abrir o repositório?
+
+303
+00:18:27,332 --> 00:18:33,492
+Me abre, porque se vocês prestarem bem.
+
+304
+00:18:33,492 --> 00:18:38,080
+Atenção, olhando pra cá, é a mesma coisa que está no GitHub.
+
+305
+00:18:38,360 --> 00:18:41,580
+Então, tem drizzle-scripts-src.
+
+306
+00:18:41,780 --> 00:18:44,020
+Se eu entrar no meu VS Code, vai ter aqui.
+
+307
+00:18:44,660 --> 00:18:46,080
+Não sei se está dando para ver.
+
+308
+00:18:47,060 --> 00:18:52,840
+Aqui em cima, drizzle-scripts-src.
+
+309
+00:18:53,780 --> 00:18:55,240
+Boa!
+
+310
+00:18:55,480 --> 00:18:57,000
+Então, a gente copiou.
+
+311
+00:18:57,880 --> 00:18:58,180
+Beleza?
+
+312
+00:18:58,980 --> 00:19:06,337
+E aí, a partir disso, nós temos uma casa pronta pra gente mobiliar.
+
+313
+00:19:08,717 --> 00:19:11,137
+Então, esse é template, entenda?
+
+314
+00:19:11,697 --> 00:19:13,817
+E dentro desse template nós vamos trabalhar.
+
+315
+00:19:13,817 --> 00:19:15,337
+Com a estrutura dele.
+
+316
+00:19:15,897 --> 00:19:17,237
+O que eu fiz pra esse template?
+
+317
+00:19:17,657 --> 00:19:27,177
+Eu deixei ele com quase que guia pra você inicializar o template, pra você personalizar o template pra deixar ele funcional.
+
+318
+00:19:28,257 --> 00:19:32,057
+Então eu vou fazer aqui com vocês, mas agora já deu tempo de votar.
+
+319
+00:19:32,697 --> 00:19:36,477
+Então vamos ver qual foi a sugestão.
+
+320
+00:19:37,837 --> 00:19:38,817
+Clonar Trello.
+
+321
+00:19:39,497 --> 00:19:48,997
+Está no chat do Google.
+
+322
+00:19:49,137 --> 00:19:50,697
+Primeiro, clonar Trello.
+
+323
+00:19:51,257 --> 00:19:52,957
+Segundo, site do Macbook.
+
+324
+00:19:53,890 --> 00:19:58,510
+Terceira, aplicativo focado em orçamento doméstico.
+
+325
+00:19:59,910 --> 00:20:06,270
+Seria contra o Mobius, do Organize.
+
+326
+00:20:07,810 --> 00:20:12,150
+Então, dois ou três, mandem aqui no chat.
+
+327
+00:20:13,190 --> 00:20:15,190
+Nossa, achei interessante essa análise.
+
+328
+00:20:17,010 --> 00:20:18,330
+Eu não conheço.
+
+329
+00:20:24,501 --> 00:20:53,801
+Esse aqui eu conseguiria clonar.
+
+330
+00:20:54,117 --> 00:20:57,477
+Mas ele demoraria pouco mais.
+
+331
+00:21:02,157 --> 00:21:08,297
+É porque a estrutura dele é bem complexa, pelo que eu vi.
+
+332
+00:21:08,477 --> 00:21:13,757
+Dá para clonar a página, mas o aplicativo a gente teria que ficar quase umas três horas aqui.
+
+333
+00:21:23,985 --> 00:21:26,685
+O Trello é difícil?
+
+334
+00:21:27,045 --> 00:21:29,045
+Não, o Trello é muito fácil.
+
+335
+00:21:30,265 --> 00:21:33,625
+Eu acho que assim, a gente pode fazer com o Trello, eu vou fazer com o Trello.
+
+336
+00:21:33,945 --> 00:21:38,325
+O que importa aqui é o workflow, é como vocês vão pensar na hora.
+
+337
+00:21:38,325 --> 00:21:41,545
+De construir o aplicativo.
+
+338
+00:21:41,785 --> 00:21:51,085
+Então, com esse mesmo workflow, vocês vão conseguir pensar e clonar ou construir, de fato, a primeira solução.
+
+339
+00:21:53,398 --> 00:22:00,878
+O Lucas, o que é que você avalia que na hora que você bate o olho você já sabe se site é fácil de clonar ou não dentro da complexidade dele?
+
+340
+00:22:01,338 --> 00:22:01,638
+Boa.
+
+341
+00:22:02,478 --> 00:22:09,318
+Olhando para o Organize, eu já consigo entender que ele tem conexão bancária, quem sabe recursos, planos, blog.
+
+342
+00:22:10,698 --> 00:22:12,198
+Já de cara, o que eu olhei?
+
+343
+00:22:12,638 --> 00:22:15,698
+Primeiro, tem conexão bancária, então provavelmente vai ter mais de banco.
+
+344
+00:22:16,038 --> 00:22:24,194
+Quando a gente está falando de banco, a gente vai ter fluxo de caixa, a gente vai ter entrada, vai ter saída, vai ter todo o dashboard, a gente vai ter os lançamentos, a gente.
+
+345
+00:22:24,194 --> 00:22:26,514
+Vai ter praticamente tudo isso.
+
+346
+00:22:27,014 --> 00:22:27,934
+Depois, planos.
+
+347
+00:22:28,174 --> 00:22:29,374
+A gente vai ter plano, então a.
+
+348
+00:22:29,374 --> 00:22:31,294
+Gente vai ter que pensar num plano.
+
+349
+00:22:31,294 --> 00:22:41,114
+Básico, num plano super, num plano que tem acesso a tal coisa, outros que não, que tem versão no celular, no computador.
+
+350
+00:22:42,214 --> 00:22:49,522
+Com isso, forma de importar a finanças, ou seja, a gente tem que pensar em como que a gente vai importar as finanças.
+
+351
+00:22:50,442 --> 00:23:00,802
+Quando eu olho para essa página aqui, eu já olho que tem tantas funcionalidades e é banco de dados que eu preciso de controle do usuário.
+
+352
+00:23:01,302 --> 00:23:10,922
+E esse usuário, ele vai ter uma assinatura e essa assinatura vai dar direito a fazer X, mas não vai dar direito a fazer Y.
+
+353
+00:23:12,222 --> 00:23:22,840
+Então, já consigo olhar que, de cara, A página seria tranquila de clonar, mas a funcionalidade de ter aplicativo desse.
+
+354
+00:23:22,840 --> 00:23:29,420
+Funcional já envolve bastante API, claro que.
+
+355
+00:23:29,420 --> 00:23:30,940
+Você vai ter que ter conectado com.
+
+356
+00:23:30,940 --> 00:23:47,580
+Os bancos, provavelmente você vai ter que pagar uma API para conectar com os bancos, e banco de dados que Olha só, relatório, criação de categoria, controle de cartão, limite de gasto, controle de conta, tudo isso é funcionalidade que o aplicativo precisa de ter pra funcionar.
+
+357
+00:23:47,780 --> 00:23:51,600
+A gente conseguiria fazer tipo o mockup?
+
+358
+00:23:52,660 --> 00:23:52,820
+Sim.
+
+359
+00:23:53,540 --> 00:23:56,680
+Mas pra fazer ele funcional, normalmente não.
+
+360
+00:23:58,380 --> 00:24:00,420
+Foi claro?
+
+361
+00:24:02,391 --> 00:24:13,491
+Aí no caso quando você olha para o Trello, você imagina as funcionalidades básicas dele ali, no caso o Kanban e comentários e esse negócio todo, aí por isso você diz que é mais fácil.
+
+362
+00:24:13,731 --> 00:24:14,731
+Esse é o racional?
+
+363
+00:24:15,291 --> 00:24:16,011
+É, exatamente.
+
+364
+00:24:16,251 --> 00:24:20,311
+No Trello é mais fácil até porque é a usa.
+
+365
+00:24:24,025 --> 00:24:45,605
+O Trello eu penso que é o Kanban funcional dentro dos Workspaces, então eu posso criar quadro, e eu tenho o Kanban desse quadro, e eu tenho card, e esse card é padrão que vai seguir data, responsável, descrição, e é padrão.
+
+366
+00:24:46,305 --> 00:24:51,305
+Então não tem que fazer tantas integrações para ter uma versão básica e funcional dele.
+
+367
+00:24:53,860 --> 00:25:01,420
+Então, de cara, pensando na base, foi por isso.
+
+368
+00:25:02,840 --> 00:25:03,380
+beleza.
+
+369
+00:25:03,580 --> 00:25:04,280
+Ficou claro.
+
+370
+00:25:05,360 --> 00:25:05,740
+Boa.
+
+371
+00:25:07,340 --> 00:25:13,060
+Então, vamos tentar fazer com o modelo.
+
+372
+00:25:14,380 --> 00:25:15,860
+É isso aí.
+
+373
+00:25:17,300 --> 00:25:18,220
+Também.
+
+374
+00:25:18,497 --> 00:25:27,237
+E funcionalidades que são várias páginas dentro do aplicativo, vários componentes que a gente teria que fazer para pensar como seria a lógica dentro de banco de dados maior.
+
+375
+00:25:28,017 --> 00:25:30,117
+Ia demorar pouco mais.
+
+376
+00:25:31,537 --> 00:25:31,937
+Enfim.
+
+377
+00:25:33,417 --> 00:25:34,717
+E aí o que eu faria?
+
+378
+00:25:35,857 --> 00:25:37,637
+A primeira coisa...
+
+379
+00:25:37,637 --> 00:25:38,057
+Ficou sem som?
+
+380
+00:25:39,377 --> 00:25:43,217
+O som está ótimo.
+
+381
+00:25:44,057 --> 00:25:44,357
+Boa.
+
+382
+00:25:45,417 --> 00:25:48,037
+Então, o que eu fiz nesse repositório para facilitar?
+
+383
+00:25:48,923 --> 00:25:53,343
+Quando vocês clicarem aqui, vai abrir o que?
+
+384
+00:25:54,563 --> 00:25:56,503
+O terminal.
+
+385
+00:25:57,043 --> 00:26:03,223
+Não necessariamente dentro do terminal, provavelmente dentro da estrutura de vocês vai abrir em problemas.
+
+386
+00:26:03,883 --> 00:26:04,983
+E aí a gente vem pra terminal.
+
+387
+00:26:05,823 --> 00:26:09,213
+E aí vocês vão ver que já tá dentro da pasta que a gente.
+
+388
+00:26:09,213 --> 00:26:11,683
+Acabou de criar, o Cloudflare Builder 1.
+
+389
+00:26:11,943 --> 00:26:13,563
+Aí tá aqui, Cloudflare Builder 1.
+
+390
+00:26:14,223 --> 00:26:18,623
+E aí, com isso, eu vou lançar o cloud.
+
+391
+00:26:20,293 --> 00:26:24,333
+Percebam que dentro desse projeto tem uma.
+
+392
+00:26:24,333 --> 00:26:26,393
+File que chama cloud.
+
+393
+00:26:26,993 --> 00:26:33,453
+Isso aqui é como se fosse o cérebro rápido desse cloud aqui dentro desse projeto.
+
+394
+00:26:34,533 --> 00:26:39,453
+E aqui tem as informações básicas que o cloud já vai conseguir interpretar sobre o que é esse projeto.
+
+395
+00:26:41,413 --> 00:26:46,653
+E pra muitos de vocês essa forma de escrever aqui é nova.
+
+396
+00:26:47,749 --> 00:26:54,889
+Mas o Notion funciona dessa forma, o Google Docs na página 100 páginas funciona dessa forma.
+
+397
+00:26:55,489 --> 00:26:57,209
+Vou provar pra vocês com esse clique aqui.
+
+398
+00:26:57,469 --> 00:27:00,509
+Aqui tá bonitinho, né?
+
+399
+00:27:01,449 --> 00:27:02,969
+Isso é o Markdown.
+
+400
+00:27:03,809 --> 00:27:06,049
+É uma file.
+
+401
+00:27:07,932 --> 00:27:10,752
+arquivo de texto, e aí você.
+
+402
+00:27:10,752 --> 00:27:23,152
+Consegue ver que, por exemplo, esse asterisco aqui, vou aumentar, esse asterisco aqui, ele é o título 1, e esse asterisco 2 é o título 2, enfim.
+
+403
+00:27:23,832 --> 00:27:28,672
+É praticamente igual a talha do WhatsApp.
+
+404
+00:27:29,092 --> 00:27:30,312
+O formato de texto.
+
+405
+00:27:31,540 --> 00:27:37,740
+Então, isso aqui é da mesma forma que tem PDF, isso aqui é tipo de file.
+
+406
+00:27:37,900 --> 00:27:44,640
+Se você tá no Google Docs, você consegue exportar ele como MD, que é Markdown, que é esse estilo de formatação.
+
+407
+00:27:45,120 --> 00:27:45,660
+Por que é bom?
+
+408
+00:27:46,080 --> 00:27:49,080
+Porque você consegue separar por sessões, olha só.
+
+409
+00:27:50,052 --> 00:27:55,232
+Então eu venho aqui, primeiro é Quickstart, Onboarding, Stack, tá tudo aqui organizado.
+
+410
+00:27:56,132 --> 00:28:03,392
+E aí, isso no Agente, ele consegue ler Quickstart e ler a sessão de Quickstart de forma muito rápida.
+
+411
+00:28:04,332 --> 00:28:06,672
+Então, por isso, é muito legal.
+
+412
+00:28:07,512 --> 00:28:11,672
+E você sempre pode visualizar clicando nessa lupazinha aqui.
+
+413
+00:28:13,356 --> 00:28:15,516
+Se o seu não tem, é.
+
+414
+00:28:15,516 --> 00:28:22,496
+Plugin de Markdown, depois eu compartilho, mas clicar vai ficar bonitinho desse jeito aqui pra você ler se você quiser.
+
+415
+00:28:22,976 --> 00:28:25,056
+Eu gosto de ler no Markdown feio.
+
+416
+00:28:25,716 --> 00:28:27,996
+E aí com isso vamos começar.
+
+417
+00:28:29,956 --> 00:28:40,696
+Tem aplicativo pra Windows e Mac que vocês podem usar e eu não conseguiria viver sem que é, em vez de digitar, falar.
+
+418
+00:28:42,276 --> 00:28:43,256
+Alguém já usa isso?
+
+419
+00:28:46,262 --> 00:28:48,302
+Eu uso no meu telefone só, no computador não.
+
+420
+00:28:49,422 --> 00:28:52,462
+É, no computador vocês vão...
+
+421
+00:28:52,462 --> 00:28:54,602
+Isso aqui já vai valer o tempo de vocês.
+
+422
+00:28:54,902 --> 00:28:55,562
+Nossa senhora.
+
+423
+00:28:55,562 --> 00:28:57,762
+Eu uso o editado do Mac, mas ele é meio...
+
+424
+00:28:57,762 --> 00:28:58,202
+Lembrado.
+
+425
+00:28:58,842 --> 00:29:00,802
+Isso aqui, puta coisa.
+
+426
+00:29:02,022 --> 00:29:05,262
+Quem tem Macbook vai ficar, assim, estagiado.
+
+427
+00:29:05,262 --> 00:29:08,002
+Com isso aqui, que é uma coisa maravilhosa.
+
+428
+00:29:08,322 --> 00:29:09,242
+Então eu vou colocar aqui.
+
+429
+00:29:10,427 --> 00:29:23,427
+Eu acabei de começar esse projeto e eu quero iniciá-lo com o template mesmo para depois fazer plano e personalizar a aplicação que eu quero construir.
+
+430
+00:29:23,887 --> 00:29:26,127
+Então, por favor, me ajude a fazer.
+
+431
+00:29:26,127 --> 00:29:27,667
+O setup, por favor.
+
+432
+00:29:28,987 --> 00:29:31,607
+Eu só falei, mandei aqui, já joguei.
+
+433
+00:29:31,907 --> 00:29:35,407
+Joguei sem nada, só digitei e coloquei.
+
+434
+00:29:35,707 --> 00:29:37,247
+E ele vai me ajudar, porque esse.
+
+435
+00:29:37,247 --> 00:29:43,292
+Projeto foi feito para isso, ele vai me ajudar a setar esse projeto.
+
+436
+00:29:43,552 --> 00:29:49,672
+Então, ele está vendo se ele tem os requisitos desse projeto, que seria esse.
+
+437
+00:29:49,672 --> 00:29:52,512
+BAN, o Node, que alguns de vocês.
+
+438
+00:29:52,512 --> 00:29:54,652
+Já instalaram, e o Wrangler.
+
+439
+00:29:55,332 --> 00:29:57,072
+Então, pré-requisitos, ok.
+
+440
+00:29:57,892 --> 00:29:58,472
+Beleza.
+
+441
+00:29:59,272 --> 00:30:08,212
+E aí, a gente vai fazer uma coisa que você sempre vai precisar de fazer quando você começa novos projetos, que é instalar as dependências.
+
+442
+00:30:09,237 --> 00:30:13,557
+O GitHub fica só como se fosse com o Guia.
+
+443
+00:30:14,357 --> 00:30:19,577
+As dependências são as necessidades para que esse projeto funcione.
+
+444
+00:30:20,277 --> 00:30:21,817
+E a gente precisa de instalar.
+
+445
+00:30:22,917 --> 00:30:23,877
+Então, sim.
+
+446
+00:30:24,857 --> 00:30:31,237
+Já apareceu esse NodeModules, que é uma pasta com as dependências.
+
+447
+00:30:32,997 --> 00:30:33,597
+E pronto.
+
+448
+00:30:34,237 --> 00:30:34,877
+Instaladas.
+
+449
+00:30:35,477 --> 00:30:37,437
+Verificar o login na Cloudflare.
+
+450
+00:30:38,650 --> 00:30:42,470
+Pra vocês, você vai fazer o login.
+
+451
+00:30:42,990 --> 00:30:46,190
+Aqui eu já estou logado, mas é.
+
+452
+00:30:46,190 --> 00:30:47,670
+De graça, é só criar uma conta.
+
+453
+00:30:47,670 --> 00:30:48,570
+E fazer o login.
+
+454
+00:30:49,310 --> 00:30:50,990
+E o meu está logado.
+
+455
+00:30:51,430 --> 00:30:53,990
+Então, olha, não está.
+
+456
+00:30:56,030 --> 00:30:56,950
+Assim, pronto.
+
+457
+00:30:57,530 --> 00:30:59,830
+Então vamos ver quem que eu sou na Cloudflare.
+
+458
+00:30:59,990 --> 00:31:06,510
+Ele está já resolvendo a questão de quem eu sou na Cloudflare, pegando os dados do meu usuário.
+
+459
+00:31:07,152 --> 00:31:10,932
+Eu não fiz aqui só para não compartilhar, enfim, as credenciais.
+
+460
+00:31:11,752 --> 00:31:14,232
+E aí ele está logado na Cloudflare.
+
+461
+00:31:15,092 --> 00:31:23,892
+Então, antes de começar o setup, eu quero que no seu aplicativo que você construa, ele consiga permitir que as pessoas consigam logar com o Google.
+
+462
+00:31:24,272 --> 00:31:25,172
+É super fácil.
+
+463
+00:31:25,912 --> 00:31:38,165
+E também, esse é outro aplicativo que vai te ajudar, que é API, o João deve conhecer, Isso aqui é super fácil, é só criar uma conta.
+
+464
+00:31:38,165 --> 00:31:43,745
+Na Resend pra que envie e-mails de forma super fácil.
+
+465
+00:31:44,465 --> 00:31:46,625
+É de graça, pode ficar tranquilo.
+
+466
+00:31:46,885 --> 00:31:52,565
+Então, primeira coisa, a gente vai ter que pegar as credenciais no Google.
+
+467
+00:31:54,065 --> 00:31:56,905
+Gente, isso parece complexo, mas não é.
+
+468
+00:31:57,325 --> 00:31:58,285
+A gente vai entrar aqui.
+
+469
+00:31:59,005 --> 00:32:00,305
+Poderia clicar aqui, tá?
+
+470
+00:32:00,325 --> 00:32:03,505
+Eu vou clicar aqui só pra vocês verem como é que funciona a interface do Cloud.
+
+471
+00:32:04,205 --> 00:32:04,745
+Ele falou.
+
+472
+00:32:05,387 --> 00:32:17,267
+google no mac você vai clicar comand e vai clicar no link que ele vai abrir para você no windows eu acredito que você clique em ctrl e clique que você vai direto para.
+
+473
+00:32:17,267 --> 00:32:27,567
+Esse site aqui super fácil já entrou no link certinho que precisava credenciais.
+
+474
+00:32:29,707 --> 00:32:41,258
+Exatamente aqui a nossa Então eu vou criar credenciais com o ID do cliente ou auge, que é a autenticação do Google, para permitir que as pessoas entrem com o Google na minha aplicação.
+
+475
+00:32:41,838 --> 00:32:45,178
+E aí eu vou colocar o aplicativo da web, vou dar nome aqui.
+
+476
+00:32:45,938 --> 00:32:48,338
+Aula brooders.
+
+477
+00:32:50,218 --> 00:32:51,698
+E normalmente.
+
+478
+00:32:54,021 --> 00:32:55,221
+Vai ter que.
+
+479
+00:32:55,221 --> 00:32:56,441
+Mudar isso daqui a pouco.
+
+480
+00:32:57,141 --> 00:33:00,201
+Eu já vou perguntar para ele porque eu já sei que vou precisar de mudar isso.
+
+481
+00:33:01,721 --> 00:33:05,701
+Quem tiver.
+
+482
+00:33:08,061 --> 00:33:11,201
+Horário pode sair.
+
+483
+00:33:12,221 --> 00:33:19,021
+Mas pronto, eu tenho que colocar aqui em URI de redirecionamento.
+
+484
+00:33:19,201 --> 00:33:24,282
+Eu vou colocar localhost porque eu vou testar primeiro no meu local.
+
+485
+00:33:24,822 --> 00:33:33,102
+Local host é uma visualização que você vai ter do seu aplicativo dentro do seu computador, antes de você colocar na Cloudflare.
+
+486
+00:33:34,702 --> 00:33:35,982
+Então, vou criar aqui.
+
+487
+00:33:37,882 --> 00:33:38,462
+Deixa eu ver.
+
+488
+00:33:39,802 --> 00:33:40,502
+Alguém teve dúvidas?
+
+489
+00:33:40,642 --> 00:33:42,522
+Seria mesmo o linguagem de configuração do logo?
+
+490
+00:33:45,822 --> 00:33:46,342
+É.
+
+491
+00:33:47,962 --> 00:33:49,122
+Boa.
+
+492
+00:33:49,622 --> 00:33:50,662
+Acho que não teve dúvida.
+
+493
+00:33:51,328 --> 00:33:54,788
+Então, acabou de criar aqui ID.
+
+494
+00:33:54,788 --> 00:33:56,068
+De cliente do Google.
+
+495
+00:33:57,848 --> 00:33:59,248
+Beleza.
+
+496
+00:33:59,408 --> 00:34:00,068
+Acabou de criar.
+
+497
+00:34:00,888 --> 00:34:01,548
+Coisa linda.
+
+498
+00:34:02,728 --> 00:34:04,268
+Já tenho as credenciais, vou colocar.
+
+499
+00:34:04,488 --> 00:34:05,008
+Já tenho.
+
+500
+00:34:05,988 --> 00:34:06,568
+Já tenho.
+
+501
+00:34:07,028 --> 00:34:08,048
+está aqui.
+
+502
+00:34:08,208 --> 00:34:09,948
+Eu copiei e coletei os dados de lá.
+
+503
+00:34:10,688 --> 00:34:16,428
+Dois, eu vou colocar a Resend API Key.
+
+504
+00:34:16,827 --> 00:34:20,347
+Para mandar aquele e-mail que eu falei com vocês.
+
+505
+00:34:21,047 --> 00:34:24,487
+Então, eu vou criar aqui, aula.
+
+506
+00:34:24,807 --> 00:34:25,567
+Builders.
+
+507
+00:34:27,587 --> 00:34:31,067
+Full access, all domains, pronto.
+
+508
+00:34:31,707 --> 00:34:37,827
+Copiei, done, vem pra cá, e aqui, já está na mão.
+
+509
+00:34:39,367 --> 00:34:43,827
+Isso tudo está sendo para eu setar o meu aplicativo.
+
+510
+00:34:45,480 --> 00:34:49,100
+para eu fazer com que ele funcione aqui localmente de forma que eu consiga.
+
+511
+00:34:49,100 --> 00:34:51,760
+Logar com o Google e é isso.
+
+512
+00:34:53,500 --> 00:34:54,660
+Entendi.
+
+513
+00:34:55,260 --> 00:34:58,220
+Então você é basicamente a base para construir projeto?
+
+514
+00:34:58,560 --> 00:35:00,920
+É, ainda estou na base, estou colocando.
+
+515
+00:35:00,920 --> 00:35:09,800
+O firmamento da casa, eu já estou usando todas as capacidades para o meu projeto funcionar num link, num site, num domínio funcional.
+
+516
+00:35:11,480 --> 00:35:12,540
+É isso.
+
+517
+00:35:14,151 --> 00:35:16,151
+Alguém tem dúvida?
+
+518
+00:35:16,751 --> 00:35:20,411
+É só a ferramenta que você usou para fazer a autenticação com o Google?
+
+519
+00:35:20,951 --> 00:35:29,691
+Dentro desse processo, você vai conseguir, você tem que receber essa instrução do Cloud aqui, você vai receber o link certinho.
+
+520
+00:35:30,671 --> 00:35:32,951
+É, exato.
+
+521
+00:35:33,591 --> 00:35:39,470
+Mas o Windows usa resend, como reenviar em inglês.
+
+522
+00:35:40,911 --> 00:35:41,770
+É open source.
+
+523
+00:35:42,754 --> 00:35:48,714
+Não, mas ela tem uma parte gratuita muito grande que você não vai precisar de pagar.
+
+524
+00:35:49,474 --> 00:35:49,754
+Legal.
+
+525
+00:35:50,413 --> 00:35:52,714
+Então, boa.
+
+526
+00:35:53,654 --> 00:35:55,934
+E aí, pessoal, ele...
+
+527
+00:35:55,934 --> 00:35:59,413
+Olha só, eu mandei as credenciais, certo?
+
+528
+00:35:59,974 --> 00:36:02,514
+E ele me pergunta aqui qual que é o nome do projeto.
+
+529
+00:36:03,674 --> 00:36:07,033
+Porque você não vai ficar com o nome Cloudflare Builder One.
+
+530
+00:36:07,694 --> 00:36:09,394
+Você vai colocar o nome.
+
+531
+00:36:09,594 --> 00:36:11,174
+Eu vou colocar aqui, aula...
+
+532
+00:36:12,893 --> 00:36:19,792
+Builders aula builders pronto ele me pergunta aqui.
+
+533
+00:36:19,792 --> 00:36:22,153
+Qual é a paleta de coisa tá.
+
+534
+00:36:22,153 --> 00:36:28,973
+Pequeno estão conseguindo ver tá me perguntando.
+
+535
+00:36:28,973 --> 00:36:30,173
+Qual é a paleta de que eu.
+
+536
+00:36:30,173 --> 00:36:41,049
+Quero então deixa eu colocar a laranja qual e-mail remetente para enviar.
+
+537
+00:36:41,309 --> 00:36:46,529
+Então eu vou colocar esse aqui mesmo, padrão.
+
+538
+00:36:47,509 --> 00:36:49,368
+Depois vocês podem configurar isso.
+
+539
+00:36:50,229 --> 00:36:50,908
+Vou colocar padrão.
+
+540
+00:36:51,385 --> 00:36:55,185
+E aí, olha que interessante, a gente já viu aqui uma funcionalidade do Cloud, que é o que?
+
+541
+00:36:55,705 --> 00:37:01,085
+Ele conseguir explorar perguntas antes de tomar ações.
+
+542
+00:37:01,465 --> 00:37:05,645
+Isso aqui é uma ferramenta que eles têm de planejamento.
+
+543
+00:37:06,205 --> 00:37:10,545
+O Cloud Code consegue, se você trabalhar.
+
+544
+00:37:10,545 --> 00:37:16,105
+De forma inteligente com ele, fazer confirmações.
+
+545
+00:37:16,105 --> 00:37:18,825
+Com você e dentro desse setup você.
+
+546
+00:37:18,825 --> 00:37:20,185
+Vai fazer isso também.
+
+547
+00:37:22,030 --> 00:37:24,510
+E aí eu respondi o Claudio, já.
+
+548
+00:37:24,510 --> 00:37:25,670
+Defini qual que é o nome do.
+
+549
+00:37:25,670 --> 00:37:32,410
+Projeto, qual que é a paleta de coisas, e qual que é o e-mail que vai ser enviado.
+
+550
+00:37:32,810 --> 00:37:33,770
+Não sei se alguém pediu pra entrar.
+
+551
+00:37:36,810 --> 00:37:41,390
+Desculpa, esse e-mail que vai ser enviado, que e-mail que é esse?
+
+552
+00:37:41,470 --> 00:37:45,230
+É assim, quando a pessoa cadastrou, por.
+
+553
+00:37:45,230 --> 00:37:49,231
+Exemplo, ela recebe e-mail bem-vindo, ok.
+
+554
+00:37:49,471 --> 00:37:54,191
+Ou quando ela perdeu a senha, ela recebe assim, esse é o e-mail para você recuperar a senha.
+
+555
+00:37:54,791 --> 00:38:00,911
+Então, o Resend, ele funciona como base para e-mails transacionais, que são esses e-mails.
+
+556
+00:38:00,911 --> 00:38:03,871
+Que vão ser enviados...
+
+557
+00:38:03,871 --> 00:38:07,211
+Para qualquer problema, contato, tá bem.
+
+558
+00:38:07,531 --> 00:38:07,891
+Obrigada.
+
+559
+00:38:10,731 --> 00:38:11,531
+E aí, olha só.
+
+560
+00:38:11,891 --> 00:38:12,331
+Perfeito.
+
+561
+00:38:12,751 --> 00:38:13,531
+Já ajustou.
+
+562
+00:38:14,091 --> 00:38:15,831
+Nome, paleta e tá com o e-mail.
+
+563
+00:38:16,806 --> 00:38:19,386
+E aí ele vai executar os passos do setup.
+
+564
+00:38:19,786 --> 00:38:20,886
+O que ele está fazendo aqui?
+
+565
+00:38:21,146 --> 00:38:29,026
+Ele vai criar no meu Cloudflare o banco de dados com esse wrangler.
+
+566
+00:38:30,246 --> 00:38:35,106
+Isso eu estou explicando de forma breve, depois vocês vão ver com mais calma.
+
+567
+00:38:35,746 --> 00:38:37,206
+Mas ele é comando de criar.
+
+568
+00:38:37,206 --> 00:38:41,666
+Npx wrangler do Cloudflare.
+
+569
+00:38:42,446 --> 00:38:44,606
+E também vou criar...
+
+570
+00:38:44,606 --> 00:38:46,546
+Deu já problema.
+
+571
+00:38:51,417 --> 00:38:57,397
+Vamos ver, está com placeholders Eu tive.
+
+572
+00:38:57,397 --> 00:39:06,037
+Que atualizar porque tem documento que eu já vou colocar o nome Ele estava achando que ia funcionar colocando o nome do projeto, mas eu já defini.
+
+573
+00:39:06,037 --> 00:39:08,017
+O nome O que é que você.
+
+574
+00:39:08,017 --> 00:39:10,417
+Apertou que fez a atualização rápida?
+
+575
+00:39:10,757 --> 00:39:13,757
+Tava em erro, aí você apertou alguma coisa e já atualizou na mesma hora?
+
+576
+00:39:13,937 --> 00:39:15,057
+Não apertei nada, esse é o Cláudio.
+
+577
+00:39:15,057 --> 00:39:18,237
+Já pensando sozinho ele já entendeu.
+
+578
+00:39:18,237 --> 00:39:24,148
+Exatamente, e aí Ele já se corrigiu, não conseguiu fazer nada.
+
+579
+00:39:24,928 --> 00:39:26,888
+E depois, beleza, agora funcionou.
+
+580
+00:39:27,208 --> 00:39:33,248
+E pronto, como vocês conseguem ver, eu criei o database Aula Builders D1.
+
+581
+00:39:34,188 --> 00:39:40,888
+E eu também criei lugar que vai poder receber vídeos, imagens dos usuários.
+
+582
+00:39:41,348 --> 00:39:43,588
+Aqui na Aula Builders Storage.
+
+583
+00:39:44,657 --> 00:39:48,317
+Só para vocês entenderem, existem tipos de bancos de dados.
+
+584
+00:39:48,757 --> 00:39:52,057
+Existem bancos de dados que são otimizados para texto.
+
+585
+00:39:52,757 --> 00:39:55,117
+Você colocar igual ao Excel, tá?
+
+586
+00:39:55,257 --> 00:39:56,337
+Perfeitamente igual ao Excel.
+
+587
+00:39:56,717 --> 00:40:00,557
+E existem bancos de dados que, como é que a Netflix faz?
+
+588
+00:40:01,617 --> 00:40:04,057
+É com bancos de dados S3.
+
+589
+00:40:04,457 --> 00:40:06,297
+É tipo de banco de dados.
+
+590
+00:40:06,297 --> 00:40:11,037
+Que ele é feito para vídeo, imagens, mídia maior, né?
+
+591
+00:40:11,397 --> 00:40:27,350
+E no caso, Esse aí, R2, que é o nome da Cloudflare para esses bancos que vão conseguir armazenar os seus vídeos, como na plataforma eu fiz sem pagar nenhum tipo de percentual, como as outras plataformas cobrariam.
+
+592
+00:40:28,802 --> 00:40:41,342
+O que eu acho que você deve explicar é que nessa parte que você está construindo a casa, é aplicativo, vão ter usuários, vão ter mensagens, você precisa armodenar tudo, então você está criando vários compartimentos antes de construir o aplicativo.
+
+593
+00:40:41,402 --> 00:40:44,702
+Exato, eu estou criando o meu Excel aqui dentro.
+
+594
+00:40:45,964 --> 00:40:56,064
+O aplicativo vai armazenar como se fosse uma planilha de Excel com os alunos, com as aulas ou com as tarefas, com os instantes das tarefas.
+
+595
+00:40:57,164 --> 00:40:58,204
+Até aqui tá tudo bem?
+
+596
+00:40:59,204 --> 00:41:00,084
+Fala aí, Rieshi.
+
+597
+00:41:01,337 --> 00:41:06,777
+Lucas, referente ao que você está fazendo está 100% claro.
+
+598
+00:41:07,577 --> 00:41:09,577
+Inclusive parabéns pela didática, está bem bacana.
+
+599
+00:41:10,017 --> 00:41:14,877
+Mas a pergunta da Vicky me trouxe outro questionamento.
+
+600
+00:41:15,097 --> 00:41:20,977
+No começo da aula e também nas aulas gravadas, você teve alguns erros que digamos que você teve que arrumar na unha.
+
+601
+00:41:21,757 --> 00:41:27,077
+Agora, os erros ali que a Vicky perguntou, onde você clicou que atualizou?
+
+602
+00:41:27,197 --> 00:41:30,257
+Não, agora o Claudio está arrumando os erros sozinhos.
+
+603
+00:41:30,750 --> 00:41:35,090
+sozinho, e ele está atualizando sem você colocar a mão.
+
+604
+00:41:35,510 --> 00:41:39,670
+Alguma configuração, entre aspas, desse template que você colocou?
+
+605
+00:41:39,850 --> 00:41:44,910
+A gente precisa fazer alguma coisa aqui de configuração para conseguir avançar dessa maneira?
+
+606
+00:41:46,010 --> 00:41:47,130
+Não, vamos lá.
+
+607
+00:41:47,270 --> 00:41:48,810
+Isso aqui é muito interessante, Acham.
+
+608
+00:41:49,310 --> 00:41:57,190
+Quando eu usei outro aplicativo de chat para tirar uma dúvida de erro.
+
+609
+00:41:57,950 --> 00:42:00,550
+Perceba que eu não tinha instalado o Cloud Code.
+
+610
+00:42:01,564 --> 00:42:03,364
+Então eu estava tentando instalar o Cloud.
+
+611
+00:42:03,364 --> 00:42:05,404
+Code e aí me teve erro.
+
+612
+00:42:06,644 --> 00:42:10,704
+Então eu copiei o erro para eu conseguir instalar o Cloud Code.
+
+613
+00:42:10,824 --> 00:42:11,104
+Por que?
+
+614
+00:42:11,184 --> 00:42:12,484
+Eu não consegui usar o Cloud Code.
+
+615
+00:42:13,504 --> 00:42:13,944
+Entende?
+
+616
+00:42:14,884 --> 00:42:16,724
+Então se eu estou dentro do Cloud.
+
+617
+00:42:16,724 --> 00:42:20,824
+Code aqui, eu posso sim, eu devo.
+
+618
+00:42:22,084 --> 00:42:31,444
+Vou perguntar pra ele mesmo, porque ele já está com o conhecimento todo, não precisa dar contexto, ele já sabe como responder, ele sabe acessar os meus arquivos.
+
+619
+00:42:31,984 --> 00:42:34,144
+Eu não preciso de ir pra outra, tá?
+
+620
+00:42:34,564 --> 00:42:36,144
+Então, responde a sua pergunta.
+
+621
+00:42:37,164 --> 00:42:39,264
+Cara, eu só não uso o Cloud.
+
+622
+00:42:39,264 --> 00:42:42,304
+Code pra me ajudar quando eu não.
+
+623
+00:42:42,304 --> 00:42:46,764
+Posso usar ele ou quando eu não posso usar outro que tá aqui dentro, como o Codex.
+
+624
+00:42:46,944 --> 00:42:47,624
+Aí eu vou lá.
+
+625
+00:42:48,578 --> 00:42:50,518
+Tá dando pau pra ele funcionar, aí.
+
+626
+00:42:50,518 --> 00:42:51,798
+Eu uso a outra, entende?
+
+627
+00:42:52,298 --> 00:42:57,238
+Mas é que 99% do tempo você vai conseguir resolver os problemas com ele mesmo.
+
+628
+00:42:58,918 --> 00:43:03,138
+Eu percebi isso quando eu tava instalando, porque meu computador é muito antigo.
+
+629
+00:43:03,658 --> 00:43:10,018
+Então, tive muito problema pra instalar, tinha que toda hora ir no Cloud AI.
+
+630
+00:43:10,903 --> 00:43:16,503
+para resolver e depois na hora de instalar o GitHub aqui ele sozinho.
+
+631
+00:43:17,243 --> 00:43:19,303
+No máximo eu tinha que dar yes, yes.
+
+632
+00:43:19,703 --> 00:43:22,103
+Exatamente.
+
+633
+00:43:23,043 --> 00:43:27,743
+E aí eu acho que uma coisa interessante também é porque às vezes ele nem sempre acerta, tá pessoal?
+
+634
+00:43:28,283 --> 00:43:29,943
+Na realidade a gente precisa estar atento.
+
+635
+00:43:29,943 --> 00:43:32,663
+Assim, pelo menos para ler o que foi a conclusão dele.
+
+636
+00:43:33,323 --> 00:43:39,183
+Mas o ponto é que eu consigo interromper também se eu percebo que uma coisa tá errada.
+
+637
+00:43:39,323 --> 00:43:43,226
+Por ó eu vou dar yes que.
+
+638
+00:43:43,226 --> 00:43:48,586
+Ele tá mudando já a paleta de cores do meu aplicativo que eu falei que eu queria fosse laranja né mas.
+
+639
+00:43:48,586 --> 00:43:50,586
+Porque eu mudei de ideia eu dei.
+
+640
+00:43:50,586 --> 00:43:52,586
+Aqui ele tá pensando eu vou clicar.
+
+641
+00:43:52,586 --> 00:43:57,666
+Em ESC parou certo então quando eu.
+
+642
+00:43:57,666 --> 00:44:01,826
+Percebo que ele tá indo para caminho que eu não gosto tanto ESC.
+
+643
+00:44:01,826 --> 00:44:04,426
+Que é o escape é a tecla.
+
+644
+00:44:04,426 --> 00:44:10,726
+No canto superior esquerdo é só clicar que ele para aí você fala nossa conseguiu expirar e explicar pra ele que.
+
+645
+00:44:10,726 --> 00:44:14,172
+Não eu cliquei laranja eu quero que.
+
+646
+00:44:14,172 --> 00:44:17,612
+A paleta seja verde escuro e.
+
+647
+00:44:17,612 --> 00:44:23,792
+Verde claro elegante e aí eu posso falar pra ele veja que eu escrevi.
+
+648
+00:44:23,792 --> 00:44:28,732
+Eu falei mas tá aqui e ele já vai corrigir vai usar verde escuro.
+
+649
+00:44:28,732 --> 00:44:35,392
+Verde claro elegante ele falou vamos ver se ele vai entender né vou.
+
+650
+00:44:35,392 --> 00:44:39,632
+Trocar a paleta então é isso aí pode trocar é isso que eu cliquei.
+
+651
+00:44:39,632 --> 00:44:44,712
+Então Ele vai já corrigir e já.
+
+652
+00:44:44,712 --> 00:44:47,372
+Corrigiu aqui, como vocês conseguem ver.
+
+653
+00:44:47,932 --> 00:44:58,472
+Isso aqui são os decimais das cores, vocês não precisam saber isso, mas aqui fica muito claro no arquivo que esse 0, 6, 4e, 3b é esse verde aqui.
+
+654
+00:44:58,852 --> 00:45:00,492
+Você consegue mudar aqui, isso é muito legal.
+
+655
+00:45:01,152 --> 00:45:05,332
+Pra você Paulo e etc, isso aqui.
+
+656
+00:45:05,332 --> 00:45:06,152
+Vai ser mão na roda.
+
+657
+00:45:06,892 --> 00:45:07,392
+Beleza.
+
+658
+00:45:08,235 --> 00:45:11,635
+Foi aplicada, aí eu vou fazer uma migração.
+
+659
+00:45:12,655 --> 00:45:21,215
+Para eu popular uma planilha, eu precisaria de fazer uma importação de dados, certo?
+
+660
+00:45:22,035 --> 00:45:26,695
+Todo mundo aqui já importou uma planilha, ou não?
+
+661
+00:45:29,335 --> 00:45:35,695
+A migração é a mesma coisa de importação ou exportação, certo?
+
+662
+00:45:36,395 --> 00:45:37,215
+O que acontece?
+
+663
+00:45:38,172 --> 00:45:41,012
+Eu tenho uma linguagem que é focada.
+
+664
+00:45:41,012 --> 00:45:43,732
+Em banco de dados.
+
+665
+00:45:45,512 --> 00:45:47,852
+Existe tipo de banco de dados que é SQL.
+
+666
+00:45:48,332 --> 00:45:57,572
+É como se fosse XLS no Excel.
+
+667
+00:46:01,307 --> 00:46:15,447
+formas de eu criar uma planilha com 3 colunas, eu posso criar uma planilha com 10 colunas, eu posso criar uma planilha com 5 colunas, e esse tipo de arquivo aqui, SQL, ele é feito.
+
+668
+00:46:15,447 --> 00:46:19,467
+Para funcionar com banco de dados.
+
+669
+00:46:20,167 --> 00:46:28,367
+Então ele está executando uma migração, porque já tinha aqui arquivo que era feito para importar para o banco de dados que eu quero usar.
+
+670
+00:46:31,716 --> 00:46:34,956
+Ele já.
+
+671
+00:46:37,976 --> 00:46:40,976
+Faz todo o planejamento do banco de dados também?
+
+672
+00:46:41,416 --> 00:46:45,996
+Vai ver isso aqui.
+
+673
+00:46:46,356 --> 00:46:47,436
+Aí ó, vamos lá.

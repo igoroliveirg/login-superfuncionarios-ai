@@ -1,0 +1,389 @@
+WEBVTT
+
+1
+00:00:00.960 --> 00:00:03.420
+Beleza pessoal, sejam muito bem-vindos.
+
+2
+00:00:04.220 --> 00:00:07.040
+E aqui eu vou assumir que se você está aqui,
+
+3
+00:00:07.880 --> 00:00:09.400
+você é alguém que nunca programou.
+
+4
+00:00:10.000 --> 00:00:10.320
+Zero.
+
+5
+00:00:11.740 --> 00:00:13.540
+E o que eu quero fazer é te deixar por
+
+6
+00:00:13.540 --> 00:00:15.340
+dentro
+
+7
+00:00:15.340 --> 00:00:17.320
+de todos os fundamentos para que você,
+
+8
+00:00:18.200 --> 00:00:19.300
+conforme você vai avançando,
+
+9
+00:00:19.700 --> 00:00:22.280
+você consiga começar a construir projetos,
+
+10
+00:00:22.380 --> 00:00:25.500
+construir ferramentas que você e seu time vão poder usar.
+
+11
+00:00:26.140 --> 00:00:28.180
+Basicamente sai de uma pessoa que é não técnica
+
+12
+00:00:28.180 --> 00:00:29.840
+para uma pessoa que é técnica.
+
+13
+00:00:30.000 --> 00:00:32.760
+Você vai ter tudo o que você precisa para começar
+
+14
+00:00:32.760 --> 00:00:35.520
+com tudo e realmente ficar bom nisso.
+
+15
+00:00:36.200 --> 00:00:40.120
+Fazer tudo o que os melhores desenvolvedores tradicionais fazem.
+
+16
+00:00:41.280 --> 00:00:44.070
+Então, eu quero falar um pouco sobre o que vai
+
+17
+00:00:44.070 --> 00:00:46.860
+ter nesse coorte, nesse curso.
+
+18
+00:00:47.800 --> 00:00:50.760
+E algumas recomendações, porque tem muita coisa envolvida aqui.
+
+19
+00:00:51.980 --> 00:00:55.260
+Hoje, o mundo da programação é gigantesco.
+
+20
+00:00:55.880 --> 00:00:57.400
+E é muito fácil você se perder.
+
+21
+00:00:57.400 --> 00:01:02.356
+muito f voc complicar demais as coisas Ent o objetivo
+
+22
+00:01:02.356 --> 00:01:07.312
+literalmente apresentar o b mesmo As coisas que voc vai
+
+23
+00:01:07.312 --> 00:01:12.268
+realmente usar o que voc precisa saber
+
+24
+00:01:12.728 --> 00:01:15.388
+em vez de ficar jogando um monte de coisa extra
+
+25
+00:01:15.388 --> 00:01:18.048
+que é legal de saber, mas não é essencial.
+
+26
+00:01:18.588 --> 00:01:21.958
+Porque hoje, com as ferramentas que a gente tem, não
+
+27
+00:01:21.958 --> 00:01:25.328
+é mais essencial.
+
+28
+00:01:25.948 --> 00:01:29.368
+Se você já tem familiaridade com a programação,
+
+29
+00:01:29.368 --> 00:01:32.868
+sinceramente, provavelmente você não vai tirar muito proveito
+
+30
+00:01:32.868 --> 00:01:34.468
+dessa introdução
+
+31
+00:01:34.468 --> 00:01:37.008
+por isso o nome desse curso
+
+32
+00:01:37.008 --> 00:01:39.768
+para quem nunca programou
+
+33
+00:01:39.768 --> 00:01:41.848
+então se esse é o caso
+
+34
+00:01:41.848 --> 00:01:44.488
+você pode ficar à vontade para sair daqui
+
+35
+00:01:44.488 --> 00:01:47.128
+e navegar nas outras aulas
+
+36
+00:01:47.128 --> 00:01:47.908
+enfim
+
+37
+00:01:47.908 --> 00:01:51.228
+talvez seja alguém que faz isso
+
+38
+00:01:51.228 --> 00:01:52.548
+já fez isso há um tempo
+
+39
+00:01:52.548 --> 00:01:55.648
+e não escreve código tem muitos anos
+
+40
+00:01:55.648 --> 00:01:56.548
+e está querendo voltar
+
+41
+00:01:56.548 --> 00:01:59.548
+e talvez você pegue uma coisa ou outra, mas isso
+
+42
+00:01:59.548 --> 00:02:02.548
+aqui é realmente para quem é iniciante.
+
+43
+00:02:03.628 --> 00:02:04.888
+E se é você, vai ser ótimo.
+
+44
+00:02:06.208 --> 00:02:07.768
+Uma coisa que eu vou te dizer.
+
+45
+00:02:08.528 --> 00:02:12.710
+A gente vai entrar nisso na pr aula aqui nas
+
+46
+00:02:12.710 --> 00:02:16.893
+sess de introdu A melhor forma de voc aprender construindo
+
+47
+00:02:16.893 --> 00:02:21.076
+os seus pr projetos
+
+48
+00:02:21.816 --> 00:02:23.456
+Foi assim que eu aprendi.
+
+49
+00:02:24.176 --> 00:02:26.946
+Apesar, sim, de ter contratado aula, o que eu aprendi
+
+50
+00:02:26.946 --> 00:02:29.716
+de verdade foi colocando a mão na massa.
+
+51
+00:02:31.516 --> 00:02:33.956
+E com coisas que você gostaria de usar, que você
+
+52
+00:02:33.956 --> 00:02:36.396
+gostaria que existisse, sabe?
+
+53
+00:02:36.396 --> 00:02:38.862
+E tenta pegar aquela ideia que está na sua cabeça
+
+54
+00:02:38.862 --> 00:02:41.329
+e transformar em uma coisa de verdade, que você de
+
+55
+00:02:41.329 --> 00:02:43.796
+fato vai conseguir usar.
+
+56
+00:02:44.276 --> 00:02:45.916
+E é o objetivo final, né? Você está aqui para
+
+57
+00:02:45.916 --> 00:02:47.556
+conseguir construir coisas.
+
+58
+00:02:48.356 --> 00:02:49.116
+Por isso, builders.
+
+59
+00:02:49.896 --> 00:02:53.306
+E a forma como o aprendizado mudou por causa da
+
+60
+00:02:53.306 --> 00:02:56.716
+inteligência artificial é muito grande.
+
+61
+00:02:56.716 --> 00:02:59.642
+E é o seguinte, antes você precisava de aprender todos
+
+62
+00:02:59.642 --> 00:03:02.569
+os conceitos fundamentais, você precisava ter certeza que sabia de
+
+63
+00:03:02.569 --> 00:03:05.496
+tudo que é básico,
+
+64
+00:03:05.496 --> 00:03:08.256
+porque não tinha nenhum modelo de linguagem,
+
+65
+00:03:08.256 --> 00:03:10.256
+para que você pudesse fazer qualquer pergunta
+
+66
+00:03:10.256 --> 00:03:12.376
+e ter a resposta correta.
+
+67
+00:03:12.376 --> 00:03:15.581
+Mas agora que voc tem esse tutor de c com
+
+68
+00:03:15.581 --> 00:03:18.787
+IA dispon o tempo inteiro gra a todos os lan
+
+69
+00:03:18.787 --> 00:03:21.992
+aos laborat isso se inverteu Voc pode come pelos projetos
+
+70
+00:03:21.992 --> 00:03:25.198
+e isso que a gente vai fazer e ir para
+
+71
+00:03:25.198 --> 00:03:28.403
+tr
+
+72
+00:03:29.183 --> 00:03:31.603
+Se você encontra alguma coisa no seu projeto que te
+
+73
+00:03:31.603 --> 00:03:34.023
+confunde, você vai simplesmente perguntar
+
+74
+00:03:34.023 --> 00:03:37.503
+para o IA e o paradigma inteiro inverteu, entendeu?
+
+75
+00:03:37.503 --> 00:03:40.933
+Então, o problema interessante para alguém como eu, que está
+
+76
+00:03:40.933 --> 00:03:44.363
+tentando te dar o máximo
+
+77
+00:03:44.363 --> 00:03:46.283
+de informação possível, é que
+
+78
+00:03:46.283 --> 00:03:48.083
+sendo honesto, você não
+
+79
+00:03:48.083 --> 00:03:50.143
+precisa de tanta informação para começar.
+
+80
+00:03:51.043 --> 00:03:52.543
+E de novo, eu vou tentar manter
+
+81
+00:03:52.543 --> 00:03:54.223
+as coisas bem básicas aqui,
+
+82
+00:03:54.343 --> 00:03:56.503
+eu vou garantir que você tenha o básico do básico
+
+83
+00:03:56.503 --> 00:03:57.923
+para conseguir de fato começar.
+
+84
+00:03:58.703 --> 00:03:59.923
+E aí, a gente pula
+
+85
+00:03:59.923 --> 00:04:01.023
+para a próxima aula.
+
+86
+00:04:01.823 --> 00:04:04.343
+Eu te dou umas recomendações de outros recursos
+
+87
+00:04:04.343 --> 00:04:06.343
+que a gente publicou,
+
+88
+00:04:06.543 --> 00:04:08.043
+talvez sejam mais úteis para você
+
+89
+00:04:08.043 --> 00:04:09.283
+do que isso aqui.
+
+90
+00:04:10.283 --> 00:04:12.383
+E na próxima aula, basicamente, eu vou te convencer
+
+91
+00:04:12.383 --> 00:04:13.683
+a experimentar
+
+92
+00:04:13.683 --> 00:04:16.003
+outras coisas. Mas é porque
+
+93
+00:04:16.003 --> 00:04:17.183
+isso aqui
+
+94
+00:04:17.183 --> 00:04:19.983
+vai ser bem básico e eu acho que
+
+95
+00:04:19.983 --> 00:04:21.983
+muita gente vai se beneficiar mais
+
+96
+00:04:21.983 --> 00:04:23.483
+de conteúdo mais prático.
+
+97
+00:04:24.343 --> 00:04:25.523
+Então vamos falar sobre isso.

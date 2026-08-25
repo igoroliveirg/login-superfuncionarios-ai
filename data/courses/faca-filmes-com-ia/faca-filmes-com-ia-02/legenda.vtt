@@ -1,0 +1,805 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.899
+E fica bem mais barato
+
+2
+00:00:01.899 --> 00:00:04.519
+Então só pra vocês terem ideia
+
+3
+00:00:04.519 --> 00:00:06.620
+Pra fazer o vídeo do Seedance
+
+4
+00:00:06.620 --> 00:00:08.640
+A gente vai gastar por volta de
+
+5
+00:00:08.640 --> 00:00:10.339
+60 centavos de dólar
+
+6
+00:00:10.339 --> 00:00:13.939
+Na API que eu usei
+
+7
+00:00:13.939 --> 00:00:14.419
+Então
+
+8
+00:00:14.419 --> 00:00:16.859
+Com isso vocês já conseguem
+
+9
+00:00:16.859 --> 00:00:17.539
+Ter noção
+
+10
+00:00:17.539 --> 00:00:19.859
+8 minutos de vídeo, quanto que fica
+
+11
+00:00:19.859 --> 00:00:21.480
+É bem caro
+
+12
+00:00:21.480 --> 00:00:22.859
+Enfim
+
+13
+00:00:22.859 --> 00:00:24.839
+E aí com isso a gente
+
+14
+00:00:24.839 --> 00:00:27.940
+Com as cenas definidas a gente vai criar os personagens
+
+15
+00:00:27.940 --> 00:00:29.219
+Pra ter consistência
+
+16
+00:00:29.219 --> 00:00:30.640
+Isso é uma coisa muito importante.
+
+17
+00:00:31.100 --> 00:00:41.320
+Se vocês veem aqui, Jesus tem uma consistência de personagem que eu preciso de ter.
+
+18
+00:00:42.820 --> 00:00:46.140
+Então, em todas as cenas, precisa de ser o mesmo Jesus.
+
+19
+00:00:47.520 --> 00:00:56.500
+O mesmo Judas que apareceu aqui, ele vai aparecer aqui, já mais destruído, vamos dizer assim.
+
+20
+00:00:56.500 --> 00:00:58.939
+Está aqui.
+
+21
+00:00:59.219 --> 00:01:01.159
+esse mesmo Judas
+
+22
+00:01:01.159 --> 00:01:04.439
+então é a mesma pessoa
+
+23
+00:01:04.439 --> 00:01:06.060
+essa é a ideia
+
+24
+00:01:06.060 --> 00:01:08.140
+a gente precisa ter essa consistência
+
+25
+00:01:08.140 --> 00:01:09.739
+então por isso a gente gera
+
+26
+00:01:09.739 --> 00:01:11.480
+a lista de personagens
+
+27
+00:01:11.480 --> 00:01:12.700
+com a descrição
+
+28
+00:01:12.700 --> 00:01:14.680
+de quem eles são
+
+29
+00:01:14.680 --> 00:01:17.319
+então com isso a gente vai ter
+
+30
+00:01:17.319 --> 00:01:19.659
+uma file
+
+31
+00:01:19.659 --> 00:01:21.140
+que é um arquivo de
+
+32
+00:01:21.140 --> 00:01:22.920
+personagens
+
+33
+00:01:22.920 --> 00:01:25.500
+vai ter as referências com os shots
+
+34
+00:01:25.500 --> 00:01:27.319
+então a gente vai fazer a imagem dele de frente
+
+35
+00:01:27.319 --> 00:01:28.719
+de costas, de lado
+
+36
+00:01:28.719 --> 00:01:39.219
+e vai ter esse lock que vai permitir que o nosso personagem tenha consistência em todo o roteiro
+
+37
+00:01:39.219 --> 00:01:43.219
+e vai ter a voz que a gente definir para ser usada
+
+38
+00:01:43.219 --> 00:01:49.480
+e também aqui qual a relação para que quando a gente faça o vídeo
+
+39
+00:01:49.480 --> 00:01:53.040
+a gente envie as imagens do personagem como contexto
+
+40
+00:01:53.040 --> 00:01:57.400
+para quando gerar o vídeo de fato gerar as imagens
+
+41
+00:01:57.400 --> 00:01:59.019
+a gente consiga
+
+42
+00:01:59.019 --> 00:02:01.900
+ter essa consistência
+
+43
+00:02:01.900 --> 00:02:03.859
+de usar a referência que a gente criou
+
+44
+00:02:03.859 --> 00:02:05.280
+do personagem
+
+45
+00:02:05.280 --> 00:02:08.259
+então por isso, essa aqui eu fiz uma frontal
+
+46
+00:02:08.259 --> 00:02:09.139
+de Jesus
+
+47
+00:02:09.139 --> 00:02:12.080
+gerado com uma base de referência também
+
+48
+00:02:12.080 --> 00:02:14.219
+e aí a gente vai gerando
+
+49
+00:02:14.219 --> 00:02:15.219
+de frente, de lado
+
+50
+00:02:15.219 --> 00:02:18.599
+a mesma coisa por exemplo de Judas
+
+51
+00:02:18.599 --> 00:02:20.199
+a mesma coisa
+
+52
+00:02:20.199 --> 00:02:22.560
+e aí a gente vai fazendo
+
+53
+00:02:22.560 --> 00:02:23.939
+eu quero 3x4
+
+54
+00:02:23.939 --> 00:02:37.139
+eu quero de lado de 3 quartos eu quero de costas eu quero Depende das cenas você pode gerar já as varia mas Que ele já vai gerar usando a skill de processo
+
+55
+00:02:38.139 --> 00:02:39.699
+E aí a gente tem o truque.
+
+56
+00:02:40.379 --> 00:02:44.260
+Que em todo prompt onde esse personagem vai aparecer, onde Judas vai aparecer,
+
+57
+00:02:44.460 --> 00:02:48.040
+ele vai sempre colocar a mesma pessoa da imagem tal.
+
+58
+00:02:48.040 --> 00:02:50.060
+E já vai dar uma pequena descrição.
+
+59
+00:02:50.060 --> 00:02:57.460
+Então, com esse lock aqui, com esse truque, a gente tem uma consistência muito boa.
+
+60
+00:02:58.780 --> 00:03:12.780
+E aí, você pode ter uma progressão, por exemplo, dá para ver que Judas ou Jesus, ambos, eles começam direito e vão tendo estado de violência, que vão sofrendo até chegar no clímax.
+
+61
+00:03:12.780 --> 00:03:27.819
+Então é a mesma coisa, a gente vai usar além do lock, esse append, que seria inserir mais modifiers, mais características para gerar as imagens.
+
+62
+00:03:27.819 --> 00:03:34.819
+Então, por isso, eu já falei, eu usei essas...
+
+63
+00:03:34.819 --> 00:03:37.480
+então a gente tem
+
+64
+00:03:37.480 --> 00:03:38.560
+variações
+
+65
+00:03:38.560 --> 00:03:41.780
+qualquer modelo de voz
+
+66
+00:03:41.780 --> 00:03:43.540
+que você for usar, a gente vai conseguir ter
+
+67
+00:03:43.540 --> 00:03:45.960
+parâmetros para personalizar
+
+68
+00:03:45.960 --> 00:03:47.900
+e esse aqui foi o que eu usei
+
+69
+00:03:47.900 --> 00:03:49.460
+não é necessariamente o que você vai usar
+
+70
+00:03:49.460 --> 00:03:51.500
+você pode testar
+
+71
+00:03:51.500 --> 00:03:52.620
+gerar o som
+
+72
+00:03:52.620 --> 00:03:55.340
+o áudio
+
+73
+00:03:55.340 --> 00:03:57.659
+de várias formas
+
+74
+00:03:57.659 --> 00:03:59.580
+sendo mais rápido, mais devagar
+
+75
+00:03:59.580 --> 00:04:01.500
+com mais estabilidade
+
+76
+00:04:01.500 --> 00:04:02.460
+ou menos
+
+77
+00:04:02.460 --> 00:04:05.439
+mais similar com a voz de referência
+
+78
+00:04:05.439 --> 00:04:06.080
+ou menos
+
+79
+00:04:06.080 --> 00:04:09.120
+com estilo ou menos
+
+80
+00:04:09.120 --> 00:04:11.260
+então isso é uma coisa
+
+81
+00:04:11.260 --> 00:04:12.260
+que é bom saber
+
+82
+00:04:12.260 --> 00:04:15.540
+e aí eu não fiz lip sync
+
+83
+00:04:15.540 --> 00:04:16.960
+eu tenho outra skill
+
+84
+00:04:16.960 --> 00:04:17.980
+para fazer isso
+
+85
+00:04:17.980 --> 00:04:21.020
+mas nessa aqui a ideia era fazer uma narração mesmo
+
+86
+00:04:21.020 --> 00:04:22.139
+e aí
+
+87
+00:04:22.139 --> 00:04:25.339
+a gente vai para gerar as imagens
+
+88
+00:04:25.339 --> 00:04:26.860
+não menos importantes
+
+89
+00:04:26.860 --> 00:04:29.360
+e a gente vai gerar cada shot
+
+90
+00:04:29.360 --> 00:04:30.399
+com aqui
+
+91
+00:04:30.399 --> 00:04:32.420
+o nano banana pro
+
+92
+00:04:32.420 --> 00:04:34.639
+então com o Nano Banana Pro
+
+93
+00:04:34.639 --> 00:04:35.919
+que é do Gemini
+
+94
+00:04:35.919 --> 00:04:39.020
+a gente vai conseguir ter input por shot
+
+95
+00:04:39.020 --> 00:04:40.900
+a gente já tem a lista toda de shots
+
+96
+00:04:40.900 --> 00:04:43.400
+a gente já tem todos os personagens
+
+97
+00:04:43.400 --> 00:04:46.060
+e agora é só juntar as coisas
+
+98
+00:04:46.060 --> 00:04:48.660
+você vai começar a realmente ganhar a cara do filme
+
+99
+00:04:48.660 --> 00:04:51.819
+você vai começar a sentir um pouco da essência
+
+100
+00:04:51.819 --> 00:04:53.800
+do que você vai ter como resultado
+
+101
+00:04:53.800 --> 00:05:09.460
+e a você a skill vai conseguir ter a descrição do storyboard as referências do personagem a identity lock que seria para permanecer com a mesma identidade daquele personagem que a gente est aparecendo
+
+102
+00:05:10.460 --> 00:05:21.660
+As características de modificação por damage, como foi aí, o personagem pode ficar cada vez mais cansado, ele pode ficar cada vez mais feliz, ele pode ficar feliz depois cansado.
+
+103
+00:05:21.660 --> 00:05:24.000
+Isso você vai trazendo.
+
+104
+00:05:24.000 --> 00:05:31.180
+E eu utilizei essa configuração aqui da Codec Vision Tree 500T 35mm.
+
+105
+00:05:31.480 --> 00:05:34.279
+Isso aqui é a configuração de videomaker.
+
+106
+00:05:34.699 --> 00:05:36.660
+De realmente de produção de vídeo.
+
+107
+00:05:37.120 --> 00:05:41.560
+Especificação de qual câmera, qual lente e qual edição.
+
+108
+00:05:42.480 --> 00:05:44.660
+E aí com isso a gente gera.
+
+109
+00:05:44.980 --> 00:05:46.259
+Como vocês conseguem ver aqui.
+
+110
+00:05:46.819 --> 00:05:47.680
+Pronto de exemplo.
+
+111
+00:05:49.060 --> 00:05:49.819
+E aí a gente vem.
+
+112
+00:05:50.060 --> 00:05:50.800
+Output.
+
+113
+00:05:51.680 --> 00:05:52.800
+Primeiro rosto do filme.
+
+114
+00:05:52.800 --> 00:05:54.460
+exatamente esse
+
+115
+00:05:54.460 --> 00:05:57.040
+e era exatamente o que eu queria
+
+116
+00:05:57.040 --> 00:06:00.900
+então eu gerei 5 ou 7 shots
+
+117
+00:06:00.900 --> 00:06:04.319
+e aí você vai gerar esses 5 shots
+
+118
+00:06:04.319 --> 00:06:06.319
+só para validar
+
+119
+00:06:06.319 --> 00:06:07.040
+por exemplo
+
+120
+00:06:07.040 --> 00:06:09.540
+suponhamos que você não quisesse que tivesse
+
+121
+00:06:09.540 --> 00:06:17.040
+nenhuma cena do filme com preto e branco
+
+122
+00:06:17.040 --> 00:06:19.740
+aí você já ia corrigir
+
+123
+00:06:19.740 --> 00:06:22.639
+para quando gerar os 84 shots
+
+124
+00:06:22.639 --> 00:06:23.920
+para não ter esse erro
+
+125
+00:06:23.920 --> 00:06:26.560
+então a gente vê a consistência
+
+126
+00:06:26.560 --> 00:06:28.860
+eu gostei de como
+
+127
+00:06:28.860 --> 00:06:30.020
+foi feito
+
+128
+00:06:30.020 --> 00:06:32.560
+e aí a gente vê também
+
+129
+00:06:32.560 --> 00:06:34.759
+a progressão do damage
+
+130
+00:06:34.759 --> 00:06:36.960
+muito claro
+
+131
+00:06:36.960 --> 00:06:39.180
+e é isto
+
+132
+00:06:39.180 --> 00:06:40.939
+esses foram alguns
+
+133
+00:06:40.939 --> 00:06:42.900
+detalhes que eu
+
+134
+00:06:42.900 --> 00:06:44.420
+aprendi durante
+
+135
+00:06:44.420 --> 00:06:46.160
+a minha produção
+
+136
+00:06:46.160 --> 00:06:48.939
+mas aqui não é tão
+
+137
+00:06:48.939 --> 00:06:50.339
+importante para vocês
+
+138
+00:06:50.339 --> 00:06:52.220
+e aí
+
+139
+00:06:52.220 --> 00:06:55.060
+a gente vai trazer vida
+
+140
+00:06:55.060 --> 00:06:56.900
+para os clipes
+
+141
+00:06:56.900 --> 00:06:59.020
+então a gente vai trazer vida
+
+142
+00:06:59.020 --> 00:07:00.020
+para as imagens
+
+143
+00:07:00.020 --> 00:07:01.879
+e aí a gente tem
+
+144
+00:07:01.879 --> 00:07:04.960
+a nossa cena
+
+145
+00:07:04.960 --> 00:07:06.600
+do film frames
+
+146
+00:07:06.600 --> 00:07:08.759
+a gente vai ter prompt de
+
+147
+00:07:08.759 --> 00:07:10.740
+movimento para aquela
+
+148
+00:07:10.740 --> 00:07:13.120
+frame
+
+149
+00:07:13.120 --> 00:07:16.620
+eu sempre uso curtos
+
+150
+00:07:16.620 --> 00:07:18.939
+e a gente tem a duração
+
+151
+00:07:18.939 --> 00:07:19.580
+alvo
+
+152
+00:07:19.580 --> 00:07:22.199
+os modelos de imagem eles tem
+
+153
+00:07:22.199 --> 00:07:25.199
+por padrão 5, 10, 15 segundos
+
+154
+00:07:25.199 --> 00:07:38.720
+tem alguns que geram mais tempo mas isto e a com isso a gente vai ter como eu falei pra você o Kling Tree Standard que esse aqui que eu usei pra fazer todos
+
+155
+00:07:38.720 --> 00:07:41.100
+os que eu queria refazer
+
+156
+00:07:41.100 --> 00:07:42.720
+eu usava um caro
+
+157
+00:07:42.720 --> 00:07:46.080
+que seria o Pro ou C Dance 2
+
+158
+00:07:46.080 --> 00:07:48.860
+então o exemplo
+
+159
+00:07:48.860 --> 00:07:51.420
+a imagem e o resultado
+
+160
+00:07:51.420 --> 00:07:53.400
+outro exemplo
+
+161
+00:07:53.400 --> 00:07:54.160
+imagem
+
+162
+00:07:54.160 --> 00:07:55.800
+resultado
+
+163
+00:07:55.800 --> 00:08:02.139
+um exemplo
+
+164
+00:08:02.139 --> 00:08:04.720
+e é isso
+
+165
+00:08:04.720 --> 00:08:06.879
+realmente eu prefiro
+
+166
+00:08:06.879 --> 00:08:08.240
+um motion prompt curto
+
+167
+00:08:08.240 --> 00:08:08.960
+uma frase
+
+168
+00:08:08.960 --> 00:08:11.060
+checar o tamanho do mp4
+
+169
+00:08:11.060 --> 00:08:13.480
+porque as vezes pode ter um erro
+
+170
+00:08:13.480 --> 00:08:16.480
+quando você está gerando várias imagens em paralelo
+
+171
+00:08:16.480 --> 00:08:17.860
+e enfim
+
+172
+00:08:17.860 --> 00:08:20.139
+o Seedance vai ter vídeo só para falar
+
+173
+00:08:20.139 --> 00:08:21.860
+sobre esse modelo que é maravilhoso
+
+174
+00:08:21.860 --> 00:08:22.520
+o Seedance
+
+175
+00:08:22.520 --> 00:08:23.920
+mas aqui a gente está realmente
+
+176
+00:08:23.920 --> 00:08:28.139
+E aí usei a narração no Eleven Labs
+
+177
+00:08:28.139 --> 00:08:31.879
+Então realmente eu usei o roteiro contexto com o Voice ID
+
+178
+00:08:31.879 --> 00:08:35.540
+E trouxe as configurações de voz que eu já mostrei pra vocês
+
+179
+00:08:35.540 --> 00:08:40.360
+Eu faço, gente, por frases
+
+180
+00:08:40.360 --> 00:08:48.200
+Então não adianta você querer fazer uma narração de 6 minutos no Eleven Labs de uma vez
+
+181
+00:08:48.200 --> 00:08:51.440
+não mesmo
+
+182
+00:08:51.440 --> 00:08:53.379
+porque vai ficar tudo muito
+
+183
+00:08:53.379 --> 00:08:55.399
+parecendo um bloco de fala
+
+184
+00:08:55.399 --> 00:08:57.279
+às vezes ele vai falar um pouco mais devagar
+
+185
+00:08:57.279 --> 00:08:58.559
+às vezes um pouco mais rápido
+
+186
+00:08:58.559 --> 00:09:01.899
+eu recomendo que você quebre esse roteiro
+
+187
+00:09:01.899 --> 00:09:03.620
+em vários
+
+188
+00:09:03.620 --> 00:09:04.299
+vários
+
+189
+00:09:04.299 --> 00:09:06.679
+frases menores
+
+190
+00:09:06.679 --> 00:09:09.720
+e aí com isso cada trecho vai ter
+
+191
+00:09:09.720 --> 00:09:10.540
+uma entonação
+
+192
+00:09:10.540 --> 00:09:12.460
+uma força
+
+193
+00:09:12.460 --> 00:09:13.879
+uma velocidade
+
+194
+00:09:13.879 --> 00:09:17.040
+e aí é muito fácil fazer isso
+
+195
+00:09:17.040 --> 00:09:20.460
+o Cloud Code vai fazer para você, você não precisa de entrar no Eleven Labs, ele vai
+
+196
+00:09:20.460 --> 00:09:27.000
+gerar com a API do Eleven Labs, e você consegue conversar com o Cloud Code e falar assim,
+
+197
+00:09:27.059 --> 00:09:31.860
+quero mais rápido, quero mais devagar, e você vai testando, então com isso fica bem
+
+198
+00:09:31.860 --> 00:09:37.580
+mais fácil, e aí com isso você geração um exemplo, só dando um exemplo aqui, mas é
+
+199
+00:09:37.580 --> 00:09:42.460
+isso, eu quero mostrar na prática para vocês, porque depois de ter todo esse arquivo, esse
+
+200
+00:09:42.460 --> 00:09:52.639
+arca-bolso, a gente vai pro capcut pra editar. A gente já tem todos os vídeos e tem imagem e trilha sonora que você pode
+
+201
+00:09:52.639 --> 00:10:02.240
+escolher a sua música pra editar. Então vou fazer e vou mostrar aqui um outro vídeo que eu fiz do zero pra você

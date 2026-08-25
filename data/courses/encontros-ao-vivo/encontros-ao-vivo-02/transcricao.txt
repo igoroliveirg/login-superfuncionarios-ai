@@ -1,0 +1,673 @@
+Começando então, agora, vamos dar início de verdade.
+Qual vai ser a dinâmica dessa parte?
+Eu preparei template de aplicativo que.
+Eu já construí já tem bastante tempo, que eu venho construindo.
+Vou disponibilizar para vocês.
+E eu vou usar o que vocês têm ouvido, que é o VS Code e o Cloud Code.
+E a partir disso, vou trazer esse.
+Template e a gente vai clonar algum.
+Aplicativo ou página que for definido aqui mesmo.
+Eu não quis deixar nada preparado de.
+Página ou aplicativo, porque eu queria fazer.
+Uma coisa em conjunto, que a gente selecionasse em conjunto.
+A Ana já até pensou em algumas coisas.
+A gente pode colonar tanto uma página.
+Ou aplicativo simples com esse template que eu tenho, usando o Cloud Code e o VS Code.
+Então eu vou passar...
+Vocês vão ver.
+Isso, eu vou falando, vocês podem me interromper e perguntar.
+E eu acho que em pouco tempo a gente já vai ter essa experiência.
+Eu quero que vocês tenham familiaridade com.
+O VS Code com o Cloud Code.
+No terminal e entendam o básico para que vocês consigam realmente falar a mesma língua, vamos dizer assim, dessa interface.
+Todo mundo entendeu aqui o que é o terminal?
+Ou command line?
+Ou shell?
+Vamos ver a melhor explicação.
+Eu não tinha entendido.
+Vamos ver.
+Em uma frase, o que seria o terminal?
+É onde comanda tudo.
+Bom, é uma linha de comando.
+Mas de onde?
+Seria a linha de comando do computador, né?
+Exatamente.
+Exatamente.
+Então, acho que isso é bem importante.
+Saber como se fosse WhatsApp do computador.
+Você vai dar comando e ele vai.
+Responder os comandos que você vai dar.
+E essa é a interface que você tem com o seu próprio computador.
+Então, o CloudFold é leve justamente porque.
+É uma interface que já existe e.
+O cloud usa as ferramentas ou os comandos que tem dentro desse terminal para conseguir conversar com o computador, seja dentro.
+De projeto, seja dentro do seu computador todo.
+Então, eu vou compartilhar a tela aqui.
+Pra já começar a explicar na prática.
+Pergunta aí o que eles querem, pra pessoas verem no chat, ser site, aplicativo?
+é, eu quero isso aí.
+A Ana deu a ideia de clonar.
+O site da Força, tá ligado?
+Mas dêem ideias que em cinco minutos a gente vai escolher qual que vai ser.
+Podem dar ideias do que vai ser.
+É porque, na minha mente, é muito irreal conseguir fazer site em cinco segundos, que é dinâmico, tem uma cópia legal e que...
+Sabe aquela coisa que dá gosto de ver?
+Porque, pra mim, sempre, por exemplo, o palco é design.
+Eu nunca ia conseguir se eu não tivesse, por exemplo, repréz ou o que fosse.
+E, enfim, eu falei pra ele que seria bom início simples e divertido.
+Mas está aberto.
+Pode jogar no chat aí enquanto eu vou falando.
+A gente vai ver o que vai ter mais rotações.
+Vai ser algum app simples.
+Podem jogar as ideias aí que...
+Vamos ver.
+Mas essa aqui é a tela do VS Code.
+É aqui que vocês vão passar 90%.
+Do tempo, tá, pessoal?
+De novo, é aqui que vocês vão.
+Passar 90% do tempo.
+E muita gente teve dúvida do que é isso aqui.
+Esse cloudzinho, tem o símbolo do cloud aqui.
+Clonar o Trello.
+Ou esse símbolo aqui, que seria esse terminal.
+Eu vi que a Larissa, ela abriu esse aqui também.
+E tem o Cloud Code aqui e.
+Eu poderia ter também o Cloud Code aqui.
+Eu dei comando para o meu terminal, que é o meu computador, para abrir o Cloud.
+Eu escrevi Cloud.
+Esse é o comando.
+E aí ele já entende que ele.
+Precisa de abrir o Cloud dentro do terminal.
+E o Cloud está instalado no meu computador.
+Então, já abriu.
+Tem essa diferença.
+Tem esse Cloud que está lá em cima e esse Cloud que está aqui no terminal de baixo.
+Alguém imagina qual que seja a diferença ou não?
+A Larissa usou esse aqui, né?
+Usei.
+Foi muito demorado, eu fui para o outro que foi mais rápido.
+Por acaso é que está no computador e o outro não está no computador?
+Não, né?
+É isso?
+Mais ou menos.
+Mas sim, a sua resposta está parcialmente certa.
+Vocês vão ver que todos os desenvolvedores.
+Mesmo que trabalham com Cloud Code usam.
+Esse aqui de baixo.
+Eu não sei se vocês conseguiram ver como que eu abri.
+Quem está com a tela do VS.
+Code é só clicar nessa parte aqui de baixo que eu acho bem fácil, tem atalho também, mas é só clicar nessa parte aqui de baixo que vocês vão cair numa tela assim e aí vocês veem aqui que está escrito terminal.
+Eu não sei se está grande ou pequeno, eu vou aumentar pouco.
+mas está escrito aqui terminal.
+Então, esse é o terminal do seu computador que abriu nessa página.
+Então, qual que é a diferença?
+Só para vocês saberem, para que vocês usem esse aqui de baixo mesmo.
+Esse aqui de cima é plugin.
+É como se fosse aplicativo que esse outro aplicativo, que é o VS Code, que a gente acabou de abrir, tem.
+Então é plugin feito para ser Nutella, entenda.
+O do terminal é raiz, no.
+Sentido de que ele não é.
+Plugin, ele não tem limitações, ele trabalha.
+Com a ferramenta como todo.
+E aí tem detalhes sobre porque o.
+Terminal tem mais capacidade.
+Mas resumindo é isso, o do Terminal vai ter todas as capacidades que o Cloud Code pode te dar como Cloud Code.
+E esse aqui, o do plugin, ele.
+Tem essa limitação porque ele tem uma.
+Interface bonitinha, ele não tem todas as capacidades que o Terminal tem.
+Uma resposta dessa.
+Pode falar.
+Não vou te representar ali na hora que eu tava fazendo algumas coisas aqui também.
+Peço desculpas aí.
+Eu, cara, eu tô...
+Nos últimos 10.
+Dias aí eu tô parecendo cracudo.
+Nesse negócio de Cloud Code, cara.
+Tô trabalhando de noite nisso, só que eu fiz tudo aí em cima, né?
+Dessa primeira opção que você mostrou.
+Eu consigo...
+Eles compartilham a...
+Não só a mesma tecnologia, né?
+Mas a mesma inteligência.
+Por exemplo, se eu fico em cima, eu consigo passar pra baixo, ter algum problema.
+Sim, então, a vantagem do terminal, tá, Lucas?
+Primeiro, é o que eu falei das.
+Features, não tem limitação de experiência.
+Essa aí, você não fez errado não, tá?
+Acho que pra você usar pela primeira.
+Vez, não tem problema nenhum.
+Agora você vai dar nível a mais, mas esse terminal vai funcionar em qualquer lugar.
+A gente vai ver que a gente.
+Vai usar o cloud dentro de VPS, a gente vai usar em servidor.
+Remoto, e aí você não vai ter a facilidade desse plugin que é do VS Code ou do cursor.
+Então a primeira coisa, ele funciona em qualquer lugar.
+A segunda, ele não vai te prender dentro do VS Code.
+É a mesma coisa de funcionar em.
+Qualquer lugar, mas é justamente sobre as sessões.
+Você consegue rodar ele e ele ficar rodando por muito tempo.
+Hoje, Tem dia que eu durmo, deixo.
+Ele trabalhando, eu acordo de manhã e.
+Ele ainda está trabalhando.
+E isso você não consegue fazer dentro do plugin.
+Ele é muito mais leve também, e.
+Dá pra você automatizar, dá pra você usar esse loop de comandos, dá pra você entrar dentro de workflows.
+Então, eu aconselharia você utilizar o do terminal, porque ele vai ser o top level e você desde o começo já vai se familiarizar com as capacidades dele.
+Mas você não fez errado, tá?
+Eu acho que as aulas lá de.
+Instalação nem fizeram diferença.
+Mas você vai ver que é mais flexível.
+Boa!
+Eu já montei ele, eu tô com muita coisa pronta aqui, montada na última semana.
+Eu fiz tudo pelo plugin.
+Mas não está errado, agora você vai para o segundo nível Vai dar bom Mas é isso Enfim pessoal, agora seguindo.
+A gente está com o Cloud aqui, mas eu não vou fazer nada com ele por agora Como eu falei para vocês, eu tenho template que eu construí E é template...
+Alguém não conhece Cloudflare aqui?
+Eu falei de forma breve, mas a Cloudflare é uma empresa gigantesca, unicórnio, e.
+Ela é muito fácil para você construir uma aplicação, muito escalonável, e tipo assim.
+Gastando no máximo 5 dólares por mês.
+Com milhão de usuários.
+Assim, é muito tranquilo.
+E ela tem banco de dados, ela tem lugar para você fazer história de vídeo, de tudo.
+Ela é muito versátil e ela é gigantesca.
+E ela é muito segura.
+Não sei se vocês conhecem.
+Posso falar sobre isso depois.
+Mas eu estou só falando da Cloudflare porque muita gente já viu.
+Muita gente faz lançamento, inclusive, usa a Cloudflare para impedir hacking, etc.
+E o meu template, o template que eu fiz, é construído em cima da Cloudflare.
+Isso não importa muito.
+Mas eu acho que era legal falar.
+Porque você vai precisar de ter uma conta na Cloudflare.
+E aí o template.
+Lucas, uma dúvida rápida, aproveitando que você está falando de hospedagem.
+Você utiliza uma terceira máquina para operacionalizar a sua infraestrutura?
+Uma VPS, algo do tipo, ou você roda na sua própria máquina mesmo?
+Eu uso VPS, mas de acordo com.
+O projeto, por exemplo, na Cloudflare, ela.
+Já dá toda a infraestrutura de servidor e de tudo pra você resolver tudo lá dentro.
+Mas, pra coisas específicas, eu uso VPS e tem AWS, tem Vultr, tem várias provedoras, né?
+Eu gosto de uma alemã que chama.
+Hetzner, a gente vai falar dela daqui.
+A pouco, Gregor, eu não sei pra.
+Que você tá pensando nisso, mas pra.
+Rodar full time, eu uso a retne.
+E a cloudflare hoje seria isso mesmo.
+Deixar full time, entendeu?
+como ele acaba tendo acesso a outras coisas, limitar ao que ele tem acesso dentro da minha própria máquina E você.
+Vai conseguir fazer isso de forma muito prática.
+E a Hetzner você paga por volta.
+De 4 dólares por mês.
+Você vai ter 4 terabytes lá e.
+Ele vai rodar full time com você.
+Isso a gente vai entrar pouco.
+Mais avançado, mas acho que semana que.
+Vem você já está com isso funcional.
+Obrigado, desculpe atrapalhar, adiantar o tópico, mas achei oportuno, obrigado.
+Aqui a gente vai usar a Cloudflare, porque realmente, gente, eu já testei várias.
+Coisas, tem Vercel, tem vários lugares para.
+Você colocar o seu aplicativo, a sua.
+Solução, e eu achei a Cloudflare a mais rápida, A mais intuitiva, super escalável e barata.
+É muito boa mesmo.
+Pela minha experiência.
+Mas vocês vão ver que tem outros templates que dá pra você usar outros.
+Enfim, recomendo vir aqui.
+E aí, vamos lá.
+Eu criei template.
+E esse template está aqui.
+Vou compartilhar com vocês.
+E é o Cloudflare Builder.
+Ele já tá público, enfim.
+Mas...
+Vocês entraram no GitHub, vocês criaram.
+A conta que a Larissa falou de GitHub?
+Sim.
+Boa.
+Então, o GitHub, pessoal, é tipo...
+Vocês.
+Conhecem o Department Bay ou não?
+Sim.
+Pronto.
+O GitHub é como se fosse.
+Department Bay legalizado pra código.
+É legalizado, tá?
+Então, você vai ficar tranquilo.
+Tem algumas coisas que não são tão legais, mas na maioria é tudo dentro da lei.
+E você tem como se fosse uma estrutura de repositórios aqui dentro que são.
+Projetos de outras pessoas que você consegue usar e literalmente se apropriar e adaptar.
+Para o seu uso.
+Isso aqui realmente é assim.
+Os outros, falei, 90% vai ser dentro do VS Code, uns 3% do seu.
+Tempo vai ser no GitHub.
+Se você gosta de explorar as possibilidades, enfim.
+E aí eu criei esse template para a gente usar.
+Até aqui tudo bem?
+Estou falando.
+Tudo certo.
+Então vamos lá.
+O VS Code tem uma opção aqui.
+Que se chama Clone Git Repository.
+Seria clonar repositório do GitHub.
+O que significa isso?
+Significa que você copiar toda a estrutura.
+Que está lá, projeto, para cá.
+E é isso que nós vamos fazer.
+Como que a gente faz isso?
+Pode clicar em código, E aí vai aparecer esse link aqui.
+Então a gente copia esse link.
+Lucas, eu tô visualizando aqui a interface que eu tô, e eu tô vendo também que no chat tem algumas pessoas que estão com uma interface diferente da que você tá usando no VS Studio.
+Se você puder fechar o teu terminal e abrir de novo, do jeito que você geralmente faria, porque eu acho que ninguém tá nessa tela que você está.
+Essa aqui?
+É.
+Tá.
+Então, essa é a tela inicial.
+Não sei se vocês viram, mas assim, cliquei no VSCode, nova janela.
+É uma nova janela.
+A nova janela vai ficar virgem desse jeito aqui.
+No aplicativo.
+É, no VSCode.
+Isso.
+Aproveitando a deixa do Riesh, é porque no meu, no caso, não aparece o cloud na parte superior.
+Eu instalei o plugin.
+Você não precisa instalar.
+Vicky, eu abri e fechei e já veio com o plugin instalado.
+Eu realmente não instalei, mas agora abriu do jeito que está o do Lucas.
+Literalmente isso, abri com o nova janela.
+Sem problema.
+Agora vocês estão aqui?
+Sim.
+Boa.
+Ótimo.
+O que a gente faz?
+Você pode tanto vir aqui, inclonar, git repository, ou vir aqui e pesquisar clone.
+Deveria ter aqui.
+É isso.
+Eu tenho que colocar esse símbolo pra frente.
+Mas nós vamos usar aqui, porque é óbvio.
+Então, clonar git repository.
+Aí ele me abre aqui.
+Eu vou no Ctrl V, que eu.
+Acabei de pegar do GitHub, e vou.
+Clicar aqui em clonar.
+Vocês vão ver que ele vai me colocar uma opção de escolher qual é a pasta que eu vou colocar esse projeto.
+Por quê?
+projeto é uma pasta dentro do seu computador.
+Isso está claro para vocês?
+Sim.
+Boa.
+Eu recomendo que vocês tenham uma pasta que se chama projetos.
+Ou alguma coisa parecida.
+Porque vocês vão entrar no projeto e.
+Aí você vai conseguir selecionar como destino do repositório, certo?
+Então, vou selecionar aqui, pum, ele vai abrir.
+Você gostaria de abrir o repositório?
+Me abre, porque se vocês prestarem bem.
+Atenção, olhando pra cá, é a mesma coisa que está no GitHub.
+Então, tem drizzle-scripts-src.
+Se eu entrar no meu VS Code, vai ter aqui.
+Não sei se está dando para ver.
+Aqui em cima, drizzle-scripts-src.
+Boa!
+Então, a gente copiou.
+Beleza?
+E aí, a partir disso, nós temos uma casa pronta pra gente mobiliar.
+Então, esse é template, entenda?
+E dentro desse template nós vamos trabalhar.
+Com a estrutura dele.
+O que eu fiz pra esse template?
+Eu deixei ele com quase que guia pra você inicializar o template, pra você personalizar o template pra deixar ele funcional.
+Então eu vou fazer aqui com vocês, mas agora já deu tempo de votar.
+Então vamos ver qual foi a sugestão.
+Clonar Trello.
+Está no chat do Google.
+Primeiro, clonar Trello.
+Segundo, site do Macbook.
+Terceira, aplicativo focado em orçamento doméstico.
+Seria contra o Mobius, do Organize.
+Então, dois ou três, mandem aqui no chat.
+Nossa, achei interessante essa análise.
+Eu não conheço.
+Esse aqui eu conseguiria clonar.
+Mas ele demoraria pouco mais.
+É porque a estrutura dele é bem complexa, pelo que eu vi.
+Dá para clonar a página, mas o aplicativo a gente teria que ficar quase umas três horas aqui.
+O Trello é difícil?
+Não, o Trello é muito fácil.
+Eu acho que assim, a gente pode fazer com o Trello, eu vou fazer com o Trello.
+O que importa aqui é o workflow, é como vocês vão pensar na hora.
+De construir o aplicativo.
+Então, com esse mesmo workflow, vocês vão conseguir pensar e clonar ou construir, de fato, a primeira solução.
+O Lucas, o que é que você avalia que na hora que você bate o olho você já sabe se site é fácil de clonar ou não dentro da complexidade dele?
+Boa.
+Olhando para o Organize, eu já consigo entender que ele tem conexão bancária, quem sabe recursos, planos, blog.
+Já de cara, o que eu olhei?
+Primeiro, tem conexão bancária, então provavelmente vai ter mais de banco.
+Quando a gente está falando de banco, a gente vai ter fluxo de caixa, a gente vai ter entrada, vai ter saída, vai ter todo o dashboard, a gente vai ter os lançamentos, a gente.
+Vai ter praticamente tudo isso.
+Depois, planos.
+A gente vai ter plano, então a.
+Gente vai ter que pensar num plano.
+Básico, num plano super, num plano que tem acesso a tal coisa, outros que não, que tem versão no celular, no computador.
+Com isso, forma de importar a finanças, ou seja, a gente tem que pensar em como que a gente vai importar as finanças.
+Quando eu olho para essa página aqui, eu já olho que tem tantas funcionalidades e é banco de dados que eu preciso de controle do usuário.
+E esse usuário, ele vai ter uma assinatura e essa assinatura vai dar direito a fazer X, mas não vai dar direito a fazer Y.
+Então, já consigo olhar que, de cara, A página seria tranquila de clonar, mas a funcionalidade de ter aplicativo desse.
+Funcional já envolve bastante API, claro que.
+Você vai ter que ter conectado com.
+Os bancos, provavelmente você vai ter que pagar uma API para conectar com os bancos, e banco de dados que Olha só, relatório, criação de categoria, controle de cartão, limite de gasto, controle de conta, tudo isso é funcionalidade que o aplicativo precisa de ter pra funcionar.
+A gente conseguiria fazer tipo o mockup?
+Sim.
+Mas pra fazer ele funcional, normalmente não.
+Foi claro?
+Aí no caso quando você olha para o Trello, você imagina as funcionalidades básicas dele ali, no caso o Kanban e comentários e esse negócio todo, aí por isso você diz que é mais fácil.
+Esse é o racional?
+É, exatamente.
+No Trello é mais fácil até porque é a usa.
+O Trello eu penso que é o Kanban funcional dentro dos Workspaces, então eu posso criar quadro, e eu tenho o Kanban desse quadro, e eu tenho card, e esse card é padrão que vai seguir data, responsável, descrição, e é padrão.
+Então não tem que fazer tantas integrações para ter uma versão básica e funcional dele.
+Então, de cara, pensando na base, foi por isso.
+beleza.
+Ficou claro.
+Boa.
+Então, vamos tentar fazer com o modelo.
+É isso aí.
+Também.
+E funcionalidades que são várias páginas dentro do aplicativo, vários componentes que a gente teria que fazer para pensar como seria a lógica dentro de banco de dados maior.
+Ia demorar pouco mais.
+Enfim.
+E aí o que eu faria?
+A primeira coisa...
+Ficou sem som?
+O som está ótimo.
+Boa.
+Então, o que eu fiz nesse repositório para facilitar?
+Quando vocês clicarem aqui, vai abrir o que?
+O terminal.
+Não necessariamente dentro do terminal, provavelmente dentro da estrutura de vocês vai abrir em problemas.
+E aí a gente vem pra terminal.
+E aí vocês vão ver que já tá dentro da pasta que a gente.
+Acabou de criar, o Cloudflare Builder 1.
+Aí tá aqui, Cloudflare Builder 1.
+E aí, com isso, eu vou lançar o cloud.
+Percebam que dentro desse projeto tem uma.
+File que chama cloud.
+Isso aqui é como se fosse o cérebro rápido desse cloud aqui dentro desse projeto.
+E aqui tem as informações básicas que o cloud já vai conseguir interpretar sobre o que é esse projeto.
+E pra muitos de vocês essa forma de escrever aqui é nova.
+Mas o Notion funciona dessa forma, o Google Docs na página 100 páginas funciona dessa forma.
+Vou provar pra vocês com esse clique aqui.
+Aqui tá bonitinho, né?
+Isso é o Markdown.
+É uma file.
+arquivo de texto, e aí você.
+Consegue ver que, por exemplo, esse asterisco aqui, vou aumentar, esse asterisco aqui, ele é o título 1, e esse asterisco 2 é o título 2, enfim.
+É praticamente igual a talha do WhatsApp.
+O formato de texto.
+Então, isso aqui é da mesma forma que tem PDF, isso aqui é tipo de file.
+Se você tá no Google Docs, você consegue exportar ele como MD, que é Markdown, que é esse estilo de formatação.
+Por que é bom?
+Porque você consegue separar por sessões, olha só.
+Então eu venho aqui, primeiro é Quickstart, Onboarding, Stack, tá tudo aqui organizado.
+E aí, isso no Agente, ele consegue ler Quickstart e ler a sessão de Quickstart de forma muito rápida.
+Então, por isso, é muito legal.
+E você sempre pode visualizar clicando nessa lupazinha aqui.
+Se o seu não tem, é.
+Plugin de Markdown, depois eu compartilho, mas clicar vai ficar bonitinho desse jeito aqui pra você ler se você quiser.
+Eu gosto de ler no Markdown feio.
+E aí com isso vamos começar.
+Tem aplicativo pra Windows e Mac que vocês podem usar e eu não conseguiria viver sem que é, em vez de digitar, falar.
+Alguém já usa isso?
+Eu uso no meu telefone só, no computador não.
+É, no computador vocês vão...
+Isso aqui já vai valer o tempo de vocês.
+Nossa senhora.
+Eu uso o editado do Mac, mas ele é meio...
+Lembrado.
+Isso aqui, puta coisa.
+Quem tem Macbook vai ficar, assim, estagiado.
+Com isso aqui, que é uma coisa maravilhosa.
+Então eu vou colocar aqui.
+Eu acabei de começar esse projeto e eu quero iniciá-lo com o template mesmo para depois fazer plano e personalizar a aplicação que eu quero construir.
+Então, por favor, me ajude a fazer.
+O setup, por favor.
+Eu só falei, mandei aqui, já joguei.
+Joguei sem nada, só digitei e coloquei.
+E ele vai me ajudar, porque esse.
+Projeto foi feito para isso, ele vai me ajudar a setar esse projeto.
+Então, ele está vendo se ele tem os requisitos desse projeto, que seria esse.
+BAN, o Node, que alguns de vocês.
+Já instalaram, e o Wrangler.
+Então, pré-requisitos, ok.
+Beleza.
+E aí, a gente vai fazer uma coisa que você sempre vai precisar de fazer quando você começa novos projetos, que é instalar as dependências.
+O GitHub fica só como se fosse com o Guia.
+As dependências são as necessidades para que esse projeto funcione.
+E a gente precisa de instalar.
+Então, sim.
+Já apareceu esse NodeModules, que é uma pasta com as dependências.
+E pronto.
+Instaladas.
+Verificar o login na Cloudflare.
+Pra vocês, você vai fazer o login.
+Aqui eu já estou logado, mas é.
+De graça, é só criar uma conta.
+E fazer o login.
+E o meu está logado.
+Então, olha, não está.
+Assim, pronto.
+Então vamos ver quem que eu sou na Cloudflare.
+Ele está já resolvendo a questão de quem eu sou na Cloudflare, pegando os dados do meu usuário.
+Eu não fiz aqui só para não compartilhar, enfim, as credenciais.
+E aí ele está logado na Cloudflare.
+Então, antes de começar o setup, eu quero que no seu aplicativo que você construa, ele consiga permitir que as pessoas consigam logar com o Google.
+É super fácil.
+E também, esse é outro aplicativo que vai te ajudar, que é API, o João deve conhecer, Isso aqui é super fácil, é só criar uma conta.
+Na Resend pra que envie e-mails de forma super fácil.
+É de graça, pode ficar tranquilo.
+Então, primeira coisa, a gente vai ter que pegar as credenciais no Google.
+Gente, isso parece complexo, mas não é.
+A gente vai entrar aqui.
+Poderia clicar aqui, tá?
+Eu vou clicar aqui só pra vocês verem como é que funciona a interface do Cloud.
+Ele falou.
+google no mac você vai clicar comand e vai clicar no link que ele vai abrir para você no windows eu acredito que você clique em ctrl e clique que você vai direto para.
+Esse site aqui super fácil já entrou no link certinho que precisava credenciais.
+Exatamente aqui a nossa Então eu vou criar credenciais com o ID do cliente ou auge, que é a autenticação do Google, para permitir que as pessoas entrem com o Google na minha aplicação.
+E aí eu vou colocar o aplicativo da web, vou dar nome aqui.
+Aula brooders.
+E normalmente.
+Vai ter que.
+Mudar isso daqui a pouco.
+Eu já vou perguntar para ele porque eu já sei que vou precisar de mudar isso.
+Quem tiver.
+Horário pode sair.
+Mas pronto, eu tenho que colocar aqui em URI de redirecionamento.
+Eu vou colocar localhost porque eu vou testar primeiro no meu local.
+Local host é uma visualização que você vai ter do seu aplicativo dentro do seu computador, antes de você colocar na Cloudflare.
+Então, vou criar aqui.
+Deixa eu ver.
+Alguém teve dúvidas?
+Seria mesmo o linguagem de configuração do logo?
+É.
+Boa.
+Acho que não teve dúvida.
+Então, acabou de criar aqui ID.
+De cliente do Google.
+Beleza.
+Acabou de criar.
+Coisa linda.
+Já tenho as credenciais, vou colocar.
+Já tenho.
+Já tenho.
+está aqui.
+Eu copiei e coletei os dados de lá.
+Dois, eu vou colocar a Resend API Key.
+Para mandar aquele e-mail que eu falei com vocês.
+Então, eu vou criar aqui, aula.
+Builders.
+Full access, all domains, pronto.
+Copiei, done, vem pra cá, e aqui, já está na mão.
+Isso tudo está sendo para eu setar o meu aplicativo.
+para eu fazer com que ele funcione aqui localmente de forma que eu consiga.
+Logar com o Google e é isso.
+Entendi.
+Então você é basicamente a base para construir projeto?
+É, ainda estou na base, estou colocando.
+O firmamento da casa, eu já estou usando todas as capacidades para o meu projeto funcionar num link, num site, num domínio funcional.
+É isso.
+Alguém tem dúvida?
+É só a ferramenta que você usou para fazer a autenticação com o Google?
+Dentro desse processo, você vai conseguir, você tem que receber essa instrução do Cloud aqui, você vai receber o link certinho.
+É, exato.
+Mas o Windows usa resend, como reenviar em inglês.
+É open source.
+Não, mas ela tem uma parte gratuita muito grande que você não vai precisar de pagar.
+Legal.
+Então, boa.
+E aí, pessoal, ele...
+Olha só, eu mandei as credenciais, certo?
+E ele me pergunta aqui qual que é o nome do projeto.
+Porque você não vai ficar com o nome Cloudflare Builder One.
+Você vai colocar o nome.
+Eu vou colocar aqui, aula...
+Builders aula builders pronto ele me pergunta aqui.
+Qual é a paleta de coisa tá.
+Pequeno estão conseguindo ver tá me perguntando.
+Qual é a paleta de que eu.
+Quero então deixa eu colocar a laranja qual e-mail remetente para enviar.
+Então eu vou colocar esse aqui mesmo, padrão.
+Depois vocês podem configurar isso.
+Vou colocar padrão.
+E aí, olha que interessante, a gente já viu aqui uma funcionalidade do Cloud, que é o que?
+Ele conseguir explorar perguntas antes de tomar ações.
+Isso aqui é uma ferramenta que eles têm de planejamento.
+O Cloud Code consegue, se você trabalhar.
+De forma inteligente com ele, fazer confirmações.
+Com você e dentro desse setup você.
+Vai fazer isso também.
+E aí eu respondi o Claudio, já.
+Defini qual que é o nome do.
+Projeto, qual que é a paleta de coisas, e qual que é o e-mail que vai ser enviado.
+Não sei se alguém pediu pra entrar.
+Desculpa, esse e-mail que vai ser enviado, que e-mail que é esse?
+É assim, quando a pessoa cadastrou, por.
+Exemplo, ela recebe e-mail bem-vindo, ok.
+Ou quando ela perdeu a senha, ela recebe assim, esse é o e-mail para você recuperar a senha.
+Então, o Resend, ele funciona como base para e-mails transacionais, que são esses e-mails.
+Que vão ser enviados...
+Para qualquer problema, contato, tá bem.
+Obrigada.
+E aí, olha só.
+Perfeito.
+Já ajustou.
+Nome, paleta e tá com o e-mail.
+E aí ele vai executar os passos do setup.
+O que ele está fazendo aqui?
+Ele vai criar no meu Cloudflare o banco de dados com esse wrangler.
+Isso eu estou explicando de forma breve, depois vocês vão ver com mais calma.
+Mas ele é comando de criar.
+Npx wrangler do Cloudflare.
+E também vou criar...
+Deu já problema.
+Vamos ver, está com placeholders Eu tive.
+Que atualizar porque tem documento que eu já vou colocar o nome Ele estava achando que ia funcionar colocando o nome do projeto, mas eu já defini.
+O nome O que é que você.
+Apertou que fez a atualização rápida?
+Tava em erro, aí você apertou alguma coisa e já atualizou na mesma hora?
+Não apertei nada, esse é o Cláudio.
+Já pensando sozinho ele já entendeu.
+Exatamente, e aí Ele já se corrigiu, não conseguiu fazer nada.
+E depois, beleza, agora funcionou.
+E pronto, como vocês conseguem ver, eu criei o database Aula Builders D1.
+E eu também criei lugar que vai poder receber vídeos, imagens dos usuários.
+Aqui na Aula Builders Storage.
+Só para vocês entenderem, existem tipos de bancos de dados.
+Existem bancos de dados que são otimizados para texto.
+Você colocar igual ao Excel, tá?
+Perfeitamente igual ao Excel.
+E existem bancos de dados que, como é que a Netflix faz?
+É com bancos de dados S3.
+É tipo de banco de dados.
+Que ele é feito para vídeo, imagens, mídia maior, né?
+E no caso, Esse aí, R2, que é o nome da Cloudflare para esses bancos que vão conseguir armazenar os seus vídeos, como na plataforma eu fiz sem pagar nenhum tipo de percentual, como as outras plataformas cobrariam.
+O que eu acho que você deve explicar é que nessa parte que você está construindo a casa, é aplicativo, vão ter usuários, vão ter mensagens, você precisa armodenar tudo, então você está criando vários compartimentos antes de construir o aplicativo.
+Exato, eu estou criando o meu Excel aqui dentro.
+O aplicativo vai armazenar como se fosse uma planilha de Excel com os alunos, com as aulas ou com as tarefas, com os instantes das tarefas.
+Até aqui tá tudo bem?
+Fala aí, Rieshi.
+Lucas, referente ao que você está fazendo está 100% claro.
+Inclusive parabéns pela didática, está bem bacana.
+Mas a pergunta da Vicky me trouxe outro questionamento.
+No começo da aula e também nas aulas gravadas, você teve alguns erros que digamos que você teve que arrumar na unha.
+Agora, os erros ali que a Vicky perguntou, onde você clicou que atualizou?
+Não, agora o Claudio está arrumando os erros sozinhos.
+sozinho, e ele está atualizando sem você colocar a mão.
+Alguma configuração, entre aspas, desse template que você colocou?
+A gente precisa fazer alguma coisa aqui de configuração para conseguir avançar dessa maneira?
+Não, vamos lá.
+Isso aqui é muito interessante, Acham.
+Quando eu usei outro aplicativo de chat para tirar uma dúvida de erro.
+Perceba que eu não tinha instalado o Cloud Code.
+Então eu estava tentando instalar o Cloud.
+Code e aí me teve erro.
+Então eu copiei o erro para eu conseguir instalar o Cloud Code.
+Por que?
+Eu não consegui usar o Cloud Code.
+Entende?
+Então se eu estou dentro do Cloud.
+Code aqui, eu posso sim, eu devo.
+Vou perguntar pra ele mesmo, porque ele já está com o conhecimento todo, não precisa dar contexto, ele já sabe como responder, ele sabe acessar os meus arquivos.
+Eu não preciso de ir pra outra, tá?
+Então, responde a sua pergunta.
+Cara, eu só não uso o Cloud.
+Code pra me ajudar quando eu não.
+Posso usar ele ou quando eu não posso usar outro que tá aqui dentro, como o Codex.
+Aí eu vou lá.
+Tá dando pau pra ele funcionar, aí.
+Eu uso a outra, entende?
+Mas é que 99% do tempo você vai conseguir resolver os problemas com ele mesmo.
+Eu percebi isso quando eu tava instalando, porque meu computador é muito antigo.
+Então, tive muito problema pra instalar, tinha que toda hora ir no Cloud AI.
+para resolver e depois na hora de instalar o GitHub aqui ele sozinho.
+No máximo eu tinha que dar yes, yes.
+Exatamente.
+E aí eu acho que uma coisa interessante também é porque às vezes ele nem sempre acerta, tá pessoal?
+Na realidade a gente precisa estar atento.
+Assim, pelo menos para ler o que foi a conclusão dele.
+Mas o ponto é que eu consigo interromper também se eu percebo que uma coisa tá errada.
+Por ó eu vou dar yes que.
+Ele tá mudando já a paleta de cores do meu aplicativo que eu falei que eu queria fosse laranja né mas.
+Porque eu mudei de ideia eu dei.
+Aqui ele tá pensando eu vou clicar.
+Em ESC parou certo então quando eu.
+Percebo que ele tá indo para caminho que eu não gosto tanto ESC.
+Que é o escape é a tecla.
+No canto superior esquerdo é só clicar que ele para aí você fala nossa conseguiu expirar e explicar pra ele que.
+Não eu cliquei laranja eu quero que.
+A paleta seja verde escuro e.
+Verde claro elegante e aí eu posso falar pra ele veja que eu escrevi.
+Eu falei mas tá aqui e ele já vai corrigir vai usar verde escuro.
+Verde claro elegante ele falou vamos ver se ele vai entender né vou.
+Trocar a paleta então é isso aí pode trocar é isso que eu cliquei.
+Então Ele vai já corrigir e já.
+Corrigiu aqui, como vocês conseguem ver.
+Isso aqui são os decimais das cores, vocês não precisam saber isso, mas aqui fica muito claro no arquivo que esse 0, 6, 4e, 3b é esse verde aqui.
+Você consegue mudar aqui, isso é muito legal.
+Pra você Paulo e etc, isso aqui.
+Vai ser mão na roda.
+Beleza.
+Foi aplicada, aí eu vou fazer uma migração.
+Para eu popular uma planilha, eu precisaria de fazer uma importação de dados, certo?
+Todo mundo aqui já importou uma planilha, ou não?
+A migração é a mesma coisa de importação ou exportação, certo?
+O que acontece?
+Eu tenho uma linguagem que é focada.
+Em banco de dados.
+Existe tipo de banco de dados que é SQL.
+É como se fosse XLS no Excel.
+formas de eu criar uma planilha com 3 colunas, eu posso criar uma planilha com 10 colunas, eu posso criar uma planilha com 5 colunas, e esse tipo de arquivo aqui, SQL, ele é feito.
+Para funcionar com banco de dados.
+Então ele está executando uma migração, porque já tinha aqui arquivo que era feito para importar para o banco de dados que eu quero usar.
+Ele já.
+Faz todo o planejamento do banco de dados também?
+Vai ver isso aqui.
+Aí ó, vamos lá.

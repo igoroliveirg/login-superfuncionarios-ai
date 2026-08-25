@@ -1,0 +1,447 @@
+1
+00:00:01,000 --> 00:00:02,500
+Bom, vamos falar um pouquinho sobre o que é a
+
+2
+00:00:02,500 --> 00:00:04,000
+command line.
+
+3
+00:00:04,540 --> 00:00:05,820
+Uma das coisas que você vai querer ter na sua
+
+4
+00:00:05,820 --> 00:00:07,100
+caixa de ferramentas
+
+5
+00:00:07,100 --> 00:00:09,340
+quando você está aprendendo a programar pela primeira vez
+
+6
+00:00:09,340 --> 00:00:10,800
+é que você precisa saber o que é a command
+
+7
+00:00:10,800 --> 00:00:12,260
+line,
+
+8
+00:00:12,980 --> 00:00:15,320
+que seria o seu terminal e a command line.
+
+9
+00:00:15,800 --> 00:00:17,660
+E eu quero recomendar alguns recursos aqui.
+
+10
+00:00:17,960 --> 00:00:19,080
+Eu tenho dois que eu acho que você vai gostar
+
+11
+00:00:19,080 --> 00:00:20,200
+muito,
+
+12
+00:00:20,640 --> 00:00:22,100
+mas antes de entrar nele, vamos falar sobre o que
+
+13
+00:00:22,100 --> 00:00:23,560
+é a command line.
+
+14
+00:00:24,560 --> 00:00:28,400
+Você vai ouvir bastante esse termo, também chamam de terminal,
+
+15
+00:00:28,400 --> 00:00:31,520
+basicamente é uma interface de texto que você vai usar
+
+16
+00:00:31,520 --> 00:00:34,640
+para interagir com o seu computador,
+
+17
+00:00:35,220 --> 00:00:37,140
+com o sistema operacional do seu computador.
+
+18
+00:00:37,500 --> 00:00:37,880
+E é isso.
+
+19
+00:00:38,480 --> 00:00:41,950
+Se eu abrir o meu terminal aqui, eu vou digitar
+
+20
+00:00:41,950 --> 00:00:45,420
+o comand espaço ou a barra de pesquisa do Windows,
+
+21
+00:00:45,880 --> 00:00:49,700
+pesquisar terminal, e aí ele me abre o terminal.
+
+22
+00:00:50,180 --> 00:00:51,060
+Está aqui.
+
+23
+00:00:52,320 --> 00:00:56,220
+Literalmente, lfari, arroba, MacBook Pro 2.
+
+24
+00:00:56,220 --> 00:00:57,900
+Está aqui.
+
+25
+00:00:58,400 --> 00:00:59,980
+Esses dois eu não tenho nada a ver, foi o
+
+26
+00:00:59,980 --> 00:01:01,560
+nome.
+
+27
+00:01:01,560 --> 00:01:04,400
+Mas eu posso... eu entrei no meu computador.
+
+28
+00:01:04,400 --> 00:01:07,100
+É uma interface que eu converso com o meu computador.
+
+29
+00:01:07,100 --> 00:01:11,866
+Ent eu tenho uma pasta que se chama Projects Ent
+
+30
+00:01:11,866 --> 00:01:16,632
+eu posso digitar aqui CD Projects Agora ele j est
+
+31
+00:01:16,632 --> 00:01:21,398
+aqui Lfire at aqui Projects
+
+32
+00:01:21,438 --> 00:01:24,218
+Ou seja, eu já estou dentro dessa pasta de Projects.
+
+33
+00:01:24,218 --> 00:01:29,348
+Eu posso digitar aqui LS e eu consigo ver tudo
+
+34
+00:01:29,348 --> 00:01:34,478
+que está dentro do Projects, por exemplo.
+
+35
+00:01:34,478 --> 00:01:38,645
+Então, como eu falei, command line está aqui, uma linha
+
+36
+00:01:38,645 --> 00:01:42,812
+de comando, que eu dou comandos e interajo, eu faço
+
+37
+00:01:42,812 --> 00:01:46,978
+uma interação com a interface que é o meu computador.
+
+38
+00:01:48,118 --> 00:01:51,785
+Então, como vocês conseguem ver, ele listou aqui, por exemplo,
+
+39
+00:01:51,785 --> 00:01:55,452
+todas as folders, todas as pastas que eu tenho dentro
+
+40
+00:01:55,452 --> 00:01:59,118
+desta pasta que se chama project.
+
+41
+00:01:59,118 --> 00:02:00,558
+tenho aqui
+
+42
+00:02:00,558 --> 00:02:02,978
+lfare
+
+43
+00:02:02,978 --> 00:02:05,358
+project e tenho aqui
+
+44
+00:02:05,358 --> 00:02:07,458
+todas as pastas que
+
+45
+00:02:07,458 --> 00:02:08,438
+foram faladas
+
+46
+00:02:08,438 --> 00:02:11,078
+então só para
+
+47
+00:02:11,078 --> 00:02:12,538
+estarmos na mesma parte
+
+48
+00:02:12,538 --> 00:02:14,338
+e aí os dois vídeos que eu falei
+
+49
+00:02:14,338 --> 00:02:16,598
+o primeiro é do
+
+50
+00:02:16,598 --> 00:02:18,018
+fireship
+
+51
+00:02:18,018 --> 00:02:19,478
+que é esse aqui
+
+52
+00:02:19,478 --> 00:02:23,078
+que é um dos maiores canais
+
+53
+00:02:23,078 --> 00:02:26,584
+do mundo de programa e voc tem que conhecer e
+
+54
+00:02:26,584 --> 00:02:30,091
+esse aqui literalmente O bash em 100 segundos Ou seja
+
+55
+00:02:30,091 --> 00:02:33,597
+Para voc aprender
+
+56
+00:02:35,277 --> 00:02:36,497
+As coisas.
+
+57
+00:02:36,917 --> 00:02:37,837
+Sobre o terminal.
+
+58
+00:02:38,437 --> 00:02:39,477
+Em 100 segundos.
+
+59
+00:02:40,217 --> 00:02:41,117
+Da mesma forma.
+
+60
+00:02:41,117 --> 00:02:43,317
+Para quem quer saber mais.
+
+61
+00:02:43,837 --> 00:02:44,377
+A gente tem.
+
+62
+00:02:45,537 --> 00:02:46,737
+Praticamente o curso.
+
+63
+00:02:47,317 --> 00:02:47,637
+E aí.
+
+64
+00:02:48,057 --> 00:02:49,997
+Eu tinha separado até justamente.
+
+65
+00:02:50,497 --> 00:02:51,657
+Nesse comando aqui.
+
+66
+00:02:51,657 --> 00:02:54,197
+em que ele está demonstrando
+
+67
+00:02:54,197 --> 00:02:55,697
+aqui o ls, que seria
+
+68
+00:02:55,697 --> 00:02:56,597
+buscar
+
+69
+00:02:56,597 --> 00:02:58,837
+eu vou até me tirar
+
+70
+00:02:58,837 --> 00:03:02,197
+para vocês verem, mas aqui dá para ver tudo
+
+71
+00:03:02,197 --> 00:03:03,877
+tem os atalhos
+
+72
+00:03:03,877 --> 00:03:04,717
+clear
+
+73
+00:03:04,717 --> 00:03:08,137
+todas as estruturas
+
+74
+00:03:08,137 --> 00:03:09,657
+estão aqui, remove, move
+
+75
+00:03:09,657 --> 00:03:11,937
+catch, vocês vão ver
+
+76
+00:03:11,937 --> 00:03:14,137
+que o cloud code ele usa esses comandos
+
+77
+00:03:14,137 --> 00:03:15,597
+você vai ver ele usando sempre
+
+78
+00:03:15,597 --> 00:03:17,017
+por exemplo esse catch
+
+79
+00:03:17,017 --> 00:03:20,037
+aqui ele sempre usa para ver
+
+80
+00:03:20,037 --> 00:03:22,517
+é só pra vocês saberem, né?
+
+81
+00:03:22,557 --> 00:03:25,177
+quando se usa cat e o nome de um
+
+82
+00:03:25,177 --> 00:03:26,917
+arquivo, ele mostra
+
+83
+00:03:26,917 --> 00:03:28,817
+o começo desse arquivo
+
+84
+00:03:28,817 --> 00:03:30,417
+enfim, tem
+
+85
+00:03:30,417 --> 00:03:32,557
+vários aqui, vários aqui
+
+86
+00:03:32,557 --> 00:03:34,977
+e que se você quiser, esse vídeo
+
+87
+00:03:34,977 --> 00:03:36,817
+é excelente, eu colocaria
+
+88
+00:03:36,817 --> 00:03:40,266
+que o principal foi o que eu falei nossa agora
+
+89
+00:03:40,266 --> 00:03:43,716
+eu t entendendo depois de ver esse v aqui se
+
+90
+00:03:43,716 --> 00:03:47,166
+voc t com pregui pega o link joga no dm
+
+91
+00:03:47,166 --> 00:03:50,615
+na e a gente acabou de
+
+92
+00:03:50,615 --> 00:03:55,535
+aprender mas é isso e talvez você esteja se
+
+93
+00:03:55,535 --> 00:03:57,245
+perguntando será que isso é a mesma coisa que vocês
+
+94
+00:03:57,245 --> 00:03:58,955
+viram na última aula
+
+95
+00:03:58,955 --> 00:04:02,495
+sim aqui dentro eu perguntei uma coisa não que é
+
+96
+00:04:02,495 --> 00:04:06,035
+essa faça aqui ele respondeu
+
+97
+00:04:06,035 --> 00:04:08,445
+Sim, pessoal, quando eu clicar aqui, olha o que vocês
+
+98
+00:04:08,445 --> 00:04:10,855
+estão vendo.
+
+99
+00:04:11,055 --> 00:04:13,295
+Lfari, arroba o Macbook Pro 2.
+
+100
+00:04:13,475 --> 00:04:16,155
+Aí, ó, que é uma pasta dentro do Projects.
+
+101
+00:04:16,975 --> 00:04:20,305
+Então, eu estou dentro do terminal aqui, onde o Cloud
+
+102
+00:04:20,305 --> 00:04:23,635
+Code funciona, é dentro do terminal.
+
+103
+00:04:24,175 --> 00:04:27,085
+E por isso que ele consegue ter ação dentro do
+
+104
+00:04:27,085 --> 00:04:29,995
+seu computador inteiro, dentro da Command Line.
+
+105
+00:04:30,515 --> 00:04:32,985
+Por exemplo, aqui, depois que eu instalei o Cloud, né,
+
+106
+00:04:32,985 --> 00:04:35,455
+isso aqui se aprende no curso do Cloud.
+
+107
+00:04:35,455 --> 00:04:40,415
+mas ele carrega dentro do I.O.
+
+108
+00:04:40,555 --> 00:04:42,335
+Olha só, Projects I.O.
+
+109
+00:04:43,035 --> 00:04:47,275
+Então aqui dentro ele já está funcionando dentro do Cloud,
+
+110
+00:04:47,275 --> 00:04:51,515
+dentro do I.O.
+
+111
+00:04:51,975 --> 00:04:54,095
+Só para ficar muito claro e é uma curiosidade legal
+
+112
+00:04:54,095 --> 00:04:56,215
+de saber.

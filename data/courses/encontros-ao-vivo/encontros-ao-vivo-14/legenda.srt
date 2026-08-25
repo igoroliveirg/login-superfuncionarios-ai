@@ -1,0 +1,1135 @@
+1
+00:00:00,435 --> 00:00:01,215
+Boa!
+
+2
+00:00:01,475 --> 00:00:02,195
+Boa, boa.
+
+3
+00:00:02,775 --> 00:00:06,995
+Então, vamos voltar para o nosso exemplo, para o projeto do Matheus.
+
+4
+00:00:08,575 --> 00:00:12,475
+E aí, qual que é o bicho?
+
+5
+00:00:13,795 --> 00:00:16,075
+Deixa eu sair desse aqui.
+
+6
+00:00:17,055 --> 00:00:18,675
+Eu acho que ele não pegou do exemplo.
+
+7
+00:00:20,115 --> 00:00:20,595
+Deixa eu ver se tem.
+
+8
+00:00:20,755 --> 00:00:20,975
+Tem.
+
+9
+00:00:21,235 --> 00:00:21,595
+Tá aqui.
+
+10
+00:00:23,575 --> 00:00:24,735
+eu joguei para o lado.
+
+11
+00:00:25,355 --> 00:00:25,675
+Pronto.
+
+12
+00:00:26,535 --> 00:00:28,095
+Tá aqui.
+
+13
+00:00:29,167 --> 00:00:35,507
+Eu mandei para o...
+
+14
+00:00:35,507 --> 00:00:36,407
+Uma das coisas.
+
+15
+00:00:36,407 --> 00:00:39,927
+que o Matheus estava querendo fazer é trabalhar com Skills.
+
+16
+00:00:40,587 --> 00:00:44,147
+Sem ele saber que necessariamente era Skill que ele queria trabalhar.
+
+17
+00:00:45,567 --> 00:00:52,867
+Mas eu acho quem aqui já salvou as Skills e está usando.
+
+18
+00:00:57,432 --> 00:00:58,952
+Por enquanto eu usei mesmo só de.
+
+19
+00:00:58,952 --> 00:01:00,572
+front-end, é mais uma vez assim.
+
+20
+00:01:01,412 --> 00:01:01,652
+Boa.
+
+21
+00:01:01,712 --> 00:01:04,952
+É, eu usei também só de Firefly e é essa aí, PRD.
+
+22
+00:01:05,992 --> 00:01:06,332
+Boa.
+
+23
+00:01:06,952 --> 00:01:09,632
+Alguém não baixou as skills e não tem nada?
+
+24
+00:01:12,032 --> 00:01:15,592
+Gregory, já baixou?
+
+25
+00:01:15,792 --> 00:01:16,112
+Boa.
+
+26
+00:01:16,752 --> 00:01:18,012
+Isso é muito importante.
+
+27
+00:01:19,640 --> 00:01:23,000
+Por favor, e vocês, por favor, façam isso.
+
+28
+00:01:23,540 --> 00:01:24,660
+Entrem aqui no GitHub.
+
+29
+00:01:25,400 --> 00:01:27,660
+Eu vi uma pessoa comentando, Lucas, que.
+
+30
+00:01:27,660 --> 00:01:34,720
+o Sony 4.6 tem funcionado mais eficiente sozinho do que com o Skill.
+
+31
+00:01:35,020 --> 00:01:37,060
+Você chegou a validar essa informação?
+
+32
+00:01:37,560 --> 00:01:39,440
+Não, estou aqui na call.
+
+33
+00:01:40,820 --> 00:01:41,140
+Boa.
+
+34
+00:01:45,003 --> 00:01:46,383
+É pra quê, né?
+
+35
+00:01:46,543 --> 00:01:50,543
+Porque, por exemplo, eu tenho essa skill.
+
+36
+00:01:50,543 --> 00:01:51,663
+aqui, que é Reels.
+
+37
+00:01:53,003 --> 00:01:53,863
+Deixa eu ver se tá aqui.
+
+38
+00:01:53,983 --> 00:01:54,183
+não.
+
+39
+00:01:54,243 --> 00:01:55,803
+Tá só no meu outro.
+
+40
+00:01:56,183 --> 00:01:59,923
+Mas, por exemplo, eu tenho essa aqui, Security Audit.
+
+41
+00:02:01,723 --> 00:02:12,643
+Essa skill, ela é praticamente framework que eu construí ao longo do tempo pra conseguir hackear uma plataforma, uma Vibecode.
+
+42
+00:02:14,382 --> 00:02:19,062
+E para que eu consiga reproduzir o.
+
+43
+00:02:19,062 --> 00:02:23,642
+que ela é capaz de fazer, eu.
+
+44
+00:02:23,642 --> 00:02:27,542
+preferiria contar com a skill.
+
+45
+00:02:28,702 --> 00:02:30,502
+E você vai ver que a skill.
+
+46
+00:02:30,502 --> 00:02:32,002
+é uma receita de bolo.
+
+47
+00:02:33,462 --> 00:02:38,022
+Então, se você faz processo uma, duas, três vezes, ou é processo.
+
+48
+00:02:38,022 --> 00:02:42,302
+que você gostou muito, eu pessoalmente salvo.
+
+49
+00:02:42,547 --> 00:02:44,627
+sempre como uma skill.
+
+50
+00:02:45,927 --> 00:02:47,507
+E a skill é mais do que prompt.
+
+51
+00:02:48,247 --> 00:02:57,367
+A skill, se a gente for ver no próprio documento dessa aqui, por exemplo, deixa eu ver se tá tranquilo pra eu abrir.
+
+52
+00:03:00,007 --> 00:03:01,287
+Tá, tá sim.
+
+53
+00:03:03,947 --> 00:03:06,027
+Opa, vai ficar, vai me ajudar?
+
+54
+00:03:06,767 --> 00:03:07,087
+Boa.
+
+55
+00:03:08,107 --> 00:03:09,807
+Deixa eu tirar isso aqui.
+
+56
+00:03:13,715 --> 00:03:18,315
+Dentro do Cloud, eu tenho aqui as Skills, e aí eu tenho, por exemplo,
+
+57
+00:03:18,735 --> 00:03:20,375
+essa aqui de Reels Playbook.
+
+58
+00:03:21,015 --> 00:03:23,115
+É playbook de Reels.
+
+59
+00:03:24,575 --> 00:03:25,275
+Vocês estão conseguindo ver?
+
+60
+00:03:26,395 --> 00:03:29,875
+Então eu tenho a própria Skill.
+
+61
+00:03:31,214 --> 00:03:39,134
+Ela extrai o Reels do Instagram e gera Playbook analisando a edição, os.
+
+62
+00:03:39,134 --> 00:03:42,154
+cortes, as transições, os hooks da edição.
+
+63
+00:03:43,094 --> 00:03:49,974
+E ela desconstrói o Reels analisando a edição, criando Playbook para conteúdo.
+
+64
+00:03:49,974 --> 00:03:52,814
+ou fazendo engenharia reversa de vídeo viral.
+
+65
+00:03:54,554 --> 00:03:58,134
+Isso aqui eu construí com muita tentativa e erro.
+
+66
+00:03:58,894 --> 00:03:59,554
+Por quê?
+
+67
+00:04:00,948 --> 00:04:02,008
+Eu abro o SONET.
+
+68
+00:04:02,268 --> 00:04:04,128
+Pensa que você está comigo, Greg.
+
+69
+00:04:04,428 --> 00:04:05,468
+Abrimos o SONET.
+
+70
+00:04:05,528 --> 00:04:08,648
+Vou pedir para ele extrair vídeo e fazer playbook.
+
+71
+00:04:09,328 --> 00:04:11,008
+Eu vou ver a primeira versão.
+
+72
+00:04:11,148 --> 00:04:11,928
+Aí eu vou corrigir.
+
+73
+00:04:12,188 --> 00:04:15,628
+Eu vou falar, bicho, analisa melhor isso e isso.
+
+74
+00:04:15,688 --> 00:04:16,668
+Aí ele faz de novo.
+
+75
+00:04:16,968 --> 00:04:17,548
+Aí melhora.
+
+76
+00:04:17,808 --> 00:04:19,588
+Aí eu falo, pô, mas faltou ele.
+
+77
+00:04:19,588 --> 00:04:21,768
+usar e criar playbook.
+
+78
+00:04:22,028 --> 00:04:23,728
+Então, ó, preciso que você crie playbook.
+
+79
+00:04:24,408 --> 00:04:27,108
+No final da sessão, deu certo.
+
+80
+00:04:28,201 --> 00:04:31,201
+E aí você fala, pô, esse foi processo que deu certo.
+
+81
+00:04:32,021 --> 00:04:42,681
+Eu quero que da próxima vez, ele use essa habilidade, que eu já gastei muito token nessa sessão aqui, pra processar.
+
+82
+00:04:42,681 --> 00:04:44,261
+vídeo assim de uma vez só.
+
+83
+00:04:44,681 --> 00:04:47,481
+Do jeito que eu gostei.
+
+84
+00:04:48,521 --> 00:04:50,801
+No padrão que eu gostei, salvando onde.
+
+85
+00:04:50,801 --> 00:04:53,461
+eu quero, com o nome que eu defini.
+
+86
+00:04:54,461 --> 00:04:55,681
+Então olha só que interessante.
+
+87
+00:04:55,841 --> 00:04:58,847
+Essa aqui, ela extrai, o Reels no.
+
+88
+00:04:58,847 --> 00:05:02,327
+Instagram, o TikTok, e ele pega o.
+
+89
+00:05:02,327 --> 00:05:10,007
+URL, pega o metodado, faz download, pega os frames, transcreve, faz a análise visual e cria o playbook.
+
+90
+00:05:10,727 --> 00:05:11,607
+Onde que fica?
+
+91
+00:05:11,767 --> 00:05:14,747
+Todos os outputs vão ficar salvos em tal lugar.
+
+92
+00:05:15,087 --> 00:05:18,507
+exemplo, Playbooks, Instagram, Playbooks, Morning Routine.
+
+93
+00:05:20,227 --> 00:05:23,522
+Diferença de Old Skill, E aqui ele.
+
+94
+00:05:23,522 --> 00:05:30,542
+mostra os passos para isso, colocando como que eu quero que destaque, do jeito.
+
+95
+00:05:30,542 --> 00:05:36,722
+que eu já tinha corrigido ele, como vai colocar a decupagem, colocando qual que é o URL, qual que é o.
+
+96
+00:05:36,722 --> 00:05:38,522
+arroba da pessoa, quanto tempo que dura,
+
+97
+00:05:38,622 --> 00:05:39,702
+qual que foi o engajamento.
+
+98
+00:05:41,607 --> 00:05:43,307
+E aí tem os scripts também.
+
+99
+00:05:44,207 --> 00:05:47,367
+Então essa skill ela usa de scripts que funcionaram.
+
+100
+00:05:48,207 --> 00:05:55,707
+E aí quando eu for ver em playbooks, aqui ó, playbooks, Instagram Reels, por exemplo, fiz pouquíssimas vezes.
+
+101
+00:05:56,887 --> 00:05:59,927
+Mas Instagram Playbooks tem aqui os dois.
+
+102
+00:06:02,007 --> 00:06:08,787
+Eu acho que o principal da skill é que ela estrutura frame de pensamento, então você sempre vai ter o mesmo output, entendeu?
+
+103
+00:06:09,923 --> 00:06:15,443
+Então, acho que não é nem ser melhor ou pior, é só estruturar a melhor ideia de acordo com o que você precisa.
+
+104
+00:06:15,863 --> 00:06:16,583
+Aí vai de cada.
+
+105
+00:06:16,943 --> 00:06:19,163
+E eu acho que, assim, tem muita.
+
+106
+00:06:19,163 --> 00:06:23,503
+gente que tá criando skill e às.
+
+107
+00:06:23,503 --> 00:06:25,223
+vezes você usa e não sai do.
+
+108
+00:06:25,223 --> 00:06:27,803
+jeito que você quer porque é.
+
+109
+00:06:27,803 --> 00:06:28,903
+processo de outra pessoa.
+
+110
+00:06:29,783 --> 00:06:30,183
+Entende?
+
+111
+00:06:31,063 --> 00:06:39,462
+Então, por exemplo, a iOS do Alan tem várias skills, mas às vezes não é o jeito que você gosta de.
+
+112
+00:06:39,462 --> 00:06:44,902
+trabalhar então talvez você se frustre porque.
+
+113
+00:06:44,902 --> 00:06:51,902
+você prefere trabalhar de outro jeito e talvez os funnels para processo seja.
+
+114
+00:06:51,902 --> 00:06:56,782
+melhor sem uma skill mas...
+
+115
+00:06:58,242 --> 00:07:04,122
+foi claro ainda tem gap.
+
+116
+00:07:06,505 --> 00:07:09,265
+E de compreensão também tá top.
+
+117
+00:07:09,345 --> 00:07:10,785
+Eu vou te dar exemplo aqui,
+
+118
+00:07:10,865 --> 00:07:13,525
+eu acho que faria assim, tipo...
+
+119
+00:07:13,525 --> 00:07:25,445
+Acho que uma skill, ela faria sentido na hora de eu aplicar uma leitura com 10 cartas de tarot, ao invés de saber o significado de uma carta só.
+
+120
+00:07:26,005 --> 00:07:27,825
+Acho que essa associação faz sentido.
+
+121
+00:07:30,025 --> 00:07:30,545
+Boa.
+
+122
+00:07:30,685 --> 00:07:34,305
+Que aí a ordem, o que significa, etc, e lá lá lá, enfim.
+
+123
+00:07:34,636 --> 00:07:39,496
+É, você tem o processo inteiro dentro de contexto que é o seu trabalho, né?
+
+124
+00:07:39,636 --> 00:07:40,856
+Então, assim, exatamente.
+
+125
+00:07:41,716 --> 00:07:47,796
+Você falou isso de carta de tarô, o Lucas construiu o Miskil para analisar o livro da Baltotto.
+
+126
+00:07:49,256 --> 00:07:51,676
+Então, é a mesma pegada, entendeu?
+
+127
+00:07:51,716 --> 00:07:53,236
+Para estruturar o pensamento dele.
+
+128
+00:07:53,688 --> 00:07:55,728
+É, de forma rápida aqui, a gente.
+
+129
+00:07:55,728 --> 00:07:59,268
+até construiu esse skill junto, por mais que alguns de vocês não tenham percebido.
+
+130
+00:07:59,768 --> 00:08:05,948
+Mas a gente tem aqui ó, a Valtorté é uma mulher que escreveu centenas.
+
+131
+00:08:05,948 --> 00:08:07,428
+de milhares de páginas.
+
+132
+00:08:08,008 --> 00:08:12,868
+E aí ela escreveu, só pra vocês terem ideia, 652 capítulos.
+
+133
+00:08:14,028 --> 00:08:22,228
+E aí, cada capítulo, eu padronizei aqui, com processo pra conseguir sempre me.
+
+134
+00:08:22,228 --> 00:08:23,388
+localizar, o que acontece.
+
+135
+00:08:24,670 --> 00:08:28,050
+E eu quero sempre ter uma meditação.
+
+136
+00:08:28,050 --> 00:08:32,410
+de acordo com uma leitura.
+
+137
+00:08:33,010 --> 00:08:41,090
+Então, se eu fosse pedir, tipo assim, por exemplo, me fala sobre.
+
+138
+00:08:43,672 --> 00:08:45,852
+faz uma meditação sobre tal assunto.
+
+139
+00:08:46,732 --> 00:08:48,932
+Cara, eu já criei uma skill que.
+
+140
+00:08:48,932 --> 00:08:54,592
+vai entender o assunto, vai buscá-lo nos lugares certos, vai fazer as correlações, vai.
+
+141
+00:08:54,592 --> 00:08:57,012
+me dar a meditação de forma fidedigna.
+
+142
+00:08:57,552 --> 00:08:59,912
+Então é framework, é processo.
+
+143
+00:08:59,912 --> 00:09:04,972
+que você pode usar e usar de forma replicável.
+
+144
+00:09:06,172 --> 00:09:13,432
+A demanda na real é que ele precise ser num escopo fechado e repetível, no caso.
+
+145
+00:09:13,743 --> 00:09:14,323
+Exato.
+
+146
+00:09:15,003 --> 00:09:20,383
+Você também pode ter skills que vão te ajudar a lidar com problemas complexos.
+
+147
+00:09:20,563 --> 00:09:25,283
+Por exemplo, tem uma skill que lida com Excel.
+
+148
+00:09:26,463 --> 00:09:31,943
+Porque o Cloud, por si só, ele é ok para lidar com Excel, mas.
+
+149
+00:09:31,943 --> 00:09:40,503
+vamos supor que, por padrão, ele não tenha uma habilidade para lidar com o arquivo Excel da melhor forma possível.
+
+150
+00:09:41,789 --> 00:09:51,409
+Aí você pode ter uma skill, que alguém que conhece muito sobre como o cloud pode interagir com o Excel, como que ele pode interagir de formas legais.
+
+151
+00:09:51,409 --> 00:09:53,469
+pra te dar respostas melhores.
+
+152
+00:09:53,729 --> 00:09:55,609
+Então, é uma skill também.
+
+153
+00:09:55,829 --> 00:10:01,969
+Seria framework, processo pro cloud se trabalhar dentro do escopo, mas fechadinho.
+
+154
+00:10:03,009 --> 00:10:03,809
+É isso aí.
+
+155
+00:10:05,209 --> 00:10:07,769
+Parece que o cloud liberou montão de skill, né?
+
+156
+00:10:08,849 --> 00:10:09,549
+Sim, sim.
+
+157
+00:10:09,970 --> 00:10:10,890
+Tem demais.
+
+158
+00:10:11,470 --> 00:10:14,070
+Se vocês forem ver na plataforma, aqui,
+
+159
+00:10:15,810 --> 00:10:16,210
+na...
+
+160
+00:10:16,210 --> 00:10:17,030
+na...
+
+161
+00:10:17,030 --> 00:10:18,850
+Corrupted, se eu vou...
+
+162
+00:10:18,850 --> 00:10:21,550
+Recomendo fortemente que vocês façam isso.
+
+163
+00:10:22,290 --> 00:10:26,810
+Recursos, Skills, a gente já tem...
+
+164
+00:10:26,810 --> 00:10:27,990
+Todas.
+
+165
+00:10:27,990 --> 00:10:31,450
+as Skills, as coletâneas de Skills que.
+
+166
+00:10:31,450 --> 00:10:33,730
+eu acho que são, pô, sensacionais.
+
+167
+00:10:35,130 --> 00:10:47,960
+A Dantropic, Então aqui vocês vão ver que tem várias, então tem de PDF, de editar PDF, de criação e edição de Word, PowerPoint, Excel.
+
+168
+00:10:48,860 --> 00:10:55,695
+Então a Antropic criou, ou seja, Tem.
+
+169
+00:10:55,695 --> 00:10:59,095
+outra que eu uso, eu tive uma.
+
+170
+00:10:59,095 --> 00:11:07,335
+conversa, por exemplo, suponha Greg, você teve uma conversa que você criou toda a análise de cliente ou que você criou a metodologia.
+
+171
+00:11:08,290 --> 00:11:10,130
+No final dessa conversa que deu certo,
+
+172
+00:11:10,730 --> 00:11:16,290
+você pode usar essa skill que cria skill da Anthropic.
+
+173
+00:11:17,030 --> 00:11:22,110
+Então, aqui, literalmente, você pode vir aqui e colocar skill creator.
+
+174
+00:11:22,890 --> 00:11:28,690
+Preciso que você crie uma skill de acordo com toda essa sessão.
+
+175
+00:11:29,250 --> 00:11:31,390
+Leve em consideração todos os detalhes sobre.
+
+176
+00:11:31,390 --> 00:11:34,270
+o playbook, como que construímos, quais foram os...
+
+177
+00:11:34,270 --> 00:11:35,070
+etc, etc.
+
+178
+00:11:36,269 --> 00:11:43,069
+E aí, com essa skill da Anthropic, de criar skills, ele já vai criar pra você.
+
+179
+00:11:44,449 --> 00:11:55,529
+De acordo com a sessão, a sua conversa com o Claudio, com aquela que deu certo, ele já tem uma skill pronta pra criar a skill pra você.
+
+180
+00:11:56,729 --> 00:12:03,029
+Até aqui tá tranquilo?
+
+181
+00:12:03,209 --> 00:12:05,129
+Alguém tem alguma dúvida sobre skill?
+
+182
+00:12:08,078 --> 00:12:11,478
+E aí, é...
+
+183
+00:12:11,478 --> 00:12:13,578
+Temos aqui todas elas.
+
+184
+00:12:13,578 --> 00:12:20,698
+e eu compartilhei, não sei se vocês viram, mas no próprio GitHub eu compartilhei.
+
+185
+00:12:20,698 --> 00:12:25,798
+com vocês repositório com Skills que eu uso.
+
+186
+00:12:27,438 --> 00:12:30,138
+Que é a SomeSkills, esse aqui.
+
+187
+00:12:31,538 --> 00:12:37,938
+E dentro dele tem várias, várias, várias, várias, várias, várias...
+
+188
+00:12:38,977 --> 00:12:40,477
+Então...
+
+189
+00:12:40,477 --> 00:12:44,897
+Eu recomendo que pelo menos explorem, sabe?
+
+190
+00:12:45,057 --> 00:12:48,497
+Às vezes joga no cloud e fala assim...
+
+191
+00:12:48,497 --> 00:12:49,317
+Né?
+
+192
+00:12:49,377 --> 00:12:49,917
+Quais são?
+
+193
+00:12:50,377 --> 00:12:51,097
+Fala, me explica.
+
+194
+00:12:51,677 --> 00:12:56,277
+É, eu pedi pro Lucas, assim, pro cloud me explicar o que cada uma fazia.
+
+195
+00:12:56,857 --> 00:13:02,937
+Literalmente, pra eu entender seria aplicável ou não pro que eu precisava ou pros projetos também que eu queria fazer.
+
+196
+00:13:03,857 --> 00:13:04,477
+Pronto.
+
+197
+00:13:05,858 --> 00:13:06,598
+Exatamente.
+
+198
+00:13:06,978 --> 00:13:11,158
+E essas skills de marketing que tem no GitHub, por exemplo, você acha que é válido?
+
+199
+00:13:11,338 --> 00:13:17,738
+Ou é tipo, os caras tão engessando o processo pra poder dar uma enfeitada e falar, olha só, você tem agente Russell Branson.
+
+200
+00:13:18,698 --> 00:13:25,618
+99% dos casos é slop, é coisa trash.
+
+201
+00:13:26,178 --> 00:13:30,478
+Mas, contudo, tudo bem ter tanto, igual.
+
+202
+00:13:30,478 --> 00:13:31,898
+essa de Reels Playbook.
+
+203
+00:13:33,280 --> 00:13:37,660
+é uma boa, essa aqui eu construí com muito cuidado.
+
+204
+00:13:38,040 --> 00:13:47,780
+Então, pra gente que é profissional da área, você consegue, por exemplo, suponhamos pegar.
+
+205
+00:13:47,780 --> 00:13:52,220
+alguma de YouTube Thumbnail.
+
+206
+00:13:52,805 --> 00:13:58,825
+Você vai ver que até aquela que eu mostrei, o Matheus, acho que ele compartilhou ontem.
+
+207
+00:14:00,025 --> 00:14:02,465
+Eu até abri e mostrei o que.
+
+208
+00:14:02,465 --> 00:14:04,265
+tinha na skill do cara.
+
+209
+00:14:04,365 --> 00:14:05,525
+Era essa balela, entendeu?
+
+210
+00:14:05,605 --> 00:14:12,785
+Ele tava seis, duzentas mil pessoas curtindo e pedindo pra receber a skill de gerar thumbnail de YouTube.
+
+211
+00:14:13,825 --> 00:14:15,805
+Acho que tá, é até essa aqui, ó.
+
+212
+00:14:16,205 --> 00:14:16,925
+Eu baixei.
+
+213
+00:14:17,305 --> 00:14:19,705
+Só porque isso vai ilustrar perfeitamente esse cara.
+
+214
+00:14:22,201 --> 00:14:45,481
+a skill ela tá muito mais para processo fechado específico do que necessariamente uma habilidade copy é uma habilidade tipo aberta agora headline ela é específica então a skill ela tem que ser headline no caso é isso né não é negócio tão aberto.
+
+215
+00:14:45,821 --> 00:14:47,081
+Tá pegando, exatamente.
+
+216
+00:14:47,501 --> 00:14:58,121
+A skill é justamente pra agente generalista conseguir ser assertivo em ações ou tarefas especialistas.
+
+217
+00:14:59,161 --> 00:14:59,801
+Então, exatamente.
+
+218
+00:15:00,781 --> 00:15:04,481
+E aí eu vou dar o exemplo desse cara que...
+
+219
+00:15:04,481 --> 00:15:05,501
+Puxa...
+
+220
+00:15:05,501 --> 00:15:06,861
+Coisa horrível.
+
+221
+00:15:07,861 --> 00:15:10,201
+Mas aqui, é...
+
+222
+00:15:10,201 --> 00:15:12,321
+Deixa eu ver se tem a skill aqui.
+
+223
+00:15:12,995 --> 00:15:16,814
+Mas o cara, simplesmente, ele mostrou essas fotos aqui.
+
+224
+00:15:17,774 --> 00:15:19,755
+Ele falou assim, eu criei uma.
+
+225
+00:15:19,755 --> 00:15:22,694
+skill que vai gerar essas thumbnails pra você.
+
+226
+00:15:24,375 --> 00:15:25,375
+E...
+
+227
+00:15:25,375 --> 00:15:30,295
+Assim, ele tinha gerado tudo fora do...
+
+228
+00:15:30,295 --> 00:15:31,135
+Da skill dele.
+
+229
+00:15:32,535 --> 00:15:35,215
+E aí, assim, resumindo.
+
+230
+00:15:36,035 --> 00:15:38,274
+A skill não tinha nada de mais, era tipo...
+
+231
+00:15:39,488 --> 00:15:44,167
+Passa uma thumbnail elegante, assim, assado.
+
+232
+00:15:45,707 --> 00:15:47,667
+É peso de pum, entende?
+
+233
+00:15:48,568 --> 00:15:50,108
+Mas como que você analisou isso?
+
+234
+00:15:50,268 --> 00:15:52,028
+Você só viu pelo MD?
+
+235
+00:15:52,848 --> 00:15:53,768
+Exatamente.
+
+236
+00:15:54,506 --> 00:15:57,947
+Eu acho que tem até aqui a skill do arquivo, deve ter.
+
+237
+00:15:58,227 --> 00:15:58,907
+Tem, quer ver?
+
+238
+00:15:59,107 --> 00:15:59,627
+Olha que beleza.
+
+239
+00:15:59,867 --> 00:16:00,386
+outra coisa.
+
+240
+00:16:01,067 --> 00:16:04,627
+Para arquivos JSON é a forma de organizar texto.
+
+241
+00:16:04,767 --> 00:16:06,267
+Vou mostrar para vocês isso aqui agora.
+
+242
+00:16:06,987 --> 00:16:10,147
+Tem como você clicar com o botão direito e depois formatar o documento que.
+
+243
+00:16:10,147 --> 00:16:12,087
+vai ficar bonitinho assim para você ver.
+
+244
+00:16:12,087 --> 00:16:13,187
+o que é cada coisa.
+
+245
+00:16:14,687 --> 00:16:17,386
+Mas, olha aqui, YouTube Thumbnails.
+
+246
+00:16:22,587 --> 00:16:25,447
+e o Tube Thumbnails usando Gemini.
+
+247
+00:16:26,707 --> 00:16:30,167
+Funciona assim e assim assado, só isso.
+
+248
+00:16:31,506 --> 00:16:38,187
+Aí, tem aqui o Gist, eu não sei se vai estar mais disponível, não está mais aqui não.
+
+249
+00:16:40,188 --> 00:16:49,468
+Mas no vídeo que eu analisei ainda estava, que o cara viu que ele tinha feito uma grande burrada, que ele tinha disponibilizado tudo de forma aberta.
+
+250
+00:16:50,287 --> 00:17:01,468
+Mas aqui no curso, aos que nunca programaram, no segredo do GitHub, coitado, o.
+
+251
+00:17:01,468 --> 00:17:03,348
+cara deu uma vacilada.
+
+252
+00:17:04,468 --> 00:17:07,248
+Deixa eu ver se vai carregar aqui.
+
+253
+00:17:10,057 --> 00:17:13,057
+Boa!
+
+254
+00:17:14,277 --> 00:17:16,277
+Aí, coitado, na cara dele.
+
+255
+00:17:17,297 --> 00:17:18,997
+Aí...
+
+256
+00:17:18,997 --> 00:17:20,377
+Foi...
+
+257
+00:17:20,377 --> 00:17:22,197
+Deixa eu ver se a skill tava aqui.
+
+258
+00:17:22,997 --> 00:17:25,517
+Mas enfim, era uma coisa...
+
+259
+00:17:25,517 --> 00:17:29,097
+Horrível, assim, tinha nada demais.
+
+260
+00:17:29,437 --> 00:17:32,017
+Vou tentar abrir só porque...
+
+261
+00:17:32,017 --> 00:17:33,397
+Mas pronto, tá aqui, ó!
+
+262
+00:17:35,417 --> 00:17:37,217
+gera...
+
+263
+00:17:37,934 --> 00:17:39,034
+Só fala isso assim ó,
+
+264
+00:17:39,234 --> 00:17:45,994
+gere uma thumbnail workflow, pergunta sobre o.
+
+265
+00:17:45,994 --> 00:17:51,194
+tópico, gere três conceitos de texto, escolha.
+
+266
+00:17:51,194 --> 00:17:58,614
+o melhor e gere com OpenAI nem AdminAI se estiver disponível.
+
+267
+00:17:59,434 --> 00:18:01,634
+Olha a fórmula dele Greg, isso aqui é uma skill?
+
+268
+00:18:04,495 --> 00:18:08,375
+ponto focal, contraste, pouco texto, emoção.
+
+269
+00:18:08,735 --> 00:18:09,115
+É isso.
+
+270
+00:18:10,235 --> 00:18:15,455
+E o cara tava com duas mil pessoas falando assim, eu quero, eu quero.
+
+271
+00:18:16,535 --> 00:18:20,115
+A skill do cara é conseguir a atenção das pessoas.
+
+272
+00:18:20,555 --> 00:18:21,155
+Exatamente.
+
+273
+00:18:22,475 --> 00:18:26,875
+Exatamente, exatamente.
+
+274
+00:18:27,884 --> 00:18:33,964
+E assim, ele também tava todo sensível, eu extraí todo o banco de dados.
+
+275
+00:18:33,964 --> 00:18:36,904
+dele, coitado, tava muito aberto.
+
+276
+00:18:37,944 --> 00:18:40,504
+Mas enfim, é essa a vibe.
+
+277
+00:18:41,684 --> 00:18:45,904
+E aí, assim, essa skill, deixa eu.
+
+278
+00:18:45,904 --> 00:18:47,464
+ver se...
+
+279
+00:18:47,464 --> 00:18:50,624
+Vou pegar qualquer vídeo do Instagram...
+
+280
+00:18:50,624 --> 00:18:50,944
+Alguém?
+
+281
+00:18:51,744 --> 00:18:54,264
+Deixa eu ver que eu acho que.
+
+282
+00:18:54,264 --> 00:18:55,144
+o Matheus tinha mandado.
+
+283
+00:18:56,352 --> 00:18:58,752
+Deixa eu pegar esse de exemplo dele aqui.
+
+284
+00:18:59,532 --> 00:19:00,000
+Mas eu criei essa skill pra fazer esse playbook.

@@ -1,0 +1,1065 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.900
+na última aula eu falei que eu ia tentar te
+
+2
+00:00:01.900 --> 00:00:03.800
+convencer
+
+3
+00:00:03.800 --> 00:00:06.620
+a testar umas coisas antes de entrar nesse curso
+
+4
+00:00:06.620 --> 00:00:09.700
+e entenda que dentro do Builders
+
+5
+00:00:09.700 --> 00:00:11.500
+existem vários cursos
+
+6
+00:00:11.500 --> 00:00:14.140
+esse aqui é o pra quem nunca programou
+
+7
+00:00:14.140 --> 00:00:15.830
+e a forma como eu olharia pra esse curso no
+
+8
+00:00:15.830 --> 00:00:17.520
+geral
+
+9
+00:00:17.520 --> 00:00:20.920
+é pensar aqui como um guia de recurso
+
+10
+00:00:20.920 --> 00:00:23.680
+vai ter muito vídeo bom, tutorial
+
+11
+00:00:23.680 --> 00:00:27.360
+documentação, vídeo no Youtube
+
+12
+00:00:27.360 --> 00:00:29.920
+blog, por aí na internet
+
+13
+00:00:29.920 --> 00:00:32.220
+uma quantidade infinita gente
+
+14
+00:00:32.220 --> 00:00:33.100
+de material
+
+15
+00:00:33.100 --> 00:00:35.560
+que vai te ensinar a programar
+
+16
+00:00:35.560 --> 00:00:37.680
+como construir projetos etc
+
+17
+00:00:37.680 --> 00:00:40.200
+então o que eu quero fazer aqui
+
+18
+00:00:40.200 --> 00:00:41.880
+é cortar o ruído e te dar
+
+19
+00:00:41.880 --> 00:00:43.320
+recurso para que você
+
+20
+00:00:43.320 --> 00:00:46.100
+vai usar de verdade
+
+21
+00:00:46.100 --> 00:00:46.940
+entende?
+
+22
+00:00:47.700 --> 00:00:48.760
+não é assim, eu vou sentar aqui, eu vou te
+
+23
+00:00:48.760 --> 00:00:49.820
+ensinar
+
+24
+00:00:49.820 --> 00:00:51.200
+a fazer loop, while
+
+25
+00:00:51.200 --> 00:00:52.400
+scripts
+
+26
+00:00:52.400 --> 00:00:53.940
+não
+
+27
+00:00:53.940 --> 00:00:57.420
+não vou te ensinar isso tudo do zero
+
+28
+00:00:57.420 --> 00:00:59.520
+eu acredito que já existem
+
+29
+00:00:59.520 --> 00:01:01.560
+Tem vários recursos bons demais para isso.
+
+30
+00:01:01.980 --> 00:01:03.440
+Sinceramente, acho que muitos desses professores vão ser muito melhores
+
+31
+00:01:03.440 --> 00:01:04.900
+que eu.
+
+32
+00:01:06.580 --> 00:01:09.960
+Então, assim, minha especialidade aqui é mais o lado de
+
+33
+00:01:09.960 --> 00:01:13.340
+workflow com inteligência artificial.
+
+34
+00:01:14.040 --> 00:01:17.100
+Pegar esse básico e aplicar esses fluxos novos de IA.
+
+35
+00:01:17.100 --> 00:01:19.380
+E eu vou tentar te direcionar para alguns desses recursos,
+
+36
+00:01:19.380 --> 00:01:21.660
+obviamente.
+
+37
+00:01:22.980 --> 00:01:25.020
+Eu já consumi muitos deles.
+
+38
+00:01:25.020 --> 00:01:26.780
+muitos deles. Então,
+
+39
+00:01:27.460 --> 00:01:28.960
+eu vou colocar alguns que eu acho que são
+
+40
+00:01:28.960 --> 00:01:30.820
+legais pra quem quiser.
+
+41
+00:01:31.500 --> 00:01:33.160
+E pense nisso como um
+
+42
+00:01:33.160 --> 00:01:35.060
+repositório,
+
+43
+00:01:35.200 --> 00:01:36.800
+como um guia de recurso mesmo,
+
+44
+00:01:36.880 --> 00:01:38.940
+uma biblioteca. Eu não acho que você vai
+
+45
+00:01:38.940 --> 00:01:41.080
+precisar de ler cada livro, no sentido
+
+46
+00:01:41.080 --> 00:01:43.140
+de assistir cada videozinho do curso
+
+47
+00:01:43.140 --> 00:01:43.540
+inteiro.
+
+48
+00:01:44.980 --> 00:01:46.000
+Os links que eu vou colocar aqui, eu acho que
+
+49
+00:01:46.000 --> 00:01:47.020
+já
+
+50
+00:01:47.020 --> 00:01:49.020
+vão ser o suficiente em
+
+51
+00:01:49.020 --> 00:01:51.040
+boa parte. O que eu quero
+
+52
+00:01:51.040 --> 00:01:52.040
+fazer é te dar um mapa
+
+53
+00:01:52.040 --> 00:01:55.240
+mais amplo, você vai conseguir explorar.
+
+54
+00:01:56.140 --> 00:01:57.590
+E conforme você vai esbarrando nessas coisas que você não
+
+55
+00:01:57.590 --> 00:01:59.040
+entende,
+
+56
+00:01:59.660 --> 00:02:01.200
+ou às vezes uma coisa que você tem curiosidade,
+
+57
+00:02:01.820 --> 00:02:04.220
+que você quer aprender mais, beleza.
+
+58
+00:02:04.580 --> 00:02:06.320
+Você vai ter tudo aqui organizado para você.
+
+59
+00:02:07.260 --> 00:02:09.760
+E antes de entrar nesses recursos externos,
+
+60
+00:02:10.260 --> 00:02:12.860
+eu tenho um recurso interno
+
+61
+00:02:12.860 --> 00:02:15.640
+que eu já quero te dar certeza que todo mundo
+
+62
+00:02:15.640 --> 00:02:18.420
+conhece.
+
+63
+00:02:18.420 --> 00:02:21.690
+A gente tem aqui, dentro do Builders, o curso completo
+
+64
+00:02:21.690 --> 00:02:24.960
+do Cloud Code.
+
+65
+00:02:24.960 --> 00:02:29.220
+E ele está sendo construído, sempre atualizado.
+
+66
+00:02:29.220 --> 00:02:33.631
+E eu recomendo muito que voc comece por ele S
+
+67
+00:02:33.631 --> 00:02:38.042
+v aulas n Vai desde a instala at a integra
+
+68
+00:02:38.042 --> 00:02:42.453
+com o github voc n precisa de passar
+
+69
+00:02:42.453 --> 00:02:44.333
+por cada uma delas
+
+70
+00:02:44.333 --> 00:02:45.513
+sequencialmente
+
+71
+00:02:45.513 --> 00:02:47.873
+o que eu te recomendo é que seja
+
+72
+00:02:47.873 --> 00:02:48.773
+apulho mesmo
+
+73
+00:02:48.773 --> 00:02:52.633
+entre os tópicos, assista os vídeos a duas vezes
+
+74
+00:02:52.633 --> 00:02:53.933
+2x
+
+75
+00:02:53.933 --> 00:02:55.413
+vai clicando
+
+76
+00:02:55.413 --> 00:02:57.873
+alguns vão ser óbvios, para quem já mexeu
+
+77
+00:02:57.873 --> 00:02:59.553
+com o terminal, essas coisas
+
+78
+00:02:59.553 --> 00:03:01.133
+e outros conceitos vão ser novos
+
+79
+00:03:01.133 --> 00:03:04.493
+mas se familiarizar com o Cloud Code
+
+80
+00:03:04.493 --> 00:03:06.353
+vai ser a coisa mais importante
+
+81
+00:03:06.353 --> 00:03:08.573
+que você vai fazer nesse curso inteiro
+
+82
+00:03:08.573 --> 00:03:11.513
+e esse é o agente de IA
+
+83
+00:03:11.513 --> 00:03:13.673
+que a gente vai usar em
+
+84
+00:03:13.673 --> 00:03:16.213
+praticamente todos os cursos
+
+85
+00:03:16.213 --> 00:03:19.113
+é o ponto de entrada do seu trabalho
+
+86
+00:03:19.113 --> 00:03:22.553
+todos os projetos vão passar por ele
+
+87
+00:03:22.553 --> 00:03:23.713
+com quase toda certeza
+
+88
+00:03:23.713 --> 00:03:25.833
+e eu vou te explicar aqui
+
+89
+00:03:25.833 --> 00:03:28.913
+esse toolkit que a gente usa no curso
+
+90
+00:03:28.913 --> 00:03:30.433
+então como
+
+91
+00:03:30.433 --> 00:03:33.213
+estava falando, a gente tem o Cloud Code
+
+92
+00:03:33.213 --> 00:03:35.173
+que seria a ferramenta
+
+93
+00:03:35.173 --> 00:03:35.753
+principal
+
+94
+00:03:35.753 --> 00:03:41.113
+é bem assim mesmo, vocês vão ver
+
+95
+00:03:41.113 --> 00:03:43.333
+o A que vai rodar
+
+96
+00:03:43.333 --> 00:03:44.333
+dentro do terminal
+
+97
+00:03:44.333 --> 00:03:47.113
+você fala o que você quer, ele vai
+
+98
+00:03:47.113 --> 00:03:49.133
+implementar, você revisa, ele também
+
+99
+00:03:49.133 --> 00:03:51.253
+pode revisar, ele também funciona muito
+
+100
+00:03:51.253 --> 00:03:53.253
+bem como um tutor, se tem uma coisa que você
+
+101
+00:03:53.253 --> 00:03:55.053
+não entende, você vai lá, pergunta pra ele
+
+102
+00:03:55.053 --> 00:03:56.893
+ele explica, depois
+
+103
+00:03:56.893 --> 00:03:59.113
+ele roda onde? Onde que ele vive?
+
+104
+00:04:01.013 --> 00:04:04.633
+Idealmente, para nós, vai ser dentro do VS Code.
+
+105
+00:04:05.513 --> 00:04:07.553
+Que é o quê? Um editor de código.
+
+106
+00:04:08.833 --> 00:04:10.473
+É basicamente o mesmo uso.
+
+107
+00:04:10.633 --> 00:04:12.433
+Você vai conseguir abrir seus arquivos,
+
+108
+00:04:12.533 --> 00:04:15.313
+você vai ver o que o Cloud escreveu,
+
+109
+00:04:15.993 --> 00:04:16.893
+você vai conseguir fazer ajuste.
+
+110
+00:04:18.853 --> 00:04:20.543
+E, para mim, eu gosto muito de usar como até
+
+111
+00:04:20.543 --> 00:04:22.233
+mesmo
+
+112
+00:04:22.233 --> 00:04:25.953
+como se fosse um Google Docs, como um Notion.
+
+113
+00:04:25.953 --> 00:04:29.363
+Eu tenho vários arquivos que são escritos lá dentro, de
+
+114
+00:04:29.363 --> 00:04:32.773
+texto mesmo, e sempre funciona muito bem.
+
+115
+00:04:33.113 --> 00:04:35.933
+Você vai ver que tudo do cloud vai ficar visível.
+
+116
+00:04:36.333 --> 00:04:39.713
+Você vai conseguir ver tudo que acontece aí dentro.
+
+117
+00:04:41.093 --> 00:04:42.943
+E ele se conecta com uma plataforma que vai ser
+
+118
+00:04:42.943 --> 00:04:44.793
+uma das mais importantes,
+
+119
+00:04:45.533 --> 00:04:47.993
+e eu acho uma das mais interessantes de todas mesmo,
+
+120
+00:04:47.993 --> 00:04:50.453
+que é o GitHub.
+
+121
+00:04:51.573 --> 00:04:53.353
+Que é onde seus projetos vão ficar, como se fosse
+
+122
+00:04:53.353 --> 00:04:55.133
+na nuvem.
+
+123
+00:04:55.953 --> 00:04:59.593
+e vão se comunicar para sempre estar atualizados,
+
+124
+00:05:00.113 --> 00:05:02.573
+onde eu vou compartilhar um projeto com vocês,
+
+125
+00:05:02.713 --> 00:05:08.053
+é como se fosse um Google Drive aberto dos programadores,
+
+126
+00:05:08.213 --> 00:05:10.921
+como se fosse assim com hist vai ter todo o
+
+127
+00:05:10.921 --> 00:05:13.629
+hist toda a colabora e a gente vai cobrar e
+
+128
+00:05:13.629 --> 00:05:16.337
+a gente vai cobrir isso n gente no nome de
+
+129
+00:05:16.337 --> 00:05:19.045
+Deus nas pr aulas
+
+130
+00:05:20.105 --> 00:05:21.125
+E além disso,
+
+131
+00:05:21.305 --> 00:05:23.185
+obviamente, eu não posso deixar de mencionar
+
+132
+00:05:23.185 --> 00:05:25.145
+só algumas coisas que vão fazer parte
+
+133
+00:05:25.145 --> 00:05:25.865
+do dia a dia,
+
+134
+00:05:27.185 --> 00:05:29.005
+não necessariamente todas, né,
+
+135
+00:05:29.025 --> 00:05:30.805
+mas algumas delas sim,
+
+136
+00:05:31.285 --> 00:05:33.485
+por exemplo, o Codex, vocês conseguem ver,
+
+137
+00:05:33.845 --> 00:05:35.505
+que é como se fosse o Cloud Code
+
+138
+00:05:35.505 --> 00:05:37.065
+da OpenAI,
+
+139
+00:05:37.065 --> 00:05:40.365
+e as APIs
+
+140
+00:05:40.365 --> 00:05:41.945
+a gente já tem aí
+
+141
+00:05:41.945 --> 00:05:43.905
+quando você vai avançando você vai
+
+142
+00:05:43.905 --> 00:05:46.285
+aprender o que é cada uma dessas
+
+143
+00:05:46.285 --> 00:05:48.705
+coisas e como integrar, quando integrar
+
+144
+00:05:48.705 --> 00:05:50.045
+Superbase que
+
+145
+00:05:50.045 --> 00:05:52.685
+praticamente é a mesma coisa
+
+146
+00:05:52.685 --> 00:05:54.325
+do Postgres que são
+
+147
+00:05:54.325 --> 00:05:55.925
+bases de dados que a gente consegue
+
+148
+00:05:55.925 --> 00:05:58.425
+trabalhar, o Superbase é muito mais fácil
+
+149
+00:05:58.425 --> 00:06:00.725
+pra você começar de cara
+
+150
+00:06:00.725 --> 00:06:02.505
+assim e com
+
+151
+00:06:02.505 --> 00:06:03.525
+uma coisa legal
+
+152
+00:06:03.525 --> 00:06:05.585
+Cloudflare também
+
+153
+00:06:05.585 --> 00:06:07.325
+sensacional
+
+154
+00:06:07.325 --> 00:06:10.025
+acho que vocês vão conhecer
+
+155
+00:06:10.025 --> 00:06:11.985
+ninguém sabe o que ela faz
+
+156
+00:06:11.985 --> 00:06:13.905
+aquelas empresas que você pergunta
+
+157
+00:06:13.905 --> 00:06:16.145
+o que é a Cloudflare Flast? Ninguém sabe
+
+158
+00:06:16.145 --> 00:06:17.585
+é bilionária
+
+159
+00:06:17.585 --> 00:06:19.865
+vocês vão usar muito, vocês vão saber
+
+160
+00:06:19.865 --> 00:06:21.245
+uma das coisas que elas fazem
+
+161
+00:06:21.245 --> 00:06:22.825
+e obviamente
+
+162
+00:06:22.825 --> 00:06:25.705
+uma das, eu poderia ter colocado
+
+163
+00:06:25.705 --> 00:06:27.705
+a AWS, a Amazon, mas a
+
+164
+00:06:27.705 --> 00:06:29.285
+Hedges, que é a minha escolha
+
+165
+00:06:29.285 --> 00:06:31.185
+então
+
+166
+00:06:31.185 --> 00:06:34.005
+resumindo, pra você que está aqui
+
+167
+00:06:34.005 --> 00:06:36.245
+espero ter te convencido que
+
+168
+00:06:36.245 --> 00:06:38.205
+a sua ação
+
+169
+00:06:38.205 --> 00:06:40.125
+a minha recomendação seria
+
+170
+00:06:40.125 --> 00:06:42.925
+instalar o VS Code
+
+171
+00:06:42.925 --> 00:06:44.665
+e o Cloud Code
+
+172
+00:06:44.665 --> 00:06:46.505
+e aí a gente explica
+
+173
+00:06:46.505 --> 00:06:48.105
+como nesse curso
+
+174
+00:06:48.105 --> 00:06:50.565
+com o terminal que vocês vão conhecer
+
+175
+00:06:50.565 --> 00:06:52.785
+vocês vão escrever uma coisinha
+
+176
+00:06:52.785 --> 00:06:53.725
+e pronto
+
+177
+00:06:53.725 --> 00:06:56.025
+já vai instalar
+
+178
+00:06:56.025 --> 00:06:59.005
+você vai se familiarizar com as funcionalidades
+
+179
+00:06:59.005 --> 00:07:01.125
+básicas e o terminal
+
+180
+00:07:01.125 --> 00:07:03.425
+vai ser praticamente onde você faz tudo
+
+181
+00:07:03.425 --> 00:07:06.445
+sem muita coisa
+
+182
+00:07:06.445 --> 00:07:07.425
+igual na Matrix
+
+183
+00:07:07.425 --> 00:07:10.085
+não precisa já achar que você está na Matrix
+
+184
+00:07:10.085 --> 00:07:12.625
+vai ser muito mais fácil
+
+185
+00:07:12.625 --> 00:07:14.265
+do que você imagina, é como conversar
+
+186
+00:07:14.265 --> 00:07:16.525
+ou usar o Notion que ele já usou
+
+187
+00:07:16.525 --> 00:07:18.065
+ou o Google Docs
+
+188
+00:07:18.065 --> 00:07:19.945
+vai ser praticamente isso mesmo
+
+189
+00:07:19.945 --> 00:07:22.285
+uma pessoa inteligente do seu lado
+
+190
+00:07:22.285 --> 00:07:23.725
+que é o Cloud Code
+
+191
+00:07:23.725 --> 00:07:26.545
+e aí depois de se familiarizar
+
+192
+00:07:26.545 --> 00:07:27.785
+com o Cloud Code
+
+193
+00:07:27.785 --> 00:07:30.485
+vão ter várias coisas que
+
+194
+00:07:30.485 --> 00:07:32.125
+vão agregar
+
+195
+00:07:32.125 --> 00:07:36.025
+no seu workflow, na sua familiaridade com o Cloud Code,
+
+196
+00:07:36.025 --> 00:07:39.925
+que não são tão óbvias de início.
+
+197
+00:07:41.045 --> 00:07:44.132
+E s as skills os sub que s sub s
+
+198
+00:07:44.132 --> 00:07:47.218
+agentes dentro do seu agente Cloud Code e tamb hooks
+
+199
+00:07:47.218 --> 00:07:50.305
+e a voc vai come a personalizar o agente para
+
+200
+00:07:50.305 --> 00:07:53.391
+fazer as coisas do seu jeito para trabalhar do seu
+
+201
+00:07:53.391 --> 00:07:56.478
+jeito
+
+202
+00:07:58.038 --> 00:08:03.198
+Skills são as instruções reutilizáveis e subagentes, como eu falei,
+
+203
+00:08:04.058 --> 00:08:09.838
+são vários Cloud Codes dentro dele rodando ao mesmo tempo.
+
+204
+00:08:10.198 --> 00:08:12.128
+Você pede para um fazer uma coisa, outro fazer outra,
+
+205
+00:08:12.128 --> 00:08:14.058
+eles vão rodar em paralelo.
+
+206
+00:08:14.058 --> 00:08:15.898
+e os hooks são
+
+207
+00:08:15.898 --> 00:08:18.398
+literalmente, hook é um gancho
+
+208
+00:08:18.398 --> 00:08:19.958
+então são ganchos
+
+209
+00:08:19.958 --> 00:08:22.458
+eles automatizam as coisas
+
+210
+00:08:22.458 --> 00:08:23.938
+mas a gente vê isso depois
+
+211
+00:08:23.938 --> 00:08:26.398
+a maioria de vocês está
+
+212
+00:08:26.398 --> 00:08:28.338
+aqui porque vocês querem construir coisas
+
+213
+00:08:28.338 --> 00:08:28.978
+de verdade
+
+214
+00:08:28.978 --> 00:08:31.878
+e se é isso que vocês querem, então o objetivo
+
+215
+00:08:31.878 --> 00:08:34.618
+é esse o objetivo do curso inteiro
+
+216
+00:08:34.618 --> 00:08:36.578
+pegar alguém que nunca escreveu
+
+217
+00:08:36.578 --> 00:08:38.438
+uma linha de código, está mal começando
+
+218
+00:08:38.438 --> 00:08:39.978
+e colocar em dia
+
+219
+00:08:39.978 --> 00:08:42.058
+com os workflows de AI
+
+220
+00:08:42.058 --> 00:08:44.298
+porque eu falei da última aula
+
+221
+00:08:44.298 --> 00:08:46.198
+o modelo meio que inverteu
+
+222
+00:08:46.198 --> 00:08:47.878
+você não precisa de começar aprendendo
+
+223
+00:08:47.878 --> 00:08:49.358
+o que é um integer
+
+224
+00:08:49.358 --> 00:08:51.038
+o que é um string
+
+225
+00:08:51.038 --> 00:08:52.998
+você não precisa aprender
+
+226
+00:08:52.998 --> 00:08:55.998
+data types, structures
+
+227
+00:08:55.998 --> 00:08:57.758
+do zero para começar
+
+228
+00:08:57.758 --> 00:08:59.598
+você pode fazer
+
+229
+00:08:59.598 --> 00:09:01.238
+por causa de todas as ferramentas
+
+230
+00:09:01.238 --> 00:09:02.438
+é ir no caminho inverso
+
+231
+00:09:02.438 --> 00:09:06.478
+e isso é construir os projetos
+
+232
+00:09:06.478 --> 00:09:08.158
+e conforme
+
+233
+00:09:08.158 --> 00:09:10.138
+você vai precisando aprender cada conceito
+
+234
+00:09:10.138 --> 00:09:11.938
+você aprende enquanto está construindo
+
+235
+00:09:11.938 --> 00:09:14.218
+você fala pro Cláudio o que ele quer, ele gera
+
+236
+00:09:14.218 --> 00:09:15.918
+se não entender uma coisa, pergunta, explica
+
+237
+00:09:15.918 --> 00:09:17.278
+simples assim, né?
+
+238
+00:09:17.898 --> 00:09:19.238
+e acho que é um bom jeito de aprender, foi
+
+239
+00:09:19.238 --> 00:09:20.578
+assim que eu aprendi
+
+240
+00:09:20.578 --> 00:09:22.298
+e se você quiser se familiarizar
+
+241
+00:09:22.298 --> 00:09:24.118
+com esse básico, nunca é uma boa ideia
+
+242
+00:09:24.118 --> 00:09:26.238
+mas de várias formas, meu trabalho é tentar
+
+243
+00:09:26.238 --> 00:09:28.218
+te ajudar a maximizar
+
+244
+00:09:28.218 --> 00:09:30.298
+seu tempo e te tornar
+
+245
+00:09:30.298 --> 00:09:31.558
+o mais eficiente possível
+
+246
+00:09:31.558 --> 00:09:34.098
+a gente tá tentando te levar do 0 ao 60
+
+247
+00:09:34.098 --> 00:09:35.838
+ou do 20 até o 100
+
+248
+00:09:35.838 --> 00:09:37.778
+o mais rápido possível, e eu acho que
+
+249
+00:09:37.778 --> 00:09:39.978
+muitos de vocês, vocês vão se dar melhor
+
+250
+00:09:39.978 --> 00:09:42.858
+pulando direto para construir coisas,
+
+251
+00:09:43.178 --> 00:09:46.678
+ao invés de ficar aprendendo quais são os conceitos básicos
+
+252
+00:09:46.678 --> 00:09:48.958
+de Python, TypeScript, React,
+
+253
+00:09:49.098 --> 00:09:52.118
+quais são as diferenças, PHP, por exemplo.
+
+254
+00:09:52.658 --> 00:09:53.458
+Minha recomendação.
+
+255
+00:09:54.238 --> 00:09:57.018
+Eu quis falar isso logo no começo,
+
+256
+00:09:57.598 --> 00:10:01.898
+para que você vá conferir já direto agora
+
+257
+00:10:01.898 --> 00:10:04.058
+as primeiras aulas do Cloud Code.
+
+258
+00:10:05.158 --> 00:10:06.518
+E depois volta aqui a se travar,
+
+259
+00:10:06.678 --> 00:10:07.998
+ou se você se sentir muito perdido,
+
+260
+00:10:08.058 --> 00:10:09.258
+eu acho que é uma boa estratégia.
+
+261
+00:10:09.978 --> 00:10:12.098
+O objetivo desse curso, para quem nunca programou, é ser
+
+262
+00:10:12.098 --> 00:10:14.218
+um mapa.
+
+263
+00:10:14.858 --> 00:10:18.418
+Quando você se sentir totalmente perdido e sobrecarregado.
+
+264
+00:10:19.338 --> 00:10:20.858
+Se esse é o seu caso, beleza.
+
+265
+00:10:21.498 --> 00:10:23.668
+Ou se você quer só aprender o básico por diversão,
+
+266
+00:10:23.668 --> 00:10:25.838
+então vamos entrar nisso.

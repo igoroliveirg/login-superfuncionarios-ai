@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-25T00:00:00-03:00",
+  "title": "Design System: Imersão IA",
+  "extensions": {
+    "colorMeta": {
+      "void": { "role": "neutral", "displayName": "Vazio Azul", "canonical": "#020812" },
+      "deep-space": { "role": "neutral", "displayName": "Espaço Profundo", "canonical": "#071421" },
+      "energy-gold": { "role": "primary", "displayName": "Ouro Energia", "canonical": "#efb94f" },
+      "reading-cream": { "role": "neutral", "displayName": "Creme de Leitura", "canonical": "#f4ede3" },
+      "signal-cyan": { "role": "tertiary", "displayName": "Ciano Sinal", "canonical": "#61d8ce" }
+    },
+    "shadows": [
+      { "name": "scene", "value": "0 42px 120px rgba(0,0,0,.46)", "purpose": "Elevar somente a cena dominante." }
+    ],
+    "motion": [
+      { "name": "decelerate", "value": "cubic-bezier(.22,.78,.2,1)", "purpose": "Entradas e mudanças de estado." },
+      { "name": "ambient", "value": "14s ease-in-out infinite", "purpose": "Passagem de luz da cena principal." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "1100px" },
+      { "name": "mobile", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação inequívoca em ouro metálico.",
+      "html": "<button class=\"ds-primary\">Continuar aula</button>",
+      "css": ".ds-primary{min-height:48px;padding:12px 20px;border:0;border-radius:12px;background:#efb94f;color:#020812;font:700 16px system-ui;transition:transform .2s ease,background .2s ease}.ds-primary:hover{transform:translateY(-2px);background:#ffc95b}.ds-primary:focus-visible{outline:3px solid #61d8ce;outline-offset:3px}"
+    },
+    {
+      "name": "Orbital Progress",
+      "kind": "custom",
+      "description": "Instrumento de progresso com energia dourada e sinal ciano.",
+      "html": "<div class=\"ds-orbit\"><strong>8%</strong><span>da jornada</span></div>",
+      "css": ".ds-orbit{display:grid;place-items:center;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,#071421 58%,transparent 59%),conic-gradient(#efb94f 8%,rgba(154,171,189,.14) 0);color:#f4ede3}.ds-orbit strong{font:400 48px Georgia}.ds-orbit span{font:12px system-ui;color:#9aabbd}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Observatório Operacional",
+    "overview": "A interface trata aprendizado como orientação: cada rota oferece uma cena dominante que mostra posição, direção e próximo movimento.",
+    "keyCharacteristics": ["Cenas editoriais assimétricas", "Trajetórias orbitais", "Imagem autoral em escala grande", "Movimento lento e contextual"],
+    "rules": [
+      { "name": "Energy Rule", "body": "Ouro pertence a ações, progresso e estados conquistados.", "section": "colors" },
+      { "name": "Signal Rule", "body": "Ciano comunica sistema vivo, foco e sincronização.", "section": "colors" }
+    ],
+    "dos": ["Usar uma única cena dominante por rota.", "Manter texto e controles independentes da imagem."],
+    "donts": ["Transformar toda informação em card.", "Animar todos os blocos simultaneamente."]
+  }
+}

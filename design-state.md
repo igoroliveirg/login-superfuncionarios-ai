@@ -6,6 +6,7 @@
 - Progresso deve contar uma história, não apenas exibir métricas.
 - Uma única cor de ação; superfícies silenciosas e hierarquia forte.
 - Profundidade por bordas e mudança de superfície, com sombra mínima.
+- Cada rota principal possui uma cena reconhecível, mas todas compartilham a mesma trajetória orbital.
 
 ## Decisões
 
@@ -17,6 +18,12 @@
 - Assinatura: trilha luminosa no hero, Mapa da Virada e linha do tempo de evolução.
 - Tipografia: serifada editorial em títulos e sans-serif do sistema na interface.
 - Ritmo: base de 8 px; raios de 12, 20 e 28 px.
+- Refinamento 10x: linguagem de “observatório estratégico”, com vidro azul-noite, luz orbital, dourado menos saturado e stardust ambiental lento.
+- Movimento: entrada apenas nos marcos principais, deriva ambiente de baixa amplitude e respiração sutil das imagens; tudo neutralizado em `prefers-reduced-motion`.
+- Mobile: CTA principal e primeira linha de métricas permanecem acima da navegação fixa na primeira dobra.
+- Assets autorais: 4 medalhões de marcos, 6 emblemas de trilhas e 1 núcleo do Copiloto gerados por GPT Image, com mestres PNG e derivados WebP leves.
+- Ícones funcionais continuam vetoriais; emblemas rasterizados ficam restritos a identidade, conquista e narrativa para preservar clareza.
+- Direção aprovada em 25/08/2026: “Observatório Operacional”. Home é portal, Explorar é galeria assimétrica, Progresso é instrumento orbital e Perfil é passaporte digital.
 
 ## Padrões evitados
 

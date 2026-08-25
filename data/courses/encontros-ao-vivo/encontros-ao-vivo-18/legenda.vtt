@@ -1,0 +1,325 @@
+WEBVTT
+
+00:00:00.021 --> 00:00:01.021
+Lucas Faria: Pode falar, Reaxão.
+
+00:00:01.783 --> 00:00:10.663
+gabriel riechi: Queria aproveitar que o pessoal vai ter esses minutinhos, minuto talvez pra entrar, e queria fazer uma pergunta que pode ser respondida de uma maneira bem objetiva.
+
+00:00:11.123 --> 00:00:18.003
+gabriel riechi: Eu sei que a gente tem Gemini, ChatGPT, Claude, e uma porrada de IA por aí.
+
+00:00:18.543 --> 00:00:21.823
+gabriel riechi: Eu particularmente assino o GPT e o Claude.
+
+00:00:22.168 --> 00:00:24.828
+gabriel riechi: Eu acho que todo mundo aqui, depois de...
+
+00:00:24.828 --> 00:01:03.494
+gabriel riechi: Eu, antes, né, mas eu acho que depois que a gente começou a fazer esse acompanhamento, essa mentoria, essa aula aqui com você, acho que todo mundo começou a receber os anúncios de My Hub A, Viver de A, e a oferta deles é muito boa né tipo porra 100 reais você tem acesso a todas as reais que você vai gastar porra oito pau para ter beleza obviamente eu sei que tem algumas limitações tá Só que para a gente aqui, Lucas, você acha que é minimamente viável ter...
+
+00:01:03.494 --> 00:01:17.614
+gabriel riechi: Porque assim, eu não vou assinar todas, eu vou continuar com o meu plano Pro do Plus do GPT, vou subir para o plano Max do Claude, mas eu não tenho Gemini, não tenho acesso a essas outras coisas.
+
+00:01:17.954 --> 00:01:25.514
+gabriel riechi: Você acha que pelo custo compensa fazer uma assinatura dessa ou é negócio que é mais promessa, mais oferta do que entrega?
+
+00:01:26.765 --> 00:01:28.705
+Lucas Faria: Boa, muito boa pergunta.
+
+00:01:29.685 --> 00:01:38.525
+Lucas Faria: Cara, eu vou te responder com uma prática aqui.
+
+00:01:39.185 --> 00:01:41.385
+Lucas Faria: Vou repartilhar e vou continuar a aula.
+
+00:01:41.905 --> 00:01:45.005
+Lucas Faria: Inclusive, a aula de hoje é mais ou menos sobre isso, porque é sobre API.
+
+00:01:45.665 --> 00:01:49.825
+Lucas Faria: Quando a gente olha para qualquer uma dessas empresas, entenda-se...
+
+00:01:49.825 --> 00:01:50.545
+Lucas Faria: Vou dar exemplo, tá?
+
+00:01:50.645 --> 00:01:52.305
+Lucas Faria: Adapta, certo?
+
+00:01:54.035 --> 00:01:58.035
+Lucas Faria: A Adapta é uma agregadora de APIs.
+
+00:01:59.395 --> 00:02:05.935
+Lucas Faria: Então, quando eu entro na Adapta, eu vou ter acesso a todos os modelos.
+
+00:02:05.935 --> 00:02:10.075
+Lucas Faria: e, na realidade, você já pode ter.
+
+00:02:10.075 --> 00:02:12.495
+Lucas Faria: isso e pagar por demanda.
+
+00:02:13.715 --> 00:02:19.355
+Lucas Faria: Então, só para te mostrar aqui, o que eu aconselharia que você fizesse era.
+
+00:02:19.355 --> 00:02:23.362
+Lucas Faria: criar uma API do Open Router.
+
+00:02:23.702 --> 00:02:25.802
+Lucas Faria: Criar uma conta aqui dentro do Open Router.
+
+00:02:26.802 --> 00:02:29.822
+Lucas Faria: Que inclusive, tem modelos que ainda não foram lançados.
+
+00:02:30.182 --> 00:02:34.922
+Lucas Faria: O pessoal diz que esses dois aqui, Hunter, é o próximo chat GPT.
+
+00:02:35.202 --> 00:02:41.522
+Lucas Faria: Ou o 5.4 Codex, ou o 5.5, eles lançam aqui.
+
+00:02:42.482 --> 00:02:45.942
+Lucas Faria: Mas, você pode pagar por demanda.
+
+00:02:46.522 --> 00:03:01.918
+Lucas Faria: Então, se você quiser usar o Gemini, Olha todos aqui, tem 29 modelos do Gemini que você vai poder usar desde o Nano Banana Pro até o 2.5 Pro, 3 Pro.
+
+00:03:02.678 --> 00:03:17.978
+Lucas Faria: Você pode usar todos eles pagando por uso e não por uma plataforma que está ganhando de você por tokens que você não usa.
+
+00:03:18.883 --> 00:03:30.983
+Lucas Faria: E também ganha porque se cobra, suponhamos, 1 dólar pra usar X tokens, eles vão te cobrar 1.5 dólares pra usar os mesmos tokens.
+
+00:03:32.183 --> 00:03:39.543
+Lucas Faria: E você também não sabe, se pode confiar que o que a plataforma tá dizendo é de fato aquele modelo.
+
+00:03:40.443 --> 00:03:43.923
+Lucas Faria: Então, assim, existem algumas interfaces, tem até.
+
+00:03:43.923 --> 00:04:00.255
+Lucas Faria: uma que Particularmente, eu já usei, que é o chatbot.ui, que você pode.
+
+00:04:02.175 --> 00:04:04.215
+Lucas Faria: rodar localmente.
+
+00:04:05.575 --> 00:04:09.915
+Lucas Faria: E aí, é praticamente o produto dessas pessoas.
+
+00:04:10.435 --> 00:04:17.415
+Lucas Faria: Que é isso aqui, você vai escolher o seu modelo e vai conversar com qualquer uma das APIs, se você quiser essa interface aqui, né?
+
+00:04:18.235 --> 00:04:18.815
+Lucas Faria: Por quê?
+
+00:04:20.375 --> 00:04:25.315
+Lucas Faria: Você pode simplesmente fazer outra coisa, que.
+
+00:04:25.315 --> 00:04:30.155
+Lucas Faria: é instalar o Open Router, não, é Open Code.
+
+00:04:30.935 --> 00:04:33.455
+Lucas Faria: Tem o Claude Code e tem o Open Code.
+
+00:04:34.475 --> 00:04:36.475
+Lucas Faria: Então você vai conseguir usar a API.
+
+00:04:36.475 --> 00:04:40.555
+Lucas Faria: do seu Open Router, que são todas.
+
+00:04:40.555 --> 00:04:48.053
+Lucas Faria: as APIs aqui agregadas, inclusive as gratuitas, Direto como se fosse Claude Code, mas é voltado para isso.
+
+00:04:49.393 --> 00:04:54.013
+Lucas Faria: Eu não falei antes para vocês não baixarem e ficarem desnorteados com mais de uma interface.
+
+00:04:54.553 --> 00:04:56.113
+Lucas Faria: Mas essa aqui funciona.
+
+00:04:56.233 --> 00:04:58.853
+Lucas Faria: Então, por exemplo, eu posso colocar Model aqui, ó, Models.
+
+00:04:59.973 --> 00:05:00.453
+Lucas Faria: Certo?
+
+00:05:00.993 --> 00:05:02.953
+Lucas Faria: E eu posso escolher qualquer.
+
+00:05:03.473 --> 00:05:06.353
+Lucas Faria: Olha o tanto de modelo aqui.
+
+00:05:06.733 --> 00:05:08.013
+Lucas Faria: Eu posso escolher qualquer.
+
+00:05:08.413 --> 00:05:09.213
+Lucas Faria: Sei lá, Gemini.
+
+00:05:09.613 --> 00:05:11.873
+Lucas Faria: Tem 1.5, olha o tanto de modelo Gemini.
+
+00:05:13.481 --> 00:05:13.861
+Lucas Faria: Certo?
+
+00:05:14.161 --> 00:05:15.281
+Lucas Faria: Posso usar todos.
+
+00:05:16.421 --> 00:05:17.481
+Lucas Faria: E eu posso conversar aqui.
+
+00:05:17.721 --> 00:05:19.241
+Lucas Faria: E vai cobrar por uso.
+
+00:05:19.921 --> 00:05:22.821
+Lucas Faria: Eu posso colocar modelos que...
+
+00:05:22.821 --> 00:05:24.661
+Lucas Faria: Cara, são gratuitos.
+
+00:05:25.141 --> 00:05:25.441
+Lucas Faria: Então...
+
+00:05:25.441 --> 00:05:29.461
+Lucas Faria: Como assim?
+
+00:05:31.021 --> 00:05:33.501
+Lucas Faria: O OpenRouter que tá aqui dentro.
+
+00:05:34.041 --> 00:05:35.521
+Lucas Faria: O OpenRouter que tá mostrando.
+
+00:05:35.688 --> 00:05:36.248
+Lucas Faria: Entendi.
+
+00:05:36.548 --> 00:05:37.008
+Lucas Faria: Entende?
+
+00:05:37.628 --> 00:05:38.588
+Lucas Faria: Tipo, o que eu fiz?
+
+00:05:38.868 --> 00:05:44.528
+Lucas Faria: Eu vim aqui em Connect Provider e.
+
+00:05:44.528 --> 00:05:49.628
+Lucas Faria: eu pesquisei Open Router e conectei com a minha chave de API.
+
+00:05:50.048 --> 00:05:53.068
+Lucas Faria: Mas você pode conectar e tem vários outros aqui.
+
+00:05:53.548 --> 00:05:55.128
+Lucas Faria: Olha o tanto que você pode conectar.
+
+00:05:55.328 --> 00:06:01.830
+Lucas Faria: NVIDIA, Fast Router, Lama, perplexity, todos aqui.
+
+00:06:01.830 --> 00:06:16.470
+Lucas Faria: né, vocês podem usar qualquer eu sugeriria open router, pá, configurou o API, já pode, model, escolher qualquer que você quiser, esse que você está querendo, você vai ser cobrado por uso.
+
+00:06:17.910 --> 00:06:18.830
+Lucas Faria: Responde sua pergunta?
+
+00:06:19.650 --> 00:06:22.110
+gabriel riechi: Responde demais a minha pergunta cara, obrigado.
+
+00:06:22.972 --> 00:06:30.912
+gabriel riechi: Depois eu vou procurar uma maneira de operar, porque eu entendi o que você trouxe e entendi o que é pra usar.
+
+00:06:31.432 --> 00:06:43.612
+gabriel riechi: Agora, como é pra usar, eu vou dar uma fuçada aqui, vou ver como que eu consigo colocar isso dentro do meu VS Code principalmente daquele que eu falei que estava em desenvolvimento com todas as skills e agentes.
+
+00:06:44.372 --> 00:06:47.372
+Lucas Faria: Beleza, vou fazer uma aula só sobre isso também, porque é muito fácil.
+
+00:06:47.452 --> 00:06:48.592
+Lucas Faria: É só você criar a conta no.
+
+00:06:48.592 --> 00:06:52.797
+Lucas Faria: OpenRouter, pagar 10 dólares lá, Aí você.
+
+00:06:52.797 --> 00:06:54.417
+Lucas Faria: já vai liberar limite altíssimo.
+
+00:06:54.837 --> 00:06:55.897
+Lucas Faria: Pega a API.
+
+00:06:57.897 --> 00:07:01.817
+Lucas Faria: Instala o OpenCode, que é em qualquer lugar no seu terminal.
+
+00:07:01.937 --> 00:07:04.737
+Lucas Faria: É só colocar o comando de instalar o OpenCode.
+
+00:07:05.857 --> 00:07:17.637
+Lucas Faria: E a partir disso é só configurar o connector com o OpenRouter, que ele já vai debitar o seu uso aqui direto na sua conta do OpenRouter.
+
+00:07:18.137 --> 00:07:19.877
+Lucas Faria: E aí você vai acompanhar seu gasto.
+
+00:07:19.957 --> 00:07:28.210
+Lucas Faria: Você pode colocar limite de gasto, Você pode colocar, recarregar automaticamente, tudo isso, entende?
+
+00:07:28.670 --> 00:07:29.770
+Lucas Faria: E tem o chat também.
+
+00:07:30.250 --> 00:07:39.090
+Lucas Faria: Aqui você pode até usar o seu próprio chat do OpenRouter, que seria a mesma coisa do que construir aquele que eu mostrei no GitHub.
+
+00:07:40.290 --> 00:07:46.010
+Lucas Faria: Você pode usar qualquer modelo aqui dentro do OpenRouter sem problema.
+
+00:07:47.060 --> 00:07:51.040
+Lucas Faria: Eu nunca usei porque nunca precisei mesmo, assim.
+
+00:07:51.500 --> 00:07:53.860
+Lucas Faria: Mas você pode tá aqui e usar.
+
+00:07:54.740 --> 00:07:55.280
+Lucas Faria: Certo?
+
+00:07:56.140 --> 00:07:56.480
+Lucas Faria: Certo.
+
+00:07:56.580 --> 00:07:57.000
+gabriel riechi: Muito obrigado.
+
+00:07:58.220 --> 00:07:58.840
+Lucas Faria: Boa!
+
+00:07:59.180 --> 00:08:01.460
+Lucas Faria: Aqui você pode até comparar dois modelos, tá?
+
+00:08:01.640 --> 00:08:08.140
+Lucas Faria: Mandar a mesma coisa pra dois modelos e ele vai comparar a resposta dos dois pra você ver qual você gosta mais.
+
+00:08:09.020 --> 00:08:10.180
+Lucas Faria: Enfim...
+
+00:08:10.180 --> 00:08:13.760
+Lucas Faria: Não vou gastar tempo nisso, mas o que importa é que...
+
+00:08:14.111 --> 00:08:15.451
+Lucas Faria: Todas essas ofertas.
+
+00:08:15.451 --> 00:08:18.351
+Lucas Faria: que você vê são de APIs que.
+
+00:08:18.351 --> 00:08:21.851
+Lucas Faria: eles estão ganhando em cima do seu uso da API ou com outra coisa.
+
+00:08:22.311 --> 00:08:25.271
+Lucas Faria: Melhor você ir direto na front, que está aqui.
+
+00:08:25.511 --> 00:08:27.931
+Lucas Faria: Você vai pagar só uma taxa pequena do OpenRoute.
+
+00:08:28.871 --> 00:08:29.451
+Lucas Faria: E é isso.
+
+00:08:31.411 --> 00:08:31.711
+Lucas Faria: Google.
+
+00:08:32.311 --> 00:08:35.811
+Lucas Faria: Alguém tem mais alguma dúvida sobre isso?
+
+00:08:37.751 --> 00:08:39.711
+Lucas Faria: Não?
+
+00:08:39.911 --> 00:08:40.151
+Henrique Lambert: Fechou.
+
+00:08:40.651 --> 00:08:41.000
+Lucas Faria: Então vamos lá.

@@ -1,0 +1,731 @@
+1
+00:00:00,000 --> 00:00:03,940
+Então vamos lá no desafio.
+
+2
+00:00:04,520 --> 00:00:09,080
+Esse estudo de casa aqui eu fiquei impressionado com o output, mas foi o seguinte.
+
+3
+00:00:09,360 --> 00:00:11,660
+Eu tinha visto esse cara aqui tirando sarro do Remotion.
+
+4
+00:00:11,920 --> 00:00:17,900
+Então ele é um designer, motion designer profissional e ele trabalha com isso.
+
+5
+00:00:18,000 --> 00:00:20,000
+Então ele fez esse vídeo aqui que é super complexo.
+
+6
+00:00:21,320 --> 00:00:23,700
+Ele tem botão, tem tudo.
+
+7
+00:00:24,520 --> 00:00:29,380
+É impressionante mesmo, é um vídeo que com certeza alguém pagou mais de 5 mil dólares.
+
+8
+00:00:30,000 --> 00:00:31,980
+E está tudo aqui.
+
+9
+00:00:32,840 --> 00:00:35,520
+E tem até um negócio aqui embaixo que mostra as coisas.
+
+10
+00:00:36,120 --> 00:00:37,440
+Beleza, até aqui tudo bem.
+
+11
+00:00:37,620 --> 00:00:38,760
+Eu até brinquei com ele.
+
+12
+00:00:38,860 --> 00:00:40,440
+Eu falei, isso é engraçado até não ser mais.
+
+13
+00:00:40,580 --> 00:00:43,160
+Ele falou, zoando também, nunca foi engraçado.
+
+14
+00:00:44,000 --> 00:00:46,240
+E eu vou responder ele com o resultado do nosso vídeo.
+
+15
+00:00:46,980 --> 00:00:47,340
+Vamos lá.
+
+16
+00:00:48,080 --> 00:00:48,840
+O que eu fiz?
+
+17
+00:00:49,020 --> 00:00:49,880
+Qual foi o workflow?
+
+18
+00:00:50,060 --> 00:00:52,900
+Isso aqui é muito importante para vocês, se vocês querem fazer isso.
+
+19
+00:00:53,560 --> 00:00:54,660
+Eu peguei esse vídeo original.
+
+20
+00:00:54,660 --> 00:00:55,320
+Como é que eu peguei?
+
+21
+00:00:55,380 --> 00:00:56,060
+Baixando o vídeo.
+
+22
+00:00:56,420 --> 00:00:59,380
+Então, eu escolhi esse vídeo e baixei.
+
+23
+00:01:00,000 --> 00:01:29,540
+Como é que eu baixei? Eu uso pessoalmente essa Twitter API e é super tranquila, vocês conseguem baixar ou usar a API, é 15 centavos por mil tweets, mas enfim, para essa especificamente vocês podem simplesmente usar ou pedir para o Claudio baixar o vídeo que ele consegue porque é um vídeo só, ou colocar assim, isso aqui.
+
+24
+00:01:30,000 --> 00:01:31,480
+É CSS Twitter.
+
+25
+00:01:31,700 --> 00:01:34,080
+Aí você vai colocar o link aqui e vai baixar o vídeo.
+
+26
+00:01:34,200 --> 00:01:35,740
+Tem problema nenhuma diferença.
+
+27
+00:01:36,400 --> 00:01:37,660
+Todos os caminhos levam a Roma.
+
+28
+00:01:38,140 --> 00:01:39,640
+E aí, o que eu fiz?
+
+29
+00:01:39,980 --> 00:01:41,140
+Eu peguei esse vídeo.
+
+30
+00:01:42,340 --> 00:01:47,260
+E eu peguei esse vídeo e pedi para o Cloud processar esse vídeo.
+
+31
+00:01:48,460 --> 00:01:49,360
+Extraindo o que?
+
+32
+00:01:49,540 --> 00:01:50,140
+Os frames.
+
+33
+00:01:51,240 --> 00:01:53,300
+O remotion não é feito de frames?
+
+34
+00:01:54,180 --> 00:01:54,460
+Sim.
+
+35
+00:01:54,460 --> 00:01:56,200
+Então eu quero ter os frames.
+
+36
+00:01:56,600 --> 00:01:58,540
+E ter os frames como referência.
+
+37
+00:01:58,540 --> 00:02:05,040
+para que o Cloud com a minha skill que está aqui disponível para vocês usarem, consiga
+
+38
+00:02:05,040 --> 00:02:12,640
+ler a imagem do frame do vídeo de referência, ler um por um e recrie com código para ser
+
+39
+00:02:12,640 --> 00:02:14,280
+100% personalizável.
+
+40
+00:02:14,820 --> 00:02:15,360
+Parece doido?
+
+41
+00:02:15,920 --> 00:02:16,300
+Parece.
+
+42
+00:02:16,620 --> 00:02:17,360
+Foi isso que eu tentei.
+
+43
+00:02:17,940 --> 00:02:36,052
+Ent o que eu fiz Peguei esse v e a peguei 0 segundos 2 segundos 3 segundos 5 segundos 8 e foi mostrando cada uma das coisas e a o Cloud foi processando aquilo e criou todo o pipeline do v com todas as cenas
+
+44
+00:02:37,512 --> 00:02:44,212
+E aí com isso ele lançou vários subagentes para fazer cada uma das cenas.
+
+45
+00:02:44,212 --> 00:02:46,072
+vocês vão ver que
+
+46
+00:02:46,072 --> 00:02:48,252
+quando vocês entram nesse processo
+
+47
+00:02:48,252 --> 00:02:50,772
+isso eu não pedi pra ele não
+
+48
+00:02:50,772 --> 00:02:52,592
+eu joguei o vídeo
+
+49
+00:02:52,592 --> 00:02:54,632
+pedi pra ele processar todos os frames
+
+50
+00:02:54,632 --> 00:02:56,032
+a cada um segundo
+
+51
+00:02:56,032 --> 00:02:58,292
+para que assim a gente conseguisse
+
+52
+00:02:58,292 --> 00:03:01,032
+replicar a estrutura 100%
+
+53
+00:03:01,032 --> 00:03:02,212
+com o remotion
+
+54
+00:03:02,212 --> 00:03:04,392
+foi isso, só isso
+
+55
+00:03:04,392 --> 00:03:06,852
+eu coloquei esse prompt
+
+56
+00:03:06,852 --> 00:03:08,192
+ele me perguntou
+
+57
+00:03:08,192 --> 00:03:10,312
+você quer que seja 100% código
+
+58
+00:03:10,312 --> 00:03:12,052
+eu fui cabra
+
+59
+00:03:12,052 --> 00:03:14,452
+Eu falei, quero. Seja 100% código.
+
+60
+00:03:15,172 --> 00:03:16,412
+E aí ele desenvolveu.
+
+61
+00:03:17,032 --> 00:03:18,692
+Lançou seus agentes para fazer.
+
+62
+00:03:19,052 --> 00:03:21,472
+E em uma jogada, gente.
+
+63
+00:03:21,732 --> 00:03:22,612
+Isso em uma jogada.
+
+64
+00:03:23,432 --> 00:03:28,732
+Ele pegou o vídeo e criou as cenas.
+
+65
+00:03:28,852 --> 00:03:30,432
+Ele criou 12 cenas.
+
+66
+00:03:30,972 --> 00:03:31,352
+12.
+
+67
+00:03:31,352 --> 00:03:34,412
+E os componentes.
+
+68
+00:03:35,072 --> 00:03:36,012
+E o áudio.
+
+69
+00:03:36,092 --> 00:03:38,372
+Ele pegou o áudio do vídeo original e conseguiu criar.
+
+70
+00:03:38,572 --> 00:03:39,872
+Então tem um arquivo por cena.
+
+71
+00:03:39,872 --> 00:03:48,492
+e cada cena é um componente, ele está falando, porque de fato é o que acontece ali.
+
+72
+00:03:49,752 --> 00:03:54,512
+Então com isso, foi feito as sessões narrativas.
+
+73
+00:03:54,692 --> 00:03:56,912
+A introdução, o problema, soluções, a features.
+
+74
+00:03:57,412 --> 00:04:04,452
+Então ele conseguiu pegar, ele não só listou as cenas, ele entendeu a narrativa e a agrupou por função.
+
+75
+00:04:04,452 --> 00:04:07,512
+eu tenho uma skill
+
+76
+00:04:07,512 --> 00:04:09,592
+que me ajudou nisso especificamente
+
+77
+00:04:09,592 --> 00:04:10,612
+eu vou mostrar para vocês
+
+78
+00:04:10,612 --> 00:04:13,172
+e aí ele conseguiu criar
+
+79
+00:04:13,172 --> 00:04:14,892
+cursor animado
+
+80
+00:04:14,892 --> 00:04:17,692
+efeito de escrita, interface
+
+81
+00:04:17,692 --> 00:04:19,232
+áudio sincronizado
+
+82
+00:04:19,232 --> 00:04:21,572
+tudo sincronizado de acordo com
+
+83
+00:04:21,572 --> 00:04:23,872
+as skills e eu vou mostrar para vocês
+
+84
+00:04:23,872 --> 00:04:25,232
+o resultado final
+
+85
+00:04:25,232 --> 00:04:27,312
+depois de passarmos
+
+86
+00:04:27,312 --> 00:04:29,212
+aqui no código
+
+87
+00:04:29,212 --> 00:04:31,712
+que a gente falou do código, tem que ver o código
+
+88
+00:04:31,712 --> 00:04:33,892
+o código ficou assim
+
+89
+00:04:33,892 --> 00:04:41,212
+src componentes e cenas e temos todas as cenas aqui para rodar ele está rodando
+
+90
+00:04:41,212 --> 00:04:53,564
+aqui eu simplesmente pedir para rodar o v por favor que voc v ter acesso a esse v Ele usou da Skill Video Director e tamb da Remotion Video Toolkit para melhorar o v
+
+91
+00:04:54,244 --> 00:05:01,144
+Para fazer esse processamento de cenas, eu usei o Reels Playbook, que não está neste repositório.
+
+92
+00:05:01,224 --> 00:05:04,564
+Eu vou colocar aqui para vocês porque eu sei que vai ajudar.
+
+93
+00:05:05,764 --> 00:05:11,824
+Ele analisa as cenas e também cria a narrativa para ser replicável.
+
+94
+00:05:12,064 --> 00:05:13,544
+Com os efeitos e tudo mais.
+
+95
+00:05:14,944 --> 00:05:15,704
+Com isso.
+
+96
+00:05:16,584 --> 00:05:17,304
+Vou mostrar o vídeo.
+
+97
+00:05:17,744 --> 00:05:18,864
+Vou mostrar o vídeo.
+
+98
+00:05:19,064 --> 00:05:19,704
+Com o áudio aqui.
+
+99
+00:05:20,744 --> 00:05:23,144
+E aqui estão algumas coisas para vocês.
+
+100
+00:05:23,804 --> 00:05:24,264
+Remotion.
+
+101
+00:05:25,184 --> 00:05:26,764
+E aqui está.
+
+102
+00:05:27,524 --> 00:05:28,364
+O vídeo todo.
+
+103
+00:05:28,484 --> 00:05:29,464
+Com todas as cenas.
+
+104
+00:05:31,224 --> 00:05:31,944
+Vamos lá.
+
+105
+00:05:32,484 --> 00:05:33,284
+Vou mostrar para vocês.
+
+106
+00:05:33,464 --> 00:05:33,844
+Do zero.
+
+107
+00:05:33,844 --> 00:05:34,704
+Do zero.
+
+108
+00:05:34,784 --> 00:05:35,084
+Do zero.
+
+109
+00:05:35,204 --> 00:05:35,444
+Do zero.
+
+110
+00:05:35,484 --> 00:05:36,324
+Do absoluto zero.
+
+111
+00:05:37,624 --> 00:05:38,544
+Vamos vê-lo.
+
+112
+00:05:39,264 --> 00:05:39,644
+Está aqui.
+
+113
+00:05:42,064 --> 00:06:11,244
+E aí
+
+114
+00:06:12,064 --> 00:06:15,404
+Cada uma das cenas estão aqui, ó
+
+115
+00:06:15,404 --> 00:06:18,324
+E tem o áudio aqui embaixo
+
+116
+00:06:18,324 --> 00:06:20,644
+E é impressionante
+
+117
+00:06:20,644 --> 00:06:21,984
+Impressionante
+
+118
+00:06:21,984 --> 00:06:24,824
+Pessoal, a qualidade, olha a qualidade disso aqui
+
+119
+00:06:24,824 --> 00:06:28,784
+Olha isso aqui
+
+120
+00:06:28,784 --> 00:06:31,764
+Cara, olha que loucura
+
+121
+00:06:31,764 --> 00:06:32,384
+Vamos colocar
+
+122
+00:06:32,384 --> 00:06:35,224
+Impressionante
+
+123
+00:06:35,224 --> 00:06:37,264
+E eu fiquei chocado
+
+124
+00:06:37,264 --> 00:06:39,584
+Olha aqui
+
+125
+00:06:39,584 --> 00:06:42,004
+Pegou os links
+
+126
+00:06:42,004 --> 00:06:44,964
+as imagens das plataformas
+
+127
+00:06:44,964 --> 00:06:47,384
+comparando com o vídeo original
+
+128
+00:06:47,384 --> 00:06:48,524
+é claro que o vídeo original
+
+129
+00:06:48,524 --> 00:06:50,384
+o cara gastou uma semana
+
+130
+00:07:12,004 --> 00:07:25,556
+E a Ent assim isso aqui pessoal eu fiz sem nada nada
+
+131
+00:07:26,016 --> 00:07:31,396
+Se eu gastasse, suponhamos, uma hora e meia, duas horas trabalhando aqui nos detalhes,
+
+132
+00:07:31,396 --> 00:07:34,716
+eu ia conseguir chegar naquele resultado, com certeza absoluta.
+
+133
+00:07:34,716 --> 00:07:36,936
+Isso aqui foi com um prompt.
+
+134
+00:07:56,036 --> 00:07:56,556
+Impressionante.
+
+135
+00:07:58,636 --> 00:08:03,156
+Então assim, só para vocês entenderem, é só clicar aqui e depois ver gerar o MP4.
+
+136
+00:08:03,156 --> 00:08:05,676
+Você pode pedir para o Cloud também, sem problema nenhum
+
+137
+00:08:05,676 --> 00:08:07,136
+Voltando aqui, né?
+
+138
+00:08:07,356 --> 00:08:09,576
+A gente pode voltar para o Cloud
+
+139
+00:08:09,576 --> 00:08:10,096
+E falar assim
+
+140
+00:08:10,096 --> 00:08:12,856
+Pode gerar o MP4
+
+141
+00:08:12,856 --> 00:08:13,916
+Por favor
+
+142
+00:08:13,916 --> 00:08:17,236
+E aí ele vai gerar o MP4 final
+
+143
+00:08:17,236 --> 00:08:18,276
+Que seria o render
+
+144
+00:08:18,276 --> 00:08:19,716
+Renderizar o vídeo
+
+145
+00:08:19,716 --> 00:08:23,056
+E olha só, MPX Remotion Render
+
+146
+00:08:23,056 --> 00:08:24,936
+É a mesma coisa de clicar nesse botão aqui
+
+147
+00:08:24,936 --> 00:08:25,376
+Render
+
+148
+00:08:25,376 --> 00:08:27,536
+A gente vai fazer isso
+
+149
+00:08:27,536 --> 00:08:29,496
+Main Video, que é o vídeo principal
+
+150
+00:08:29,496 --> 00:08:31,596
+E vai ficar como vídeo MP4
+
+151
+00:08:31,596 --> 00:08:33,776
+Então, ele está baixando.
+
+152
+00:08:34,036 --> 00:08:34,576
+Já baixou.
+
+153
+00:08:35,716 --> 00:08:36,796
+Parece que deu algum problema.
+
+154
+00:08:36,936 --> 00:08:37,736
+Não sei por que.
+
+155
+00:08:38,116 --> 00:08:39,216
+Ah, é porque eu mudei.
+
+156
+00:08:40,676 --> 00:08:41,616
+E vamos ver.
+
+157
+00:08:42,716 --> 00:08:44,276
+Vamos ver, vamos ver, vamos ver, vamos ver.
+
+158
+00:08:46,916 --> 00:08:47,396
+Baixou.
+
+159
+00:08:50,536 --> 00:08:51,396
+Pronto, pessoal.
+
+160
+00:08:52,016 --> 00:08:52,496
+Renderizado.
+
+161
+00:08:53,136 --> 00:08:53,456
+Olha aí.
+
+162
+00:08:53,976 --> 00:08:54,796
+Olha aí.
+
+163
+00:08:54,996 --> 00:08:55,336
+Está aqui.
+
+164
+00:08:55,436 --> 00:08:56,316
+Alt, vídeo.
+
+165
+00:08:56,636 --> 00:08:57,236
+Já está aqui.
+
+166
+00:08:57,456 --> 00:08:57,996
+Olha que beleza.
+
+167
+00:08:57,996 --> 00:09:02,656
+Eu clicaria aqui em revelar no Finder
+
+168
+00:09:02,656 --> 00:09:03,936
+Que seria ver na pasta dele
+
+169
+00:09:03,936 --> 00:09:05,256
+Mostrando o lugar certinho
+
+170
+00:09:05,256 --> 00:09:07,596
+Posso clicar e ver com áudio
+
+171
+00:09:07,596 --> 00:09:09,436
+Provavelmente vai ver com áudio aqui o vídeo final
+
+172
+00:09:09,436 --> 00:09:11,016
+É isso aí
+
+173
+00:09:11,016 --> 00:09:12,536
+Agora eu estou com esse vídeo
+
+174
+00:09:12,536 --> 00:09:13,536
+O que eu vou fazer?
+
+175
+00:09:13,616 --> 00:09:14,856
+Vou responder o meu camarada
+
+176
+00:09:14,856 --> 00:09:17,176
+Vamos lá
+
+177
+00:09:17,176 --> 00:09:19,616
+E vamos ver o que aconteceu
+
+178
+00:09:19,616 --> 00:09:22,816
+Vou responder assim
+
+179
+00:09:22,816 --> 00:09:24,016
+Vote
+
+180
+00:09:24,016 --> 00:09:26,136
+E vou colocar o vídeo
+
+181
+00:09:26,136 --> 00:09:28,156
+a mídia aqui
+
+182
+00:09:28,156 --> 00:09:30,656
+pra ele. No mais, é isso, pessoal.
+
+183
+00:09:31,396 --> 00:09:32,636
+Fiquem com Deus, vamos que vamos.

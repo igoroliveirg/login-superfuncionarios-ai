@@ -1,0 +1,867 @@
+1
+00:00:00,340 --> 00:00:02,553
+Sessão 1, a intro. Vai ser bem rápido, mas eu
+
+2
+00:00:02,553 --> 00:00:04,767
+só vou falar aqui um pouquinho, rapidinho, sobre o que
+
+3
+00:00:04,767 --> 00:00:06,980
+é o Cloud Code e por que usar.
+
+4
+00:00:07,420 --> 00:00:08,753
+A gente já começou a falar disso, mas eu vou
+
+5
+00:00:08,753 --> 00:00:10,087
+falar um pouco mais sobre o que é de fato
+
+6
+00:00:10,087 --> 00:00:11,420
+o Cloud Code.
+
+7
+00:00:11,920 --> 00:00:15,373
+Então, o Cloud Code, literalmente, é um agente de A,
+
+8
+00:00:15,373 --> 00:00:18,827
+de código, feito pela Antropic, que vive dentro de onde?
+
+9
+00:00:18,827 --> 00:00:22,280
+Do seu terminal.
+
+10
+00:00:23,220 --> 00:00:25,400
+Basicamente é isso aí. A beleza do Cloud Code está
+
+11
+00:00:25,400 --> 00:00:27,580
+na simplicidade que ele tem.
+
+12
+00:00:27,580 --> 00:00:29,140
+vou te mostrar
+
+13
+00:00:29,140 --> 00:00:31,920
+porque que essa arquitetura bem simples
+
+14
+00:00:31,920 --> 00:00:33,640
+bem básica de colocar esse agente
+
+15
+00:00:33,640 --> 00:00:35,820
+de IA dentro do seu computador
+
+16
+00:00:35,820 --> 00:00:37,620
+é tão poderosa
+
+17
+00:00:37,620 --> 00:00:39,780
+e óbvio que a gente vai chegar
+
+18
+00:00:39,780 --> 00:00:42,120
+nisso tudo, mas uma das perguntas
+
+19
+00:00:42,120 --> 00:00:43,860
+que os iniciantes sempre fazem
+
+20
+00:00:43,860 --> 00:00:45,420
+depois de ouvir isso aqui
+
+21
+00:00:45,420 --> 00:00:47,900
+que é um agente que vive dentro do seu terminal
+
+22
+00:00:47,900 --> 00:00:50,220
+é o que é o terminal
+
+23
+00:00:50,220 --> 00:00:53,540
+eu já falei em uma aula sobre isso
+
+24
+00:00:53,540 --> 00:00:56,340
+mas o terminal é só uma interface
+
+25
+00:00:56,340 --> 00:00:57,720
+que a gente tem dentro do computador, como se fosse
+
+26
+00:00:57,720 --> 00:00:59,100
+um aplicativo
+
+27
+00:00:59,100 --> 00:01:02,080
+baseado em texto, que a gente digita as coisas
+
+28
+00:01:02,080 --> 00:01:04,740
+e que te deixa interagir com o seu computador
+
+29
+00:01:04,740 --> 00:01:09,320
+digitando comandos, tudo baseado em texto.
+
+30
+00:01:09,740 --> 00:01:11,800
+E um terminal também é conhecido como
+
+31
+00:01:11,800 --> 00:01:14,720
+command line ou shell,
+
+32
+00:01:14,720 --> 00:01:18,500
+é só para você saber, todos esses termos
+
+33
+00:01:18,500 --> 00:01:20,440
+significam o terminal.
+
+34
+00:01:20,760 --> 00:01:23,800
+Se eu começar a chamar de CLI ou terminal,
+
+35
+00:01:23,940 --> 00:01:25,760
+se eu falar shell, eu estou falando a mesma coisa.
+
+36
+00:01:26,340 --> 00:01:29,210
+É só uma interface baseada em texto que vai te
+
+37
+00:01:29,210 --> 00:01:32,080
+deixar interagir com o sistema operacional do seu computador
+
+38
+00:01:32,080 --> 00:01:34,700
+digitando texto.
+
+39
+00:01:35,200 --> 00:01:36,760
+Só isso que o Cloud Code é, tá?
+
+40
+00:01:37,420 --> 00:01:37,920
+Você vai amar.
+
+41
+00:01:38,400 --> 00:01:39,890
+Eu prometo que eu vou te mostrar o que ele
+
+42
+00:01:39,890 --> 00:01:41,380
+pode fazer.
+
+43
+00:01:42,000 --> 00:01:44,700
+Então, o Cloud pode ser usado para várias coisas.
+
+44
+00:01:45,140 --> 00:01:47,360
+Mesmo, é uma ferramenta muito prática.
+
+45
+00:01:48,260 --> 00:01:53,300
+Você pode usar desde perguntas e respostas para construir features
+
+46
+00:01:53,300 --> 00:01:57,520
+que seriam funcionalidades dentro de um aplicativo.
+
+47
+00:01:58,200 --> 00:01:59,960
+Você pode consertar o que está quebrado.
+
+48
+00:02:00,380 --> 00:02:01,960
+Você pode pesquisar na internet, sim.
+
+49
+00:02:02,520 --> 00:02:05,860
+Você pode organizar as suas pastas do computador, sim.
+
+50
+00:02:05,940 --> 00:02:08,180
+Muita gente adora fazer isso de primeira.
+
+51
+00:02:09,400 --> 00:02:12,700
+Quer pedir para ele vasculhar tudo que tem no downloads,
+
+52
+00:02:13,200 --> 00:02:15,800
+classificar de acordo com o tema, tipo, tags e organizar
+
+53
+00:02:15,800 --> 00:02:18,400
+o download.
+
+54
+00:02:18,580 --> 00:02:21,650
+Sabe aquele computador que voc fala eu vou organizar um
+
+55
+00:02:21,650 --> 00:02:24,719
+dia Cloud Code pode te ajudar nisso Por interface ele
+
+56
+00:02:24,719 --> 00:02:27,789
+est dentro da interface que consegue interagir com o seu
+
+57
+00:02:27,789 --> 00:02:30,858
+computador n
+
+58
+00:02:32,098 --> 00:02:34,678
+E a coisa que eu falo para o pessoal é
+
+59
+00:02:34,678 --> 00:02:37,258
+pensar no Cloud como um membro do seu time.
+
+60
+00:02:39,978 --> 00:02:41,748
+Pode fazer tudo, é uma das coisas que começa a
+
+61
+00:02:41,748 --> 00:02:43,518
+ficar diferente
+
+62
+00:02:43,518 --> 00:02:46,338
+conforme a gente vai mais e mais para o mundo
+
+63
+00:02:46,338 --> 00:02:49,158
+onde a gente tem agentes de IA, não é?
+
+64
+00:02:49,158 --> 00:02:52,732
+E no caso de um agente de código, você realmente
+
+65
+00:02:52,732 --> 00:02:56,305
+quer pensar nesse agente não como uma ferramenta, mas como
+
+66
+00:02:56,305 --> 00:02:59,878
+um colega do seu time, tá?
+
+67
+00:03:01,078 --> 00:03:04,045
+Qualquer coisa que um desenvolvedor no seu time pode fazer,
+
+68
+00:03:04,045 --> 00:03:07,012
+sim, ele vai fazer a mesma coisa, da forma que
+
+69
+00:03:07,012 --> 00:03:09,978
+ele pensa, entende?
+
+70
+00:03:09,978 --> 00:03:15,938
+e no início de 2016 já está abismal e assustador.
+
+71
+00:03:16,818 --> 00:03:18,728
+Em 2026 até o final do ano, com certeza já
+
+72
+00:03:18,728 --> 00:03:20,638
+vai estar muito mais.
+
+73
+00:03:21,158 --> 00:03:22,378
+Em 2027 ainda mais.
+
+74
+00:03:22,858 --> 00:03:28,018
+Então todos esses workflows já são relevantes agora,
+
+75
+00:03:28,338 --> 00:03:31,318
+essas funcionalidades vão ficar cada vez mais.
+
+76
+00:03:32,458 --> 00:03:36,218
+Qualquer coisa que um desenvolvedor puder fazer,
+
+77
+00:03:36,218 --> 00:03:40,638
+o Cloud Code eventualmente vai conseguir fazer.
+
+78
+00:03:41,798 --> 00:03:44,258
+Ferramentas vão conseguir fazer.
+
+79
+00:03:44,938 --> 00:03:47,238
+E é esse o modelo mental que você precisa ter
+
+80
+00:03:47,238 --> 00:03:49,538
+para usar o Cloud Code.
+
+81
+00:03:50,138 --> 00:03:51,258
+Ele é capaz.
+
+82
+00:03:52,118 --> 00:03:53,418
+Como é que ele funciona por dentro?
+
+83
+00:03:54,198 --> 00:03:57,218
+Ele tem ferramentas e ele vai usando um loop
+
+84
+00:03:57,218 --> 00:04:01,498
+para trabalhar como um desenvolvedor humano, como a gente pensa.
+
+85
+00:04:02,198 --> 00:04:03,628
+Então, se você pergunta uma coisa para ele, dá um
+
+86
+00:04:03,628 --> 00:04:05,058
+prompt,
+
+87
+00:04:05,058 --> 00:04:08,092
+Ele vai lá e usa todas as ferramentas que ele
+
+88
+00:04:08,092 --> 00:04:11,125
+tem e vai encadear elas juntas até chegar em um
+
+89
+00:04:11,125 --> 00:04:14,158
+tipo de resposta.
+
+90
+00:04:14,858 --> 00:04:20,778
+Pode ser basicamente você pedindo, ó, construí essa funcionalidade.
+
+91
+00:04:21,258 --> 00:04:24,958
+Ele vai pegar as ferramentas que ele tem, vai descobrir
+
+92
+00:04:24,958 --> 00:04:28,658
+como construir aquela funcionalidade
+
+93
+00:04:28,658 --> 00:04:33,898
+e ele vai pegar os arquivos necessários dentro do projeto
+
+94
+00:04:33,898 --> 00:04:36,578
+para ler, entender o que tem
+
+95
+00:04:36,578 --> 00:04:38,738
+vai buscar na internet para ver o que ele pode
+
+96
+00:04:38,738 --> 00:04:40,898
+usar também
+
+97
+00:04:40,898 --> 00:04:46,004
+vai rodar comandos para editar construir e ele vai rodar
+
+98
+00:04:46,004 --> 00:04:51,111
+esses tipos de scripts e comandos e vai poder usar
+
+99
+00:04:51,111 --> 00:04:56,217
+qualquer ferramenta externa que voc tenha dado para ele
+
+100
+00:04:56,817 --> 00:04:59,757
+Então, tem integração com tudo.
+
+101
+00:05:01,057 --> 00:05:02,657
+Até com o WhatsApp, como eu já falei.
+
+102
+00:05:03,097 --> 00:05:04,037
+E a gente vai ver mais tarde.
+
+103
+00:05:04,757 --> 00:05:07,237
+Então, você pode dar acesso para o Cloud
+
+104
+00:05:07,237 --> 00:05:10,057
+a ferramentas adicionais e construir ferramentas para ele também.
+
+105
+00:05:11,157 --> 00:05:12,517
+Você pode construir uma ferramenta
+
+106
+00:05:12,517 --> 00:05:16,317
+para analisar a sua fatura do cartão de crédito todos
+
+107
+00:05:16,317 --> 00:05:20,117
+os meses com as suas características.
+
+108
+00:05:20,697 --> 00:05:22,017
+É uma ferramenta que você pode dar para ele.
+
+109
+00:05:22,597 --> 00:05:24,677
+Daí a pouco você só pergunta para ele, analisa essa
+
+110
+00:05:24,677 --> 00:05:26,757
+fatura aqui, ele já vai ter essa ferramenta.
+
+111
+00:05:28,497 --> 00:05:30,947
+E isso é bem similar como, de novo, desenvolvedores humanos
+
+112
+00:05:30,947 --> 00:05:33,397
+meio que trabalham.
+
+113
+00:05:33,397 --> 00:05:35,457
+Se eu tivesse um gerente e eu fosse um desenvolvedor
+
+114
+00:05:35,457 --> 00:05:37,517
+de software
+
+115
+00:05:37,517 --> 00:05:39,707
+e eles me dessem uma tarefa, falassem, você precisa consertar
+
+116
+00:05:39,707 --> 00:05:41,897
+esse bug.
+
+117
+00:05:42,517 --> 00:05:46,167
+Bem, uma das primeiras coisas que eu ia fazer é,
+
+118
+00:05:46,167 --> 00:05:49,817
+beleza, eu tenho que ir atrás desse código.
+
+119
+00:05:50,357 --> 00:05:50,897
+Eu tenho que ler.
+
+120
+00:05:52,397 --> 00:05:54,497
+Então, o Cloud Code é bem similar com isso.
+
+121
+00:05:55,097 --> 00:05:58,137
+Ele vai lá, vai ler o código, vai usar uma
+
+122
+00:05:58,137 --> 00:06:01,177
+ferramenta de busca para tentar achar os arquivos mais relevantes,
+
+123
+00:06:01,697 --> 00:06:02,877
+que é exatamente o que eu faria se eu fosse
+
+124
+00:06:02,877 --> 00:06:04,057
+um desenvolvedor humano.
+
+125
+00:06:04,057 --> 00:06:07,177
+E aí eu acharia aquele arquivo e tipo, ah, essa
+
+126
+00:06:07,177 --> 00:06:10,297
+aqui linha, essa precisa de ser atualizada.
+
+127
+00:06:10,297 --> 00:06:12,977
+essa linha precisa ser atualizada
+
+128
+00:06:12,977 --> 00:06:15,077
+essa também, nossa isso aqui eu posso
+
+129
+00:06:15,077 --> 00:06:17,057
+apagar, e o Cloud Code vai
+
+130
+00:06:17,057 --> 00:06:18,017
+fazendo a mesma coisa
+
+131
+00:06:18,017 --> 00:06:20,857
+você vai ver isso em ação daqui a pouquinho
+
+132
+00:06:20,857 --> 00:06:22,677
+então, aqui tem
+
+133
+00:06:22,677 --> 00:06:24,997
+várias
+
+134
+00:06:24,997 --> 00:06:26,177
+coisas que
+
+135
+00:06:26,177 --> 00:06:28,877
+eu estou te mostrando que ele é capaz de fazer
+
+136
+00:06:28,877 --> 00:06:31,137
+para que a gente veja isso na prática
+
+137
+00:06:31,137 --> 00:06:32,937
+mas para você entender como
+
+138
+00:06:32,937 --> 00:06:33,677
+ele funciona
+
+139
+00:06:33,677 --> 00:06:36,557
+e aí tem um ponto
+
+140
+00:06:36,557 --> 00:06:38,917
+que muita gente já usou outros aplicativos
+
+141
+00:06:38,917 --> 00:06:40,617
+Tipo o cursor
+
+142
+00:06:40,617 --> 00:06:42,237
+Esse aqui
+
+143
+00:06:42,237 --> 00:06:44,737
+E são coisas diferentes, tá?
+
+144
+00:06:45,677 --> 00:06:45,937
+É
+
+145
+00:06:45,937 --> 00:06:47,757
+Muita gente me pergunta
+
+146
+00:06:47,757 --> 00:06:49,557
+Ah, mas você não usa o cursor?
+
+147
+00:06:50,197 --> 00:06:50,397
+Né?
+
+148
+00:06:51,237 --> 00:06:52,277
+E são coisas diferentes
+
+149
+00:06:52,277 --> 00:06:54,517
+Por quê?
+
+150
+00:06:56,197 --> 00:06:57,477
+Sim, respondendo a pergunta
+
+151
+00:06:57,477 --> 00:06:59,207
+Eu uso o Cloud Code como minha ferramenta de coding
+
+152
+00:06:59,207 --> 00:07:00,937
+primária
+
+153
+00:07:00,937 --> 00:07:02,917
+Né?
+
+154
+00:07:04,037 --> 00:07:06,157
+E o Cloud Code é uma CLI
+
+155
+00:07:06,157 --> 00:07:07,677
+O que é isso?
+
+156
+00:07:07,677 --> 00:07:09,897
+é uma command line interface, ou seja
+
+157
+00:07:09,897 --> 00:07:13,976
+command line o que o terminal ent uma interface que
+
+158
+00:07:13,976 --> 00:07:18,056
+trabalha dentro do terminal e voc pode colocar esse terminal
+
+159
+00:07:18,056 --> 00:07:22,135
+onde voc quiser isso que o Cloud Code
+
+160
+00:07:22,215 --> 00:07:24,175
+Você pode rodar em qualquer
+
+161
+00:07:24,175 --> 00:07:25,955
+tipo de contador. Mac,
+
+162
+00:07:26,295 --> 00:07:28,175
+Windows, Linux, que seja.
+
+163
+00:07:30,295 --> 00:07:31,895
+E o VPS
+
+164
+00:07:31,895 --> 00:07:36,375
+não é um aplicativo chique.
+
+165
+00:07:37,415 --> 00:07:38,155
+É só texto.
+
+166
+00:07:38,995 --> 00:07:40,315
+Você está clicando
+
+167
+00:07:40,315 --> 00:07:42,895
+Você não tem um monte de botões em todo lugar.
+
+168
+00:07:43,035 --> 00:07:43,675
+É super simples.
+
+169
+00:07:44,475 --> 00:07:47,955
+Por outro lado, o cursor já é uma IDE.
+
+170
+00:07:49,215 --> 00:07:49,795
+O que é isso?
+
+171
+00:07:50,675 --> 00:07:54,155
+É um Integrated Development Environment.
+
+172
+00:07:55,155 --> 00:07:55,955
+É isso.
+
+173
+00:07:56,155 --> 00:07:58,405
+É um editor de código completamente integrado que funciona como
+
+174
+00:07:58,405 --> 00:08:00,655
+um aplicativo.
+
+175
+00:08:01,415 --> 00:08:06,175
+Tem todos os botões, tem esse tipo de coisa.
+
+176
+00:08:06,175 --> 00:08:09,335
+cheio de funcionalidade, mas muito mais pesado
+
+177
+00:08:09,335 --> 00:08:10,815
+enquanto o Cloud Code é muito leve
+
+178
+00:08:10,815 --> 00:08:13,015
+então, a coisa ótima
+
+179
+00:08:13,015 --> 00:08:14,995
+sobre o
+
+180
+00:08:14,995 --> 00:08:16,595
+cursor ou o windsurf
+
+181
+00:08:16,595 --> 00:08:18,295
+se você usa uma dessas
+
+182
+00:08:18,295 --> 00:08:21,135
+é que você pode usar o Cloud Code
+
+183
+00:08:21,135 --> 00:08:22,035
+dentro delas
+
+184
+00:08:22,035 --> 00:08:23,835
+sem problema nenhum
+
+185
+00:08:23,835 --> 00:08:26,575
+até para a gente que usa VIN
+
+186
+00:08:26,575 --> 00:08:29,275
+talvez você não use uma IDE
+
+187
+00:08:29,275 --> 00:08:31,475
+talvez você seja uma pessoa que usa VIN
+
+188
+00:08:31,475 --> 00:08:33,475
+você pode usar o Cloud Code
+
+189
+00:08:33,475 --> 00:08:35,475
+então, eu pessoalmente
+
+190
+00:08:35,475 --> 00:08:38,435
+eu uso o VS Code como a minha IDE
+
+191
+00:08:38,435 --> 00:08:39,935
+que é a minha interface
+
+192
+00:08:39,935 --> 00:08:42,895
+que eu vou ver o código
+
+193
+00:08:42,895 --> 00:08:45,995
+que eu vou ver os meus arquivos
+
+194
+00:08:45,995 --> 00:08:48,235
+e eu vou mostrar isso para vocês
+
+195
+00:08:48,235 --> 00:08:51,215
+então eu tenho esse editor de código aberto
+
+196
+00:08:51,215 --> 00:08:54,695
+e vou usar o Cloud dentro desse editor de código
+
+197
+00:08:54,695 --> 00:08:57,215
+pode parecer confuso
+
+198
+00:08:57,215 --> 00:08:59,155
+mas de forma muito simples
+
+199
+00:08:59,155 --> 00:09:00,995
+é como se eu abrisse um Google Docs
+
+200
+00:09:00,995 --> 00:09:03,835
+e o Google Docs fosse o meu IDE
+
+201
+00:09:03,835 --> 00:09:05,395
+como se fosse o VS Code
+
+202
+00:09:05,395 --> 00:09:08,875
+E aí eu coloco um agente lá dentro
+
+203
+00:09:08,875 --> 00:09:10,995
+Que vai conseguir ler o Google Docs
+
+204
+00:09:10,995 --> 00:09:12,035
+E editar o Google Docs
+
+205
+00:09:12,035 --> 00:09:13,295
+Que é o Cloud
+
+206
+00:09:13,295 --> 00:09:17,155
+Então é assim que eu trabalho
+
+207
+00:09:17,155 --> 00:09:19,355
+A coisa ótima é que você pode trabalhar
+
+208
+00:09:19,355 --> 00:09:20,175
+Vendo
+
+209
+00:09:20,175 --> 00:09:22,555
+De qualquer forma
+
+210
+00:09:22,555 --> 00:09:26,015
+Pode levar para onde você quiser
+
+211
+00:09:26,015 --> 00:09:28,275
+Você pode rodar isso na nuvem
+
+212
+00:09:28,275 --> 00:09:29,455
+Pode ficar aqui
+
+213
+00:09:29,455 --> 00:09:31,155
+Enfim
+
+214
+00:09:31,155 --> 00:09:33,755
+E eu estou usando dessa forma
+
+215
+00:09:33,755 --> 00:09:36,025
+Então, só para ficar muito claro para todo mundo e
+
+216
+00:09:36,025 --> 00:09:38,295
+para não ter impedimentos
+
+217
+00:09:38,295 --> 00:09:41,235
+Então, com isso, vamos para a próxima aula

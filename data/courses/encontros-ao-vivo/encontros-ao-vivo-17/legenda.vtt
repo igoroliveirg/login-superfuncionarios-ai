@@ -1,0 +1,679 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.275
+Lucas Faria: Entramos nos pormenores, né?
+
+00:00:00.735 --> 00:00:02.635
+Lucas Faria: Acho que...
+
+00:00:02.635 --> 00:00:13.095
+Lucas Faria: O que importa é que vocês estão se mexendo, estão colocando em prática, né?
+
+00:00:13.095 --> 00:00:15.015
+Lucas Faria: E eu já vejo que isso está acontecendo mesmo.
+
+00:00:15.655 --> 00:00:18.755
+Lucas Faria: Então, a gente vai...
+
+00:00:18.755 --> 00:00:24.295
+Lucas Faria: Enfim, vou mostrar algumas coisas aqui que eu acho que, com certeza, vai ser essencial pra todo mundo.
+
+00:00:25.483 --> 00:00:26.643
+Lucas Faria: Mas, é isso.
+
+00:00:27.283 --> 00:00:32.723
+Lucas Faria: Antes de tudo, só mais minuto pra quem não conseguiu entrar ainda.
+
+00:00:34.023 --> 00:00:34.443
+Lucas Faria: Entrar?
+
+00:00:35.223 --> 00:00:40.563
+Lucas Faria: Acho que não dá pra escutar não.
+
+00:00:41.743 --> 00:00:44.683
+Lucas Faria: Já tá falando que ela tá fazendo mídia e que todo mundo vai aparecer.
+
+00:00:45.723 --> 00:00:47.443
+Lucas Faria: Mas, enfim.
+
+00:00:49.075 --> 00:00:56.635
+Lucas Faria: Só atualizações, eu acho que é legal só pra todo mundo saber em que pé que tá, se tá construindo alguma coisa, se não.
+
+00:00:58.002 --> 00:01:01.502
+Lucas Faria: Porque isso vai possibilitar que vocês troquem ideia entre si também.
+
+00:01:01.962 --> 00:01:02.882
+Lucas Faria: Conversem entre si.
+
+00:01:03.402 --> 00:01:05.042
+Lucas Faria: Se já fez uma coisa que o outro não fez.
+
+00:01:05.802 --> 00:01:07.082
+Lucas Faria: E acho que é interessante saber.
+
+00:01:07.882 --> 00:01:21.442
+Lucas Faria: Então, tipo, em menos de 30 segundos, se cada puder só falar qual que tá sendo o projeto, ou o que já fez e tá fazendo, pra gente mesmo saber, pra poder saber que vai chamar o outro.
+
+00:01:21.778 --> 00:01:23.818
+Lucas Faria: e conversar também no privado.
+
+00:01:25.218 --> 00:01:26.098
+Lucas Faria: Acho que isso é interessante.
+
+00:01:26.298 --> 00:01:29.058
+Lucas Faria: Então, 30 segundos para cada que a gente começa a aula.
+
+00:01:29.838 --> 00:01:30.038
+Lucas Faria: Fechou?
+
+00:01:32.646 --> 00:01:33.306
+Filipe Oliveira: Fechou.
+
+00:01:33.666 --> 00:01:41.126
+Filipe Oliveira: Do lado de cá, eu estou construindo dashboard que integra toda a aquisição da Google.
+
+00:01:41.666 --> 00:01:54.166
+Filipe Oliveira: Então, desde o processo de captação de leads, tudo para de acompanhamento de agendamentos, fechamentos, ticket médio, CAC, separado por funil e com as principais métricas que eu quero ver.
+
+00:01:54.446 --> 00:01:58.666
+Filipe Oliveira: Que antes tem que olhar o gerenciador, pegar mais uma planilha para olhar, ficar comparando dados.
+
+00:01:59.246 --> 00:02:00.346
+Filipe Oliveira: Então, ele está montando do lado de cá.
+
+00:02:00.810 --> 00:02:08.470
+Filipe Oliveira: Integrado a isso, eu estou melhorando agente que consegue analisar essas campanhas e, por enquanto, sugerir otimizações.
+
+00:02:08.690 --> 00:02:12.390
+Filipe Oliveira: Ele ainda não está fazendo diretamente no meta, o que é ideal no futuro.
+
+00:02:13.130 --> 00:02:20.270
+Filipe Oliveira: E, dentro desse mesmo sistema, tem campo de projeção, onde eu consigo projetar todo o cenário da aquisição.
+
+00:02:20.730 --> 00:02:22.950
+Filipe Oliveira: Eu peguei essa ideia do Riachão, trabalhando com ele.
+
+00:02:23.760 --> 00:02:25.780
+Filipe Oliveira: onde a gente consegue projetar aqui dentro tudo.
+
+00:02:26.000 --> 00:02:31.300
+Filipe Oliveira: Então, desde investimento de campanha até a parte de retorno financeiro e fechamento com base nas métricas.
+
+00:02:31.760 --> 00:02:37.520
+Filipe Oliveira: E as projeções servem como a base de análise para a gente, para saber se a campanha está indo bem ou não.
+
+00:02:38.720 --> 00:02:39.220
+Lucas Faria: Boa.
+
+00:02:39.900 --> 00:02:46.928
+Lucas Faria: Então, só para deixar claro assim, Falar isso, né?
+
+00:02:46.988 --> 00:02:57.968
+Lucas Faria: Então, o Filipão, por exemplo, todo mundo entendeu que ele tá construindo projeto que envolve APIs de tráfego, que seja Google e Meta, e também envolve dashboard, que seria CRM, essas coisas.
+
+00:02:58.428 --> 00:03:01.348
+Lucas Faria: Ele tá juntando tudo isso numa visualização de dados, tá?
+
+00:03:01.508 --> 00:03:04.208
+Lucas Faria: Então, pra todo mundo saber...
+
+00:03:04.208 --> 00:03:08.068
+Lucas Faria: Não sei se todo mundo escutou, mas isso aí...
+
+00:03:08.068 --> 00:03:12.948
+Lucas Faria: Como vocês já viram, Riechi e Filipe já conversaram, e é isso que precisa de acontecer.
+
+00:03:15.178 --> 00:03:29.178
+Lucas Faria: Inclusive, acho que todo mundo aqui tem interesse, ou quase todo mundo, não sei se vocês já viram, mas tem repositório que eu acabei encontrando, que se chama Social Flow.
+
+00:03:30.318 --> 00:03:36.898
+Lucas Faria: E é bem interessante para vocês, gestores de tráfego, e para quem trabalha ou quer ter contato com gestão de tráfego, porque?
+
+00:03:37.825 --> 00:03:51.525
+Lucas Faria: Esse é painel de controle para agências que você vai conseguir lidar com praticamente tudo dos endpoints do meta, etc.
+
+00:03:51.805 --> 00:03:53.185
+Lucas Faria: Então ele facilita bastante.
+
+00:03:53.434 --> 00:03:55.574
+Lucas Faria: Isso aí.
+
+00:03:55.974 --> 00:04:00.714
+Lucas Faria: Eu não usei, mas foi uma boa pessoa que me indicou.
+
+00:04:01.614 --> 00:04:09.654
+Lucas Faria: E aqui você consegue lidar com tudo, inclusive fazer isso que você está querendo, que é agir proativamente nas campanhas.
+
+00:04:10.254 --> 00:04:16.433
+Lucas Faria: Como falou aqui, lugar para fazer setup, execução diária, aprovar, reportes e handoffs.
+
+00:04:17.234 --> 00:04:18.794
+Lucas Faria: É interessante explorar depois.
+
+00:04:20.080 --> 00:04:22.220
+Lucas Faria: contribuindo nisso aí pra você.
+
+00:04:22.480 --> 00:04:29.140
+Filipe Oliveira: Eu até já integrei, mano, uma das skills que você tinha compartilhado da plataforma com o meu agente.
+
+00:04:30.520 --> 00:04:31.720
+Lucas Faria: Todo mundo aqui já usou skill?
+
+00:04:31.880 --> 00:04:34.880
+Lucas Faria: Você.
+
+00:04:38.660 --> 00:04:39.720
+Lucas Faria: já usou, Henrique, uma skill?
+
+00:04:46.894 --> 00:04:47.774
+Lucas Faria: Skill, skill?
+
+00:04:48.154 --> 00:04:50.534
+Henrique Lambert: Qualquer uma, assim que você fala.
+
+00:04:50.914 --> 00:04:54.114
+Lucas Faria: Qualquer skill que está na plataforma, você já instalou algum?
+
+00:04:54.354 --> 00:04:54.954
+Henrique Lambert: sim.
+
+00:04:55.254 --> 00:04:56.234
+Henrique Lambert: Já usei, sim.
+
+00:04:56.454 --> 00:05:00.014
+Henrique Lambert: Estou usando uma de front-end, design.
+
+00:05:00.714 --> 00:05:03.294
+Henrique Lambert: Para páginas de vendas, essas...
+
+00:05:03.294 --> 00:05:05.714
+Henrique Lambert: Design em geral, assim, serve...
+
+00:05:05.714 --> 00:05:06.634
+Henrique Lambert: Está funcionando bastante.
+
+00:05:07.094 --> 00:05:08.154
+Henrique Lambert: Inclusive, eu usei ontem.
+
+00:05:08.974 --> 00:05:09.574
+Lucas Faria: Boa.
+
+00:05:10.485 --> 00:05:12.445
+Lucas Faria: Inclusive, tem uma coisa que eu não passei pra vocês.
+
+00:05:13.185 --> 00:05:14.685
+Lucas Faria: São templates de páginas.
+
+00:05:15.305 --> 00:05:16.745
+Lucas Faria: Que a Ana tá conseguindo construir.
+
+00:05:17.205 --> 00:05:18.245
+Lucas Faria: Mostra essa página.
+
+00:05:18.925 --> 00:05:20.225
+Lucas Faria: Enquanto eu falo, ela vai mostrar.
+
+00:05:20.345 --> 00:05:24.185
+Lucas Faria: Ela tá conseguindo construir umas páginas que até eu tô ficando assustado.
+
+00:05:24.445 --> 00:05:27.185
+Lucas Faria: Com a belezura dessas páginas.
+
+00:05:27.405 --> 00:05:29.285
+Lucas Faria: Eu, assim, fiquei impressionado mesmo.
+
+00:05:30.265 --> 00:05:32.745
+Lucas Faria: Porque, não sei como...
+
+00:05:32.745 --> 00:05:34.125
+Lucas Faria: Não, eu quero a do ShopDoc.
+
+00:05:36.490 --> 00:05:37.770
+Lucas Faria: Vai mostrar aí.
+
+00:05:38.290 --> 00:05:43.330
+Lucas Faria: Mas, além de skills, tem negócio que vai desbloquear demais, Henrico.
+
+00:05:43.470 --> 00:05:48.070
+Lucas Faria: Não sei se você já tá usando o Hero UI, mas templates de páginas.
+
+00:05:48.950 --> 00:05:51.290
+Lucas Faria: Então, olha isso aí.
+
+00:05:55.010 --> 00:05:58.010
+Lucas Faria: Eu.
+
+00:06:00.970 --> 00:06:02.430
+Lucas Faria: fiquei impressionado com...
+
+00:06:02.562 --> 00:06:05.222
+Filipe Oliveira: Essa é uma das páginas que ela fez, né?
+
+00:06:05.562 --> 00:06:06.602
+Lucas Faria: É, mostra a outra aí.
+
+00:06:07.222 --> 00:06:08.622
+Filipe Oliveira: Olha, essa tá absurda, né?
+
+00:06:09.062 --> 00:06:10.862
+Lucas Faria: Quem diria, meus amigos?
+
+00:06:11.382 --> 00:06:11.962
+Lucas Faria: Quem diria?
+
+00:06:12.382 --> 00:06:12.482
+Victoria Amorim: Quem diria?
+
+00:06:12.662 --> 00:06:13.602
+Lucas Faria: Quem diria?
+
+00:06:13.602 --> 00:06:14.022
+Lucas Faria: Quem diria?
+
+00:06:15.442 --> 00:06:16.662
+Lucas Faria: Quem diria?
+
+00:06:16.842 --> 00:06:17.322
+Victoria Amorim: Quem diria?
+
+00:06:17.522 --> 00:06:18.022
+Victoria Amorim: Quem diria?
+
+00:06:19.242 --> 00:06:20.042
+Lucas Faria: Quem diria?
+
+00:06:20.042 --> 00:06:20.282
+Lucas Faria: Quem diria?
+
+00:06:20.382 --> 00:06:20.401
+Lucas Faria: Quem diria?
+
+00:06:20.402 --> 00:06:20.502
+Lucas Faria: Quem diria?
+
+00:06:20.782 --> 00:06:21.462
+Lucas Faria: Quem diria?
+
+00:06:22.042 --> 00:06:22.702
+Lucas Faria: Quem diria?
+
+00:06:23.322 --> 00:06:23.342
+Lucas Faria: Quem diria?
+
+00:06:23.342 --> 00:06:23.387
+Victoria Amorim: Quem diria?
+
+00:06:23.387 --> 00:06:23.422
+Lucas Faria: diria?
+
+00:06:23.422 --> 00:06:23.922
+Lucas Faria: Quem diria?
+
+00:06:24.762 --> 00:06:28.022
+Lucas Faria: Quem diria?
+
+00:06:28.802 --> 00:06:34.493
+Victoria Amorim: Quem diria Pode ser.
+
+00:06:35.953 --> 00:06:38.953
+Lucas Faria: É,
+
+00:06:46.293 --> 00:06:50.633
+Lucas Faria: está integrado com tudo, ela quis dizer, né?
+
+00:06:50.673 --> 00:06:54.133
+Lucas Faria: Mas isso foi com o template e com a skill.
+
+00:06:54.613 --> 00:06:56.733
+Lucas Faria: Porque a skill por si só, se.
+
+00:06:56.733 --> 00:06:59.373
+Lucas Faria: ela não tiver referência de template, pode.
+
+00:06:59.373 --> 00:07:01.693
+Lucas Faria: ser que deixe pouco a desejar.
+
+00:07:02.653 --> 00:07:08.233
+Lucas Faria: Mas eu vou passar esses templates para vocês que podem me cobrar de página.
+
+00:07:08.873 --> 00:07:10.793
+Lucas Faria: Muito bom mesmo.
+
+00:07:12.033 --> 00:07:12.933
+Lucas Faria: Mas perfeito.
+
+00:07:14.533 --> 00:07:19.293
+Lucas Faria: Então, só para terminar, vamos ler rapidão.
+
+00:07:21.173 --> 00:07:24.013
+Lucas Faria: O Filipe já falou, a Ana também, como vocês viram.
+
+00:07:28.590 --> 00:07:35.110
+gabriel riechi: Bom pessoal, eu tô com projeto bem parecido com o do Felipe em andamento.
+
+00:07:36.370 --> 00:07:40.330
+gabriel riechi: Lucas Farid, consegui duas pessoas para implementar teste.
+
+00:07:41.570 --> 00:07:41.950
+Lucas Faria: Pagantes?
+
+00:07:42.350 --> 00:07:43.130
+gabriel riechi: Pagantes.
+
+00:07:43.410 --> 00:07:45.770
+gabriel riechi: Pagantes, pagantes.
+
+00:07:46.410 --> 00:07:50.590
+gabriel riechi: valor simbólico, valor simbólico, porém pessoas pagantes.
+
+00:07:51.338 --> 00:07:52.998
+gabriel riechi: pra desenvolver isso.
+
+00:07:53.678 --> 00:08:05.078
+gabriel riechi: E em paralelo, eu vi que eu ia precisar de mais coisas pra entregar pra essas pessoas, tipo, mais braço pra entregar de fato o que elas precisavam.
+
+00:08:05.838 --> 00:08:28.290
+gabriel riechi: E eu tô trabalhando num projeto paralelo aqui, onde eu estou usando o VS Code, o terminal ali para criar alguns agentes, colocar algumas skills, colocar alguns repositórios, isso ainda para mim está sendo desafio de entendimento ali, mas eu quero colocar isso à frente de algo para me ajudar a operar esses outros projetos.
+
+00:08:28.690 --> 00:08:38.315
+gabriel riechi: Mas, cara, o insight que você me deu de fazer o Loom, gravar e mandar, eu fiz Mais porco ainda, tá?
+
+00:08:38.355 --> 00:08:42.415
+gabriel riechi: Eu filmei pela tela do meu telefone, eu filmei assim, tipo, mostrando minha mão, ó.
+
+00:08:42.615 --> 00:08:44.055
+gabriel riechi: O negócio funciona assim, assim.
+
+00:08:44.295 --> 00:08:46.055
+gabriel riechi: E arrumei dois usuários pagantes.
+
+00:08:46.675 --> 00:08:50.795
+Lucas Faria: É bom porque você está sendo pago para aprender.
+
+00:08:51.075 --> 00:08:52.475
+Lucas Faria: Pelo menos isso é interessante.
+
+00:08:53.855 --> 00:08:55.255
+gabriel riechi: E já vou fazer o upgrade de plano.
+
+00:08:55.775 --> 00:08:56.315
+Lucas Faria: Aí sim.
+
+00:08:57.575 --> 00:08:58.955
+Lucas Faria: Muito bom, muito bom.
+
+00:09:00.755 --> 00:09:01.335
+Lucas Faria: Boa.
+
+00:09:02.175 --> 00:09:03.215
+Lucas Faria: Mas é ótimo.
+
+00:09:03.435 --> 00:09:06.515
+Lucas Faria: E é o primeiro depoimento de alguém que está vendendo o seu curso.
+
+00:09:08.068 --> 00:09:08.948
+Lucas Faria: É, é verdade.
+
+00:09:09.228 --> 00:09:11.408
+Lucas Faria: Muito bom.
+
+00:09:12.148 --> 00:09:16.408
+Lucas Faria: Aí, só pra terminar, gente, rapidão, que agora vamos começar.
+
+00:09:17.348 --> 00:09:21.548
+Lucas Faria: Trinta segundos só pra falar o projeto que estão fazendo.
+
+00:09:24.088 --> 00:09:25.648
+Lucas Faria: Pode ir.
+
+00:09:26.108 --> 00:09:28.208
+Lucas Faria: Bom, vou falar rapidão então aqui.
+
+00:09:28.968 --> 00:09:31.788
+Victoria Amorim: Eu sigo na parte do ClickUp, tô fazendo esse dashboard.
+
+00:09:32.528 --> 00:09:50.890
+Victoria Amorim: Então, como o ClickUp, quem aqui utiliza, sabe que tem muitas automações e pontuações direto de lá, Tanto, pegando muita coisa de lá para que eu consiga mexer com o ClickUp direto do meu dashboard, para onde eu consigo ter mais informações, mais direcionamentos, abrir tarefa, direcionar comentário, fazer mudanças sem precisar abrir o ClickUp direto.
+
+00:09:51.250 --> 00:09:52.970
+Victoria Amorim: Então, eu sigo nesse projeto.
+
+00:09:54.570 --> 00:09:55.370
+Lucas Faria: Boa.
+
+00:09:57.270 --> 00:09:59.890
+Lucas Faria: Boa.
+
+00:10:00.465 --> 00:10:07.625
+Henrique Lambert: Acho que o projeto que eu tô gastando mais energia agora também é, bom, basicamente fazer o assistente aí do Faria, assim.
+
+00:10:08.245 --> 00:10:14.925
+Henrique Lambert: Só que focado para suporte de atendimento a dúvidas, né, de cliente.
+
+00:10:15.005 --> 00:10:24.365
+Henrique Lambert: A gente tem suporte com bastante pessoas me perguntando coisas diariamente e eu tava pensando em aplicar isso para o nosso projeto aqui também.
+
+00:10:26.145 --> 00:10:27.785
+Lucas Faria: Boa, boa.
+
+00:10:29.220 --> 00:10:29.560
+Henrique Lambert: Isso aí.
+
+00:10:30.200 --> 00:10:30.860
+Lucas Faria: Muito bom.
+
+00:10:31.680 --> 00:10:34.040
+Lucas Faria: E agora só falta...
+
+00:10:34.040 --> 00:10:36.880
+Lucas Faria: Paulex, Larissa, Lennon.
+
+00:10:37.980 --> 00:10:38.720
+Lucas Faria: Boa.
+
+00:10:39.420 --> 00:10:40.260
+Lucas Faria: Posso puxar aqui.
+
+00:10:41.240 --> 00:10:43.140
+Lucas Faria: Bom, primeiro, boa tarde, pessoal.
+
+00:10:43.200 --> 00:10:43.860
+Lucas Faria: Cheguei pouquinho atrás.
+
+00:10:44.000 --> 00:10:45.700
+Lucas Faria: Estava dando uma agenda aqui.
+
+00:10:45.980 --> 00:10:46.900
+Lucas Faria: Não desistiu que eu descalço.
+
+00:10:47.460 --> 00:10:47.800
+Lucas Faria: Mas boa.
+
+00:10:48.540 --> 00:10:50.460
+Lucas Faria: Do meu lado aqui tem várias coisas rodando.
+
+00:10:50.840 --> 00:10:52.800
+Lucas Faria: Então, várias pequenas coisas que a gente está fazendo.
+
+00:10:52.900 --> 00:10:56.820
+Lucas Faria: Tipo, uma central ali de conformidade de dados para...
+
+00:10:57.672 --> 00:11:07.752
+Lucas Faria: pra GrowDock que a gente montou, uma pegada bem startup assim mesmo, aquela ferramenta de controle lá interno, mas o meu foco mesmo é uma ferramenta.
+
+00:11:07.752 --> 00:11:08.392
+Filipe Oliveira: que a gente fez aqui que eu.
+
+00:11:08.392 --> 00:11:11.672
+Lucas Faria: tô chamando de Fio, que inclusive a identidade visual dela foi criada pelo Claude também.
+
+00:11:12.555 --> 00:11:16.395
+Lucas Faria: que é basicamente uma ferramenta para gestão de dados.
+
+00:11:16.855 --> 00:11:26.075
+Lucas Faria: Todo tipo de produto costuma ter que tratar com muita NPS, muita pesquisa de usuário, muita qualitativa e quantitativa que o dado fica perdido.
+
+00:11:26.555 --> 00:11:34.455
+Lucas Faria: E hoje existe uma empresa só que faz isso bem no mercado, que é o Dovetail, que teve rodado de investimento de 63 milhões de dólares, eu acho, em 2022, uma coisa assim.
+
+00:11:35.421 --> 00:11:39.181
+Lucas Faria: E eu queria fazer uma coisa parecida, só que voltada aqui pro nosso mercado brasileiro, né?
+
+00:11:39.321 --> 00:11:45.261
+Lucas Faria: E aí, enfim, tô avançando nela ali, com pequenas pausas pra esses pequenos projetos que a gente tá tendo que fazer na Growdoc aqui.
+
+00:11:45.721 --> 00:11:50.321
+Lucas Faria: Deixa eu ver, deixar visual, como é que ficou, porque eu fiz a minha e o Claude também.
+
+00:11:50.421 --> 00:11:53.181
+Lucas Faria: Enquanto isso, Larissa já pode falar.
+
+00:11:54.321 --> 00:11:55.881
+Lucas Faria: Vou abrir aqui.
+
+00:11:56.061 --> 00:12:00.001
+Victoria Amorim: O meu foi baseado numa necessidade minha.
+
+00:12:00.852 --> 00:12:04.152
+Victoria Amorim: Eu queria algo para ajudar mais que tem TDAH.
+
+00:12:04.852 --> 00:12:07.812
+Victoria Amorim: Então, começou...
+
+00:12:07.812 --> 00:12:15.712
+Victoria Amorim: Eu queria começar com milhões de funcionalidades e o Lucas me fez fazer o tal do MBP.
+
+00:12:16.512 --> 00:12:19.052
+Victoria Amorim: Então, começou bem simples.
+
+00:12:19.472 --> 00:12:22.892
+Victoria Amorim: Cada dia e a tarefa a pessoa punha.
+
+00:12:23.012 --> 00:12:26.952
+Victoria Amorim: E aí eu pus para testar com outras mães com TDAH.
+
+00:12:28.375 --> 00:12:30.975
+Victoria Amorim: E aí foi crescendo, cada hora uma funcionalidade.
+
+00:12:31.055 --> 00:12:32.475
+Victoria Amorim: Agora eu acho que fechei.
+
+00:12:33.155 --> 00:12:33.715
+Victoria Amorim: Tá quase.
+
+00:12:34.115 --> 00:12:39.194
+Victoria Amorim: Falta só sincronizar o desktop com o celular.
+
+00:12:40.335 --> 00:12:40.815
+Lucas Faria: Boa.
+
+00:12:41.435 --> 00:12:42.855
+Lucas Faria: Muito bom.
+
+00:12:43.535 --> 00:12:44.035
+Lucas Faria: Muito bom.
+
+00:12:46.015 --> 00:12:51.234
+Lucas Faria: Só mostrar a identidade rapidinho aqui, só pra...
+
+00:12:51.234 --> 00:12:52.655
+Lucas Faria: Isso, inclusive, é legal.
+
+00:12:52.815 --> 00:12:55.315
+Lucas Faria: Você tem algum estilo de identidade visual?
+
+00:12:55.815 --> 00:12:57.214
+Lucas Faria: Tem sim, tem sim.
+
+00:12:58.277 --> 00:13:02.896
+Lucas Faria: Boa, eu acabo que nem usei o Claude, eu expliquei pra ele o conceito e ele criou aqui, né?
+
+00:13:04.137 --> 00:13:06.757
+Lucas Faria: Ele tratou aqui da marca, ele criou.
+
+00:13:06.757 --> 00:13:07.897
+Lucas Faria: mesmo uma apresentação, né?
+
+00:13:07.977 --> 00:13:11.377
+Lucas Faria: Tipo, design de marca provavelmente me cobraria uns R$10.000 pra fazer isso aqui.
+
+00:13:11.817 --> 00:13:12.597
+Lucas Faria: É, com certeza.
+
+00:13:12.657 --> 00:13:22.057
+Lucas Faria: Inclusive, você poderia criar uma skill, baseado nessa sessão que você teve, criar uma skill para geração de identidade visual.
+
+00:13:22.077 --> 00:13:22.857
+Lucas Faria: Identidade visual.
+
+00:13:24.315 --> 00:13:29.952
+Lucas Faria: Então a sessão que você usou dentro do Claude Code para gerar essa...
+
+00:13:29.952 --> 00:13:35.272
+Lucas Faria: identidade visual, você com certeza interagiu várias vezes com ela e com certeza você vai.
+
+00:13:35.272 --> 00:13:36.372
+Lucas Faria: querer usá-la de novo.
+
+00:13:36.552 --> 00:13:37.532
+Lucas Faria: Então, use uma skill.
+
+00:13:38.412 --> 00:13:39.772
+Lucas Faria: É a skill de criar skills.
+
+00:13:40.212 --> 00:13:41.272
+Lucas Faria: A skill de criar skills.
+
+00:13:41.612 --> 00:13:42.032
+Lucas Faria: Boa aqui.
+
+00:13:42.552 --> 00:13:45.072
+Lucas Faria: E o mais legal é que ele não tem nenhum API de gerar imagem.
+
+00:13:45.172 --> 00:13:50.512
+Lucas Faria: Ele faz tudo codado ali e depois ele exporta uma SVG que eu trouxe uns pequenos ajustes aqui, né?
+
+00:13:50.652 --> 00:13:53.732
+Lucas Faria: Não criei uma pra SVG ficar bom, mas tava pronta aí.
+
+00:13:53.932 --> 00:13:55.912
+Lucas Faria: Então, tipo, muito massa mesmo.
+
+00:13:56.361 --> 00:13:57.801
+Lucas Faria: Oh, isso aí é muito legal.
+
+00:13:57.941 --> 00:13:58.521
+Lucas Faria: O Lucas N.
+
+00:13:58.561 --> 00:14:01.021
+Lucas Faria: me ensinou a usar a API do Gemini também.
+
+00:14:02.061 --> 00:14:02.541
+Lucas Faria: Que isso?
+
+00:14:03.241 --> 00:14:05.241
+Lucas Faria: Ficou seu dissulto, assim.
+
+00:14:05.861 --> 00:14:06.321
+Lucas Faria: Isso, sabe?
+
+00:14:06.621 --> 00:14:07.821
+Lucas Faria: Você vai ver também isso.
+
+00:14:08.241 --> 00:14:10.861
+Lucas Faria: É outro game changer.
+
+00:14:11.241 --> 00:14:13.081
+Lucas Faria: É.
+
+00:14:13.601 --> 00:14:15.041
+Lucas Faria: Cobra aqui de novo, pessoal.
+
+00:14:15.521 --> 00:14:17.161
+Lucas Faria: Entra que agora nós vamos começar a aula.
+
+00:14:17.601 --> 00:14:18.221
+Lucas Faria: De fato.
+
+00:14:19.001 --> 00:14:21.161
+Lucas Faria: Então, idemo.

@@ -1,0 +1,52 @@
+# Cores do design system
+
+Escopo: `assets/brand/tokens.css` e `styles.css`. Assets e logos de terceiros foram excluídos.
+
+## Tokens canônicos
+
+| Papel | Token | Hex |
+|---|---|---|
+| Background | `--immersao-bg` | `#020812` |
+| Surface | `--immersao-surface` | `#071421` |
+| Surface raised | `--immersao-surface-raised` | `#0B1A29` |
+| Gold | `--immersao-gold` | `#EFB94F` |
+| Gold deep | `--immersao-gold-deep` | `#CD8F27` |
+| Cream | `--immersao-cream` | `#F4EDE3` |
+| Muted | `--immersao-muted` | `#9AABBD` |
+| Cyan | `--immersao-cyan` | `#61D8CE` |
+
+Observação: `--immersao-border` usa `rgba(239, 185, 79, 0.3)`, portanto não é um valor hash.
+
+## Inventário completo de hexadecimais (215 únicos)
+
+Inclui tokens e valores locais usados diretamente no CSS.
+
+```text
+#000  #01050A  #02070D  #020812  #020813  #020914  #020A14  #030A14
+#030B15  #030B16  #030C17  #030D19  #04101D  #04101E  #05080C  #05101D
+#05111E  #06111E  #061321  #07111C  #071421  #071525  #071A27  #080F19
+#081525  #0A1D2E  #0B1A29  #101923  #102131  #111  #11100D  #162333
+#162433  #172838  #17283A  #243341  #3E566A  #53BFE0  #5D7488  #5E7184
+#5F7D8E  #603207  #60768A  #617589  #61778A  #61D8CE  #62798D  #63778A
+#657B8F  #65DDD2  #688094  #6D8295  #6E3B08  #6F8396  #6F879C  #70869A
+#71869A  #71879A  #71889B  #72C9C3  #73899D  #748A9D  #75DED4  #768DA1
+#778A9E  #788C9F  #7890A5  #78D8CF  #7CE9DF  #7E93A5  #7F93A6  #7F96A9
+#8094A7  #8095A8  #8096AA  #8196AA  #8294A7  #8295A8  #8297AA  #8298AC
+#879DB2  #899CAF  #8BA0B4  #8DA1B5  #8DA2B5  #8F4C0A  #8F9FB2  #8FA2B5
+#8FA4B7  #8FA4B8  #91A2B3  #91A3B4  #91A5B7  #91A6BA  #91A9BC  #93D4CF
+#95A7B7  #95A8BB  #9AABBB  #9AABBD  #9B5907  #9BAEBE  #9DADBD  #9EAFC0
+#9EB0C0  #9EB0C1  #9FB0BF  #A5F2EB  #A66312  #A9B7C5  #A9BAC8  #A9BACB
+#AAB9C8  #AEBAC5  #AEBDCB  #AEBDCC  #AEBFCD  #AFBDCA  #AFBECD  #AFBFCD
+#B28A45  #B5C4D2  #B68B3C  #B88D3F  #B8914C  #B8C4D0  #B8C5D2  #B8C8D6
+#B97010  #B9924B  #B9C7D3  #BAC6D1  #BDC9D5  #BFD0DF  #C0CEDA  #C1CCD7
+#C3CED9  #C5D0DC  #C7A75F  #C88116  #C9D3DD  #CD8F27  #D0A34E  #D0DBE4
+#D18418  #D1A34A  #D29E3B  #D2A34B  #D3A94F  #D4A347  #D4E0EA  #D58416
+#D5A447  #D5B46C  #D6AB55  #D6AD5A  #D6E0E9  #D7A94C  #D7E0E8  #D7E2EB
+#D88C20  #D8A846  #D8AA51  #D8B466  #D99A32  #D9E0E5  #D9E1E8  #D9E2E8
+#DC8F32  #DDB15B  #DFE6EB  #E4A23E  #E5A43A  #E5AA3F  #E6E9EB  #E7B34D
+#E7E1D7  #E8EDF2  #E9E5DE  #EDBD62  #EEB64F  #EFB94F  #F0E9DE  #F1DFB9
+#F1ECE3  #F4BD4F  #F4C15F  #F4EDE3  #F5BD4D  #F5C668  #F5D48C  #F8CB70
+#F8D274  #FF9288  #FFC95B  #FFD36B  #FFD36D  #FFD36F  #FFD46F  #FFE09A
+#FFE0A0  #FFE2A1  #FFE3A0  #FFE4A0  #FFE5A3  #FFF0BD  #FFF0C3  #FFF0C4
+#FFF1C2  #FFF2BD  #FFF2C7  #FFF3CB  #FFF5D2  #FFFBE8  #FFFDF0
+```

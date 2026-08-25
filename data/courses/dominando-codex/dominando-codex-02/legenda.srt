@@ -1,0 +1,1239 @@
+1
+00:00:00,360 --> 00:00:08,619
+Vamos para a prática então, você que está se familiarizando agora com o Codex, eu só quero reforçar que esse curso é extremamente prático.
+
+2
+00:00:08,980 --> 00:00:19,320
+Então com o que você ver aqui, você já pode e deve abrir o Codex, já começar a usar, a ver os botões que existem, quais botões que existem, como é que funciona.
+
+3
+00:00:20,039 --> 00:00:26,760
+Tudo isso que eu estou mostrando aqui, é claro, vai ser um guia, mas eu quero e te incentivo que você use e abuse.
+
+4
+00:00:26,760 --> 00:00:34,219
+Por mais que eu não tenha falado aqui ainda sobre um tema, vá e teste dentro da aplicação.
+
+5
+00:00:34,679 --> 00:00:37,659
+Explore os plugins, crie um projeto, pode ser do seu jeito.
+
+6
+00:00:38,000 --> 00:00:43,840
+Você vai ver que a melhor forma de você conseguir melhorar no uso do Codex é se familiarizando com essa interface,
+
+7
+00:00:43,979 --> 00:00:49,560
+como ele funciona, como você vai trabalhar com as janelas de código, com o próprio chat.
+
+8
+00:00:50,039 --> 00:00:55,479
+E aqui a gente vai falar, como estamos bem no comecinho, sobre os arquivos, seus projetos,
+
+9
+00:00:55,479 --> 00:00:57,740
+onde o seu projeto vai trabalhar, tá bom?
+
+10
+00:00:58,119 --> 00:01:01,479
+E a gente vai falar sobre o plan mode, sobre o side chat,
+
+11
+00:01:02,020 --> 00:01:04,560
+sobre esse arquivo aqui que é bem importante, .env,
+
+12
+00:01:04,879 --> 00:01:07,159
+e vamos falar sobre permissões também, tá bom?
+
+13
+00:01:07,500 --> 00:01:09,760
+Então, vamos que vamos.
+
+14
+00:01:10,000 --> 00:01:15,980
+Primeiro ponto, tenha a noção de que como o Codex está dentro do seu computador,
+
+15
+00:01:16,579 --> 00:01:19,219
+ele tem acesso total ao seu computador.
+
+16
+00:01:19,739 --> 00:01:23,439
+Então ele pode ler, ele pode criar, ele pode editar, ele pode deletar,
+
+17
+00:01:23,439 --> 00:01:28,579
+Vou repetir, ele pode deletar qualquer coisa no seu computador.
+
+18
+00:01:29,299 --> 00:01:34,140
+Na primeira semana pode parecer mágico, na segunda, às vezes, sem método, sem você ter um método,
+
+19
+00:01:34,260 --> 00:01:37,319
+sem você pensar no que você está fazendo, vai virar uma bagunça.
+
+20
+00:01:37,459 --> 00:01:44,159
+Você vai ver vários arquivos perdidos, não vai saber o que é o que, sem padrão, sem uma hierarquia, sem organização.
+
+21
+00:01:44,260 --> 00:01:51,439
+E se você não preocupar com organização neste momento aqui, meu querido, você vai entrar igual dívida.
+
+22
+00:01:51,439 --> 00:01:54,219
+sabe, dívida que você tem e cada mês vai aumentando
+
+23
+00:01:54,219 --> 00:01:56,459
+e vai aumentando e muito vai ser isso
+
+24
+00:01:56,459 --> 00:01:58,420
+então eu te peço, pelo amor de Deus
+
+25
+00:01:58,420 --> 00:01:59,640
+sim, experimente
+
+26
+00:01:59,640 --> 00:02:02,359
+mas experimente com organização
+
+27
+00:02:02,359 --> 00:02:04,159
+e a gente vai falar a primeira coisa aqui
+
+28
+00:02:04,159 --> 00:02:06,400
+eu sugiro fortemente
+
+29
+00:02:06,400 --> 00:02:08,159
+que você tenha uma pasta
+
+30
+00:02:08,159 --> 00:02:10,240
+dos seus projetos
+
+31
+00:02:10,240 --> 00:02:12,060
+tá bom? como assim Lucas?
+
+32
+00:02:12,319 --> 00:02:13,560
+dentro do seu computador
+
+33
+00:02:13,560 --> 00:02:14,699
+a gente tem
+
+34
+00:02:14,699 --> 00:02:18,080
+os projetos e eu sugiro que você tenha
+
+35
+00:02:18,080 --> 00:02:20,039
+uma pasta dentro do seu computador, como você está vendo aqui
+
+36
+00:02:20,039 --> 00:02:22,520
+Users, lfari, Projects
+
+37
+00:02:22,520 --> 00:02:24,479
+Tudo está dentro de Projects, olha só
+
+38
+00:02:24,479 --> 00:02:26,900
+Vou mostrar o que isso significa
+
+39
+00:02:26,900 --> 00:02:28,639
+Tá bom? Então, vamos lá
+
+40
+00:02:28,639 --> 00:02:30,840
+Eu abri o Finder aqui
+
+41
+00:02:30,840 --> 00:02:31,780
+Só para você ver
+
+42
+00:02:31,780 --> 00:02:33,819
+E o que isso significa?
+
+43
+00:02:34,259 --> 00:02:36,900
+Significa que no meu MacBook, isso aqui é no meu MacBook local
+
+44
+00:02:36,900 --> 00:02:38,520
+Tá bom? Toma cuidado
+
+45
+00:02:38,520 --> 00:02:40,539
+Para não deixar as coisas
+
+46
+00:02:40,539 --> 00:02:41,560
+Na nuvem
+
+47
+00:02:41,560 --> 00:02:43,939
+Para quem usa, por exemplo, o Drive
+
+48
+00:02:43,939 --> 00:02:46,719
+Dentro do Windows ou do Mac
+
+49
+00:02:46,719 --> 00:02:48,620
+E está tudo conectado com o Drive
+
+50
+00:02:48,620 --> 00:02:57,020
+Da mesma forma, quem usa iCloud e tem os documentos e tudo sincronizado com iCloud, toma cuidado.
+
+51
+00:02:57,500 --> 00:03:01,759
+Eu sugiro que você utilize aqui o seu próprio disco local mesmo, tá bom?
+
+52
+00:03:01,800 --> 00:03:02,699
+Seu disco local.
+
+53
+00:03:03,419 --> 00:03:04,460
+Como você vai achar isso?
+
+54
+00:03:04,740 --> 00:03:11,240
+Simplesmente, Macintosh ou Windows ou HD, seria a unidade de disco, tá?
+
+55
+00:03:11,819 --> 00:03:16,479
+Usuários, seu usuário, e aí temos aqui tudo que está dentro do seu usuário.
+
+56
+00:03:16,479 --> 00:03:19,300
+Para você entender, o meu Projects está aqui.
+
+57
+00:03:20,360 --> 00:03:24,900
+Se eu clicar, eu tenho todos os meus projetos.
+
+58
+00:03:25,099 --> 00:03:28,080
+Vocês conseguem ver, por exemplo, vários projetos estão aqui.
+
+59
+00:03:28,599 --> 00:03:33,759
+E quando eu abro uma pasta para trabalhar, vou abrir nesse projeto aqui, Hyperframes.
+
+60
+00:03:35,199 --> 00:03:38,280
+É um projeto que tem seus arquivos e suas pastas.
+
+61
+00:03:38,439 --> 00:03:42,199
+Então, dentro disso aqui, eu tenho tudo do Hyperframes.
+
+62
+00:03:42,979 --> 00:03:44,159
+Até aí, tudo bem?
+
+63
+00:03:44,159 --> 00:03:49,060
+Da mesma forma que eu tenho o realtime translation, que é o que a gente estava vendo lá atrás.
+
+64
+00:03:49,639 --> 00:03:52,080
+E aqui a gente tem as mesmas coisas.
+
+65
+00:03:52,400 --> 00:04:08,431
+Ent a gente tem os arquivos e as pastas do pr projeto Tudo bem Assim toda vez que voc estiver no Codex suponhamos vou abrir um novo chat eu vou poder escolher aqui qual o projeto que o trabalho e a
+
+66
+00:04:08,431 --> 00:04:13,830
+você vai sempre trabalhar dentro de um escopo tá é quando você escolhe aqui
+
+67
+00:04:13,830 --> 00:04:23,610
+obviamente ok isso seria nosso projeto e aí vamos seguir com isso né é
+
+68
+00:04:23,610 --> 00:04:25,930
+É literalmente uma pasta no seu computador com um nome bonito.
+
+69
+00:04:27,050 --> 00:04:27,610
+E é aqui.
+
+70
+00:04:27,870 --> 00:04:28,350
+E a gente vai ver.
+
+71
+00:04:28,911 --> 00:04:32,250
+Tudo que a gente criar dentro desse projeto aqui vai cair dentro da pasta dele.
+
+72
+00:04:32,971 --> 00:04:36,591
+Então você vai conseguir encontrar e saber onde você está construindo suas coisas.
+
+73
+00:04:36,651 --> 00:04:37,250
+Isso é bem importante.
+
+74
+00:04:38,430 --> 00:04:39,331
+E vamos seguir.
+
+75
+00:04:41,610 --> 00:04:44,471
+Ah, Lucas, mas eu quero ter uma coisa super rápida.
+
+76
+00:04:44,610 --> 00:04:46,591
+Como se fosse um pequeno chat no chat de PT.
+
+77
+00:04:47,430 --> 00:04:48,690
+Uma tarefa rápida.
+
+78
+00:04:49,230 --> 00:04:50,110
+Um teste.
+
+79
+00:04:50,771 --> 00:04:53,591
+Ah, eu quero testar uma skill que me passaram da internet.
+
+80
+00:04:53,610 --> 00:04:57,951
+Muito simples, a gente vai trabalhar com um chat aqui do lado da UI
+
+81
+00:04:57,951 --> 00:05:02,550
+Então você vai conseguir vir aqui, abrir um side chat
+
+82
+00:05:02,550 --> 00:05:06,471
+Olha o que acontece, ele abre um chat, como se fosse ChatGPT mesmo
+
+83
+00:05:06,471 --> 00:05:09,550
+E aí você consegue fazer uma pergunta rápida, fazer um teste
+
+84
+00:05:09,550 --> 00:05:11,490
+Side chat
+
+85
+00:05:11,490 --> 00:05:15,951
+E claro, dá para você simplesmente vir aqui em um novo chat
+
+86
+00:05:15,951 --> 00:05:20,651
+Tira aqui, não colocar em nenhum projeto, ou seja, você está trabalhando sem estar dentro de uma pasta
+
+87
+00:05:20,651 --> 00:05:23,591
+E faz uma pergunta, mas eu, o que eu faço?
+
+88
+00:05:23,610 --> 00:05:26,670
+A gente estava dentro aqui do Hyperframes, por exemplo.
+
+89
+00:05:27,091 --> 00:05:33,451
+Eu tenho aqui abrir um side chat e faço uma pergunta rápida.
+
+90
+00:05:34,011 --> 00:05:37,930
+Isso aí é super simples para você já tirar essa dúvida.
+
+91
+00:05:38,490 --> 00:05:41,250
+E aí, quando você vai ter um trabalho recorrente, suponhamos,
+
+92
+00:05:41,471 --> 00:05:43,891
+eu quero ter realmente um projeto, o que significa um projeto?
+
+93
+00:05:44,170 --> 00:05:46,990
+É uma coisa que você vai usar várias vezes, que vai ter um raciocínio lá por dentro.
+
+94
+00:05:47,610 --> 00:05:51,490
+Por exemplo, é uma análise recorrente de uma planilha que vai construir um dashboard.
+
+95
+00:05:51,490 --> 00:05:52,350
+É um projeto.
+
+96
+00:05:52,651 --> 00:05:53,951
+Você quer construir um próprio dashboard?
+
+97
+00:05:54,091 --> 00:05:54,550
+É um projeto.
+
+98
+00:05:54,911 --> 00:05:59,490
+Você quer construir uma landing page ou um site todo com todo um raciocínio,
+
+99
+00:05:59,550 --> 00:06:01,630
+com toda uma marca, identidade visual?
+
+100
+00:06:01,831 --> 00:06:02,411
+É um projeto.
+
+101
+00:06:02,771 --> 00:06:05,831
+Então, sempre trabalhe em projetos.
+
+102
+00:06:06,391 --> 00:06:10,370
+E quem, se você já é aluno, já está dentro da comunidade Builders,
+
+103
+00:06:10,471 --> 00:06:13,230
+você sabe que todo projeto vai estar conectado com o quê?
+
+104
+00:06:13,971 --> 00:06:14,511
+Com o GitHub.
+
+105
+00:06:14,810 --> 00:06:16,130
+Um projeto é um repositório.
+
+106
+00:06:16,591 --> 00:06:19,110
+Isso aí vai salvar o seu trabalho.
+
+107
+00:06:19,110 --> 00:06:22,291
+É muito importante que você tenha isso aí conectado.
+
+108
+00:06:22,951 --> 00:06:24,250
+Então, só um exemplo.
+
+109
+00:06:25,190 --> 00:06:29,011
+Acabei de dar um exemplo de planilha, eu posso analisar a nota fiscal também.
+
+110
+00:06:29,211 --> 00:06:37,050
+Ou o seu exportar, você pode exportar o seu balanço, suponhamos, o seu extrato do banco.
+
+111
+00:06:37,350 --> 00:06:45,370
+Você consegue ter essas planilhas, ou OFX, que é o formato, você está no Nubank ou no Inter, você exporta o seu extrato.
+
+112
+00:06:45,370 --> 00:06:48,471
+você pode colocar todas essas notas fiscais
+
+113
+00:06:48,471 --> 00:06:50,050
+dentro do seu downloads
+
+114
+00:06:50,050 --> 00:06:52,190
+e aí ele vai, por exemplo
+
+115
+00:06:52,190 --> 00:06:55,151
+conseguir criar um projeto
+
+116
+00:06:55,151 --> 00:06:56,291
+que seria uma pasta
+
+117
+00:06:56,291 --> 00:06:58,271
+organizar essas planilhas
+
+118
+00:06:58,271 --> 00:07:01,771
+ou esses arquivos que você tem
+
+119
+00:07:01,771 --> 00:07:02,891
+dentro da sua pasta
+
+120
+00:07:02,891 --> 00:07:04,831
+e vai conseguir criar, por exemplo, uma planilha
+
+121
+00:07:04,831 --> 00:07:06,471
+mostrando o gasto total que você teve
+
+122
+00:07:06,471 --> 00:07:09,550
+as categorias, as tendências dentro de cada mês
+
+123
+00:07:09,550 --> 00:07:11,771
+e aí você vai abrir no seu computador
+
+124
+00:07:11,771 --> 00:07:13,651
+essa planilha e vai funcionar perfeitamente
+
+125
+00:07:13,651 --> 00:07:17,091
+E aí a gente tem três coisinhas que são importantes.
+
+126
+00:07:17,391 --> 00:07:21,730
+Além dos projetos, tem três funcionalidades que eu quero te falar.
+
+127
+00:07:23,591 --> 00:07:26,250
+É a fundação de qualquer código que você trabalhar.
+
+128
+00:07:27,831 --> 00:07:31,651
+Tem três coisas que eu quero muito que você não se esqueça.
+
+129
+00:07:32,630 --> 00:07:36,430
+A primeira, o plan mode.
+
+130
+00:07:37,190 --> 00:07:38,070
+O que é o plan mode?
+
+131
+00:07:38,370 --> 00:07:41,730
+É a capacidade de entrar e criar um plano dentro do próprio Codex.
+
+132
+00:07:41,730 --> 00:07:47,670
+A gente vai trabalhar com Skills, mas eu quero que você saiba que ele também tem o PlanMode.
+
+133
+00:07:47,831 --> 00:07:50,490
+E sempre que você colocar o PlanMode, ele vai aparecer assim.
+
+134
+00:07:51,490 --> 00:08:07,281
+S para dar um exemplo para voc no come eu perguntei para ele se ele tinha acesso a esses dois arquivos que eu vou apresentar para voc E depois eu pedi para ele criar um arquivo de Agents no modo de planejamento
+
+135
+00:08:07,422 --> 00:08:08,561
+Então ele te apresenta um plano.
+
+136
+00:08:09,221 --> 00:08:10,721
+Se você tem uma ideia de fazer uma coisa,
+
+137
+00:08:10,802 --> 00:08:12,581
+você não vai sair simplesmente fazendo ela.
+
+138
+00:08:13,141 --> 00:08:15,901
+Você vai selecionar o Plan Mode aqui
+
+139
+00:08:15,901 --> 00:08:19,401
+e vai passar para ele qual é a sua ideia,
+
+140
+00:08:19,401 --> 00:08:22,061
+porque ele vai criar um plano estruturado com resumo,
+
+141
+00:08:22,501 --> 00:08:23,982
+qual é a mudança principal no código,
+
+142
+00:08:24,382 --> 00:08:25,701
+qual é o teste que ele precisa fazer,
+
+143
+00:08:25,701 --> 00:08:29,802
+quais são as suposições, as assumptions que ele está fazendo.
+
+144
+00:08:30,661 --> 00:08:33,581
+E eu posso simplesmente, depois disso, eu vou aceitar ou não esse plano.
+
+145
+00:08:34,062 --> 00:08:36,601
+E é muito bom, porque você construindo um projeto, por exemplo,
+
+146
+00:08:36,942 --> 00:08:39,402
+igual a gente falou, de analisar o seu extrato bancário.
+
+147
+00:08:39,922 --> 00:08:43,802
+Cara, é muito importante que ele crie um plano de como ele vai fazer tudo isso.
+
+148
+00:08:44,302 --> 00:08:45,081
+Qual é o primeiro passo?
+
+149
+00:08:45,121 --> 00:08:48,361
+Ele precisa analisar os extratos para ver se eles têm um padrão.
+
+150
+00:08:48,721 --> 00:08:54,121
+Depois, criando o padrão, mapear como ele vai criar justamente o fluxo de processamento.
+
+151
+00:08:54,121 --> 00:08:56,221
+Depois o que ele vai mostrar pra você
+
+152
+00:08:56,221 --> 00:08:58,341
+O que você quer que seja visto
+
+153
+00:08:58,341 --> 00:09:00,162
+Qual que é o resultado que você quer ver na planilha
+
+154
+00:09:00,162 --> 00:09:02,121
+Então ele vai fazer um plano junto com você
+
+155
+00:09:02,121 --> 00:09:04,302
+Você vai modificando esse plano junto com ele
+
+156
+00:09:04,302 --> 00:09:05,381
+Até você aceitar
+
+157
+00:09:05,381 --> 00:09:07,641
+Mesma coisa
+
+158
+00:09:07,641 --> 00:09:10,182
+Por exemplo
+
+159
+00:09:10,182 --> 00:09:11,682
+No Claude Code ou Plan Mode
+
+160
+00:09:11,682 --> 00:09:13,522
+É praticamente a mesma coisa
+
+161
+00:09:13,522 --> 00:09:15,961
+E aí depois do Plan Mode a gente tem
+
+162
+00:09:15,961 --> 00:09:17,701
+Duas outras coisas que são o que?
+
+163
+00:09:18,322 --> 00:09:19,081
+Ponto Envy
+
+164
+00:09:19,081 --> 00:09:21,741
+Ponto Envy pessoal
+
+165
+00:09:21,741 --> 00:09:24,101
+Chama Environment
+
+166
+00:09:24,101 --> 00:09:25,881
+Ou seja, são as variáveis.
+
+167
+00:09:26,062 --> 00:09:27,361
+Ou seja, são as suas senhas.
+
+168
+00:09:28,361 --> 00:09:29,721
+Senhas e variáveis.
+
+169
+00:09:30,261 --> 00:09:33,282
+Ou seja, são segredos que você vai ter.
+
+170
+00:09:33,662 --> 00:09:37,022
+E você não quer que a internet saiba das suas senhas, dos seus segredos, nem nada.
+
+171
+00:09:37,662 --> 00:09:41,081
+Isso precisa ser bem guardado.
+
+172
+00:09:41,841 --> 00:09:44,361
+Então, todo projeto que você tenha senhas,
+
+173
+00:09:45,341 --> 00:09:46,942
+ou você vai usar alguma API,
+
+174
+00:09:47,282 --> 00:09:49,201
+que a gente vai ver isso aí dentro do Builder,
+
+175
+00:09:49,201 --> 00:09:51,402
+você vai saber como usar qualquer API
+
+176
+00:09:51,402 --> 00:09:55,141
+e conectar dentro do seu projeto para fazer automação ou criar um fluxo.
+
+177
+00:09:55,522 --> 00:09:59,282
+Esse projeto aqui, ele precisa de usar a API.
+
+178
+00:10:00,322 --> 00:10:06,402
+Então, eu tenho os meus segredos e todos eles ficam dentro desse arquivo aqui,
+
+179
+00:10:07,001 --> 00:10:08,402
+que se chama .env.
+
+180
+00:10:09,162 --> 00:10:14,062
+Se você consegue ver, ele fica dentro do projeto RealTimeTranslation,
+
+181
+00:10:14,101 --> 00:10:15,802
+que é esse projeto que eu estou aqui, .env.
+
+182
+00:10:16,042 --> 00:10:17,741
+Ele vai ficar escondido.
+
+183
+00:10:17,741 --> 00:10:18,922
+então
+
+184
+00:10:18,922 --> 00:10:21,802
+sempre trabalhe com o .env
+
+185
+00:10:21,802 --> 00:10:23,121
+e deixe ele sempre
+
+186
+00:10:23,121 --> 00:10:25,562
+escondido, porque por padrão ele vai ser
+
+187
+00:10:25,562 --> 00:10:27,581
+tá bom? a gente tem uma
+
+188
+00:10:27,581 --> 00:10:29,701
+função que quase todo
+
+189
+00:10:29,701 --> 00:10:31,481
+projeto você vai trabalhar, chama
+
+190
+00:10:31,481 --> 00:10:34,001
+gitignore, ele vai ignorar
+
+191
+00:10:34,001 --> 00:10:35,881
+esse arquivo e ele não vai
+
+192
+00:10:35,881 --> 00:10:37,542
+ter acesso, por exemplo, pra deixar isso
+
+193
+00:10:37,542 --> 00:10:39,822
+público, da mesma forma que a gente
+
+194
+00:10:39,822 --> 00:10:41,741
+tem o .env.example
+
+195
+00:10:42,361 --> 00:10:43,481
+que seria o example
+
+196
+00:10:43,481 --> 00:10:44,922
+que a gente tem o exemplo
+
+197
+00:10:44,922 --> 00:10:47,461
+que seria justamente o arquivo
+
+198
+00:10:47,461 --> 00:10:51,641
+padrão, qual que seria o arquivo padrão que você vai colocar, por exemplo, esse projeto
+
+199
+00:10:51,641 --> 00:10:55,761
+aqui, ele existe e ele funciona com a API
+
+200
+00:10:55,761 --> 00:10:59,461
+da OpenAI, e ele está me mostrando que, como exemplo,
+
+201
+00:10:59,562 --> 00:11:03,081
+é como se fosse um template que você precisa de copiar para o seu env verdadeiro,
+
+202
+00:11:03,662 --> 00:11:07,121
+então aqui, por exemplo, é como se ele falasse, olha, se você está trabalhando com esse projeto,
+
+203
+00:11:07,302 --> 00:11:10,001
+os segredos de exemplo vão ficar assim,
+
+204
+00:11:10,861 --> 00:11:15,162
+então vai ter OpenAI, vai ter qual que é o modelo, qual que é
+
+205
+00:11:15,162 --> 00:11:16,902
+o modelo do input
+
+206
+00:11:16,902 --> 00:11:19,542
+e qual que é a porta, no caso aqui,
+
+207
+00:11:19,601 --> 00:11:20,201
+que vai funcionar.
+
+208
+00:11:20,542 --> 00:11:21,641
+Da mesma forma, eu vou ter aqui,
+
+209
+00:11:21,741 --> 00:11:22,782
+eu não vou mostrar tudo,
+
+210
+00:11:22,922 --> 00:11:23,442
+mas a gente tem,
+
+211
+00:11:24,182 --> 00:11:25,802
+esse aqui é o env verdadeiro.
+
+212
+00:11:26,221 --> 00:11:29,081
+Ele vai mostrar as APIs verdadeiras
+
+213
+00:11:29,081 --> 00:11:31,001
+com todos os segredos
+
+214
+00:11:31,001 --> 00:11:32,562
+que tem que ficar escondidos.
+
+215
+00:11:32,682 --> 00:11:33,922
+Então, é muito importante
+
+216
+00:11:33,922 --> 00:11:35,162
+que você, em todo projeto,
+
+217
+00:11:35,601 --> 00:11:36,322
+tenha esse cuidado.
+
+218
+00:11:36,822 --> 00:11:37,841
+Se você tiver dúvida,
+
+219
+00:11:38,022 --> 00:11:39,302
+só pergunte para o agente.
+
+220
+00:11:40,361 --> 00:11:41,302
+Pode me garantir
+
+221
+00:11:41,302 --> 00:11:43,442
+que não temos nenhum segredo,
+
+222
+00:11:43,442 --> 00:11:48,022
+nenhuma variável exposta e está tudo organizado dentro do .env,
+
+223
+00:11:48,322 --> 00:11:49,581
+e ele vai resolver para você.
+
+224
+00:11:51,201 --> 00:11:56,381
+E aí a gente tem a segunda coisa, que é o AGENTS.md.
+
+225
+00:11:57,101 --> 00:11:57,961
+Então vamos lá.
+
+226
+00:11:58,641 --> 00:12:08,432
+Recapitulando A gente tem as pastas As pastas trabalham trabalham como projetos Os projetos eles funcionam e eles t algumas depend
+
+227
+00:12:08,653 --> 00:12:12,712
+Eles precisam de algumas senhas, por exemplo, para usar um serviço externo.
+
+228
+00:12:12,712 --> 00:12:16,653
+Uma senha do Google para ele conseguir esse projeto ter acesso ao seu Google.
+
+229
+00:12:16,932 --> 00:12:20,993
+Isso vai ficar dentro de um arquivo que chama .env dentro desse projeto.
+
+230
+00:12:21,292 --> 00:12:24,013
+Tá bom? Dentro do projeto da pasta.
+
+231
+00:12:24,552 --> 00:12:28,352
+E a gente tem outro arquivo que chama Agents, que é o quê?
+
+232
+00:12:28,572 --> 00:12:35,173
+é o cérebro, é o que esse agente, o Codex, ele vai ler,
+
+233
+00:12:35,972 --> 00:12:38,472
+e ele vai entender, e ele vai consultar,
+
+234
+00:12:38,552 --> 00:12:43,712
+é como se fosse a memória que o Codex vai ter do seu projeto.
+
+235
+00:12:44,452 --> 00:12:44,773
+Entende?
+
+236
+00:12:45,173 --> 00:12:47,633
+Então, toda vez que você entrar nessa pasta,
+
+237
+00:12:47,893 --> 00:12:49,413
+por mais que seja uma nova conversa,
+
+238
+00:12:49,952 --> 00:12:52,232
+ele vai ter esse AGENTS.md,
+
+239
+00:12:52,232 --> 00:12:56,792
+que é justamente o conteúdo, que a gente vai ver aqui,
+
+240
+00:12:56,792 --> 00:13:02,173
+do que o projeto é com o que você quer que ele lembre sobre o projeto.
+
+241
+00:13:03,092 --> 00:13:09,912
+Então, de certa forma, é a memória do Codex que ele vai usar dentro dessa pasta.
+
+242
+00:13:10,673 --> 00:13:11,692
+Isso é bem importante.
+
+243
+00:13:11,792 --> 00:13:15,352
+Essas três coisas que a gente falou aqui são a fundação do Codex.
+
+244
+00:13:15,352 --> 00:13:19,832
+Se você tiver isso tudo certinho, sempre planejando antes de fazer as coisas,
+
+245
+00:13:20,533 --> 00:13:24,893
+com uma memória do projeto sempre, para toda vez que ele entrar dentro do projeto ele lembre,
+
+246
+00:13:24,893 --> 00:13:29,513
+e ele também tenha o .env, que seriam os segredos necessários para funcionar,
+
+247
+00:13:29,993 --> 00:13:32,273
+tudo vai ficar mais fácil para você.
+
+248
+00:13:33,033 --> 00:13:36,253
+Então, já falamos aqui do plan mode, que é justamente isso,
+
+249
+00:13:36,373 --> 00:13:38,633
+quando a gente tem uma tarefa complexa para construir.
+
+250
+00:13:39,572 --> 00:13:43,893
+Da mesma forma, a gente tem a pergunta rápida, que seria o open side chat.
+
+251
+00:13:44,533 --> 00:13:47,212
+E aí a gente vai ver, como a gente viu, que ele abre um chat
+
+252
+00:13:47,212 --> 00:13:49,733
+para você simplesmente fazer uma pergunta rápida,
+
+253
+00:13:50,412 --> 00:13:52,812
+ou uma sessão sem precisar de estar dentro de um projeto.
+
+254
+00:13:52,812 --> 00:13:59,332
+E os segredos, que são as suas variáveis, vão nos arquivos com o .env na frente.
+
+255
+00:14:00,133 --> 00:14:01,373
+Isso é muito importante.
+
+256
+00:14:01,893 --> 00:14:10,452
+Como a gente falou, justamente o .gitignore vai excluir esses padrões e o Codex vai respeitar.
+
+257
+00:14:10,552 --> 00:14:13,472
+Ele não vai deixar isso público, ele não vai deixar a sua senha vazar para a internet.
+
+258
+00:14:14,692 --> 00:14:15,493
+E é isso.
+
+259
+00:14:16,253 --> 00:14:17,173
+A gente tem três modos.
+
+260
+00:14:18,412 --> 00:14:19,493
+Quais são esses modos?
+
+261
+00:14:19,493 --> 00:14:21,472
+Acesso total
+
+262
+00:14:21,472 --> 00:14:23,432
+Sugerir as edições
+
+263
+00:14:23,432 --> 00:14:25,092
+E de não mudar nada
+
+264
+00:14:25,092 --> 00:14:27,153
+Vou mostrar aqui para vocês
+
+265
+00:14:27,153 --> 00:14:29,052
+Esses modos estão aqui
+
+266
+00:14:29,052 --> 00:14:30,712
+São as permissões
+
+267
+00:14:30,712 --> 00:14:33,013
+Se você abrir um novo chat, você vai ver que aqui
+
+268
+00:14:33,013 --> 00:14:34,952
+A gente tem 3
+
+269
+00:14:34,952 --> 00:14:36,912
+Modos
+
+270
+00:14:36,912 --> 00:14:38,192
+Acesso total
+
+271
+00:14:38,192 --> 00:14:39,812
+O que significa isso?
+
+272
+00:14:39,812 --> 00:14:41,452
+Quando ele trabalhar com acesso total
+
+273
+00:14:41,452 --> 00:14:43,893
+Ele vai fazer tudo sem perguntar
+
+274
+00:14:43,893 --> 00:14:44,393
+Para você
+
+275
+00:14:44,393 --> 00:14:47,832
+Então, eu sugeriria que você
+
+276
+00:14:47,832 --> 00:14:50,173
+usasse isso quando você estivesse um pouco mais confiante.
+
+277
+00:14:50,832 --> 00:14:51,812
+E ele fala que,
+
+278
+00:14:51,893 --> 00:14:53,712
+e é verdade, isso aqui vai
+
+279
+00:14:53,712 --> 00:14:55,912
+com certeza aumentar muito o risco de você perder
+
+280
+00:14:55,912 --> 00:14:57,932
+algum arquivo, dele deletar uma coisa que você não queria,
+
+281
+00:14:58,873 --> 00:14:59,893
+dele compartilhar uma coisa
+
+282
+00:14:59,893 --> 00:15:01,893
+que você não queria, e também de ter
+
+283
+00:15:01,893 --> 00:15:03,592
+um comportamento que você não queria.
+
+284
+00:15:04,493 --> 00:15:06,292
+Então, eu particularmente
+
+285
+00:15:06,292 --> 00:15:08,173
+não uso muito
+
+286
+00:15:08,173 --> 00:15:09,893
+o acesso total.
+
+287
+00:15:10,733 --> 00:15:12,253
+Eu uso o auto-review.
+
+288
+00:15:12,773 --> 00:15:12,952
+Tá bom?
+
+289
+00:15:14,052 --> 00:15:15,972
+Eu gosto do auto-review porque
+
+290
+00:15:15,972 --> 00:15:17,893
+você vai conseguir tirar suas dúvidas
+
+291
+00:15:17,893 --> 00:15:19,812
+mas ele funciona
+
+292
+00:15:19,812 --> 00:15:22,332
+com autonomia, mas ele não
+
+293
+00:15:22,332 --> 00:15:24,592
+executa comandos sensíveis
+
+294
+00:15:24,592 --> 00:15:26,552
+e você precisa de ter
+
+295
+00:15:26,552 --> 00:15:28,212
+alguma consciência sobre isso, né pessoal?
+
+296
+00:15:28,332 --> 00:15:29,873
+de novo, se você faz parte da Builders
+
+297
+00:15:29,873 --> 00:15:32,613
+você sabe alguns comandos e você já vai
+
+298
+00:15:32,613 --> 00:15:33,952
+ter familiaridade com alguns deles
+
+299
+00:15:33,952 --> 00:15:35,932
+talvez você possa simplesmente
+
+300
+00:15:35,932 --> 00:15:38,552
+apertar sim todas as vezes, mas é muito importante
+
+301
+00:15:38,552 --> 00:15:40,432
+que você ganhe essa familiaridade
+
+302
+00:15:40,432 --> 00:15:42,533
+de quando ele vai trabalhando e perguntando
+
+303
+00:15:42,533 --> 00:15:44,692
+a sua permissão de você ler as coisas
+
+304
+00:15:44,692 --> 00:15:47,373
+e tem justamente esse aqui
+
+305
+00:15:47,373 --> 00:15:50,852
+que seria o padrão que a gente falou
+
+306
+00:15:50,852 --> 00:15:54,352
+que eu não uso, eu uso auto-review mesmo
+
+307
+00:15:54,352 --> 00:15:57,733
+para mim atende muito bem e eu aprendo também ao longo do tempo
+
+308
+00:15:57,733 --> 00:16:00,613
+e com isso você vai saber tudo para seguir
+
+309
+00:16:00,613 --> 00:16:02,113
+e a gente vai seguir para a memória
+
+310
+00:16:02,113 --> 00:16:04,092
+então até a próxima aula

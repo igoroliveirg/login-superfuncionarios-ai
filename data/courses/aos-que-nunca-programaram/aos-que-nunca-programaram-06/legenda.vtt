@@ -1,0 +1,681 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.580
+Eu decidi fazer essa aula aqui porque eu acho que
+
+2
+00:00:02.580 --> 00:00:05.160
+é uma das coisas mais importantes que você vai lidar
+
+3
+00:00:05.160 --> 00:00:07.740
+com o Cloud Code.
+
+4
+00:00:08.520 --> 00:00:10.220
+É bem importante mesmo.
+
+5
+00:00:11.140 --> 00:00:13.990
+E eu gostaria de ter visto essa aula quando eu
+
+6
+00:00:13.990 --> 00:00:16.840
+comecei.
+
+7
+00:00:18.040 --> 00:00:19.840
+É sobre GitHub.
+
+8
+00:00:19.840 --> 00:00:25.980
+sobre essa plataforma que realmente é uma plataforma Git,
+
+9
+00:00:26.360 --> 00:00:29.860
+ou seja, que usa essa questão do controle de versão,
+
+10
+00:00:30.580 --> 00:00:32.160
+mas que, muito mais do que isso, quando eu controlo
+
+11
+00:00:32.160 --> 00:00:33.740
+uma versão,
+
+12
+00:00:33.740 --> 00:00:36.690
+é uma versão de quê? De uma pasta, um aplicativo,
+
+13
+00:00:36.690 --> 00:00:39.640
+de um repositório.
+
+14
+00:00:40.380 --> 00:00:43.850
+E aí, se você estiver comigo, clica aqui, faz o
+
+15
+00:00:43.850 --> 00:00:47.320
+sign up,
+
+16
+00:00:47.320 --> 00:00:50.200
+cria sua conta, é gratuito
+
+17
+00:00:50.200 --> 00:00:51.900
+vocês não vão precisar de pagar
+
+18
+00:00:51.900 --> 00:00:53.420
+e vocês vão cair
+
+19
+00:00:53.420 --> 00:00:55.320
+numa tela como essa aqui
+
+20
+00:00:55.320 --> 00:00:57.800
+certo? dashboard
+
+21
+00:00:57.800 --> 00:00:59.100
+e o principal
+
+22
+00:00:59.100 --> 00:01:02.040
+que eu sempre estava falando disso
+
+23
+00:01:02.040 --> 00:01:04.040
+repositórios, a gente entra
+
+24
+00:01:04.040 --> 00:01:05.860
+em repositórios e a gente vê o que
+
+25
+00:01:05.860 --> 00:01:07.640
+os repositórios
+
+26
+00:01:07.640 --> 00:01:10.400
+que eu posso ser meus ou contribuídos
+
+27
+00:01:10.400 --> 00:01:11.780
+e aqui
+
+28
+00:01:11.780 --> 00:01:14.120
+eu tenho o repositório
+
+29
+00:01:14.120 --> 00:01:15.900
+que são as pastas da mesma
+
+30
+00:01:15.900 --> 00:01:17.740
+forma que a gente abriu
+
+31
+00:01:17.740 --> 00:01:19.120
+o IO aqui, ó.
+
+32
+00:01:19.380 --> 00:01:20.700
+Está aqui também.
+
+33
+00:01:21.640 --> 00:01:23.840
+E a gente tem o que é privado,
+
+34
+00:01:23.940 --> 00:01:25.560
+ou seja, são pastas privadas.
+
+35
+00:01:26.780 --> 00:01:27.900
+E só eu consigo
+
+36
+00:01:27.900 --> 00:01:28.380
+acessar.
+
+37
+00:01:29.560 --> 00:01:31.820
+E aí, o que é legal disso aqui?
+
+38
+00:01:32.620 --> 00:01:33.900
+Se eu entrar em qualquer
+
+39
+00:01:33.900 --> 00:01:35.720
+uma delas, por exemplo, no Vosper,
+
+40
+00:01:35.840 --> 00:01:37.560
+que foi um aplicativo que eu criei
+
+41
+00:01:37.560 --> 00:01:38.360
+na viagem,
+
+42
+00:01:38.360 --> 00:01:40.660
+se eu for clicar
+
+43
+00:01:40.660 --> 00:01:42.560
+em tarefas,
+
+44
+00:01:42.600 --> 00:01:43.900
+são as tarefas que eu criei,
+
+45
+00:01:43.900 --> 00:01:48.588
+Eu vejo todas as tarefas que eu fiz com o
+
+46
+00:01:48.588 --> 00:01:53.275
+Cloud para criar cada uma das coisas com plano e
+
+47
+00:01:53.275 --> 00:01:57.963
+progresso E a Ah Lucas o que voc est me
+
+48
+00:01:57.963 --> 00:02:02.651
+mostrando isso Porque as vers os controles de vers v
+
+49
+00:02:02.651 --> 00:02:07.338
+estar aqui
+
+50
+00:02:07.998 --> 00:02:11.278
+Eu fiz, tem 88 versões desse código.
+
+51
+00:02:11.898 --> 00:02:14.618
+Eu consigo ver o histórico de cada uma delas.
+
+52
+00:02:15.338 --> 00:02:16.618
+Todas elas, aqui.
+
+53
+00:02:17.638 --> 00:02:20.258
+Eu consigo ver o que eu mudei em cada versão.
+
+54
+00:02:20.258 --> 00:02:23.292
+Então é como se eu tivesse um histórico magnífico de
+
+55
+00:02:23.292 --> 00:02:26.325
+tudo que mudou de cada uma das versões do seu
+
+56
+00:02:26.325 --> 00:02:29.358
+código.
+
+57
+00:02:29.638 --> 00:02:33.012
+Então, por exemplo, se você criou um arquivo e mudou
+
+58
+00:02:33.012 --> 00:02:36.385
+outro dia e quer ver quando isso aconteceu, você vai
+
+59
+00:02:36.385 --> 00:02:39.758
+conseguir consultar.
+
+60
+00:02:40.598 --> 00:02:44.168
+E aí tem essa descrição do que aconteceu quando eu
+
+61
+00:02:44.168 --> 00:02:47.738
+fiz essa versão aqui.
+
+62
+00:02:47.738 --> 00:02:50.438
+isso é para o futuro
+
+63
+00:02:50.438 --> 00:02:52.778
+mas o que eu queria mostrar
+
+64
+00:02:52.778 --> 00:02:54.018
+do GitHub
+
+65
+00:02:54.018 --> 00:02:57.138
+é que eu estou em um repositório
+
+66
+00:02:57.138 --> 00:02:58.638
+que é uma pasta privada
+
+67
+00:02:58.638 --> 00:03:00.498
+mas aqui
+
+68
+00:03:00.498 --> 00:03:02.478
+tem coisas fenomenais
+
+69
+00:03:02.478 --> 00:03:04.718
+e praticamente tudo
+
+70
+00:03:04.718 --> 00:03:06.758
+que vocês podem imaginar existe
+
+71
+00:03:06.758 --> 00:03:07.598
+aqui dentro
+
+72
+00:03:07.598 --> 00:03:10.758
+por exemplo, eu vou mostrar uma coisa
+
+73
+00:03:10.758 --> 00:03:11.398
+para vocês
+
+74
+00:03:11.398 --> 00:03:14.278
+vamos pensar esse
+
+75
+00:03:14.278 --> 00:03:16.358
+open source
+
+76
+00:03:16.358 --> 00:03:19.018
+aqui, vou pesquisar open source
+
+77
+00:03:19.018 --> 00:03:21.198
+que são outras
+
+78
+00:03:21.198 --> 00:03:22.198
+pastas aqui
+
+79
+00:03:22.198 --> 00:03:25.038
+de projetos de outras
+
+80
+00:03:25.038 --> 00:03:26.678
+pessoas que estão abertos
+
+81
+00:03:26.678 --> 00:03:28.278
+então por exemplo
+
+82
+00:03:28.278 --> 00:03:30.958
+aqui tem uma lista de
+
+83
+00:03:30.958 --> 00:03:32.698
+aplicativos iOS
+
+84
+00:03:32.698 --> 00:03:35.178
+que foi atualizado há 23 horas
+
+85
+00:03:35.178 --> 00:03:37.258
+atrás e tem 48 mil
+
+86
+00:03:37.258 --> 00:03:38.978
+pessoas deram estrelas, ou seja
+
+87
+00:03:38.978 --> 00:03:40.998
+é uma coisa grande e relevante
+
+88
+00:03:40.998 --> 00:03:43.078
+eu posso ver isso aqui
+
+89
+00:03:43.078 --> 00:03:45.438
+só para vocês entenderem o que é isso
+
+90
+00:03:45.438 --> 00:03:47.998
+eu consigo ver
+
+91
+00:03:47.998 --> 00:03:49.758
+versões
+
+92
+00:03:49.758 --> 00:03:51.458
+open source que são o que?
+
+93
+00:03:51.538 --> 00:03:55.884
+que eu posso usar que s licenciadas para que eu
+
+94
+00:03:55.884 --> 00:04:00.231
+use modifique consiga ver e eu consigo ver que tem
+
+95
+00:04:00.231 --> 00:04:04.577
+um monte de open source
+
+96
+00:04:04.577 --> 00:04:06.657
+projects. Inclusive
+
+97
+00:04:06.657 --> 00:04:08.757
+tem um que eu acho que é engraçado demais
+
+98
+00:04:08.757 --> 00:04:10.017
+pelo nome.
+
+99
+00:04:10.457 --> 00:04:11.657
+Chama Clone Wars.
+
+100
+00:04:12.457 --> 00:04:13.757
+Existem desenvolvedores
+
+101
+00:04:13.757 --> 00:04:14.977
+que
+
+102
+00:04:14.977 --> 00:04:17.537
+criaram
+
+103
+00:04:17.537 --> 00:04:20.337
+projetos clone
+
+104
+00:04:20.337 --> 00:04:21.597
+do
+
+105
+00:04:21.597 --> 00:04:26.357
+Airbnb, Instagram, Netflix, Twitter.
+
+106
+00:04:26.857 --> 00:04:28.417
+O que isso quer dizer, pessoal?
+
+107
+00:04:28.557 --> 00:04:31.397
+Quer dizer que alguém já construiu uma versão
+
+108
+00:04:31.397 --> 00:04:35.777
+feita do zero do Airbnb
+
+109
+00:04:35.777 --> 00:04:40.657
+e disponibilizou para que você pudesse
+
+110
+00:04:40.657 --> 00:04:46.057
+literalmente copiar e modificar do seu jeito.
+
+111
+00:04:46.057 --> 00:04:51.050
+E conhecer o GitHub é ter acesso a um portal
+
+112
+00:04:51.050 --> 00:04:56.043
+que vai te possibilitar, em dois, três cliques, ter uma
+
+113
+00:04:56.043 --> 00:05:01.037
+versão, por exemplo, do WhatsApp, sua, do zero.
+
+114
+00:05:01.877 --> 00:05:05.517
+Para você editar, mudar a cor, fazer diferente.
+
+115
+00:05:06.057 --> 00:05:07.957
+Uma versão do Twitter, do zero.
+
+116
+00:05:07.957 --> 00:05:09.317
+claro
+
+117
+00:05:09.317 --> 00:05:13.417
+nem todas são maravilhosas
+
+118
+00:05:13.417 --> 00:05:15.317
+mas algumas já são
+
+119
+00:05:15.317 --> 00:05:17.077
+uma boa coisa
+
+120
+00:05:17.077 --> 00:05:19.297
+e aí, olha só
+
+121
+00:05:19.297 --> 00:05:21.317
+tem essa versão
+
+122
+00:05:21.317 --> 00:05:22.337
+aqui do Airbnb
+
+123
+00:05:22.337 --> 00:05:24.977
+foi construída em código
+
+124
+00:05:24.977 --> 00:05:27.217
+e aí você pode pegar esse código
+
+125
+00:05:27.217 --> 00:05:29.117
+e mudar e colocar o nome
+
+126
+00:05:29.117 --> 00:05:30.857
+de LucasBNB
+
+127
+00:05:30.857 --> 00:05:31.437
+entendeu?
+
+128
+00:05:32.557 --> 00:05:34.337
+claro que não vai ser funcional
+
+129
+00:05:34.337 --> 00:05:36.577
+mas eu estou falando só que fantástico
+
+130
+00:05:36.577 --> 00:05:39.267
+que é isso. Pra ficar funcional você vai ter que
+
+131
+00:05:39.267 --> 00:05:41.957
+fazer várias coisas provavelmente
+
+132
+00:05:41.957 --> 00:05:46.837
+mas o github ele é magnífico, magnífico. Alguns que eu
+
+133
+00:05:46.837 --> 00:05:51.717
+gosto muito, por exemplo
+
+134
+00:05:51.717 --> 00:05:55.506
+Baileys que o WhiskySockets que o que Uma API para
+
+135
+00:05:55.506 --> 00:05:59.296
+o WhatsApp Ent eu consigo me conectar com o whatsapp
+
+136
+00:05:59.296 --> 00:06:03.086
+mandar mensagem de do terminal eu consigo pedir para o
+
+137
+00:06:03.086 --> 00:06:06.875
+terminal enviar uma
+
+138
+00:06:06.875 --> 00:06:13.055
+mensagem usando o whisky sockets e isso vai acontecer
+
+139
+00:06:13.055 --> 00:06:16.865
+da mesma forma que eu posso pesquisar aqui é qualquer
+
+140
+00:06:16.865 --> 00:06:20.675
+coisa
+
+141
+00:06:20.675 --> 00:06:23.295
+Instagram clone
+
+142
+00:06:23.295 --> 00:06:25.915
+que seria Instagram clone
+
+143
+00:06:25.915 --> 00:06:28.455
+uma versão do Instagram
+
+144
+00:06:28.455 --> 00:06:29.955
+olha só
+
+145
+00:06:29.955 --> 00:06:33.475
+tutorial de 2021
+
+146
+00:06:33.475 --> 00:06:34.835
+como você consegue
+
+147
+00:06:34.835 --> 00:06:37.215
+reconstruir o Instagram
+
+148
+00:06:37.215 --> 00:06:38.015
+e está aqui
+
+149
+00:06:38.015 --> 00:06:40.475
+é muito legal
+
+150
+00:06:40.475 --> 00:06:43.615
+são códigos já pré-prontos
+
+151
+00:06:43.615 --> 00:06:45.175
+como se fosse uma biblioteca
+
+152
+00:06:45.175 --> 00:06:46.615
+que
+
+153
+00:06:46.615 --> 00:06:49.635
+eu uso demais
+
+154
+00:06:49.635 --> 00:06:53.855
+E aí eu vou colocando estrelas.
+
+155
+00:06:55.175 --> 00:06:59.635
+E aí dentro das estrelas você consegue ver coisas maravilhosas.
+
+156
+00:07:00.355 --> 00:07:04.275
+Por exemplo, essa aqui é uma coisa para Mac.
+
+157
+00:07:04.935 --> 00:07:07.005
+Que me mostra quanto que eu estou gastando do Codex,
+
+158
+00:07:07.005 --> 00:07:09.075
+do Cloud Code.
+
+159
+00:07:09.555 --> 00:07:10.795
+Sem precisar de fazer o login.
+
+160
+00:07:12.315 --> 00:07:14.975
+Esse aqui eu consigo pegar um vídeo do YouTube e
+
+161
+00:07:14.975 --> 00:07:17.635
+analisar vídeo por vídeo.
+
+162
+00:07:17.635 --> 00:07:19.295
+Frame por frame.
+
+163
+00:07:19.635 --> 00:07:26.245
+E, enfim, isso tudo é para mostrar para vocês que
+
+164
+00:07:26.245 --> 00:07:32.855
+o GitHub possui coisas maravilhosas.
+
+165
+00:07:32.975 --> 00:07:38.025
+Se você souber pesquisar no GitHub e encontrar bons projetos,
+
+166
+00:07:38.025 --> 00:07:43.075
+você vai sair muito à frente de outras pessoas.
+
+167
+00:07:43.075 --> 00:07:47.335
+São templates e funcionalidades que existem dentro de projetos.
+
+168
+00:07:47.335 --> 00:07:49.925
+Você pode pesquisar sobre API, você pode pesquisar sobre projetos,
+
+169
+00:07:49.925 --> 00:07:52.515
+templates.
+
+170
+00:07:53.695 --> 00:07:56.395
+E volta e meia você vai encontrar boas coisas.

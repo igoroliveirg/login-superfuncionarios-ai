@@ -1,0 +1,439 @@
+1
+00:00:00,000 --> 00:00:02,020
+com as skills que eu falei
+
+2
+00:00:02,020 --> 00:00:03,820
+para vocês processarem. Então,
+
+3
+00:00:04,160 --> 00:00:05,000
+tudo isso vai estar pronto.
+
+4
+00:00:05,940 --> 00:00:06,380
+Fechou?
+
+5
+00:00:07,740 --> 00:00:10,500
+Eu estou animado
+
+6
+00:00:10,500 --> 00:00:11,080
+para isso.
+
+7
+00:00:12,360 --> 00:00:14,000
+Quem estiver animado para criar
+
+8
+00:00:14,000 --> 00:00:15,740
+essa interface também de Wikipedia
+
+9
+00:00:15,740 --> 00:00:17,660
+e compartilhar é bem interessante.
+
+10
+00:00:17,980 --> 00:00:18,660
+Quero muito ver.
+
+11
+00:00:19,800 --> 00:00:21,740
+Só um pedido, Lucas.
+
+12
+00:00:21,920 --> 00:00:22,660
+É de aula.
+
+13
+00:00:24,660 --> 00:00:25,780
+Pelo menos para mim.
+
+14
+00:00:25,840 --> 00:00:27,940
+Na minha visão, nas aulas do curso
+
+15
+00:00:27,940 --> 00:00:29,680
+de Cloud Code, tem algumas que estão
+
+16
+00:00:29,680 --> 00:00:32,000
+com os temas que eu sei que eu deveria assistir
+
+17
+00:00:32,000 --> 00:00:33,500
+que eu deveria aprender mais sobre
+
+18
+00:00:33,500 --> 00:00:35,380
+só que não tem a aula pra mim
+
+19
+00:00:35,380 --> 00:00:38,060
+tem lá, sessão 5, pontos mais avançados
+
+20
+00:00:38,060 --> 00:00:38,980
+e tá tudo zerado
+
+21
+00:00:38,980 --> 00:00:41,320
+tá como texto, né, é verdade
+
+22
+00:00:41,320 --> 00:00:45,420
+isso é verdade, inclusive
+
+23
+00:00:45,420 --> 00:00:47,360
+a aula do... assim
+
+24
+00:00:47,360 --> 00:00:49,640
+eu subi curso só com texto
+
+25
+00:00:49,640 --> 00:00:51,780
+então eu vou
+
+26
+00:00:51,780 --> 00:00:53,660
+vou focar em gravar essas aulas
+
+27
+00:00:53,660 --> 00:00:55,260
+até porque tem mais coisa também
+
+28
+00:00:55,260 --> 00:00:56,900
+e tem um workflow que
+
+29
+00:00:56,900 --> 00:01:15,458
+Eu acabei de chegar num ponto interessante aqui de produ de software com skill que o Cloud est muito Muito bizarro De bom Vou compartilhar tamb
+
+30
+00:01:15,578 --> 00:01:16,358
+Vou gravar as aulas.
+
+31
+00:01:17,158 --> 00:01:17,778
+Me comprometo.
+
+32
+00:01:17,878 --> 00:01:19,518
+Podem cobrar a aula também e pedir.
+
+33
+00:01:20,158 --> 00:01:20,678
+Vou cobrar.
+
+34
+00:01:21,618 --> 00:01:24,618
+Eu fiquei muito tempo.
+
+35
+00:01:24,618 --> 00:01:26,118
+Achando que não tinha aula nenhuma.
+
+36
+00:01:26,398 --> 00:01:28,818
+Eu não vi que tinha material complementar.
+
+37
+00:01:29,278 --> 00:01:31,018
+Tem texto só.
+
+38
+00:01:31,258 --> 00:01:31,798
+Tem texto.
+
+39
+00:01:31,798 --> 00:01:33,718
+sim, sim, mas tem texto
+
+40
+00:01:33,718 --> 00:01:34,678
+eu não tinha visto
+
+41
+00:01:34,678 --> 00:01:36,998
+eu vi o zero lá e passei batendo
+
+42
+00:01:36,998 --> 00:01:39,818
+esse era um problema da interface mesmo
+
+43
+00:01:39,818 --> 00:01:40,778
+vocês vão ver que por exemplo
+
+44
+00:01:40,778 --> 00:01:44,478
+em algumas coisas agora
+
+45
+00:01:44,478 --> 00:01:45,558
+eu já estou tirando esse zero
+
+46
+00:01:45,558 --> 00:01:46,338
+deixando por exemplo
+
+47
+00:01:46,338 --> 00:01:48,738
+uma pagina
+
+48
+00:01:48,738 --> 00:01:49,898
+para ficar bonitinha
+
+49
+00:01:49,898 --> 00:01:53,378
+mas eu estou colocando exercício
+
+50
+00:01:53,378 --> 00:01:54,338
+também agora
+
+51
+00:01:54,338 --> 00:01:56,738
+isso ficou muito legal
+
+52
+00:01:56,738 --> 00:01:58,638
+eu vi no curso de design
+
+53
+00:01:58,638 --> 00:02:00,218
+nossa que legal
+
+54
+00:02:00,218 --> 00:02:01,538
+Vou mostrar aqui.
+
+55
+00:02:01,898 --> 00:02:02,558
+É muito bom.
+
+56
+00:02:03,018 --> 00:02:03,418
+Legal.
+
+57
+00:02:04,258 --> 00:02:05,438
+Eu falei também.
+
+58
+00:02:05,578 --> 00:02:06,098
+Eu ia gostar.
+
+59
+00:02:06,218 --> 00:02:06,958
+Mas eu vou fazer.
+
+60
+00:02:07,678 --> 00:02:08,398
+Eu preciso de dar.
+
+61
+00:02:11,518 --> 00:02:20,716
+Uma prioridade Em deixar Mais intuitivo Para n ter esse tipo de d pela minha falha Ent eu vou melhorar sim
+
+62
+00:02:22,776 --> 00:02:24,356
+Mas obrigado pelo feedback, Vicky.
+
+63
+00:02:25,976 --> 00:02:26,496
+E lá isso.
+
+64
+00:02:27,636 --> 00:02:28,636
+Mas fechou.
+
+65
+00:02:29,636 --> 00:02:30,536
+Ficou melhor, então, turma.
+
+66
+00:02:31,376 --> 00:02:33,636
+Então, sem mais delongas, vamos para cima.
+
+67
+00:02:33,636 --> 00:02:35,376
+Vou subir o material.
+
+68
+00:02:35,976 --> 00:02:38,156
+Espero muito ver o que vocês vão construir
+
+69
+00:02:38,156 --> 00:02:40,716
+de Wikipedia ou de base de conhecimento.
+
+70
+00:02:41,536 --> 00:02:43,416
+Realmente, assim, pensa aí.
+
+71
+00:02:44,756 --> 00:02:46,976
+A ideia é, você vai criar base de conhecimento,
+
+72
+00:02:47,076 --> 00:02:51,216
+você pode criar skills com o conhecimento.
+
+73
+00:02:52,076 --> 00:02:56,056
+Então, esse é o poder da Wikipedia também,
+
+74
+00:02:56,136 --> 00:02:57,396
+que eu acho que muita gente não está vendo.
+
+75
+00:02:57,996 --> 00:02:59,456
+Só vou mostrar uma coisa para fechar.
+
+76
+00:03:01,396 --> 00:03:02,296
+Fechar, fechar.
+
+77
+00:03:03,356 --> 00:03:08,136
+Por exemplo, tem um professor aí que se chama Olavo de Carvalho.
+
+78
+00:03:08,156 --> 00:03:13,316
+e tem um milhão de aulas dele.
+
+79
+00:03:13,316 --> 00:03:28,594
+Eu processei isso tudo e consigo por exemplo criar uma skill para falar assim fa uma reflex sobre assunto x e ele j faz um arquivo com todas as
+
+80
+00:03:28,594 --> 00:03:31,114
+isso aqui é uma skill que fez com um prompt
+
+81
+00:03:31,114 --> 00:03:32,434
+eu falei assim, faça
+
+82
+00:03:32,434 --> 00:03:35,934
+uma reflexão
+
+83
+00:03:35,934 --> 00:03:37,594
+sobre a eucaristia, nesse caso
+
+84
+00:03:37,594 --> 00:03:39,734
+e aí ele criou
+
+85
+00:03:39,734 --> 00:03:40,234
+um
+
+86
+00:03:40,234 --> 00:03:43,934
+já fez tudo que eu precisava
+
+87
+00:03:43,934 --> 00:03:45,134
+com o conhecimento certo
+
+88
+00:03:45,134 --> 00:03:46,434
+é um negócio muito doido
+
+89
+00:03:46,434 --> 00:03:48,194
+muito doido
+
+90
+00:03:48,194 --> 00:03:50,194
+você consegue criar post
+
+91
+00:03:50,194 --> 00:03:52,514
+a partir do seu conhecimento
+
+92
+00:03:52,514 --> 00:03:53,094
+você consegue
+
+93
+00:03:53,094 --> 00:03:56,154
+criar reflexões
+
+94
+00:03:56,154 --> 00:03:57,874
+a partir do seu conhecimento, você pode pegar
+
+95
+00:03:57,874 --> 00:04:00,354
+conceitos diferentes
+
+96
+00:04:00,354 --> 00:04:01,954
+e unir e fazer
+
+97
+00:04:01,954 --> 00:04:04,234
+novos artigos que vão se
+
+98
+00:04:04,234 --> 00:04:06,094
+conectar, você pode criar
+
+99
+00:04:06,094 --> 00:04:07,894
+tom de voz igual a gente falou
+
+100
+00:04:07,894 --> 00:04:09,914
+é muito doido
+
+101
+00:04:09,914 --> 00:04:12,274
+e aí se é um processo
+
+102
+00:04:12,274 --> 00:04:13,014
+repetitivo
+
+103
+00:04:13,014 --> 00:04:16,054
+acabou, você cria
+
+104
+00:04:16,054 --> 00:04:17,794
+realmente uma skill, um processo
+
+105
+00:04:17,794 --> 00:04:20,194
+para usar da sua base
+
+106
+00:04:20,194 --> 00:04:21,434
+de conhecimento e
+
+107
+00:04:21,434 --> 00:04:24,514
+piece of cake.
+
+108
+00:04:25,154 --> 00:04:25,634
+Muito bom.
+
+109
+00:04:27,734 --> 00:04:28,414
+Excelente.
+
+110
+00:04:28,414 --> 00:04:29,214
+Excelente.

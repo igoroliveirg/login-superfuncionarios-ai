@@ -1,0 +1,766 @@
+Ele já lançou dois agentes.
+Ele lançou agente para explorar o código atual e outro para explorar o Kanban.
+diferença.
+Eu estou usando o modo de plan mode, como você consegue ver aqui embaixo.
+É o verdinho, plan mode on.
+E aí ele já tá, olha só.
+Ele já tá, já tá, já tá, já tá.
+E eu vou aceitando, porque ele tá explorando, eu poderia ter deixado no padrão.
+E aí, o Cloud, ele tá se.
+Lançando no Chrome também.
+Então ele vai, pasmem, ele vai entrar.
+No meu Chrome, Google Chrome, e vai explorar o site.
+E vai tirar print do site.
+E é isso aí que vocês estão entendendo.
+Eu poderia jogar site da Porsche aqui, ele vai entrar, o Cloud Code.
+Ele entra, se conecta com o Google.
+Chrome, por meio da extensão, isso aí.
+Vai ter aula também, e ele literalmente vai tirar print de tudo e vai criar plano ultra detalhado com o.
+Aplicativo que você quer se inspirar.
+Isso aí é só uma base.
+Você quer clonar o chat CPT?
+Você consegue.
+Você quer clonar o ClickUp?
+Você consegue.
+Você quer clonar CRM?
+Você consegue.
+Eu tô te mostrando como que eu.
+Faço pra lançar plano inicial.
+E enquanto ele tá trabalhando aqui, podemos conversar.
+Esses dois agentes aí que você falou, Você criou esses dois agentes ou é padrão do Cloud Code?
+Você pode criar modo de jogar seis agentes, dez agentes, tem gente que.
+Usa cem agentes em paralelo.
+Mas aqui, nesse caso, foi o próprio.
+Cloud Code que entendeu que tinha três missões.
+O código atual, o repositório de referência, e o Chrome e ele por algum.
+Motivo não conseguiu no Chrome mas como ele viu que tinha duas coisas que ele conseguiu usar com a gente explorador de código ele lançou dois exploradores de código e usou terceiro separado que.
+Não foi dentro da tarefa que era.
+De explorar o Chrome que ele não conseguiu.
+Lucas, desculpa aí.
+Quando eu perguntei do modo que você está usando, cara, você me respondeu, mas eu acho que eu não me expressei direito.
+Eu queria saber se você está usando o SONET, o OPUS, o HYCO.
+Para planejar, você consegue ver aqui, model, barra, model.
+E aí você vai ver quais são os modelos e você vai conseguir escolher qual.
+E com qual intensidade?
+Porque agora tem a 4.6.
+Fest também.
+Nunca vai usar mais.
+Tem.
+Entendi.
+Para fazer o plano, via de regra.
+O padrão é usar o OPUS.
+Para trabalho normal, SONNET 4.5.
+O OPUS, ele vai consumir muito limite.
+Então, para uma conta de...
+e aí.
+Você pode até ter uma extensão que se chama Cloudex, que está aqui do outro lado, não vou conseguir mostrar, mas ela mostra qual que é o seu limite.
+Então ele acabou de me falar aqui que eu tenho 80% do meu limite, eu já usei o dia inteiro hoje, 80% do meu limite e que na semana falta 42% do meu limite.
+Então você vai conseguir acompanhar.
+E é isso.
+Qual o nome da extensão mesmo, Lucas?
+O que você disse?
+Na real, não é uma extensão, tá?
+Desculpa.
+Pra quem tem Mac, é repositório que você vai instalar aplicativo dentro do seu Mac.
+Ele não chama CloudX, não.
+Eu pirei.
+Tá lá no forbuilders.ai, dentro dos repositórios recomendados.
+Eu acho que ela se chama...
+Eu já separei pra vocês que eu pensei nisso.
+Essa aqui ó.
+Não tá aqui.
+Virei mal.
+Mas é aqui ó.
+É do Staypitch.
+Que é cara bem legal.
+Esse aqui.
+E aí, esse cara criou aplicativo pro Mac.
+que é o CodexBar.
+É esse aqui, o CodexBar.
+Eu vou adicionar nosso repositório.
+Mas ele vai mostrar a utilização que você tem no seu plano.
+É muito bom.
+E, gente, pasmem, mas o Cloud está realmente trabalhando.
+Tem horas que ele trabalha por muito tempo.
+Então, ele acabou de usar 58 mil tokens, trabalhou por três minutos sem parar e antes ele tinha lançado os agentes que os gastaram 50 mil tokens, 60 mil tokens só para.
+Então, ele tem.
+problema com o meu Chrome.
+Não sei por que.
+Mas eu precisava de...
+Ele tá aqui.
+tem que fazer login.
+Mas vai dar certo.
+Já pode baixar aí, porque isso aí realmente é roubo.
+Aí, tente novamente.
+E ele vai criar o plano.
+Gente, eu prometo que só com esse tempo gasto em planejar, foi PUM de rápido.
+Ele vai construir Trello funcional.
+E olha ele usando o Chrome.
+Olha que beleza, está usando o Chrome.
+Ele vai entrar no Trello, quer ver?
+Ele pediu permissão, pode ir para o Trello.
+Cadê você?
+Cadê ele?
+Ele está entrando no meu navegador e está vendo cada sessão deste site, que.
+Será o nosso belo.
+E se vocês conseguirem ver aqui, ele está já navegando.
+Consegui e carreguei o conteúdo do telo.
+Vou mapear a estrutura visual.
+Sim, ele está tirando print de toda a página.
+Você consegue clicar aqui.
+Claro, tem que clicar Command e View Tab, que você vai conseguir ver isso aqui.
+Essa extensão, Lucas, que você falou que ele usa para acessar o Chrome, já.
+Está lá no Google Store ou você vai enviar também?
+Não tá, mas eu vou colocar.
+Pode deixar.
+E aí, ó.
+Ele tá, criou o plano.
+Plano atualizado com a finalização do Trello via Chromium.
+Três fontes completas.
+Então, antes de finalizar, preciso resolver as questões abertas.
+Ele é muito solícito.
+E é realmente estagiário.
+Então, a descrição dos cards.
+Eu quero que seja TipTap.
+Por quê?
+Eu quero que seja bonito, então.
+Board invites.
+Como adicionar membros a board?
+Invite por e-mail.
+Só usuários que têm encontro belo que podem ser adicionados ou enviar convite por e-mail.
+Deixa eu colocar usuários existentes.
+File attachment.
+Sim, eu quero usar a possibilidade dos usuários colocarem imagens dentro dos cards.
+Real-time updates.
+Quando outro usuário muda algo no board.
+Cara, eu vou não por agora.
+Mandei.
+Aí, Henricão, o Belo, ele tá começando a tomar o que?
+Forma.
+Pra gente ver o plano, ele tá terminando, a gente consegue ver o plano.
+Aqui, ó.
+Enable plan mode.
+E aí, eu vou ver o plano que ele está construindo.
+É, ele vai acabar o plano e.
+Ele vai me mostrar o plano.
+Então, a ansiedade também atrapalha.
+Mas, com isso, olha só, a gente.
+Literalmente clonou o template, configurou o Google.
+Cloudflare e o Resend de e-mail, certo?
+Tudo certo, resolvemos os probleminhas e tivemos clareza do que a gente queria.
+Aí, olha o tamanho do plano do garoto.
+É plano básico, tá?
+Isso aqui é trabalho básico, pra vocês terem ideia.
+Depois a gente vai fazer workflows muito mais completos, é aquele que dorme.
+Você dorme e ele continua trabalhando pra você pra construir uma coisa muito mais completa, mas vamos começar contra ela.
+Ele tem o contexto, tem as fases do plano.
+Ele já vê, numa planilha, quais são os campos necessários.
+Ele já vê a landing page, o que precisa de ter, seção, nave, barco.
+Precisa de ter logo, gente, é isso.
+Agora, você pode ir, andar na rua.
+Tomar café, porque você fez o plano.
+Ele vai trabalhar em cima do plano pra você.
+Literalmente isso.
+Então, ele já tá com os acessos.
+Eu tava brincando, né?
+Você vai acompanhar aqui, não é uma.
+Coisa complexa, mas vai pedir permissão pra uma coisa outra.
+Tem que tomar muito cuidado com muitas coisas, é claro que isso aqui é uma preview básica.
+Vocês vão conseguir fazer isso hoje, se vocês quiserem, ou amanhã, vendo a aula, tirando dúvidas com o próprio Lucas.
+Mas olha só que legal, ele está com tarefas aqui.
+Ele criou as tarefas.
+Fase 1.
+Eu preciso fazer o Excel, que seria o esquema do banco de dados.
+fazer as migrações, que são as importações.
+Dos dados, e os helpers, que são.
+Ajudantes para eu interagir com esse banco de dados.
+Depois, ele vai falando, ele já está.
+Trabalhando, não estou clicando em nada, tá?
+Victoria Amorim, eu não estou clicando em nada.
+Na fase 2, ele vai trabalhar com.
+A landing page, com o Obelo, e.
+Depois ele vai descer e já desenvolver.
+As features, que a gente chamaria de.
+Labels, que são as etiquetas, comentários, checklists do Trello.
+É impressionante.
+E isso vai funcionar.
+Eu não sei quem vai poder ficar até o final.
+Eu acho que não vai demorar mais de 15 minutos pra ele fazer e pra gente visualizar.
+Mas enquanto isso, a gente pode ir conversando.
+Lucas, eu achei bem legal a plataforma que tu fez ali de área de membros.
+O que é que tu usou como base ali?
+Foi algum open source também?
+Cara, você acredita que ela não?
+Ela foi...
+Ela foi...
+Eu construí os requisitos funcionais conversando com ela.
+Especificamente ela, né?
+Mas foi uma exceção.
+A área de membros é porque...
+Você que trabalha com digital também, a gente já tá cansado de ver todas as áreas de membro.
+desgraça, mano.
+E é caro, é muito caro também.
+E é caro, mano.
+É caro porque é difícil de fazer de fato.
+Só que a IA vai quebrar...
+Vai quebrar uma quantidade dessa galera, pô.
+Eu advoco por isso.
+Eu acho que essas empresas de software vão sofrer muito.
+Porque isso aqui é uma habilidade.
+Vocês estão tendo essa habilidade.
+Vocês vão ter uma vantagem absurda, sob 99% da população.
+Mas...
+Eu acho que isso aqui vai ser igual aprender português.
+Ou talvez.
+A empresa estava querendo desenvolver o CRM interno para a empresa e tal.
+Inicialmente eu fui contra porque CRM é negócio relativamente complexo e jornal do cliente, aquela coisa toda.
+Mas foi dos motivos que me motivou a estar investigando mais.
+Porque de repente pode ser viável, mas ainda é algo que eu tenho que investigar mais, entendeu?
+Você e o Paulo, você vai ter.
+Uma resposta para essa indagação no momento que a gente chegar nos loops, no curso na parte dos loops.
+Você falou a palavra aí quem.
+É PM adora, Histórias do usuário, as histórias e os épicos, Paulo também adora isso.
+Se você gastar dois dias, ou menos turno bem focado, quatro horas.
+Com cafeína igual o Henrique estava no começo.
+focado para criar documento com todos os requisitos funcionais, pensando em histórias do usuário, explorando CRM que você goste.
+Pode ser arquivo com 200 histórias do usuário.
+Já é o spoiler do vai dormir e acorda.
+Mas se você criar bem, a gente.
+Vai ter os loops e você vai conseguir implementar todas as histórias do usuário.
+Respeitando as hierarquias, as dependências, ou seja, todas as funcionalidades e casas.
+Vai ficar a noite inteira e vai estar num loop igual Vocês funcionam, né.
+Que são managers, né?
+Olho para as tarefas abertas, pego qual.
+Que tem maior prioridade e necessidade e ele vai resolver.
+Aí depois ele vai lançar outro cloud.
+Vai pegar a outra que...
+Ele vai continuar fazendo isso.
+Por incrível que pareça.
+É como se fosse isso que a gente está fazendo vezes dez.
+E no final, você vai ter tudo documentado.
+Com todas as versões de todas as histórias do usuário organizadas com CRM funcional.
+Que isso?
+Cara, e isso não dá débito técnico, velho?
+Tu já chegou a ver alguma coisa relacionada a isso?
+Tipo, projeto pouco maior e tal?
+Então...
+Ele vai gerando código ali, né?
+E refazendo e tal?
+Deixa a pendência pra trás, né?
+Coisa que talvez não vai ser feita.
+Desculpa, gente.
+Realmente não entendi.
+Isso vai gerando débito técnico no futuro, né?
+Tipo, vai ficando o código com várias coisas que não são necessárias e refatorando esse tipo de coisa toda já que ele vai fazendo automático ali e o cara tem conhecimento técnico profundo, vai só fazendo e fazendo Aí que entra a.
+Habilidade do Product Manager, né?
+Que é o cara...
+Então, a primeira.
+Coisa.
+E o que eu falei é.
+Justamente uma tarde, dois dias, só afiando o machado.
+E você validando o seu documento de UPRD.
+Validando cada, vendo todas as rotas que precisam de existir.
+Isso é mais avançado, né?
+Mas validando todas as rotas, passando por.
+Esse documento, você vai lembrar ele de cabeça.
+Você vai saber os usuários que ficam na tabela tal, E você vai ter uma estrutura que vai ser a fonte da verdade.
+Então, se for fazer no automático, realmente, vai dar errado para 90% das pessoas de novo.
+Mas se você fez PRD ultra detalhado, isso aqui a gente está fazendo no nível 1.
+Se você faz PRD no nível.
+4, revisando, validando, o risco do débito.
+Técnico acontecer é quase zero.
+Isso de verdade, porque você já vai ter toda a fonte da verdade documentada e o código com as versões de todas as mudanças.
+Então é questão de skill, talvez.
+Mas você falou, uma pessoa normal não vai conseguir fazer isso.
+Eu vejo que talvez seja importante Enfim.
+Junto do conhecimento Cunha, aprofundar no técnico também para entender o que ele está.
+Fazendo e no produto.
+Porque senão acaba gerando o mesmo que o Renan falou.
+Mas a gente estava numa discussão sobre isso esses dias com os devs aqui.
+E talvez seja mais barato ter problema técnico e corrigir.
+É claro que em business que já está bem construído, já tem clientes, talvez não dá para apostar muito.
+Mas para ideias iniciais é mais barato talvez você apostar nisso daqui e corrigir do que você gastar com o tempo desenvolvimento normal.
+Olha, de novo, para construir sistemas que vão ser usados por outras pessoas a nível empresarial, como a gente está falando.
+Demanda primeiro, conhecimento básico, segundo, familiaridade, terceiro, realmente.
+De você ter uma documentação limpa que vai ser a fonte da verdade, que você vai usar ela para tudo, que você vai fazer com que todos os agentes consultem essa fonte da verdade antes de fazer qualquer coisa.
+E sempre tem hooks.
+Isso aí é maravilhoso.
+Ele vai sempre verificar se ele está seguindo ou não.
+É assunto mais avançado, mas eu gostaria muito de ter essa conversa com você daqui a duas semanas.
+Porque a gente está só, vamos dizer assim, na ponta da ponta do iceberg.
+E o que vocês estão pensando são indagações que o pessoal que é top.
+Desenvolvedor internacional ou product managers também tem.
+E eles usam.
+Então é muito sobre uma familiaridade e.
+Obviamente, assim, não é Vibe Coding, não.
+A gente precisa de ter uma engenharia por trás disso.
+Eu acho que uma comparação assim, bem simplista, eu fui tradutora, né, numa época.
+Então, quando começou a ter Google Translator, eu punho a testa lá e, meu Deus, deu mais trabalho corrigir do que traduzir de novo.
+Então eu queria traduzir de novo, traduzir da minha cor.
+E aí surgiu até o trabalho de corretor de tradução de Google.
+E agora está tão bom, tão bom, mas se não for uma pessoa muito atenta, vai ver que tem, às vezes, ainda alguns problemas que você tem que corrigir.
+E atrás eu acho que mais ou menos o que tá acontecendo aí nesse nível bem mais complexo.
+Eu lembrei de meme aqui.
+Que é exatamente o que a gente tava falando.
+Acho que eu não vou conseguir aqui, mas...
+É umas pistas de Hot Wheels.
+Pensa...
+Nossa, isso aqui é muito engraçado.
+Porque é como se fosse uma pista toda esquisita.
+que não tem pena em cabeça, mas que o carrinho vai andando, aí ele sai da pista, mas ele volta em outro lugar.
+É como se fosse remédio, uma colcha de retalhos.
+É esse trabalho que você tinha com a casa, assim, no sentido de receber uma tradução.
+Eu quero uma colcha toda cheia de buraco, aí você tinha que fazer retalho, retalho.
+Ai, isso aí é difícil de achar.
+Eu vou ter que achar, eu vou mandar esse meme, mas é como se fosse esse carrinho andando fora da pista, ele encontra lugar na pista e continua, porque tudo não tem uma fonte de verdade, né?
+Mas enfim...
+Tu tem duas tabelas de usuário, esse é o perigo do Debitotech.
+É sensacional isso aí.
+Eu estava acostumado a usar, sei lá, GPT, eu te falei do antigravity lá também.
+Comecei a usar o cloud na semana.
+Retrasada, quando isso foi assunto da primeira vez.
+Eu já estourei meu limite semanal duas semanas consecutivas aqui.
+Eu vou mandar link aqui depois.
+Para vocês assistirem, mas ele consegue criar componente no Figma.
+Enfim, não sei se alguém tem costume com o Figma aqui, mas trabalhando variables, valor booleano ali, enfim, ele pode criar DS quase sozinho, né, se você.
+Tiver tokens o suficiente ali.
+Que isso?
+Isso é doideira, velho.
+Essa mulher postou isso aí, acho que.
+Foi até hoje, ontem.
+Que doideira.
+É trabalho completo mesmo.
+O que a gente vai criar aqui?
+É o que eu tô falando pra você, assim.
+Olha só, já tá na fase 5, já tá 12 minutos trabalhando sem parar.
+Já passou pela fase 1, fase 2.
+Fase 3, fase 4, agora tá na fase 5.
+E ele sempre verifica os erros, tem modo de trabalhar.
+Aqui eu não tô falando nem, assim, a gente tá na superfície da superfície, gente.
+Vocês não tão entendendo, isso aqui é o básico do básico, assim, Nutella do Nutella.
+E ele já tá na última fase.
+Então...
+É...
+Tô doido pra ver qual vai ser o resultado.
+Aí...
+Se ele bater 25 aí, já.
+Bateu mais que eu, hein?
+Trabalho sem parar.
+25 e 25 no Pomodoro aqui, eu vou mandando embora.
+Pomodoro...
+Aí...
+Nossa, velho...
+Esse aqui...
+Quando eu vi isso acontecendo, vamos ver se a gente vai ter esse ha moment.
+Eu quero que a gente saia dessa aula com ha moment.
+Tipo, aquele momento que a gente fala, sabe?
+Nossa, euureka!
+Caramba!
+E...
+A gente escolheu o Trello, né?
+Então, vamos ver se o Belo vai funcionar.
+Lucas, só enquanto carrega o react, vou com umas perguntas.
+Eu acho que seria interessante pra todo mundo, se você puder responder aqui.
+Pode falar em voz alta?
+Bom, a primeira é, pode mostrar como salvar o projeto e abrir outro por aí sem perder o projeto 1?
+Sim, sim.
+Isso é até uma coisa super importante.
+Olha aqui, vocês estão vendo aqui do lado?
+41?
+Sim.
+Alguém tem ideia do que é isso?
+As alterações que não foram salvadas ainda?
+De onde que você está falando?
+Isso.
+41, vocês vão ver que 41 é o número de arquivos.
+que foram adicionados, deletados ou modificados.
+M é modificado, U é criado e D é deleted, que a gente não tem aqui.
+Mas como vocês conseguem ver, são 41 arquivos que a gente mudou aqui dentro e a gente não salvou no git.
+Certo?
+Então, ele consegue perceber que dentro deste.
+Git, que a gente tinha a versão.
+Do repositório, essa versão que a gente começou, desde quando a gente começou, ele criou ou alterou 41 páginas.
+Então, para a gente salvar isso já está salvo localmente no seu computador.
+Se você fechar o VS Code e abrir, ele já vai estar salvo, tá?
+Então não precisa ficar preocupado.
+Mas, e aí está grande ensinamento, salvem sempre sabe igual ctrl s eu.
+Não sei se tem alguém que já trabalhou em word que precisava de salvar não perdia todo o trabalho é a.
+Mesma coisa aqui o salvar é uma versão do git a única diferença é que tem uma descrição do quer por exemplo se você fez documento de tradução e traduziu o segundo parágrafo você salva e fala assim a traduzir.
+O segundo parágrafo A boa parte é.
+Que a IA vai escrever o segundo parágrafo pra você.
+Você só precisa te salvar.
+Então, eu vou mostrar aqui agora, vou salvar, tá?
+Essa versão.
+Só vou esperar ele acabar.
+Mas, só pra vocês entenderem.
+Git é versão.
+Então, eu preciso salvar e vai estar.
+Salvo a versão que eu fiz aqui.
+E pra eu sair desse Cloudflare Builder, porque eu criei o projeto Aula Builder.
+1, eu teria que criar na minha conta.
+Então, eu posso pedir, crie o projeto Aula Builder 1 na minha conta do GitHub e salve.
+Ele vai salvar e vai ficar lá no seu repositório.
+Aula Builder 1 com as versões e você vai trabalhar dentro desse folder Aula Builder 1.
+Tudo bem?
+Ou não?
+Mais ou menos.
+Pra mim está ok, pessoal.
+E a pergunta te respondeu?
+A pergunta me respondeu, 100%.
+Obrigado.
+Aí, olha só, agora vamos ver, né, pessoal.
+Esse é o momento da revelação.
+Olha o que ele fez.
+Trabalhou por bom tempo.
+Fase 1, que ele fez?
+fase 2, que ele fez?
+fase 3, fase 4, fase 5 vamos voltar pra cá vou dar ctrl-c duas.
+Vezes pra eu parar o aplicativo e.
+Eu vou começar ele de novo porque.
+É boa prática então, ó, 3.001 tô com medo porque é ao vivo, né?
+mas vamos lá como é aplicativo pesado então deve demorar, deixa eu tirar.
+Aqui Enquanto carrega, a segunda pergunta do react.
+As multitarefas funcionam a que nível com o cloud?
+Posso colocar mais de uma coisa sendo executada ao mesmo tempo?
+Pode, mas eu sugiro você fazer isso.
+Daqui a alguns dias, porque provavelmente vai acontecer o que o Renan falou ou o Paulo.
+agente vai estar falando uma coisa.
+E outro vai estar falando outra, aí.
+Eles vão se confundir, você não vai saber o que aconteceu e vai ficar perdido, vai criar uma coxa de retalho.
+Nesse primeiro momento, pra você aprender, eu sugeriria você usar uma só.
+Se for fazer coisas diferentes, que não vão impactar, aí beleza, pode usar duas ao mesmo tempo, eles funcionando ao mesmo tempo, sem problema nenhum.
+Mas, como você quer aprender, na primeira semana eu usaria só uma.
+Daqui a pouco vai ficar muito fácil você usar duas, três.
+Hora da verdade, gente.
+Deixa eu fazer logout, né, porque eu.
+Queria ver a landing page.
+Olha, que legal!
+Essa é a landing page.
+Ô, louco!
+Belo.
+Organize tudo.
+Junto.
+Belo brings all your tasks, teammates and tools together.
+Keep everything in the same place.
+Even if your team isn't.
+Aí tá aqui.
+Asgando o inglês.
+Olha que beleza.
+Quem gosta design poderia mudar tudo.
+Mas olha que bonitinho que ele fez, cara.
+É, realmente.
+Dá pra você colocar efeitos, dá pra você fazer tudo.
+Mas vamos lá.
+Login.
+Login pro nosso Belo.
+Opa.
+Welcome back.
+Thank you.
+Let's login.
+A gente acabou de construir.
+É isso mesmo.
+Deixa eu ver.
+Boards.
+Olha!
+Não tem boards.
+Vamos criar.
+Aula Builders.
+Eu gosto de laranja agora.
+Olha que interessante, tem o meu quadro no trelo.
+Vamos entrar no meu quadro do trelo.
+O que parece, gente?
+entendi.
+É o meu trelo.
+E aí, com isso, eu consigo também...
+Eu prefiro, tá?
+Eu sei que ninguém gosta de trabalhar.
+De forma light mode, mas eu gosto.
+E...
+Eu prefiro.
+Então, aí a gente tem a nossa estrutura.
+Vamos adicionar card?
+Vamos sim, ó.
+É...
+Não sei...
+Eu dei enter e não sei se criou, mas criou, olha só, interessante, criou card.
+Ih, deu o que?
+Erro.
+Esse é mais comum, imagino.
+É interessante que a gente entenda o que aconteceu.
+Ficou excelente, meus parabéns, eu adorei.
+Só que, quando eu criei card.
+E cliquei para expandir o card, em.
+Que eu veria o modal na descrição.
+Do que teria dentro do card, eu.
+Encontrei esse erro e não entendi por quê.
+Poderia me explicar e ajudar a corrigir?
+E literalmente assim a gente vai trabalhando.
+Vou colar aqui o erro e ele já vai resolver.
+Inclusive, eu vou fazer outra coisa aqui.
+Vou lançar outra sessão do cloud, como o Ries tinha falado.
+E aí eu tenho dois clouds trabalhando ao mesmo tempo.
+Sim, é isso aí mesmo.
+Eu só vou fazer uma coisa aqui.
+Eu queria garantir que a skill do Agentation esteja instalada no modelo desenvolvedor.
+Porque eu não vejo esse agentation dentro do modo desenvolvedor.
+É só uma coisa que eu queria mostrar para vocês.
+Enquanto eu estava falando aqui, ele já resolveu aqui e vocês conseguem ver que ele resolveu.
+Eu consigo ver o detalhe da tarefa.
+Enviar na aula gravada no grupo.
+Teve uma aula hoje, realmente, acho que ficou bem longa, ninguém tava esperando, todo mundo tá quase dormindo, mas vai valer a pena.
+E aí eu coloco aqui, que posso salvar.
+Tá salvo.
+E eu vou colocar due date.
+Due date, sim, tem calendário, olha que interessante, pra amanhã.
+Já percebi que coloquei.
+Tem checklist, tem cover.
+Oh, percebi que não tem a seleção de cor, isso eu já teria que atualizar.
+E aí temos o nosso trelo funcional, olha.
+Arrastar em progresso, né?
+Porque eu realmente tenho que enviar pra vocês.
+Henricão, está aqui o seu trelo.
+É, pô, fechar a porta do trelo, hein?
+É isso aí, meu querido.
+Está aí o seu trelo funcional.
+E aí, o que você vai deixar?
+Se eu quiser fazer alguma mudança, é só eu gravar a mensagem lá e pedir a mudança e ele faz?
+É o gênio da lâmpada?
+Sim, é isso aí.
+É claro, né, gente?
+Isso aqui não é óbvio para a maioria das pessoas.
+Isso aqui a gente fez, claro, de forma breve.
+Mas se você está construindo uma coisa para você, que você valoriza, que você gosta, eu tenho certeza que vocês vão gastar muito mais do que eu gastei aqui para fazer planejamento, para pensar em cada detalhe, E aí, só pra fechar, eu vou mostrar uma coisa que.
+Me ajuda muito e que é essa coisinha aqui.
+Maravilhosa.
+Chama Agentation.
+A Ana já viu.
+E vai realmente mudar a percepção de.
+Que vocês trabalham com código.
+Você não vai precisar te falar assim, porque eu criei card.
+Vamos ver o que acontece quando eu instalo o Agentation.
+Vamos lá.
+Só deixa eu reverter e recarregar a tela.
+Dá pra garantir que a gente não perdeu essa tarefa.
+Vamos ver?
+É isso aqui.
+Estão vendo essa bolinha preta?
+É uma coisa maravilhosa que vai poupar muito tempo e dor de cabeça de vocês.
+Seria muito gostoso se a gente tivesse a oportunidade de simplesmente clicar nesse botão aqui e falar assim, eu quero mudar labels para ser etiquetas.
+Mas a gente não consegue fazer isso.
+A gente tem aqui no Cloud Code e escrever, olha, tem uma página, dentro dessa página tem esse botão, esse botão, tá escrito isso, eu quero mudar pra isso.
+Chato.
+Com o agentation, você vai conseguir fazer aquilo.
+E falar assim, eu quero que seja etiqueta, ao invés de label.
+E vai funcionar, quer ver?
+Vou clicar nele, ele vai abrir os.
+Componentes aqui, posso clicar em qualquer coisa.
+Vou clicar em label.
+Eu queria que fosse em português, etiquetas mais elegantes.
+Pode fazer isso para mim?
+E aí, eu coloquei aqui, adicionei, olha ali, vai.
+Aí eu falo assim, eu gostaria que.
+Tarefas que fossem atrasadas, elas ficassem com uma pequena etiqueta em cima do cart.
+De tarefas, falando assim, atenção, com estou dando exemplo adicionei e aí eu.
+Vou colocar aqui eu posso só copiar.
+Aqui ó copiei joguei aqui nosso queridão queridão só joguei vejam la magica acontecer eu vou até deletar aqui porque eu não preciso mais.
+Ele está trabalhando no background, nem estou vendo que o cloud está funcionando, porque eu tenho certeza.
+Que o que eu fiz vai ser corrigido.
+3.
+Esse aqui já foi corrigido a questão da tarefa.
+Vamos ver.
+Labels vem.
+Etiquetas.
+Já está etiquetas.
+É isso aí, eu copiei e colei.
+E ele é exato.
+Então, só deixando pra vocês, porque aí vocês vão conseguir fazer tudo, entende?
+Esse é o nome do quadro, você consegue adicionar membros, no caso não tem.
+Nenhum membro, mas realmente, com isso, a.
+Gente começa a explorar as capacidades da IA.
+E com isso, pessoal, a gente termina a primeira aula.
+A única coisa que eu faria a.
+Mais aqui seria colocar num site real, pra vocês verem.
+Eu quero colocar num domínio, num site real.
+Como que eu faria isso?
+Cloudflare.
+A gente conectou, certo?
+A gente tá conectado.
+Vocês vão ter que comprar site.
+Normalmente é barato, você vai gastar 100 reais pra comprar site, pra usar por ano, dois.
+E aí?
+Você vai precisar fazer o deploy dentro.
+Da Cloudflare, para que vocês todos consigam acessar essa imagem que eu estou acessando aqui.
+Só para a gente fechar essa aula, só para a gente terminar com link funcional que todo mundo vai conseguir acessar e falar que criou perfil.
+Então, vamos lá.
+Ele já está corrigindo todas as coisas para português, então eu vou colocar ESC aqui, porque eu não queria que ele fizesse isso.
+ESC, parou.
+Tá ótimo, Cláudio.
+Você foi cara sensacional nessa sessão aqui.
+Eu preciso da sua ajuda para a gente fazer o commit de todas as mudanças, criar repositório que se chama.
+Aula Builders, que é o nome desse repositório.
+Fazemos o commit no GitHub e depois.
+Precisamos fazer o deploy no Cloudflare Pages.
+Eu preciso da sua ajuda.
+Pode, por favor?
+Sim, educado, porque daqui a pouco eles que vão dominar a gente, então a gente tem que lembrar que eu tratei eles bem, eles vão lembrar de mim e falar, não, o Lucas não merece morrer.
+Eu me recuso a me tratar bem na inteligência artificial.
+Mas gente, isso aqui é verdade, essa paciência, essa boa vontade que você tem.
+Com o IA, ela é muito legal.
+Porque é literalmente como se fosse estagiário, você ia tratar mal, o estagiário chegasse pra você, não, realmente, ele é muito educado.
+Não, não é tratar bem, mas humanizar também não.
+É não, claro.
+Não, tratar mal, eu falo, não vou tratar mal, mas não vou humanizar, se bem que, eu sei lá, a gente fica difícil não humanizar, já até mandei meme pra ele.
+Eu sou obrigado a exagerar a parte, né pessoal?
+Mas assim, o que eu quero dizer.
+É que o Cloud, até no funcionamento.
+Dele.
+E aí depois a gente pode.
+Falar sobre isso, mas ele tem modo dos operantes.
+E ele funciona melhor quando você ir tratando ele educadamente.
+Realmente isso é ..
+A Antropic é chata com isso, você.
+Começa a xingar ele demais e ele fica meio burro.
+Preciso.
+De certificar, você pode me ajudar?
+Então ele perguntou se eu já tinha configurado toda a Cloudflare e eu falei assim, preciso verificar, você consegue verificar.
+Ele vai ver se ele consegue executar, trazer tudo que a gente construiu aqui localmente na minha máquina para a nuvem.
+Que é o que o Renan tinha falado mais cedo.
+Eu vou chegar e executar no remoto.
+Remoto é na nuvem, tá?
+É na Cloudflare.
+Remoto é num lugar remoto, que realmente.
+Não tá local, é remoto.
+Só pra vocês saberem essa nomenclatura.
+E aí com isso, conversando com O Cloud, olha o que a gente foi capaz de fazer.
+Destruir uma empresa de valuation de mais de ..
+Não sei se é mais de.
+Bilhão, mas o Trello é bem grande, era muito grande.
+A gente acabou de construir clone.
+Do Trello, do zero, absoluto zero, enquanto a gente conversava.
+Foi melhor que o dia?
+Não.
+Mas foi satisfatório?
+Foi.
+Ele está dando alguns erros aqui.
+Ele viu algumas dependências que não estão sendo suportadas pela Cloudflare.
+Está com alguns comandos, mas resumindo, em alguns minutos a gente já vai estar com o link para acessar com o nosso e-mail mesmo.
+E aí já está construindo.
+Vamos ver.
+Realmente vai dar pau, porque ele está usando modo aqui que é usar versões não suportadas.
+Mas de qualquer forma a gente termina, eu mando o link para todo mundo.
+Acessar, mas é realmente esse workflow.
+E aí queria saber de você se, enfim.
+Se isso ajudou alguma coisa, é claro que eu fui falando rápido, as aulas vão ser detalhadas, consegui fazer isso aqui com mais tri, com muito mais cuidado do que eu, mas queria saber com vocês assim, até aqui quem ficou, qual foi a percepção, se foi alguma.
+Coisa nova, e não.
+Cara, pra mim, toda essa parte de código é novidade.
+Eu gostei muito da dinâmica de uso dela, porque eu tenho assistente por inteligência artificial hoje que responde, comanda de voz, ele conversa comigo, ele interage, ele só não executa algumas coisas, mas ele me ajuda muito no meu dia-a-dia.
+Então eu achei muito legal a dinâmica, que é uma dinâmica que eu já uso.
+Pô, eu não sei a galera aí, mas como eu falei, eu nunca tive contato direto com código assim, até...
+O meu ponto de resolução do problema aqui é parar de ter que depender de outras pessoas para criar e executar algumas coisas que eu preciso.
+Cara, essa água foi ..
+Essa aula foi divisor de águas pra mim.
+Tipo, de verdade, eu tô sem palavras.
+Foi ..
+Não sei pra quem tem esse contato se foi negócio que não é novo, mas pra mim, porra, parece que eu tô...
+Que eu voltei pra 2017.
+Verdade, não tô brincando.
+A gente tá na ponta...
+Parabéns, tá?
+A gente tá na ponta do iceberg, pessoal.
+Parabéns.
+O que cês tão vendo é só gostinho.
+Eu queria deixar gostinho de que.
+Assim.
+Isso que foi muito não é nada.
+E que vocês vão ficar assustados com vocês mesmos daqui a duas semanas, do que vocês vão ser capazes de fazer.
+serviço que antes custava dezenas de milhares de reais pra fazer.
+Enfim, eu posso falar aqui de várias skills.
+Eu sei que tem gente quer extrair conteúdo de texto, de livro de YouTube.
+Isso tudo é como se fosse.
+Pedaço de bolo, entendeu?
+Se eu criar Linktree, eu teria.
+Feito em 2 minutos, sem olhar para a tela.
+É uma coisa muito simples, Linktree.
+E aí ó, cliente, por favor, vamos ver se vai funcionar, peraí.
+Quer configurar os secrets?
+Sim, vamos lá.
+Porque provavelmente não vai funcionar aqui, né?
+Deixa eu ver se está funcionando.
+é, tá.
+Vamos lá.
+Acessem aí, por favor.
+Façam as honras.
+Vamos ver se...
+é, peraí que.
+Não vai dar certo, porque eu tenho que aceitar, o Google tem que aceitar esse domínio aqui, né?
+Importante.
+Eu vou abrir aqui pra mim, só não consigo fazer a lojinha.
+É, não vai dar pra fazer login.
+Porque o Google tem que...
+Eu tenho que atualizar ele dentro daquela credencial que eu tinha criado do Google, sabe?
+É...
+Eu tenho que autorizar aqui.
+Pera aí.
+Eu tenho que autorizar ele e eu tenho que colocar aqui, ó.
+Lucas, e.
+Foi esse processo então que você usou pra construir a nossa plataforma agora?
+Sim.
+Exatamente esse processo.
+É pouco diferente, porque tem algumas coisas pouquinho mais avançadas, mas a.
+Base, o raciocínio, o processo, é a base.
+É o feijão com arroz e isso aqui.
+Então, sim.
+Ficou bom demais, Faria, que isso.
+Parabéns.
+Quanto tempo você estudou para deixar aí tudo mastigadinho pra gente que eu tô imaginando sangue derramado quantos noites você dormiu?
+por ano quantos vídeos que você não assistiu?
+Livros, sei lá tem pimbão mas tá dando erro ainda no login mas é é isso, espero que vocês cheguem e passem muito mais rápido muito mais rápido do que eu cheguei aqui e de novo, temos erro como esse é só conversar com o cloud Mas esse.
+Link vai estar funcional, eu vou compartilhar no meu grupo depois.
+Vocês vão conseguir entrar nosso Trello.
+Se é que isso é alguma coisa.
+Mas é isso, turma.
+Então...
+Primeiro...
+Praticamente workshop, né?
+Foi muito mais demorado do que eu imaginava.
+Em vez de fazer uma página, a gente fez uma plataforma.
+Mas...
+Espero que tenha sido esclarecedor mesmo e que anime vocês a continuarem a assistir as aulas que vão te dar ferramentas muito mais poderosas do que a gente viu.
+De verdade.
+Só de a gente ter feito uma plataforma em, vamos colocar aqui, duas horas, você tá doido?
+Quanto tempo que ele ia demorar pra fazer isso sem inteligência artificial?
+E quantas pessoas já nos ligaram?
+É uma loucura.
+É time, né?
+Eu tô com oito devs e três designers desenvolvendo sistema mais voando pra galera.
+E agora é a hora de dar tchau.
+Ai, ai, ai.
+Ai, ai, ai.
+Essas duas horinhas aqui são alguns milhões aí, né?
+Tá doido?
+Mas é...
+É...
+Eu estou...
+Deixa eu só ver se realmente deu pau.
+É...
+Eu vou resolver isso aqui, mas vai estar funcional em alguns minutos aí pra todos.
+Fechou?
+Mas turma, é isso.
+Conto muito com vocês pra gente fazer essa primeira turma dar certo.
+É...
+Eu tô fazendo isso aqui porque eu acredito firmemente que é uma habilidade que.
+Vai ser igual portuguesa ou matemática pra nossas escolas e que isso vai explodir nesse ano.
+Então, eu espero que todo mundo consiga.
+Estar vivendo...
+é, os gerundizas vão correr.
+Todo mundo consiga viver essa fase, né, e que a gente consiga se ajudar.
+Então é isso aí.
+Vamos que vamos.
+Grande abraço pra todos, uma boa madrugada.
+Pra quem tá em Portugal.
+Obrigada, Lucas.
+Muito boa.
+Tchau, tchau.
+Valeu, pessoal.
+Valeu, Lucas.
+Tchau, tchau.

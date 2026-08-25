@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:06.000 --> 00:00:09.020
+Você vai conversar com o Cloud Code ou com o Codex.
+
+2
+00:00:09.620 --> 00:00:13.760
+E esse agente, o Cloud Code ou o Codex, ele vai trabalhar aqui dentro com uma lógica
+
+3
+00:00:13.760 --> 00:00:21.620
+que foi preparada com uma camada de código que vai dar tudo para que ele consiga produzir os posts de alta qualidade.
+
+4
+00:00:22.640 --> 00:00:23.880
+E aí, vamos lá.
+
+5
+00:00:24.560 --> 00:00:26.100
+A gente acabou de clonar.
+
+6
+00:00:26.280 --> 00:00:28.660
+Então, você acabou de ter isso aqui no seu computador.
+
+7
+00:00:29.340 --> 00:00:32.080
+E aí, o agente vai seguir essa ordem aqui.
+
+8
+00:00:32.260 --> 00:00:33.880
+Ele vai instalar os programas de sistema.
+
+9
+00:00:33.880 --> 00:00:37.300
+vai rodar esse script aqui, que é o install.sh.
+
+10
+00:00:37.960 --> 00:00:40.080
+Depois, ele vai preencher o Envy.
+
+11
+00:00:40.320 --> 00:00:41.520
+E aí, eu preciso da sua ajuda.
+
+12
+00:00:41.660 --> 00:00:43.500
+E é por isso que essa parte aqui é tão importante.
+
+13
+00:00:44.220 --> 00:00:45.760
+Envy significa environment.
+
+14
+00:00:46.660 --> 00:00:48.800
+E aí, são as variáveis de ambiente.
+
+15
+00:00:49.640 --> 00:00:51.960
+Em bom português, onde a sua senha vai ficar.
+
+16
+00:00:52.160 --> 00:00:53.540
+Onde as suas APIs vão ficar.
+
+17
+00:00:54.100 --> 00:00:57.480
+E para esse projeto funcionar, ele vai usar duas APIs.
+
+18
+00:00:58.020 --> 00:01:00.400
+Pode ser uma ou outra, mas eu sugiro que você tenha as duas,
+
+19
+00:01:00.480 --> 00:01:02.340
+até para experimentar quais são.
+
+20
+00:01:02.340 --> 00:01:04.020
+OpenAI, a primeira
+
+21
+00:01:04.020 --> 00:01:06.080
+então essa você consegue justamente
+
+22
+00:01:06.080 --> 00:01:08.640
+dentro da OpenAI, do Playground
+
+23
+00:01:08.640 --> 00:01:10.800
+e é só colar aqui
+
+24
+00:01:10.800 --> 00:01:12.660
+você não vai colar
+
+25
+00:01:12.660 --> 00:01:14.400
+nesse aqui não, você vai abrir
+
+26
+00:01:14.400 --> 00:01:16.400
+nesse aqui, esse aqui é como se fosse um template
+
+27
+00:01:16.400 --> 00:01:17.640
+que você vai ver
+
+28
+00:01:17.640 --> 00:01:20.300
+e aí se você não tem esse arquivo aqui
+
+29
+00:01:20.300 --> 00:01:22.600
+é só criar, clicar aqui
+
+30
+00:01:22.600 --> 00:01:23.960
+no novo arquivo
+
+31
+00:01:23.960 --> 00:01:26.760
+e digitar esse nome aqui, .env
+
+32
+00:01:26.760 --> 00:01:28.100
+ou clicar aqui
+
+33
+00:01:28.100 --> 00:01:30.340
+e digitar .env
+
+34
+00:01:30.340 --> 00:01:32.200
+e dar enter, tá bom?
+
+35
+00:01:32.340 --> 00:01:35.420
+Então, como já existe no meu, eu não vou criar aqui.
+
+36
+00:01:35.820 --> 00:01:38.120
+Então, você vai ter esse aqui dentro do seu computador.
+
+37
+00:01:38.900 --> 00:01:40.920
+E como no exemplo, ele vai ficar igualzinho esse aqui.
+
+38
+00:01:41.880 --> 00:01:42.640
+Igualzinho, tá?
+
+39
+00:01:42.680 --> 00:01:47.160
+Você pode copiar e colar dentro do seu .env.
+
+40
+00:01:47.660 --> 00:01:52.800
+E lá dentro, você vai ter OpenAI API Key, que é a sua chave.
+
+41
+00:01:52.800 --> 00:01:54.200
+Então, você vai colar ela aqui.
+
+42
+00:01:54.760 --> 00:01:55.340
+Suponhamos, né?
+
+43
+00:01:57.460 --> 00:01:59.900
+Suponhamos que esse aqui é o meu .env.
+
+44
+00:02:00.160 --> 00:02:00.740
+Acabei de criar.
+
+45
+00:02:00.740 --> 00:02:05.540
+Eu vou copiar o conteúdo do exemplo, colar nele aqui e vou colocar a minha API.
+
+46
+00:02:05.860 --> 00:02:12.380
+Então aqui eu vou na OpenAI e vou colar a minha API que começa com SK PROJ.
+
+47
+00:02:12.500 --> 00:02:13.160
+Todas são assim.
+
+48
+00:02:13.520 --> 00:02:19.200
+Da mesma forma que no Google, eu vou entrar dentro do Google AI Studio,
+
+49
+00:02:19.680 --> 00:02:23.580
+vou criar minha API e vou colar ela aqui, tá bom?
+
+50
+00:02:24.000 --> 00:02:26.740
+Então com isso, vocês já conseguem até ler aqui,
+
+51
+00:02:26.740 --> 00:02:33.640
+eu vou conseguir usar o modelo que gera imagens da OpenAI, que é o GPT Image 2, neste momento,
+
+52
+00:02:34.080 --> 00:02:39.280
+e também vou conseguir utilizar o Gemini 3 Pro, que é o que? O Nano Banana, tá?
+
+53
+00:02:39.380 --> 00:02:41.200
+Para quem não conhece.
+
+54
+00:02:41.900 --> 00:02:47.740
+É a mesma coisa e é o mesmo formato que você usa no Gemini, no aplicativo, mesmo que ele gera as imagens.
+
+55
+00:02:48.580 --> 00:02:51.240
+A gente vai conseguir gerar elas a partir daqui, tá bom?
+
+56
+00:02:51.500 --> 00:02:54.020
+Então, ó, essas aqui são as essenciais.
+
+57
+00:02:54.020 --> 00:03:03.260
+Se você trabalha com Twitter, eu sugiro que você use essa aqui, twitterapi.io, só criar uma conta lá e você vai conseguir trabalhar com todo o conteúdo do Twitter também.
+
+58
+00:03:03.740 --> 00:03:04.960
+Não é obrigatório.
+
+59
+00:03:05.020 --> 00:03:09.520
+Da mesma forma que você não precisa de colocar nada da Serper aqui, que é o quê?
+
+60
+00:03:11.520 --> 00:03:14.340
+É uma API que vai te permitir buscar a imagem do Google.
+
+61
+00:03:14.940 --> 00:03:17.400
+Por exemplo, você vai criar uma imagem que tem uma figura pública.
+
+62
+00:03:17.400 --> 00:03:24.180
+Ao invés da IA criar da cabeça dela, ela vai buscar no Google e vai usar essa imagem como referência para ficar mais parecido com a pessoa.
+
+63
+00:03:24.740 --> 00:03:26.820
+E não precisa, não precisa mesmo.
+
+64
+00:03:27.880 --> 00:03:31.160
+E aqui você não precisa de preencher também.
+
+65
+00:03:32.020 --> 00:03:38.720
+O Cobalt vai ser a nossa forma de baixar os carrosséis e o conteúdo do Instagram.
+
+66
+00:03:40.220 --> 00:03:44.520
+Enfim, o Cobalt é da mesma forma que você está no...
+
+67
+00:03:44.520 --> 00:03:47.980
+Não sei se você já teve essa experiência, mas se você quis já baixar algum story,
+
+68
+00:03:48.240 --> 00:03:51.180
+você já quis baixar algum post, você tem que pesquisar no Google.
+
+69
+00:03:51.320 --> 00:04:02.023
+Ah baixar post do Instagram A voc vai colar o link l e ele vai baixar Pois aqui voc n vai precisar de fazer isso porque o Cobalt j vai fazer isso e vai baixar para voc de forma imediata
+
+70
+00:04:02.403 --> 00:04:04.583
+sem que você precise de pensar, ok?
+
+71
+00:04:04.883 --> 00:04:06.043
+Então, isso é bem importante.
+
+72
+00:04:07.143 --> 00:04:11.983
+Pronto, preencheu OpenAI API Key e Gemini API Key,
+
+73
+00:04:11.983 --> 00:04:13.743
+vamos para a próxima etapa.
+
+74
+00:04:14.263 --> 00:04:20.043
+A partir daqui, eu só vou te mostrar coisas importantes para a gente já ir para a prática.

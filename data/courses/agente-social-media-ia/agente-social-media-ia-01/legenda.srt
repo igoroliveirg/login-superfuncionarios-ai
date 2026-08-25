@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:07,920
+Então vamos lá pessoal, o que eu quero mostrar pra vocês hoje vai ser a habilidade de fazer posts assim, tá bom?
+
+2
+00:00:08,360 --> 00:00:14,700
+Antes, olha como é que era, e olha agora como está sendo, olha que beleza, né?
+
+3
+00:00:15,220 --> 00:00:25,380
+E com essa capacidade se consegue desenvolver posts que realmente não tem cara de que foi IA, foi feito por mãos cuidadosas.
+
+4
+00:00:25,380 --> 00:00:27,160
+E aí, tem vários exemplos.
+
+5
+00:00:27,780 --> 00:00:31,140
+Esse aqui, por exemplo, foi o de hoje, só para vocês terem ideia.
+
+6
+00:00:31,920 --> 00:00:34,940
+Então, com o método que eu vou ensinar com vocês aqui hoje,
+
+7
+00:00:35,280 --> 00:00:39,520
+vocês vão ser capazes de produzir isso aqui em questão de minutos.
+
+8
+00:00:40,200 --> 00:00:41,220
+E como é que funciona?
+
+9
+00:00:41,580 --> 00:00:45,640
+A gente tem as ferramentas e toda a estrutura para que o Cloud Code,
+
+10
+00:00:45,920 --> 00:00:49,280
+ou até mesmo o Codex, ou o seu agente de código preferido,
+
+11
+00:00:49,620 --> 00:00:52,140
+ele consiga produzir posts para o Instagram,
+
+12
+00:00:52,140 --> 00:01:03,000
+ou simplesmente designs, como thumbnails, como você quiser, de forma organizada e realmente como, eu diria, quase como uma agência de social media, tá bom?
+
+13
+00:01:03,300 --> 00:01:11,440
+Então, é um repositório, é o Social Media Agent e está no GitHub, está aqui embaixo na descrição deste link aqui também.
+
+14
+00:01:11,440 --> 00:01:21,640
+E a primeira coisa que você vai fazer é cloná-lo, né? E só repassando aqui para quem não está acostumado a clonar, você pode acelerar a aula aí,
+
+15
+00:01:21,640 --> 00:01:24,280
+mas é simplesmente abrir uma nova janela do VS Code.
+
+16
+00:01:24,500 --> 00:01:25,900
+Eu acabei de abrir o VS Code.
+
+17
+00:01:26,520 --> 00:01:30,680
+E vou clonar, vou colar o link do repositório aqui,
+
+18
+00:01:31,200 --> 00:01:32,600
+e ele já vai clonar.
+
+19
+00:01:32,660 --> 00:01:34,980
+Eu vou escolher a minha pasta de projetos,
+
+20
+00:01:35,640 --> 00:01:38,260
+e aí ele já está pronto para ser aberto.
+
+21
+00:01:38,380 --> 00:01:39,920
+Quando abrir, vai ficar desse jeito aqui.
+
+22
+00:01:40,700 --> 00:01:42,200
+E aí, a primeira coisa que a gente vai fazer
+
+23
+00:01:42,200 --> 00:01:46,220
+é realmente abrir o readme,
+
+24
+00:01:47,360 --> 00:01:48,560
+para você entender o que é.
+
+25
+00:01:49,000 --> 00:01:50,940
+E para ler isso aqui de forma mais agradável,
+
+26
+00:01:50,940 --> 00:01:53,300
+eu sugeriria que você clicasse nesse botãozinho aqui,
+
+27
+00:01:53,380 --> 00:01:58,040
+que você vai conseguir lê-lo de forma agradável aqui, certo?
+
+28
+00:01:58,600 --> 00:02:00,540
+Então, só para vocês entenderem,
+
+29
+00:02:00,900 --> 00:02:03,700
+aqui esse readme é um leiamê.
+
+30
+00:02:04,040 --> 00:02:05,820
+São as instruções de como que ele funciona.
+
+31
+00:02:06,420 --> 00:02:08,460
+Isso aqui vai ser consumido também pelo agente,
+
+32
+00:02:09,060 --> 00:02:11,720
+fora o agents.md, que isso aqui é para o agente,
+
+33
+00:02:11,820 --> 00:02:13,180
+e também tem o cloud.md.
+
+34
+00:02:13,500 --> 00:02:17,260
+Mas aqui o readme é mais para o humano, tá?
+
+35
+00:02:17,420 --> 00:02:18,700
+E o agente vai ler isso aqui também.
+
+36
+00:02:18,700 --> 00:02:24,860
+só para você saber, todo repositório por padrão, todo projeto, ele tem isso aqui.
+
+37
+00:02:25,640 --> 00:02:29,080
+E aí dentro, aqui, a gente já vai ver tudo como é que ele funciona.
+
+38
+00:02:29,300 --> 00:02:32,160
+E eu vou te explicar como é que ele funciona para você conseguir dominar ele
+
+39
+00:02:32,160 --> 00:02:35,220
+e conseguir produzir um mês de conteúdo em pouco tempo, tá bom?
+
+40
+00:02:35,460 --> 00:02:38,800
+A gente vai fazer isso aqui na prática e é isso, vamos para lá.
+
+41
+00:02:39,460 --> 00:02:45,500
+Como é que funciona? Não é um aplicativo, não é um servidor, não tem painel.

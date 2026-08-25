@@ -1,0 +1,1051 @@
+1
+00:00:01,209 --> 00:00:02,069
+Beleza.
+
+2
+00:00:03,513 --> 00:00:07,253
+Então, com isso, eu acho que é.
+
+3
+00:00:07,253 --> 00:00:11,153
+importante também outra coisa, eu vou trazer.
+
+4
+00:00:11,153 --> 00:00:18,633
+outro repositório, que é do Magic Learn, que é o nosso repositório, pra dar exemplo aqui.
+
+5
+00:00:20,453 --> 00:00:24,813
+Pegar qualquer file, pronto.
+
+6
+00:00:26,493 --> 00:00:27,513
+Aqui.
+
+7
+00:00:28,153 --> 00:00:29,913
+Esse aqui é a nossa área de membros.
+
+8
+00:00:30,193 --> 00:00:31,853
+Então, o...
+
+9
+00:00:32,960 --> 00:00:34,620
+Todo o Builders, quer dizer,
+
+10
+00:00:34,800 --> 00:00:39,980
+nossa plataforma, área de membros, está aqui dentro.
+
+11
+00:00:41,800 --> 00:00:44,060
+Tem tudo, tudo.
+
+12
+00:00:44,080 --> 00:00:45,720
+Esse é o projeto da nossa área de membros.
+
+13
+00:00:47,140 --> 00:00:50,240
+E aí, para eu começar a trabalhar, eu vou estar aqui dentro.
+
+14
+00:00:51,180 --> 00:00:55,800
+Cliquei aqui, embaixo, em problemas, né?
+
+15
+00:00:56,400 --> 00:00:57,860
+Abri o terminal Cloud.
+
+16
+00:00:58,540 --> 00:00:59,920
+E aí eu posso começar a trabalhar.
+
+17
+00:01:02,879 --> 00:01:03,279
+Ótimo.
+
+18
+00:01:04,579 --> 00:01:06,679
+De cara, aqui o que vocês conseguem ver?
+
+19
+00:01:06,759 --> 00:01:07,459
+O que acontece?
+
+20
+00:01:08,659 --> 00:01:09,819
+Qual aqui?
+
+21
+00:01:13,959 --> 00:01:15,719
+Dá pra ver ou tem que aumentar?
+
+22
+00:01:16,199 --> 00:01:18,079
+É que tem coisa não salva, né?
+
+23
+00:01:18,719 --> 00:01:19,319
+Exatamente.
+
+24
+00:01:19,639 --> 00:01:24,339
+Na realidade, tá salvo, mas não foi comitado.
+
+25
+00:01:27,263 --> 00:01:34,283
+Ou seja, eu salvei uma versão das minhas alterações, minhas alterações estão salvas.
+
+26
+00:01:35,763 --> 00:01:40,063
+E aqui eu consigo ver que eu.
+
+27
+00:01:40,063 --> 00:01:44,943
+não tenho nada pendente, ou seja, quando não tem nenhum número aqui no Explorer,
+
+28
+00:01:45,223 --> 00:01:46,943
+que é a primeira aba de documentos,
+
+29
+00:01:47,423 --> 00:01:48,943
+é porque já está tudo salvo.
+
+30
+00:01:50,213 --> 00:01:52,963
+Aqui embaixo, o Source Control, o que.
+
+31
+00:01:52,963 --> 00:01:53,993
+ele está mostrando primeiro?
+
+32
+00:01:54,073 --> 00:01:59,673
+Ele está conectado a repositório da plataforma, que a minha, no caso, chama MagicLearn.
+
+33
+00:02:00,853 --> 00:02:07,313
+E aí ele tem mudanças que eu fiz, estão salvas, e ele vai mostrar aqui, por exemplo, o que eu mudei.
+
+34
+00:02:08,533 --> 00:02:12,333
+Então, isso aqui não está salvo, vocês não conseguem ver o que eu mudei.
+
+35
+00:02:13,450 --> 00:02:18,830
+Mas enfim, é porque eu não fiz a atualização no código na nuvem.
+
+36
+00:02:19,210 --> 00:02:20,510
+Tá só no meu computador ainda.
+
+37
+00:02:21,290 --> 00:02:23,970
+E isso é o que chama modo...
+
+38
+00:02:23,970 --> 00:02:25,770
+Todo mundo programador vai falar.
+
+39
+00:02:25,990 --> 00:02:27,630
+modo desenvolvimento.
+
+40
+00:02:28,010 --> 00:02:28,690
+Modo Dev.
+
+41
+00:02:30,590 --> 00:02:33,430
+Até aqui, tudo certo?
+
+42
+00:02:35,270 --> 00:02:36,970
+Boa.
+
+43
+00:02:38,257 --> 00:02:44,717
+E aí eu tô vendo que tem gente que tá rodando o aplicativo, tá vendo localhost pelo cloud.
+
+44
+00:02:45,097 --> 00:02:47,497
+Não tá errado, mas eu recomendo você.
+
+45
+00:02:47,497 --> 00:02:50,077
+duplicar a sua janela aqui.
+
+46
+00:02:51,571 --> 00:02:57,911
+E como alguns já viram, pra quem não viu vocês vão ver isso daqui a pouquinho, se você construir qualquer aplicativo.
+
+47
+00:02:57,911 --> 00:02:59,751
+que tenha interface e tudo mais.
+
+48
+00:03:01,011 --> 00:03:03,731
+A gente tem comandos, no caso do.
+
+49
+00:03:03,731 --> 00:03:09,551
+template, é o bun-run-dev, que é o modo desenvolvimento.
+
+50
+00:03:09,671 --> 00:03:15,031
+Eu vou fazer esse aplicativo funcionar no modo desenvolvimento.
+
+51
+00:03:15,631 --> 00:03:16,791
+E vou dar enter.
+
+52
+00:03:18,301 --> 00:03:19,481
+Aí eu vejo aqui que ele está.
+
+53
+00:03:19,481 --> 00:03:27,501
+usando canal dentro do meu computador para que o meu computador ele mostre o meu aplicativo.
+
+54
+00:03:28,681 --> 00:03:33,361
+E isso é uma coisa e o cloud do lado é outra coisa.
+
+55
+00:03:33,501 --> 00:03:34,481
+São duas coisas diferentes.
+
+56
+00:03:34,601 --> 00:03:36,701
+O cloud é agente que trabalha.
+
+57
+00:03:36,701 --> 00:03:37,861
+dentro do seu repositório.
+
+58
+00:03:39,601 --> 00:03:46,521
+Você executar comando de compilar, de fazer o seu aplicativo ganhar vida é outra coisa.
+
+59
+00:03:46,701 --> 00:03:47,561
+São duas coisas diferentes.
+
+60
+00:03:48,389 --> 00:03:54,669
+E aí aqui ó, vocês vão ver que ele está funcionando, esse aplicativo está funcionando neste link.
+
+61
+00:03:55,769 --> 00:03:56,929
+Localhost 3001.
+
+62
+00:03:58,049 --> 00:04:02,609
+Usando as variáveis, ou seja, os segredos.
+
+63
+00:04:03,309 --> 00:04:04,349
+Que é o que aqui?
+
+64
+00:04:05,649 --> 00:04:11,549
+Alguém não usou API ainda?
+
+65
+00:04:13,669 --> 00:04:16,669
+Eu.
+
+66
+00:04:17,819 --> 00:04:18,539
+Ainda não, tá.
+
+67
+00:04:18,639 --> 00:04:20,879
+Alguém mais não usou API ainda?
+
+68
+00:04:22,439 --> 00:04:24,079
+Boa.
+
+69
+00:04:26,039 --> 00:04:39,259
+Este arquivo chama env, que significa environment, que são os segredos, ou seja, como se fosse o seu cofre que você nunca pode colocar no GitHub.
+
+70
+00:04:39,959 --> 00:04:40,779
+De jeito nenhum.
+
+71
+00:04:42,419 --> 00:04:44,299
+Isso aqui é muito simples de não colocar.
+
+72
+00:04:44,979 --> 00:04:47,379
+Mas é nele que ficam os segredos.
+
+73
+00:04:47,539 --> 00:04:49,979
+Ou seja, as suas APIs vão estar lá.
+
+74
+00:04:50,359 --> 00:04:53,839
+O cloud vai te ajudar a setar isso.
+
+75
+00:04:54,019 --> 00:04:56,239
+Mas você vai colocar, por exemplo, a API da OpenAI.
+
+76
+00:04:56,439 --> 00:04:58,159
+Vai colocar lá a sua API da OpenAI.
+
+77
+00:04:58,741 --> 00:05:01,241
+A API da Antropic, vai colocar a API da Antropic.
+
+78
+00:05:01,401 --> 00:05:02,981
+A API do Meta, vai colocar lá.
+
+79
+00:05:02,981 --> 00:05:04,121
+a API do Meta.
+
+80
+00:05:04,201 --> 00:05:04,461
+Enfim.
+
+81
+00:05:05,561 --> 00:05:09,641
+E aí ele está falando que ele está funcionando no seu computador usando essas senhas aqui.
+
+82
+00:05:10,061 --> 00:05:10,961
+Pode falar, Paulo.
+
+83
+00:05:11,937 --> 00:05:14,677
+Lukin, uma dúvida que eu fiquei sobre esse arquivo env agora que você falou.
+
+84
+00:05:15,457 --> 00:05:16,557
+Por exemplo, se eu estiver usando o.
+
+85
+00:05:16,557 --> 00:05:18,997
+GitHub para subir para a Vercel, eu.
+
+86
+00:05:18,997 --> 00:05:21,077
+preciso reconectar com minha Super Base, por.
+
+87
+00:05:21,077 --> 00:05:22,577
+exemplo, qualquer API que eu for usar.
+
+88
+00:05:22,737 --> 00:05:23,597
+Como é que eu faço isso?
+
+89
+00:05:24,257 --> 00:05:25,017
+Essa ponte ali.
+
+90
+00:05:25,557 --> 00:05:26,217
+Boa.
+
+91
+00:05:26,697 --> 00:05:30,477
+Quando você está rodando aqui, concorda que.
+
+92
+00:05:30,477 --> 00:05:32,537
+ele tem acesso às minhas variáveis?
+
+93
+00:05:34,415 --> 00:05:36,735
+No meu computador.
+
+94
+00:05:36,915 --> 00:05:37,435
+Exatamente.
+
+95
+00:05:38,075 --> 00:05:46,195
+Da mesma forma, isso aqui, entenda o Cloudflare ou a Vercel, é computador.
+
+96
+00:05:48,252 --> 00:05:54,812
+está funcionando na Vercel é computador, só está longe de você, está na nuvem, está em datacenter, está no local deles.
+
+97
+00:05:55,772 --> 00:05:58,152
+E aí para compilar o aplicativo, que.
+
+98
+00:05:58,152 --> 00:06:03,012
+é esse comando aqui, que o pessoal fala que é build, eu vou fazer.
+
+99
+00:06:03,012 --> 00:06:04,992
+o build do aplicativo e o deploy.
+
+100
+00:06:04,992 --> 00:06:08,212
+dele, que é fazer com que esse.
+
+101
+00:06:08,212 --> 00:06:15,972
+código todo ganhe vida e funcione da forma certa, eu preciso fornecer quais são as senhas que eu vou usar.
+
+102
+00:06:16,906 --> 00:06:20,706
+Então, dentro da Vercel, você vai ter.
+
+103
+00:06:20,706 --> 00:06:23,446
+uma sessão que eu posso mostrar aqui.
+
+104
+00:06:24,626 --> 00:06:34,406
+Dentro daqui, por exemplo, eu tenho o projeto.
+
+105
+00:06:35,182 --> 00:06:39,062
+E eu tenho Deployments, que são os.
+
+106
+00:06:39,062 --> 00:06:41,442
+Deploys que eu fiz, ou seja, as.
+
+107
+00:06:41,442 --> 00:06:46,062
+vezes que eu carreguei e fiz esse aplicativo funcionar.
+
+108
+00:06:46,582 --> 00:06:51,242
+E aqui eu tenho Settings e eu tenho Environments.
+
+109
+00:06:53,356 --> 00:06:54,136
+É a mesma coisa.
+
+110
+00:06:54,856 --> 00:07:08,756
+E aí, com isso, eu vou copiar o meu arquivo local, que é o meu env.local, e vou colocar Ctrl-V aqui.
+
+111
+00:07:10,056 --> 00:07:13,336
+Então, ele já vai criar, por exemplo,
+
+112
+00:07:13,756 --> 00:07:15,216
+vai ter que...
+
+113
+00:07:15,216 --> 00:07:17,116
+sei lá, API...
+
+114
+00:07:17,116 --> 00:07:18,836
+API...
+
+115
+00:07:18,836 --> 00:07:19,556
+opa...
+
+116
+00:07:19,556 --> 00:07:20,216
+API...
+
+117
+00:07:22,415 --> 00:07:24,655
+API Anthropic...
+
+118
+00:07:24,655 --> 00:07:27,655
+Então...
+
+119
+00:07:27,735 --> 00:07:28,115
+não,
+
+120
+00:07:28,275 --> 00:07:29,235
+é porque esse aqui não tem.
+
+121
+00:07:29,515 --> 00:07:31,235
+É Environment Viables, desculpa.
+
+122
+00:07:31,775 --> 00:07:34,175
+Aí eu clico aqui e eu vou.
+
+123
+00:07:34,175 --> 00:07:39,495
+colocar Anthropic API e aqui vai ser.
+
+124
+00:07:39,495 --> 00:07:41,515
+a senha que é...
+
+125
+00:07:41,515 --> 00:07:42,835
+Se ligou ele recebe lá, né?
+
+126
+00:07:43,295 --> 00:07:44,195
+É, separado.
+
+127
+00:07:44,295 --> 00:07:44,635
+legal.
+
+128
+00:07:45,517 --> 00:07:47,657
+Então, quando ele compilar o seu aplicativo,
+
+129
+00:07:47,777 --> 00:07:50,897
+ele vai ter esse lugar pra ler os segredos, né?
+
+130
+00:07:50,897 --> 00:07:51,557
+Pra funcionar.
+
+131
+00:07:52,717 --> 00:07:56,017
+E na Cloudflare, é pouquinho diferente,
+
+132
+00:07:57,177 --> 00:08:00,897
+mas é a mesma coisa, só a interface que é pouco diferente.
+
+133
+00:08:01,657 --> 00:08:05,117
+Dentro da Cloudflare, quando você fizer o.
+
+134
+00:08:05,117 --> 00:08:18,832
+seu deploy, como da própria plataforma, você vai setar também, aqui ó, Os bindings, que seriam bindings.
+
+135
+00:08:19,452 --> 00:08:22,832
+E os secrets.
+
+136
+00:08:23,352 --> 00:08:25,172
+Então aqui eu coloco as variáveis.
+
+137
+00:08:25,632 --> 00:08:29,132
+Environment, variables, são as variáveis do ambiente.
+
+138
+00:08:29,712 --> 00:08:30,492
+E segredos.
+
+139
+00:08:30,732 --> 00:08:31,812
+Então aqui tem tudo.
+
+140
+00:08:32,272 --> 00:08:35,532
+O tanto que tem pra nossa área de membros, né?
+
+141
+00:08:36,832 --> 00:08:37,312
+Enfim.
+
+142
+00:08:38,332 --> 00:08:39,092
+Só exemplo.
+
+143
+00:08:39,852 --> 00:08:40,292
+Tá claro?
+
+144
+00:08:40,972 --> 00:08:41,532
+Ficou claro.
+
+145
+00:08:41,732 --> 00:08:42,032
+Fechou.
+
+146
+00:08:42,252 --> 00:08:42,752
+Valeu, Luque.
+
+147
+00:08:43,212 --> 00:08:43,612
+Boa.
+
+148
+00:08:44,782 --> 00:08:47,902
+E aí, com isso, o nosso aplicativo consegue funcionar.
+
+149
+00:08:48,022 --> 00:08:49,682
+E se eu clicar aqui nesse link,
+
+150
+00:08:49,822 --> 00:08:51,942
+localhost 3001, olha o que vai aparecer.
+
+151
+00:08:52,902 --> 00:08:56,242
+O nosso, a nossa plataforma, só que.
+
+152
+00:08:56,242 --> 00:09:00,582
+com os dados do meu PC, né,
+
+153
+00:09:00,582 --> 00:09:11,502
+porque eu estou fazendo o aplicativo funcionar dentro desse computador, não tá conectado a Cloudflare, tá tudo no meu computador.
+
+154
+00:09:12,946 --> 00:09:14,606
+Então, vocês veem aqui que é.
+
+155
+00:09:14,606 --> 00:09:20,906
+pouco diferente, só tem eu, porque localmente ele cria só o meu usuário, não.
+
+156
+00:09:20,906 --> 00:09:25,406
+tem nada de produção que o pessoal fala, que é como se fosse a versão final.
+
+157
+00:09:25,906 --> 00:09:27,926
+Isso aqui é rascunho, e o.
+
+158
+00:09:27,926 --> 00:09:30,746
+que eu gostar eu vou salvar e vai pra vocês, vai pra todo mundo.
+
+159
+00:09:32,166 --> 00:09:32,806
+Vocês entenderam?
+
+160
+00:09:33,026 --> 00:09:34,466
+Olha aqui, LocoRoujo 3001.
+
+161
+00:09:36,886 --> 00:09:40,426
+Tá claro ou não?
+
+162
+00:09:42,106 --> 00:09:46,986
+Esse 3.000 é aleatório, porque pra mim sempre é 3.000 também.
+
+163
+00:09:48,186 --> 00:09:51,286
+É padrão na porta, é uma.
+
+164
+00:09:51,286 --> 00:09:53,166
+boa dúvida de saber por que 3.000,
+
+165
+00:09:53,306 --> 00:09:54,306
+mas é ..
+
+166
+00:09:54,306 --> 00:09:55,626
+Sempre quando você está.
+
+167
+00:09:55,626 --> 00:09:57,466
+em modo desenvolvimento, via de regra.
+
+168
+00:09:57,466 --> 00:09:59,246
+pra facilitar, o pessoal padronizou.
+
+169
+00:09:59,966 --> 00:10:02,946
+É uma porta do seu computador que está sendo usada.
+
+170
+00:10:03,419 --> 00:10:06,479
+Então, nesse link aqui, é como se fosse a URL.
+
+171
+00:10:07,299 --> 00:10:09,419
+Larissa123.com.
+
+172
+00:10:10,319 --> 00:10:14,779
+Então, outro aplicativo que você quiser funcionar,
+
+173
+00:10:14,899 --> 00:10:18,859
+ele não vai poder rodar na Larissa123, que seria o 3001.
+
+174
+00:10:19,199 --> 00:10:24,619
+Se eu tiver outro, e eu quiser fazer a mesma coisa, ele vai aparecer na 3002.
+
+175
+00:10:24,999 --> 00:10:28,719
+É como se fosse Larissa3002.com.
+
+176
+00:10:29,479 --> 00:10:32,819
+Mas é padrão.
+
+177
+00:10:34,250 --> 00:10:34,610
+E boa.
+
+178
+00:10:36,030 --> 00:10:39,970
+Com isso, a gente tem aqui.
+
+179
+00:10:41,607 --> 00:10:45,347
+eu rodei o aplicativo e eu vejo os logs.
+
+180
+00:10:45,767 --> 00:10:51,107
+Então eu vejo que ele começou a funcionar, que deu certo e que ele.
+
+181
+00:10:51,107 --> 00:10:54,667
+carregou o dashboard para mim e depois.
+
+182
+00:10:54,667 --> 00:10:57,367
+conseguiu pegar os dados da minha sessão.
+
+183
+00:10:58,207 --> 00:11:03,507
+Então é legal porque se dá algum erro aqui, você vai conseguir copiar e colar, jogar para o cloud e falar.
+
+184
+00:11:03,507 --> 00:11:05,167
+assim, me ajuda a corrigir.
+
+185
+00:11:05,747 --> 00:11:09,607
+Ele vai te ajudar a corrigir o problema no seu aplicativo.
+
+186
+00:11:11,712 --> 00:11:16,452
+De VS Code, eu queria passar basicamente isso.
+
+187
+00:11:17,632 --> 00:11:22,032
+Alguém tem alguma dúvida sobre Cloud, Terminal,
+
+188
+00:11:23,612 --> 00:11:28,632
+Git, Commit, Documentos ou...
+
+189
+00:11:28,632 --> 00:11:29,612
+Manda bala, Vic.
+
+190
+00:11:30,747 --> 00:11:32,926
+Eu não saio dessa parte, né?
+
+191
+00:11:32,927 --> 00:11:35,807
+Então eu não tá na nuvem, tá localmente mesmo.
+
+192
+00:11:36,187 --> 00:11:44,747
+Mas aí toda vez que eu quero voltar o projeto, eu aperto barra, resume e aí volta exatamente pra onde tava quando eu tô dentro da parte do projeto.
+
+193
+00:11:45,647 --> 00:11:50,147
+Quando eu for pro GitHub, isso vai funcionar a mesma coisa?
+
+194
+00:11:51,267 --> 00:11:53,247
+Ou tem outro processo que eu tenho que fazer.
+
+195
+00:11:53,487 --> 00:11:55,907
+Tipo, se eu subir para o Git, eu vou ter que baixar de novo?
+
+196
+00:11:56,787 --> 00:12:02,687
+Eu acho que é óbvio para a maioria das pessoas que estão aqui, mas pra mim isso ficou meio assim.
+
+197
+00:12:03,507 --> 00:12:04,287
+Deu pra entender de novo?
+
+198
+00:12:05,087 --> 00:12:08,167
+Vê se eu entendi.
+
+199
+00:12:08,647 --> 00:12:15,227
+O que você está querendo dizer é que quando você fecha e abre, você vai conseguir retomar o seu trabalho clicando em resume aqui.
+
+200
+00:12:16,529 --> 00:12:20,529
+E aí você vai ver as sessões que você conversou e vai selecionar qual você quer.
+
+201
+00:12:21,629 --> 00:12:26,189
+Isso aqui vai acontecer em qualquer momento.
+
+202
+00:12:27,049 --> 00:12:31,989
+Mas você tem alguma dúvida sobre se resumir aqui ou não?
+
+203
+00:12:32,309 --> 00:12:33,569
+É, por exemplo, sessões.
+
+204
+00:12:33,889 --> 00:12:36,729
+O meu, quando volta, ele volta tipo todo o projeto.
+
+205
+00:12:36,949 --> 00:12:38,669
+Eu não separo por sessões.
+
+206
+00:12:38,889 --> 00:12:40,129
+É porque eu não fiz o comitê, será?
+
+207
+00:12:41,009 --> 00:12:42,609
+Não, isso não tem nada a ver.
+
+208
+00:12:43,149 --> 00:12:43,769
+Só pra você entender.
+
+209
+00:12:44,812 --> 00:12:48,832
+Uma sessão do Cloud Code é uma conversa com o chat APT, por exemplo.
+
+210
+00:12:50,312 --> 00:12:52,032
+E eu posso ter uma conversa...
+
+211
+00:12:52,032 --> 00:13:00,292
+Você concorda que para você conversar sobre a sua dieta com o chat APT, você vai conversar em uma conversa, você vai criar novo chat e vai conversar sobre outra coisa?
+
+212
+00:13:01,152 --> 00:13:02,152
+É a mesma coisa aqui.
+
+213
+00:13:03,952 --> 00:13:12,752
+Então, se eu estou, por exemplo, aqui resolvendo problema da página de vendas, eu vou continuar nessa sessão, nessa conversa.
+
+214
+00:13:13,398 --> 00:13:16,158
+Se eu for resolver problema de.
+
+215
+00:13:16,158 --> 00:13:19,758
+vídeo, de player, que tem que aparecer.
+
+216
+00:13:19,758 --> 00:13:23,878
+legenda maior, eu vou começar uma nova sessão.
+
+217
+00:13:25,818 --> 00:13:27,678
+Isso está claro?
+
+218
+00:13:28,718 --> 00:13:33,198
+Você começa uma nova sessão abrindo uma outra aba embaixo para chamar novo cloud?
+
+219
+00:13:33,938 --> 00:13:35,938
+É, eu começo uma nova sessão ou.
+
+220
+00:13:35,938 --> 00:13:40,978
+clicando duas vezes em Ctrl-C, editando o cloud.
+
+221
+00:13:43,570 --> 00:13:44,990
+Que eu comece uma nova sessão nova.
+
+222
+00:13:45,890 --> 00:13:51,590
+Ou eu posso clicar aqui e chamar o Claudio.
+
+223
+00:13:51,970 --> 00:13:53,910
+Que eu comece uma nova sessão aqui também.
+
+224
+00:13:54,730 --> 00:13:55,430
+Nova.
+
+225
+00:13:56,850 --> 00:14:03,650
+Ou eu posso clicar em Clear, que seria New.
+
+226
+00:14:04,310 --> 00:14:08,030
+Que seria essa aqui, de conversar, de limpar essa sessão.
+
+227
+00:14:08,170 --> 00:14:11,010
+Que não é o meu caso, que eu não quero limpar e perder essa conversa.
+
+228
+00:14:13,456 --> 00:14:13,876
+Entendeu?
+
+229
+00:14:14,276 --> 00:14:14,936
+Entendido.
+
+230
+00:14:15,236 --> 00:14:15,896
+Obrigada.
+
+231
+00:14:16,876 --> 00:14:17,396
+Imagina.
+
+232
+00:14:18,076 --> 00:14:20,176
+Então assim...
+
+233
+00:14:20,176 --> 00:14:23,416
+É, assim, qual que é o problema disso, tá gente?
+
+234
+00:14:23,496 --> 00:14:28,456
+É porque na aula do Cloud Code de contexto.
+
+235
+00:14:30,116 --> 00:14:32,496
+O Cloud Code, ele tem limite.
+
+236
+00:14:33,676 --> 00:14:41,276
+Então, o Cloud, por exemplo, o SONET 4.6, que a maioria tá usando, ele tem limite de 1 milhão de tokens, é grande.
+
+237
+00:14:42,278 --> 00:14:47,298
+Mas chega num momento, já chegou num momento que chegou assim e falou assim, compactando a conversa?
+
+238
+00:14:48,038 --> 00:14:49,318
+Com vocês ou ainda não?
+
+239
+00:14:49,678 --> 00:14:52,158
+Não, eu mandei compactar por minha conta.
+
+240
+00:14:52,818 --> 00:14:53,558
+Tá, você pode...
+
+241
+00:14:53,558 --> 00:14:54,978
+Aconteceu automaticamente comigo.
+
+242
+00:14:55,418 --> 00:14:56,218
+Perfeito.
+
+243
+00:14:56,638 --> 00:15:00,158
+É comigo que também acontece automaticamente porque a gente não tem noção do contexto.
+
+244
+00:15:00,658 --> 00:15:05,438
+Mas assim, compactar significa que você vai.
+
+245
+00:15:05,438 --> 00:15:09,418
+sobrecarregar o agente com resumo de cara.
+
+246
+00:15:10,628 --> 00:15:16,668
+E quando você está conversando, você pode compactar e ficar sempre compactando, mas o.
+
+247
+00:15:16,668 --> 00:15:24,628
+ideal, e eu digo assim de verdade que os melhores engenheiros de software que usam IA que eu conheço, eles usam.
+
+248
+00:15:24,628 --> 00:15:27,668
+uma sessão para cada tarefa que eles fazem.
+
+249
+00:15:29,088 --> 00:15:33,308
+Porque aí é como se ele começasse sem uma carga emocional, vamos dizer assim.
+
+250
+00:15:33,428 --> 00:15:36,308
+O cloud vai começar leve para começar a trabalhar.
+
+251
+00:15:37,288 --> 00:15:39,468
+Se você faz tudo em uma sessão, funciona.
+
+252
+00:15:41,375 --> 00:15:44,375
+mas tende a gastar mais token e.
+
+253
+00:15:44,375 --> 00:15:46,075
+acabar com o seu limite mais rápido.
+
+254
+00:15:46,235 --> 00:15:50,135
+Segundo, tende a ficar mais burro ao longo do tempo porque ele vai acumular.
+
+255
+00:15:50,135 --> 00:15:52,795
+muita informação e às vezes ele vai se confundir.
+
+256
+00:15:53,875 --> 00:15:56,755
+Então, é legal fazer em uma sessão?
+
+257
+00:15:56,935 --> 00:15:57,055
+Sim.
+
+258
+00:15:57,115 --> 00:15:58,375
+Eu faço sessões de compacto?
+
+259
+00:15:58,475 --> 00:15:59,555
+Sim, mas tem limite.
+
+260
+00:15:59,755 --> 00:16:02,595
+Tipo assim, usem bom senso e falem.
+
+261
+00:16:02,595 --> 00:16:05,495
+assim, vou começar uma nova sessão aqui porque eu vou começar uma coisa diferente.
+
+262
+00:16:07,435 --> 00:16:09,755
+E é isso.
+
+263
+00:16:13,235 --> 00:16:13,795
+Estamos alinhados?

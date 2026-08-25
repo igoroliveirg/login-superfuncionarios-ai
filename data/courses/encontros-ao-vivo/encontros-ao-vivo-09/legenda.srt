@@ -1,0 +1,1131 @@
+1
+00:00:00,000 --> 00:00:00,520
+pessoal
+
+2
+00:00:00,520 --> 00:00:03,040
+então só queria dar
+
+3
+00:00:03,040 --> 00:00:04,840
+a aula de hoje
+
+4
+00:00:04,840 --> 00:00:05,140
+assim
+
+5
+00:00:05,140 --> 00:00:05,920
+é pra
+
+6
+00:00:05,920 --> 00:00:07,520
+acelerar muito
+
+7
+00:00:07,520 --> 00:00:08,580
+o workflow de vocês
+
+8
+00:00:08,580 --> 00:00:09,720
+com as habilidades
+
+9
+00:00:09,720 --> 00:00:11,260
+e eu acredito que
+
+10
+00:00:11,260 --> 00:00:11,920
+enfim
+
+11
+00:00:11,920 --> 00:00:13,040
+aqui vai
+
+12
+00:00:13,040 --> 00:00:15,340
+criar a skill e daqui a pouco
+
+13
+00:00:15,340 --> 00:00:17,160
+eu mostro para vocês, enquanto isso a gente vai
+
+14
+00:00:17,160 --> 00:00:18,740
+passar para a próxima coisa.
+
+15
+00:00:22,000 --> 00:00:22,780
+Boa, boa, boa.
+
+16
+00:00:23,580 --> 00:00:25,180
+Fez sentido? Está claro?
+
+17
+00:00:28,520 --> 00:00:29,080
+Perfect.
+
+18
+00:00:30,080 --> 00:00:31,440
+Aí já está criando
+
+19
+00:00:31,440 --> 00:00:32,960
+aqui, já criou a skill.
+
+20
+00:00:34,660 --> 00:00:35,480
+Então a partir
+
+21
+00:00:35,480 --> 00:00:36,000
+disso
+
+22
+00:00:36,000 --> 00:00:39,340
+fechamos o conteúdo
+
+23
+00:00:39,340 --> 00:00:41,220
+teórico e
+
+24
+00:00:41,220 --> 00:00:45,180
+Eu já lancei algumas aulas a mais sobre como vocês vão trabalhar com o contexto,
+
+25
+00:00:45,340 --> 00:00:50,480
+que dá para copiar e colar a imagem aqui dentro, dá para você resumir sessões passadas,
+
+26
+00:00:51,720 --> 00:00:58,320
+vai dar para você compactar e fazer um resumo de uma sessão para não perder eficiência,
+
+27
+00:00:58,320 --> 00:01:04,340
+vocês vão conseguir referenciar outras, vocês vão conseguir fazer muitas coisas com essas aulas de hoje,
+
+28
+00:01:05,180 --> 00:01:10,420
+que eu lancei da plataforma, coloquei um ranking também, agora um ranking com ponto,
+
+29
+00:01:11,220 --> 00:01:17,920
+A Samara não está aí, mas está liderando de forma assustadora.
+
+30
+00:01:19,020 --> 00:01:19,960
+Está valendo.
+
+31
+00:01:21,100 --> 00:01:24,600
+E já melhorei também um pouco da velocidade que o Rafa tinha falado.
+
+32
+00:01:25,960 --> 00:01:33,700
+Mas eu queria abrir espaço agora só para o pessoal compartilhar um pouco o que conseguiu construir.
+
+33
+00:01:33,700 --> 00:01:38,900
+E para a gente colocar, a gente já está na segunda semana de Ao Vivo.
+
+34
+00:01:38,900 --> 00:01:43,280
+é pra ter um projeto funcional
+
+35
+00:01:43,280 --> 00:01:45,140
+que vocês poderiam vender
+
+36
+00:01:45,140 --> 00:01:46,080
+agora
+
+37
+00:01:46,080 --> 00:01:48,760
+até daqui a 4 semanas
+
+38
+00:01:48,760 --> 00:01:50,760
+isso a gente vai conseguir fazer
+
+39
+00:01:50,760 --> 00:01:53,400
+mas enquanto isso a gente já teve
+
+40
+00:01:53,400 --> 00:01:55,720
+os apressadinhos
+
+41
+00:01:55,720 --> 00:01:57,220
+que conseguiram construir já
+
+42
+00:01:57,220 --> 00:01:58,140
+alguma coisa
+
+43
+00:01:58,140 --> 00:02:00,940
+não que seja a coisa final de forma nenhuma
+
+44
+00:02:00,940 --> 00:02:03,200
+mas conseguiram criar uma versão funcional
+
+45
+00:02:03,200 --> 00:02:04,060
+de algo
+
+46
+00:02:04,060 --> 00:02:07,840
+e eu tenho certeza que muitos já tem isso
+
+47
+00:02:07,840 --> 00:02:09,360
+responderam lá
+
+48
+00:02:09,360 --> 00:02:10,520
+mas
+
+49
+00:02:10,520 --> 00:02:13,900
+Paulo e Rafa criaram já
+
+50
+00:02:13,900 --> 00:02:15,820
+algumas coisinhas e
+
+51
+00:02:15,820 --> 00:02:17,960
+queria só pedir pra vocês
+
+52
+00:02:17,960 --> 00:02:19,260
+compartilharem aí que
+
+53
+00:02:19,260 --> 00:02:21,180
+eu saber como é que foi essa
+
+54
+00:02:21,180 --> 00:02:24,000
+dinâmica e o pessoal vê também que é possível
+
+55
+00:02:28,880 --> 00:02:31,160
+o cavaleiro
+
+56
+00:02:31,160 --> 00:02:32,640
+por favor
+
+57
+00:02:32,640 --> 00:02:35,140
+boa
+
+58
+00:02:35,140 --> 00:02:36,540
+bom
+
+59
+00:02:36,540 --> 00:02:40,100
+eu acho que com o direcionamento que a gente teve aqui
+
+60
+00:02:40,100 --> 00:02:41,480
+foi bem tranquilo, né?
+
+61
+00:02:41,480 --> 00:02:43,880
+Puxando o template ali, principalmente porque eu ia utilizar
+
+62
+00:02:43,880 --> 00:02:45,020
+a estrutura da Cloudflare
+
+63
+00:02:45,020 --> 00:02:47,200
+e por causa do template ele já
+
+64
+00:02:47,200 --> 00:03:02,005
+sabe exatamente o que eu tinha que fazer ent j me guiou ali E deu para subir uma coisa muito legal usando aquele m de login que a gente fez l Eu vou mostrar rapidamente para voc aqui
+
+65
+00:03:02,305 --> 00:03:03,185
+Deixa eu compartilhar a tela.
+
+66
+00:03:07,965 --> 00:03:09,505
+Cadê minha tela 2?
+
+67
+00:03:10,545 --> 00:03:10,985
+Aqui.
+
+68
+00:03:12,985 --> 00:03:15,485
+Qual foi a ideia desse app, basicamente?
+
+69
+00:03:16,225 --> 00:03:20,005
+Aqui na Gro a gente tem a necessidade agora de criar alguns treinamentos para novos colaboradores.
+
+70
+00:03:21,465 --> 00:03:24,165
+E aí na semana passada, ou retrasada se eu não me engano,
+
+71
+00:03:24,265 --> 00:03:26,965
+a Vi que me apareceu com um treinamento de 70 páginas.
+
+72
+00:03:28,405 --> 00:03:33,005
+Aí eu falei, você foi diagramar isso aqui, é a minha semana de trabalho aqui mexendo isso aqui.
+
+73
+00:03:33,805 --> 00:03:37,245
+Aí a gente pensou em criar alguma coisa que pudesse funcionar ali,
+
+74
+00:03:37,545 --> 00:03:40,065
+talvez para esse treinamento serem subidos direto ali.
+
+75
+00:03:40,065 --> 00:03:44,765
+O Lucas já foi além quando eu mostrei para ele e falou que a gente pode,
+
+76
+00:03:44,765 --> 00:03:47,805
+colocar quase que um skill, fazer uma ligação
+
+77
+00:03:47,805 --> 00:03:48,985
+aqui para ele construir
+
+78
+00:03:48,985 --> 00:03:50,285
+um skill mesmo
+
+79
+00:03:50,285 --> 00:03:53,165
+para ele construir direto do drive
+
+80
+00:03:53,165 --> 00:03:55,625
+tudo que a Vick já criou, o Filipão já alimentou
+
+81
+00:03:55,625 --> 00:03:57,605
+lá, para ele mesmo alimentar
+
+82
+00:03:57,605 --> 00:03:59,725
+aqui essa ferramenta e ter tudo ali
+
+83
+00:03:59,725 --> 00:04:02,905
+mas está publicado aqui nesse pad
+
+84
+00:04:02,905 --> 00:04:04,965
+é o Growpad aqui, a multipad da Grow
+
+85
+00:04:04,965 --> 00:04:08,885
+o login funciona só para domínio GrowDoc
+
+86
+00:04:08,885 --> 00:04:11,665
+então talvez não daria para acessar
+
+87
+00:04:11,665 --> 00:04:12,505
+aqui todo mundo, mas
+
+88
+00:04:12,505 --> 00:04:15,905
+Mas, pô, Paulo, olha só, cara
+
+89
+00:04:15,905 --> 00:04:17,525
+Se é design de produto
+
+90
+00:04:17,525 --> 00:04:18,785
+Você conseguiu já colocar
+
+91
+00:04:18,785 --> 00:04:19,665
+Tá live
+
+92
+00:04:19,665 --> 00:04:22,125
+Pidia.brewdoc.com.br
+
+93
+00:04:22,125 --> 00:04:23,865
+Já com o login do Google funcionando
+
+94
+00:04:23,865 --> 00:04:25,005
+Relativamente
+
+95
+00:04:25,005 --> 00:04:26,865
+Que isso
+
+96
+00:04:26,865 --> 00:04:30,805
+Eu vou sentar com uns 16 dev
+
+97
+00:04:30,805 --> 00:04:32,125
+Que a gente já trabalha pra construir um produto
+
+98
+00:04:32,125 --> 00:04:32,685
+E um ano ali
+
+99
+00:04:32,685 --> 00:04:34,185
+E falar assim, o que eu fiz no final de semana
+
+100
+00:04:34,185 --> 00:04:38,245
+Brincadeiras à parte
+
+101
+00:04:38,245 --> 00:04:40,525
+Aí a ideia é que a Vic possa vir aqui
+
+102
+00:04:40,525 --> 00:04:42,925
+quem for alimentar treinamento consiga criar
+
+103
+00:04:42,925 --> 00:04:44,985
+novas trilhas aqui, adicionando mesmo
+
+104
+00:04:44,985 --> 00:04:47,165
+capítulos, pode colocar
+
+105
+00:04:47,165 --> 00:04:49,245
+conteúdo aqui, e isso tudo
+
+106
+00:04:49,245 --> 00:04:51,105
+sendo indexado aqui, para que
+
+107
+00:04:51,105 --> 00:04:53,285
+os colaboradores no futuro tenham acesso às trilhas
+
+108
+00:04:53,285 --> 00:04:54,825
+aqui da sua respectiva área
+
+109
+00:04:54,825 --> 00:04:57,125
+e aí
+
+110
+00:04:57,125 --> 00:04:58,225
+enfim, foi de o que?
+
+111
+00:04:59,425 --> 00:05:01,005
+de domingo até terça isso aqui
+
+112
+00:05:01,005 --> 00:05:02,025
+que saiu ali
+
+113
+00:05:02,025 --> 00:05:04,725
+deu para criar uma coisa bem legal
+
+114
+00:05:04,725 --> 00:05:07,085
+com o logo ainda por cima, é isso?
+
+115
+00:05:07,805 --> 00:05:08,365
+muito bom
+
+116
+00:05:08,365 --> 00:05:09,845
+logo feito por IA também
+
+117
+00:05:09,845 --> 00:05:12,605
+E você teve alguma dificuldade?
+
+118
+00:05:13,205 --> 00:05:18,385
+Você acha que poderia compartilhar com o pessoal a ideia da estrutura?
+
+119
+00:05:19,305 --> 00:05:21,325
+Ou não? Foi bem tranquilo?
+
+120
+00:05:21,465 --> 00:05:23,585
+Foi só aquela questão da Cloudflare mesmo?
+
+121
+00:05:25,385 --> 00:05:31,505
+No começo, eu tinha achado uma parte de design um pouco ruim no centro.
+
+122
+00:05:31,945 --> 00:05:35,765
+Eu vi que ele tinha pegado o menu, alguns componentes, igual o template que você criou.
+
+123
+00:05:35,765 --> 00:05:39,765
+Só que esses componentes novos, como esse card aqui, por exemplo, tinha ficado um pouco estranho.
+
+124
+00:05:41,285 --> 00:05:49,145
+E aí tinha a sugestão do próprio Cloud Chat de usar skills.
+
+125
+00:05:49,685 --> 00:05:53,645
+E eu usei uma front-end design do próprio Cloudflare, facilitou muito.
+
+126
+00:05:53,725 --> 00:05:58,425
+Ele redesenhou tudo e ficou bem melhor do que a GD tinha feito antes.
+
+127
+00:05:58,925 --> 00:05:59,965
+Na prática.
+
+128
+00:06:01,085 --> 00:06:03,205
+Na prática, na prática. Muito bom.
+
+129
+00:06:03,205 --> 00:06:05,985
+e aí eu queria puxar
+
+130
+00:06:05,985 --> 00:06:07,965
+esse gancho para mostrar uma coisa
+
+131
+00:06:07,965 --> 00:06:10,205
+para vocês, porque vai sair aula disso
+
+132
+00:06:10,205 --> 00:06:12,165
+mas vai ser
+
+133
+00:06:12,165 --> 00:06:13,005
+bem interessante
+
+134
+00:06:13,005 --> 00:06:15,925
+e talvez vocês vão ficar assustados
+
+135
+00:06:15,925 --> 00:06:17,865
+porque o nosso design vai ficar
+
+136
+00:06:17,865 --> 00:06:19,785
+mais bonito do que qualquer pessoa
+
+137
+00:06:19,785 --> 00:06:21,545
+que faça vibe coding ou
+
+138
+00:06:21,545 --> 00:06:22,805
+aplicativo com
+
+139
+00:06:22,805 --> 00:06:25,545
+seja lá o que for
+
+140
+00:06:25,545 --> 00:06:27,145
+chucu no botoco
+
+141
+00:06:27,145 --> 00:06:29,725
+então eu vou mostrar para vocês aqui
+
+142
+00:06:29,725 --> 00:06:31,785
+uma coisa que vai ajudar demais
+
+143
+00:06:31,785 --> 00:06:34,445
+que são as bibliotecas de UI.
+
+144
+00:06:35,305 --> 00:06:39,565
+A que eu uso no nosso template se chama Hero UI.
+
+145
+00:06:41,785 --> 00:06:45,425
+E a Hero UI, vocês vão ver os componentes aqui,
+
+146
+00:06:46,425 --> 00:06:49,545
+eu acho ela maravilhosa porque ela tem uma estética de Apple.
+
+147
+00:06:51,065 --> 00:06:55,145
+Então, por exemplo, vou mostrar algumas coisas para vocês
+
+148
+00:06:55,145 --> 00:07:00,005
+que vocês vão conseguir utilizar, só mencionando, adicione um card, por exemplo,
+
+149
+00:07:00,005 --> 00:07:03,845
+e vocês vão conseguir utilizar um card e criar um card assim,
+
+150
+00:07:04,365 --> 00:07:10,065
+porque isso foi um designer experiente que criou um design desse aqui
+
+151
+00:07:10,065 --> 00:07:14,285
+e que você vai poder reutilizar mudando tudo.
+
+152
+00:07:14,565 --> 00:07:16,025
+Isso aqui é código, tá, gente?
+
+153
+00:07:16,205 --> 00:07:19,665
+Então, olha que maluco.
+
+154
+00:07:20,205 --> 00:07:27,845
+Isso aqui, por exemplo, toda a nossa plataforma eu utilizei com base em componentes assim.
+
+155
+00:07:27,845 --> 00:07:31,685
+E aí se você vier para cá, vai ter código aqui.
+
+156
+00:07:31,965 --> 00:07:39,245
+Você pode copiar esse código e falar, olha, coloca esse card aqui no meu aplicativo, que seja.
+
+157
+00:07:40,325 --> 00:07:49,985
+Ou simplesmente usar a skill da Hero UI para já trabalhar pensando.
+
+158
+00:07:50,945 --> 00:07:53,105
+Enfim, tem aqui toda a estrutura.
+
+159
+00:07:53,705 --> 00:07:54,645
+É bonito demais.
+
+160
+00:07:54,645 --> 00:08:03,645
+Você tem, assim, é tudo maravilhoso, tudo funcional, é impressionante,
+
+161
+00:08:04,345 --> 00:08:06,025
+isso tudo para você usar.
+
+162
+00:08:06,705 --> 00:08:11,225
+Então, por exemplo, tem várias formas de progresso circular que vocês podem usar,
+
+163
+00:08:11,425 --> 00:08:20,625
+tem esses tips aqui que são super legais também para colocar input de data
+
+164
+00:08:20,625 --> 00:08:22,805
+para ficar bonitinho.
+
+165
+00:08:23,265 --> 00:08:24,625
+Pode ser...
+
+166
+00:08:26,625 --> 00:08:30,765
+Tem date picker, que é para pegar calendário.
+
+167
+00:08:30,865 --> 00:08:33,245
+Você pode clicar aqui e vai aparecer um calendário bonitinho
+
+168
+00:08:33,245 --> 00:08:34,125
+que você pode utilizar.
+
+169
+00:08:35,125 --> 00:08:37,105
+Isso aqui é creme da creme.
+
+170
+00:08:37,105 --> 00:08:41,465
+São poucas pessoas que têm acesso a bibliotecas boas.
+
+171
+00:08:42,785 --> 00:08:44,025
+Não contem isso para ninguém.
+
+172
+00:08:44,485 --> 00:08:47,165
+Aquele negócio de carregando, quando está carregando,
+
+173
+00:08:47,265 --> 00:08:49,185
+antes de carregar, skeleton.
+
+174
+00:08:50,625 --> 00:08:54,225
+bonitinho, é maravilhoso,
+
+175
+00:08:54,325 --> 00:08:56,085
+o spinner aqui são diferentes,
+
+176
+00:08:56,325 --> 00:08:59,865
+tem vários, olha só, tem vários tipos de carregar
+
+177
+00:08:59,865 --> 00:09:01,445
+que você pode utilizar,
+
+178
+00:09:02,805 --> 00:09:06,285
+e é maravilhoso, isso aqui vai deixar um aplicativo,
+
+179
+00:09:07,485 --> 00:09:08,845
+de uma forma que todo mundo vai falar,
+
+180
+00:09:08,845 --> 00:09:13,485
+nossa, quantos milhões você gastou para construir,
+
+181
+00:09:14,045 --> 00:09:16,385
+e fica muito bonito mesmo,
+
+182
+00:09:16,745 --> 00:09:18,745
+só queria mostrar isso para vocês,
+
+183
+00:09:18,925 --> 00:09:20,005
+porque já que o Paulo falou,
+
+184
+00:09:20,625 --> 00:09:21,885
+E ele falou que teve dificuldade.
+
+185
+00:09:23,325 --> 00:09:28,265
+E eu não sei se você estava usando isso aqui direto também, Paulo.
+
+186
+00:09:29,285 --> 00:09:34,005
+Mas aqui em cima tem os docs, tem os princípios de design para você que gosta.
+
+187
+00:09:34,665 --> 00:09:44,685
+Tem o CLI também, que você pode usar Hero UI como dentro da linha de comando para adicionar botão, para adicionar card.
+
+188
+00:09:45,405 --> 00:09:45,945
+Desse jeito.
+
+189
+00:09:45,945 --> 00:09:54,005
+E é isso. Sem mais delongas, tem customização aqui.
+
+190
+00:09:54,705 --> 00:09:57,165
+Enfim, acho que já falei demais.
+
+191
+00:09:57,165 --> 00:09:57,625
+É chegado, né?
+
+192
+00:09:58,085 --> 00:10:01,025
+Ele deve gastar muito menos token para trabalhar com isso daí,
+
+193
+00:10:01,085 --> 00:10:03,385
+porque ele gasta tentando fazer uma coisa que quiser.
+
+194
+00:10:04,145 --> 00:10:06,605
+Exatamente. E tem outras bibliotecas, né?
+
+195
+00:10:06,805 --> 00:10:08,345
+Tem efeitos visuais.
+
+196
+00:10:08,625 --> 00:10:12,825
+E o Paulo também conhece uma que ele vai, com certeza, já está usando.
+
+197
+00:10:12,825 --> 00:10:15,325
+Mas é o Framer Motion.
+
+198
+00:10:15,945 --> 00:10:22,085
+que o Framer Motion, que é uma...
+
+199
+00:10:22,085 --> 00:10:23,345
+E não usei, hein?
+
+200
+00:10:23,905 --> 00:10:24,565
+Não usei.
+
+201
+00:10:24,825 --> 00:10:26,485
+Nossa, isso aí não, Paulo X.
+
+202
+00:10:27,785 --> 00:10:31,305
+Esse aqui vai permitir aquelas animações, por exemplo,
+
+203
+00:10:31,365 --> 00:10:35,545
+de carregar para cima, de ir carregando aos poucos,
+
+204
+00:10:35,665 --> 00:10:39,305
+de ter uma luz vindo nele, de piscar,
+
+205
+00:10:39,305 --> 00:10:42,285
+de todas essas coisas bonitinhas.
+
+206
+00:10:42,285 --> 00:10:44,605
+É só você pedir
+
+207
+00:10:44,605 --> 00:10:46,645
+Para o Cloud Code
+
+208
+00:10:46,645 --> 00:10:47,885
+Use
+
+209
+00:10:47,885 --> 00:10:49,645
+Framer Motion
+
+210
+00:10:49,645 --> 00:10:52,725
+E coloque efeitos bonitinhos
+
+211
+00:10:52,725 --> 00:10:54,205
+E ele vai colocar
+
+212
+00:10:54,205 --> 00:10:54,885
+Efeitos bonitinhos
+
+213
+00:10:54,885 --> 00:10:57,885
+E isso tem custo extra também?
+
+214
+00:10:58,185 --> 00:10:58,945
+Zero
+
+215
+00:10:58,945 --> 00:11:01,205
+Muito bom
+
+216
+00:11:01,205 --> 00:11:02,545
+Muito bom
+
+217
+00:11:02,545 --> 00:11:06,185
+Enfim
+
+218
+00:11:06,185 --> 00:11:08,405
+Queria só
+
+219
+00:11:08,405 --> 00:11:09,605
+Passar por isso
+
+220
+00:11:09,605 --> 00:11:11,085
+E agora
+
+221
+00:11:11,085 --> 00:11:14,385
+Rafael Rizio, talvez com essas
+
+222
+00:11:14,385 --> 00:11:16,445
+informações vá utilizar
+
+223
+00:11:16,445 --> 00:11:17,485
+também, mas
+
+224
+00:11:17,485 --> 00:11:20,285
+manda bala
+
+225
+00:11:20,285 --> 00:11:22,085
+o meu
+
+226
+00:11:22,085 --> 00:11:24,445
+projeto é bem menos complexo
+
+227
+00:11:24,445 --> 00:11:26,205
+do que o Paulo fez
+
+228
+00:11:26,205 --> 00:11:27,445
+não tem autenticação
+
+229
+00:11:27,445 --> 00:11:30,205
+de Google, usando o nome da GrowDoc
+
+230
+00:11:30,205 --> 00:11:31,885
+mas assim, eu sempre
+
+231
+00:11:31,885 --> 00:11:33,785
+eu nunca tive paciência com design
+
+232
+00:11:33,785 --> 00:11:36,265
+eu sou péssimo em design, horroroso
+
+233
+00:11:36,265 --> 00:11:37,345
+meu negócio é número
+
+234
+00:11:37,345 --> 00:11:39,485
+e eu
+
+235
+00:11:39,485 --> 00:11:45,225
+Eu pensei desse projeto mais basicão até para entender um pouco da arquitetura do cloud.
+
+236
+00:11:45,665 --> 00:11:49,885
+Como é que seria a criação da pasta crua no computador,
+
+237
+00:11:50,045 --> 00:11:53,245
+sem puxar o repositório do Lucas e tal, para entender.
+
+238
+00:11:53,745 --> 00:11:56,365
+Ele cria aqui, manipula aqui, joga online.
+
+239
+00:11:57,405 --> 00:11:59,865
+Então, ficou muito mais claro para mim depois que eu fiz.
+
+240
+00:12:00,405 --> 00:12:03,265
+Até compartilhar com vocês, é bem basicão o projeto.
+
+241
+00:12:03,965 --> 00:12:05,545
+Deixa eu compartilhar a tela inteira aqui.
+
+242
+00:12:06,665 --> 00:12:08,065
+Isso aqui não é o projeto.
+
+243
+00:12:08,365 --> 00:12:09,305
+Vocês estão vendo a tela?
+
+244
+00:12:09,485 --> 00:12:12,545
+Isso aqui
+
+245
+00:12:12,545 --> 00:12:14,785
+Há muito tempo atrás
+
+246
+00:12:14,785 --> 00:12:16,845
+Eu tive que quebrar a cabeça para fazer um site
+
+247
+00:12:16,845 --> 00:12:18,065
+E fiz no WordPress
+
+248
+00:12:18,065 --> 00:12:20,565
+O Paulo deve estar com sangue no olho
+
+249
+00:12:20,565 --> 00:12:22,125
+Porque o design é uma bosta
+
+250
+00:12:22,125 --> 00:12:26,165
+Aí tive que usar Elementor
+
+251
+00:12:26,165 --> 00:12:26,985
+Na época
+
+252
+00:12:26,985 --> 00:12:27,845
+WordPress
+
+253
+00:12:27,845 --> 00:12:31,245
+Tive que colocar cada componente um em cima do outro
+
+254
+00:12:31,245 --> 00:12:32,365
+Para sair o site
+
+255
+00:12:32,365 --> 00:12:34,485
+Era o site que rodava
+
+256
+00:12:34,485 --> 00:12:36,405
+Funcionava, o pessoal entrava
+
+257
+00:12:36,405 --> 00:12:37,505
+Chamava no WhatsApp
+
+258
+00:12:37,505 --> 00:12:40,945
+E aí eu pensei, eu tenho que mudar esse negócio
+
+259
+00:12:40,945 --> 00:12:41,745
+Como é que eu vou mudar?
+
+260
+00:12:41,905 --> 00:12:43,905
+Bom, vou aprender o Cloud Code aqui
+
+261
+00:12:43,905 --> 00:12:45,805
+Para poder colocar isso em prática
+
+262
+00:12:45,805 --> 00:12:47,345
+E aí o que eu fiz?
+
+263
+00:12:47,405 --> 00:12:49,865
+Eu acessei o terminal, criei o projeto
+
+264
+00:12:49,865 --> 00:12:52,465
+Aí já automaticamente ele criou aqui
+
+265
+00:12:52,465 --> 00:12:54,485
+Eu criei a pasta, né?
+
+266
+00:12:54,485 --> 00:12:55,545
+Park Tech Andradas
+
+267
+00:12:55,545 --> 00:12:58,405
+E aí eu joguei algumas imagens
+
+268
+00:12:58,405 --> 00:13:00,025
+Para ele poder usá-la no site
+
+269
+00:13:00,025 --> 00:13:02,345
+Então eu coloquei lá, ô Claudio
+
+270
+00:13:02,345 --> 00:13:04,065
+Olha esse site aqui, original
+
+271
+00:13:04,065 --> 00:13:06,025
+E coloca essas imagens
+
+272
+00:13:06,025 --> 00:13:07,305
+E me dá o site novo
+
+273
+00:13:07,505 --> 00:13:11,065
+Aí, depois de 17 minutos, ele fez o novo.
+
+274
+00:13:11,885 --> 00:13:18,485
+Aí mudou completamente o design, ele já joga no WhatsApp, bem clean.
+
+275
+00:13:18,605 --> 00:13:24,785
+Eu não usei essas bibliotecas que o Lucas acabou de passar,
+
+276
+00:13:25,025 --> 00:13:27,965
+que dá um design mais moderno de Apple e tudo mais.
+
+277
+00:13:28,725 --> 00:13:31,565
+Ele criou rapidinho, melhorou demais o site.
+
+278
+00:13:31,565 --> 00:13:37,585
+E aí, basicamente, ele criou o index, o script, o style.
+
+279
+00:13:37,905 --> 00:13:40,905
+Aí eu vim no meu painel, estou hospedado,
+
+280
+00:13:41,025 --> 00:13:45,205
+só puxei os arquivos todos, coloquei lá e o site está rodando.
+
+281
+00:13:45,925 --> 00:13:49,485
+Agora, você vai travar se eu falar que tem skill de SEO.
+
+282
+00:13:50,925 --> 00:13:52,265
+Nossa, muito bom.
+
+283
+00:13:52,305 --> 00:13:53,885
+Você usar já nele direto.

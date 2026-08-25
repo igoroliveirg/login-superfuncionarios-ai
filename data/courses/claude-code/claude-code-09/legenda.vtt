@@ -1,0 +1,1186 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.560
+Agora eu quero te falar uma coisa.
+
+00:00:03.799 --> 00:00:04.900
+Tá vendo esse código aí?
+
+00:00:07.360 --> 00:00:09.320
+Isso confunde muita gente.
+
+00:00:10.320 --> 00:00:15.019
+Você abriu o Cloud Code, já tá com o template, esse aqui é o template que a gente tava usando.
+
+00:00:15.859 --> 00:00:19.760
+Ele pede pra ele fazer uma página bonita, aí ele gera um HTML.
+
+00:00:20.679 --> 00:00:22.359
+Com CSS e JavaScript.
+
+00:00:23.379 --> 00:00:26.500
+Que vai dar tudo bonitinho.
+
+00:00:26.960 --> 00:00:27.440
+É isso aqui.
+
+00:00:27.440 --> 00:00:29.699
+mostrando com estilo
+
+00:00:29.699 --> 00:00:31.379
+quais são as cores da página
+
+00:00:31.379 --> 00:00:32.820
+e tal e tal
+
+00:00:32.820 --> 00:00:34.060
+você tá feliz, não é?
+
+00:00:35.060 --> 00:00:36.920
+aí você abre no Chrome
+
+00:00:36.920 --> 00:00:40.380
+tá assim
+
+00:00:40.380 --> 00:00:42.000
+bonitão
+
+00:00:42.000 --> 00:00:44.500
+aí você fica animado
+
+00:00:44.500 --> 00:00:46.920
+você fala, nossa, mas eu já construí um dashboard
+
+00:00:46.920 --> 00:00:48.420
+que coisa mais linda
+
+00:00:48.420 --> 00:00:50.920
+aí você manda
+
+00:00:50.920 --> 00:00:52.939
+esse link aqui pro seu amigo
+
+00:00:52.939 --> 00:00:56.359
+ele tenta abrir
+
+00:00:56.359 --> 00:00:57.380
+não funciona
+
+00:00:57.380 --> 00:01:00.600
+você fala, ah, tá
+
+00:01:00.600 --> 00:01:02.399
+então aí você manda o arquivo
+
+00:01:02.399 --> 00:01:04.420
+aí você manda o arquivo pra ele
+
+00:01:04.420 --> 00:01:06.280
+aí ele abre e vê isso aqui e fala
+
+00:01:06.280 --> 00:01:08.500
+nossa, ficou muito bom e tal, funciona
+
+00:01:08.500 --> 00:01:11.200
+mas isso aqui não é um site não, gente, isso aqui é um arquivo
+
+00:01:11.200 --> 00:01:12.439
+tá
+
+00:01:12.439 --> 00:01:14.900
+igual mandar uma foto
+
+00:01:14.900 --> 00:01:16.540
+pelo whatsapp, tá no computador
+
+00:01:16.540 --> 00:01:17.599
+no celular dele
+
+00:01:17.599 --> 00:01:20.379
+não tá na internet, quer dizer
+
+00:01:20.379 --> 00:01:22.799
+outra pessoa que não recebeu, não vai conseguir
+
+00:01:22.799 --> 00:01:23.620
+abrir, não tem
+
+00:01:23.620 --> 00:01:26.519
+não tem mágica, ninguém vai digitar
+
+00:01:26.519 --> 00:01:28.700
+no Google Chrome, vai ver isso aqui, tá?
+
+00:01:29.180 --> 00:01:30.420
+Então, vamos entender
+
+00:01:30.420 --> 00:01:32.739
+essa escada inteira, de baixo
+
+00:01:32.739 --> 00:01:33.780
+pra cima. Isso aqui
+
+00:01:33.780 --> 00:01:36.299
+é um HTML puro.
+
+00:01:37.200 --> 00:01:38.400
+.HTML
+
+00:01:38.400 --> 00:01:41.719
+É o básico do básico.
+
+00:01:43.459 --> 00:01:44.760
+É tipo um PDF,
+
+00:01:45.040 --> 00:01:46.680
+um JPG, um PNG.
+
+00:01:47.420 --> 00:01:48.780
+Só que ao invés de ser uma foto,
+
+00:01:48.939 --> 00:01:50.000
+é uma página.
+
+00:01:50.599 --> 00:01:52.500
+O navegador vai abrir, vai
+
+00:01:52.500 --> 00:01:54.599
+saber ler e vai transformar
+
+00:01:54.599 --> 00:01:55.379
+numa coisa visual.
+
+00:01:55.379 --> 00:01:58.060
+contexto, botão, imagem
+
+00:01:58.060 --> 00:02:00.459
+mas isso aqui mora no seu computador
+
+00:02:00.459 --> 00:02:01.939
+não tem servidor, não tem link
+
+00:02:01.939 --> 00:02:03.680
+se você fechar isso aqui, acabou
+
+00:02:03.680 --> 00:02:08.020
+é tipo um documento no Word
+
+00:02:08.020 --> 00:02:10.400
+você pode abrir, pode ler, pode imprimir
+
+00:02:10.400 --> 00:02:12.219
+mas não está publicado em lugar nenhum
+
+00:02:12.219 --> 00:02:15.180
+e aí
+
+00:02:15.180 --> 00:02:17.560
+ele sozinho
+
+00:02:17.560 --> 00:02:20.300
+o HTML é tipo um poster
+
+00:02:20.300 --> 00:02:22.319
+é estático, é bonitão
+
+00:02:22.319 --> 00:02:23.659
+mas não faz muita coisa não
+
+00:02:23.659 --> 00:02:24.939
+aí a gente vai precisar do que?
+
+00:02:25.379 --> 00:02:34.199
+do javascript que é uma das ferramentas que vai fazer com que esse html aconteça, clicou
+
+00:02:34.199 --> 00:02:41.659
+no botão javascript, abriu um menu javascript, mandou um dado uma informação de um lugar
+
+00:02:41.659 --> 00:02:50.060
+para outro javascript e aí tem o typescript que vocês vão ver é esse ts aqui ó ts
+
+00:02:50.060 --> 00:03:00.620
+E se a gente entrar em SRC em aplicativo, em qualquer lugar de rota, a gente vai ver TS.
+
+00:03:02.439 --> 00:03:03.900
+Quase todo lugar.
+
+00:03:03.900 --> 00:03:07.419
+E é basicamente um TypeScript.
+
+00:03:09.319 --> 00:03:14.219
+É o JavaScript com algumas melhorias.
+
+00:03:14.219 --> 00:03:19.699
+Pensa que o JavaScript é tipo andar no carro sem cinto de segurança
+
+00:03:19.699 --> 00:03:25.620
+E o TypeScript já é com segurança nota 5 e coloca cinto de segurança
+
+00:03:25.620 --> 00:03:32.180
+É a mesma coisa, mas ele te avisa quando você está fazendo uma besteira
+
+00:03:32.180 --> 00:03:34.860
+E aí a gente tem o Node
+
+00:03:34.860 --> 00:03:39.020
+Que é o JavaScript fora do seu navegador
+
+00:03:39.020 --> 00:03:44.199
+Ou seja, o JavaScript funcionava dentro do Google Chrome
+
+00:03:44.199 --> 00:03:49.819
+Então você abre o seu navegador, vai digitar e pronto.
+
+00:03:50.780 --> 00:03:52.319
+E o Node, ele muda isso.
+
+00:03:53.219 --> 00:04:00.020
+Ele pega esse JavaScript e deixa ele rodar no seu computador, fora do navegador, no terminal.
+
+00:04:01.020 --> 00:04:03.099
+E eu vou te mostrar como que isso acontece.
+
+00:04:04.560 --> 00:04:06.879
+Você quer construir esse aplicativo.
+
+00:04:06.879 --> 00:04:14.879
+e você não vai fabricar cada um dos componentes,
+
+00:04:15.560 --> 00:04:21.139
+cada uma das dependências, toda a tecnologia que existe para ele funcionar.
+
+00:04:21.220 --> 00:04:24.180
+Você vai já ter muitas coisas prontas.
+
+00:04:24.180 --> 00:04:29.839
+Você vai ter várias coisas que as pessoas construíram ao longo de vários anos
+
+00:04:29.839 --> 00:04:33.019
+para que tenha tudo pronto.
+
+00:04:33.420 --> 00:04:36.740
+Seja um botão, seja um banco de dados, o que você quiser.
+
+00:04:36.879 --> 00:04:53.579
+E aí, quando você começa a construir esse aplicativo aqui, na parte de instalação mesmo, quando você vai começar a instalar ele, vai pedir ajuda para o Claudio, olha, eu preciso de deixar esse template funcional.
+
+00:04:55.399 --> 00:05:04.980
+Defini o nome, as coisas, etc. Ele vai instalar várias coisas, vários pacotes aqui dentro.
+
+00:05:04.980 --> 00:05:28.060
+E aí a gente usa nesse aqui uma coisa que é como se fosse um entregador desses pacotes, que vai entregar tudo pronto para o seu aplicativo funcionar, como se alguém trouxesse todos os tijolinhos prontos para colocar e construir sua casa.
+
+00:05:28.060 --> 00:05:30.060
+e chama BUN
+
+00:05:30.060 --> 00:05:31.439
+B-U-N
+
+00:05:31.439 --> 00:05:32.819
+e
+
+00:05:32.819 --> 00:05:34.899
+enfim
+
+00:05:34.899 --> 00:05:37.500
+eles vão instalar
+
+00:05:37.500 --> 00:05:39.079
+esses pacotes
+
+00:05:39.079 --> 00:05:41.600
+ou trazer esses pacotes
+
+00:05:41.600 --> 00:05:44.019
+e eles ficam justamente
+
+00:05:44.019 --> 00:05:45.519
+no lugar que a gente viu que é o
+
+00:05:45.519 --> 00:05:47.199
+Node Modules
+
+00:05:47.199 --> 00:05:48.779
+é enorme
+
+00:05:48.779 --> 00:05:51.160
+pode ter milhares de arquivos
+
+00:05:51.160 --> 00:05:52.500
+olha aqui, tanto de coisa que tem
+
+00:05:52.500 --> 00:05:55.319
+mas são os tijolinhos que vão possibilitar
+
+00:05:55.319 --> 00:05:57.079
+que o nosso aplicativo funcione
+
+00:05:57.079 --> 00:05:57.740
+tá
+
+00:05:57.740 --> 00:06:00.079
+Então essa é a base.
+
+00:06:00.779 --> 00:06:10.040
+E aí a gente vai pro Package, que é o nosso Pack, que está aqui, Package.json.
+
+00:06:10.720 --> 00:06:12.879
+Nome bonitão, né? Pois é.
+
+00:06:14.899 --> 00:06:35.822
+Todo projeto JavaScript vai ter esse arquivo aqui e ele tipo um controle remoto Ele vai falar quais pacotes dos m que a gente est usando Quais comandos que a gente pode usar para fazer com que ele funcione
+
+00:06:35.822 --> 00:06:37.322
+Os scripts.
+
+00:06:37.721 --> 00:06:38.901
+São scripts mesmo.
+
+00:06:39.081 --> 00:06:43.182
+Pensa num script de obra ou de filme.
+
+00:06:43.422 --> 00:06:43.982
+É um script.
+
+00:06:44.762 --> 00:06:47.521
+Quando você fala, nossa, isso aí foi scriptado.
+
+00:06:47.601 --> 00:06:49.781
+É porque foi planejado.
+
+00:06:49.781 --> 00:06:59.401
+Então, quais comandos você pode rodar, comandos planejados, nome e a versão do projeto.
+
+00:06:59.822 --> 00:07:00.401
+Então, vamos lá.
+
+00:07:00.601 --> 00:07:02.901
+Nome está aqui, versão do projeto 1.
+
+00:07:04.521 --> 00:07:06.302
+E aí a gente tem os scripts.
+
+00:07:07.682 --> 00:07:15.482
+Então, tem nextdev, nextbuild, nextstart, nextlink, tem vários aqui.
+
+00:07:15.482 --> 00:07:30.982
+Tem a questão de construir dentro da Cloudflare, deploy, como que faz, como que a gente gera o banco de dados, como que a gente migra o banco de dados, como que a gente migra para a produção.
+
+00:07:31.922 --> 00:07:41.682
+Então, tem um monte de coisa e as dependências aqui, todas elas, tanto para que funcione fora ou dentro do seu computador.
+
+00:07:41.682 --> 00:07:50.682
+Então aqui a gente também tem a biblioteca usando o Tailwind, isso é para design.
+
+00:07:50.682 --> 00:07:58.682
+Então a partir disso a gente tem esses frameworks.
+
+00:07:58.682 --> 00:08:06.682
+Então HTML puro funciona, mas para construir um aplicativo a gente vai precisar de mais coisas.
+
+00:08:06.682 --> 00:08:17.422
+E aí a gente tem o Next.js, por exemplo, que pega esses arquivos e transforma eles em páginas que o navegador vai entender.
+
+00:08:18.422 --> 00:08:20.682
+Enfim, isso tudo é muito doido.
+
+00:08:20.682 --> 00:08:22.721
+doido, mas
+
+00:08:22.721 --> 00:08:23.521
+quando você
+
+00:08:23.521 --> 00:08:26.901
+cria essa pasta dashboard
+
+00:08:26.901 --> 00:08:28.721
+igual a gente criou aqui
+
+00:08:28.721 --> 00:08:30.882
+src aplicativo
+
+00:08:30.882 --> 00:08:32.022
+autenticado
+
+00:08:32.022 --> 00:08:34.701
+dashboard ou
+
+00:08:34.701 --> 00:08:36.682
+boards com
+
+00:08:36.682 --> 00:08:38.741
+uma página aqui dentro, boards com
+
+00:08:38.741 --> 00:08:39.922
+uma página tss
+
+00:08:39.922 --> 00:08:44.841
+sempre vai ter essa rota
+
+00:08:44.841 --> 00:08:45.501
+que é
+
+00:08:45.501 --> 00:08:48.841
+o nome do site
+
+00:08:48.841 --> 00:08:50.662
+barra
+
+00:08:50.682 --> 00:08:51.402
+Boards.
+
+00:08:52.062 --> 00:08:53.701
+E é isso que eu vou mostrar para vocês.
+
+00:08:54.641 --> 00:08:58.201
+E aí, quando a gente roda um comando,
+
+00:08:58.201 --> 00:09:06.201
+como eu falei, desses que vão executar o nosso aplicativo localmente,
+
+00:09:07.042 --> 00:09:11.721
+para ele configurar e funcionar da mesma forma que ele funcionaria na internet,
+
+00:09:12.241 --> 00:09:13.802
+é isso aqui que vai acontecer.
+
+00:09:13.802 --> 00:09:17.101
+ban, igual falei com vocês
+
+00:09:17.101 --> 00:09:19.282
+que são
+
+00:09:19.282 --> 00:09:20.761
+o
+
+00:09:20.761 --> 00:09:23.221
+nosso projeto
+
+00:09:23.221 --> 00:09:25.562
+vai possibilitar e rodar o nosso projeto
+
+00:09:25.562 --> 00:09:27.241
+a gente vai
+
+00:09:27.241 --> 00:09:28.221
+ban run
+
+00:09:28.221 --> 00:09:31.741
+rodar o projeto no modo desenvolvedor
+
+00:09:31.741 --> 00:09:32.902
+então
+
+00:09:32.902 --> 00:09:35.481
+ban run dev vai fazer com que
+
+00:09:35.481 --> 00:09:37.741
+esse projeto aqui funcione no meu computador
+
+00:09:37.741 --> 00:09:38.741
+vamos ver o que acontece
+
+00:09:38.741 --> 00:09:41.241
+ele está usando next
+
+00:09:41.241 --> 00:09:43.782
+desenvolvedor, next.js
+
+00:09:43.782 --> 00:09:50.462
+igual a gente falou, localmente, ou seja, dentro do meu computador, ele está usando os recursos do meu computador
+
+00:09:50.462 --> 00:09:56.902
+para fazer esse aplicativo funcionar, neste link aqui, como vocês conseguem ver, nem é protegido, é um HTTP,
+
+00:09:57.542 --> 00:10:10.782
+porque é um experimental, no modo desenvolvedor, usando os segredos, ou seja, as variáveis, as senhas que eu defini
+
+00:10:10.782 --> 00:10:22.802
+no env local, que é o lugar, que é o arquivo, que eu coloco, por exemplo, senhas que não podem ir para o GitHub,
+
+00:10:22.802 --> 00:10:33.802
+que são APIs, se eu tenho a API da OpenAI e eu quero usar o modelo da OpenAI para funcionar dentro do meu aplicativo,
+
+00:10:34.861 --> 00:10:39.322
+eu vou colocar como se fosse o meu código aqui dentro.
+
+00:10:39.322 --> 00:10:53.782
+Aí ele já usando essa estrutura, ele começa e usando as variáveis definidas nesse arquivo aqui.
+
+00:10:53.782 --> 00:11:07.562
+Então, com esse script, ban run dev, ele usou as variáveis, ou seja, as senhas, não desse local, mas no dev vars.
+
+00:11:07.562 --> 00:11:11.501
+pouco importa, só quero mostrar para vocês na prática
+
+00:11:11.501 --> 00:11:15.601
+e aí quando eu clicar, command, clique nesse aqui
+
+00:11:15.601 --> 00:11:19.221
+vai abrir o meu aplicativo
+
+00:11:19.221 --> 00:11:22.381
+vamos ver, ele demora um pouquinho
+
+00:11:22.381 --> 00:11:27.701
+porque ele é bem demorado, mas vamos ver o que está acontecendo
+
+00:11:27.701 --> 00:11:31.522
+aqui, ó, compilando o aplicativo, ou seja, realmente ele está
+
+00:11:31.522 --> 00:11:35.601
+no processo, aí ele já me disse aqui que
+
+00:11:35.601 --> 00:11:39.001
+está dando certo, então vou ver como que ele está.
+
+00:11:40.721 --> 00:11:42.641
+Opa! Já apareceu para mim.
+
+00:11:43.481 --> 00:11:45.902
+Então isso aqui, como a gente conversou,
+
+00:11:47.082 --> 00:11:49.201
+são os arquivos,
+
+00:11:49.201 --> 00:11:53.902
+que a gente consegue ver, não autenticado,
+
+00:11:54.481 --> 00:11:56.641
+na página padrão.
+
+00:11:58.881 --> 00:12:02.641
+Então, por exemplo, aqui temos a página padrão
+
+00:12:02.641 --> 00:12:04.881
+do não autenticado.
+
+00:12:05.601 --> 00:12:13.422
+E aí ele está mostrando aqui que ele vai mostrar dentro do aplicativo a página padrão,
+
+00:12:13.562 --> 00:12:16.962
+ou seja, que não tem nenhuma barra, dashboard, barra, login, não tem nada.
+
+00:12:18.221 --> 00:12:23.062
+Então ele está mostrando, eu compilei a página sem nada.
+
+00:12:23.062 --> 00:12:26.682
+E deu certo, então deu o código 200.
+
+00:12:28.101 --> 00:12:34.822
+E aí você vai ver, título, boards, organize, no caso está em inglês,
+
+00:12:34.822 --> 00:12:36.842
+Organize seus projetos em boards
+
+00:12:36.842 --> 00:12:38.842
+Com listas e cards
+
+00:12:38.842 --> 00:12:39.761
+Veja
+
+00:12:39.761 --> 00:12:41.361
+E olha só
+
+00:12:41.361 --> 00:13:01.124
+Est tudo aqui Organize projetos em boards Com listas e cards dentro disso aqui por exemplo Ent voc v ver que o c tem a correla total com o que est sendo mostrado aqui
+
+00:13:01.724 --> 00:13:06.144
+E quando eu clicar em login, vejam o que vai acontecer aqui em cima.
+
+00:13:06.504 --> 00:13:07.344
+Vou até aumentar.
+
+00:13:10.443 --> 00:13:13.264
+Login, olha só o que vai acontecer aqui em cima.
+
+00:13:13.264 --> 00:13:17.283
+ó, vocês viram que apareceu o login, né?
+
+00:13:18.443 --> 00:13:20.104
+mas como eu estava logado
+
+00:13:20.104 --> 00:13:22.703
+com o meu usuário
+
+00:13:22.703 --> 00:13:24.303
+porque eu já tinha feito login antes
+
+00:13:24.303 --> 00:13:27.104
+ele já me direcionou para dashboard
+
+00:13:27.104 --> 00:13:31.923
+e a página dashboard mostra o conteúdo de dashboard
+
+00:13:31.923 --> 00:13:35.923
+que está onde autenticado dashboard
+
+00:13:35.923 --> 00:13:37.124
+está nessa página
+
+00:13:37.124 --> 00:13:39.663
+e não tem nada, ele fala assim
+
+00:13:39.663 --> 00:13:41.884
+bem-vindo, nome
+
+00:13:41.884 --> 00:13:45.244
+Comece a construir o seu aplicativo aqui
+
+00:13:45.244 --> 00:13:46.724
+Vamos ver se é isso
+
+00:13:46.724 --> 00:13:49.943
+Bem-vindo, nome
+
+00:13:49.943 --> 00:13:52.403
+Comece a construir o seu aplicativo aqui
+
+00:13:52.403 --> 00:13:53.943
+É exatamente isso
+
+00:13:53.943 --> 00:13:55.104
+Quando eu clicar em Bord
+
+00:13:55.104 --> 00:13:56.864
+Olha aqui em cima o que vai acontecer
+
+00:13:56.864 --> 00:14:03.903
+Bordes
+
+00:14:03.903 --> 00:14:07.423
+E veja aqui
+
+00:14:07.423 --> 00:14:09.264
+Eu tenho Bordes
+
+00:14:09.264 --> 00:14:11.163
+E eu tenho aqui
+
+00:14:11.163 --> 00:14:12.964
+a página
+
+00:14:12.964 --> 00:14:15.663
+que seria
+
+00:14:15.663 --> 00:14:17.844
+olha, ele está mostrando assim
+
+00:14:17.844 --> 00:14:19.203
+qual que é a página de Bords
+
+00:14:19.203 --> 00:14:20.644
+está para mostrar o que?
+
+00:14:20.803 --> 00:14:22.384
+Bords Client, que é isso aqui
+
+00:14:22.384 --> 00:14:26.484
+Bords Client está importando
+
+00:14:26.484 --> 00:14:28.464
+vários, está importando
+
+00:14:28.464 --> 00:14:30.323
+botão, cartão
+
+00:14:30.323 --> 00:14:31.984
+input, que são vários
+
+00:14:31.984 --> 00:14:33.403
+componentes
+
+00:14:33.403 --> 00:14:38.543
+do Hero UI, que é a nossa biblioteca
+
+00:14:38.543 --> 00:14:40.344
+de design, e aí está
+
+00:14:40.344 --> 00:14:52.344
+mostrando o que ele vai mostrar pra mim. Isso aqui tudo é essa página aqui. E aí quando
+
+00:14:52.344 --> 00:15:02.344
+eu clico em um board como esse aqui, da aula Builders, ele já vai mostrar aqui boards
+
+00:15:02.344 --> 00:15:08.464
+com um negócio aqui que é o identificador desse board, como vocês conseguem ver.
+
+00:15:09.783 --> 00:15:15.443
+E aí, olha que interessante, ele já está mostrando tudo aqui nesses logs,
+
+00:15:15.943 --> 00:15:21.344
+que é onde eu cliquei, ban run dev, ele está mostrando tudo o que está acontecendo,
+
+00:15:21.504 --> 00:15:23.644
+se desse algum erro, ia aparecer aqui.
+
+00:15:25.744 --> 00:15:32.203
+E aí eu tenho o board ID, ou seja, dentro de boards eu posso ter vários boards,
+
+00:15:32.344 --> 00:15:43.903
+E aí eu posso ter esse aqui, Board ID, e esse aqui é a página que eu vejo aqui, Board ID.
+
+00:15:45.124 --> 00:15:45.923
+Entendem?
+
+00:15:45.923 --> 00:15:51.803
+E aí com isso fica muito fácil de trabalhar.
+
+00:15:52.744 --> 00:16:01.144
+Você já entendeu toda a estrutura do template de aplicativo na prática agora com um aplicativo real.
+
+00:16:02.344 --> 00:16:06.823
+E você já entendeu a base toda.
+
+00:16:07.583 --> 00:16:13.864
+Agora, isso aqui, se você mandar localhost para o seu amigo, ele não vai ver nada.
+
+00:16:14.464 --> 00:16:21.283
+Porque isso aqui só está aparecendo porque você tem todo o código aqui dentro, todos os arquivos.
+
+00:16:21.984 --> 00:16:26.604
+E que você usou um executável, que é o ban run dev.
+
+00:16:26.604 --> 00:16:28.923
+Você executou esse comando aqui
+
+00:16:28.923 --> 00:16:32.783
+E ele compilou, organizou todo esse código aqui
+
+00:16:32.783 --> 00:16:35.663
+Para te mostrar uma experiência no seu computador
+
+00:16:35.663 --> 00:16:38.943
+Isso é local host
+
+00:16:38.943 --> 00:16:42.083
+Seu computador está hospedando o aplicativo
+
+00:16:42.083 --> 00:16:43.464
+Para você, só para você
+
+00:16:43.464 --> 00:16:45.783
+Você vai abrir esse link aqui
+
+00:16:45.783 --> 00:16:49.663
+E no Chrome você vai ver esse aplicativo funcionando
+
+00:16:49.663 --> 00:16:52.683
+Você vai conseguir editar o código e ver a mudança
+
+00:16:52.683 --> 00:16:56.923
+E o aplicativo já vai me mostrar imediatamente.
+
+00:16:57.183 --> 00:17:05.283
+Se eu voltar aqui para o Cloud Code e pedir para ele, suponhamos mudar a página de dashboard,
+
+00:17:05.983 --> 00:17:10.564
+e eu pedir para ser dashboard test, eu posso mudar aqui.
+
+00:17:11.003 --> 00:17:16.044
+Eu nem vou pedir para o Cloud Code, eu vou entrar aqui, vocês vão ver onde está.
+
+00:17:16.044 --> 00:17:18.324
+src app
+
+00:17:18.324 --> 00:17:19.844
+autenticado
+
+00:17:19.844 --> 00:17:21.644
+dashboard, página
+
+00:17:21.644 --> 00:17:23.844
+ele vai mostrar aqui
+
+00:17:23.844 --> 00:17:25.263
+dashboard, eu posso escrever
+
+00:17:25.263 --> 00:17:28.044
+dashboard teste, ctrl s
+
+00:17:28.044 --> 00:17:30.263
+que eu salvei, olha o que vai acontecer
+
+00:17:30.263 --> 00:17:31.084
+na página
+
+00:17:31.084 --> 00:17:33.683
+se eu recarregar
+
+00:17:33.683 --> 00:17:36.403
+viram?
+
+00:17:37.223 --> 00:17:38.144
+dashboard teste
+
+00:17:38.144 --> 00:17:41.624
+funcionando perfeitamente
+
+00:17:41.624 --> 00:17:43.183
+então
+
+00:17:43.183 --> 00:17:45.743
+se eu mudo o código aqui
+
+00:17:45.743 --> 00:17:48.683
+Eu vou tirar de novo e colocar exemplo.
+
+00:17:50.364 --> 00:17:50.844
+Salvei.
+
+00:17:51.304 --> 00:17:53.044
+Olha o que vai acontecer aqui dentro.
+
+00:17:53.884 --> 00:17:54.804
+Dashboard exemplo.
+
+00:17:55.324 --> 00:17:56.483
+Nem precisei de recarregar.
+
+00:17:57.963 --> 00:17:58.104
+Tá?
+
+00:17:59.044 --> 00:18:04.463
+Então, isso aqui é uma forma de você ver o seu aplicativo e conseguir editar.
+
+00:18:05.023 --> 00:18:05.384
+Por quê?
+
+00:18:06.503 --> 00:18:09.104
+Você tem que ver a coisa que você vai publicar para o mundo, não é?
+
+00:18:09.364 --> 00:18:12.523
+Você tem que garantir que ela está funcionando antes de soltar para o mundo.
+
+00:18:13.044 --> 00:18:13.443
+Obviamente.
+
+00:18:14.044 --> 00:18:14.604
+É isso aí.
+
+00:18:14.604 --> 00:18:17.483
+por isso existe esse modo de desenvolvedor
+
+00:18:17.483 --> 00:18:19.503
+você está desenvolvendo para depois
+
+00:18:19.503 --> 00:18:21.523
+fazer o deploy
+
+00:18:21.523 --> 00:18:27.044
+então é um ensaio de teatro
+
+00:18:27.044 --> 00:18:29.023
+você está vendo a peça acontecendo
+
+00:18:29.023 --> 00:18:31.003
+mas a plateia não chegou não
+
+00:18:31.003 --> 00:18:32.304
+não está aberto para o público
+
+00:18:32.304 --> 00:18:37.903
+e aí a gente vai para a parte de deploy
+
+00:18:37.903 --> 00:18:41.243
+deploy é o seguinte
+
+00:18:41.243 --> 00:18:44.384
+é você pegar todo esse código aqui
+
+00:18:44.384 --> 00:18:54.064
+e fazer praticamente, vou explicar de uma forma simplista, mas que vocês vão entender,
+
+00:18:55.263 --> 00:19:02.503
+colocar tudo isso aqui em um lugar que vai ser um computador,
+
+00:19:03.164 --> 00:19:06.703
+a nuvem não é nada mais do que um computador,
+
+00:19:06.703 --> 00:19:27.606
+mas um servidor um local que isso vai conseguir existir esse c e que vai ser execut esse c Ent esse c vai ser execut em um lugar em que n vai desligar e vai estar hospedado vai estar em um dom seu que voc tenha comprado
+
+00:19:28.966 --> 00:19:33.726
+Então, ou um domínio da plataforma que você hospedou.
+
+00:19:33.726 --> 00:19:37.185
+então deploy é pegar todo esse código
+
+00:19:37.185 --> 00:19:41.766
+organizar isso e colocar num servidor na internet
+
+00:19:41.766 --> 00:19:45.106
+que vai ficar 24 horas ligado, 7 dias por semana
+
+00:19:45.106 --> 00:19:48.886
+esperando alguém chegar lá dentro, aí sim você vai ter uma URL
+
+00:19:48.886 --> 00:19:51.766
+que é meuapplicativo.com
+
+00:19:51.766 --> 00:19:55.346
+e qualquer pessoa do mundo vai digitar e vai acessar
+
+00:19:55.346 --> 00:19:58.326
+então onde você pode hospedar? Vários lugares
+
+00:19:58.326 --> 00:20:01.685
+populares, Mercel
+
+00:20:01.685 --> 00:20:06.246
+é uma integração perfeita com o Next
+
+00:20:06.246 --> 00:20:09.146
+é muito mais fácil para começar
+
+00:20:09.146 --> 00:20:13.945
+Cloudflare, eu gosto porque é rápido, barato, bom
+
+00:20:13.945 --> 00:20:17.645
+para projetos que escalam
+
+00:20:17.645 --> 00:20:21.205
+você pode usar uma máquina virtual
+
+00:20:21.205 --> 00:20:25.126
+você pode alugar um servidor e configurar tudo
+
+00:20:25.126 --> 00:20:28.705
+como a Hetzner, por exemplo, ou DigitalOcean
+
+00:20:28.705 --> 00:20:31.405
+Vultr, Verpex
+
+00:20:31.405 --> 00:20:33.445
+AWS
+
+00:20:33.445 --> 00:20:35.366
+várias outras
+
+00:20:35.366 --> 00:20:41.466
+enfim, tem até uma para site estático
+
+00:20:41.466 --> 00:20:42.445
+que é a Netlify
+
+00:20:42.445 --> 00:20:45.026
+enfim
+
+00:20:45.026 --> 00:20:49.606
+o processo normalmente é conectar o seu GitHub
+
+00:20:49.606 --> 00:20:53.886
+nessa plataforma
+
+00:20:53.886 --> 00:20:58.366
+mostrar que você quer que esse repositório
+
+00:20:58.366 --> 00:21:02.486
+ele esteja hospedado
+
+00:21:02.486 --> 00:21:03.185
+e aí
+
+00:21:03.185 --> 00:21:06.306
+suponhamos que a Cloudflare vai entender
+
+00:21:06.306 --> 00:21:08.405
+vai ter acesso a esse repositório
+
+00:21:08.405 --> 00:21:11.046
+vai construir esse aplicativo
+
+00:21:11.046 --> 00:21:12.786
+dentro do servidor dela
+
+00:21:12.786 --> 00:21:14.126
+e vai te devolver
+
+00:21:14.126 --> 00:21:16.086
+um link
+
+00:21:16.086 --> 00:21:16.945
+não é?
+
+00:21:18.026 --> 00:21:20.086
+e aí você vai controlando
+
+00:21:20.086 --> 00:21:22.306
+as versões que a Cloudflare
+
+00:21:22.306 --> 00:21:24.405
+vai mostrar
+
+00:21:24.405 --> 00:21:26.226
+de acordo com o GitHub
+
+00:21:26.226 --> 00:21:31.386
+Toda vez que você fizer um commit, o que é um commit?
+
+00:21:32.266 --> 00:21:36.986
+É salvar uma versão que você construiu como essa aqui.
+
+00:21:37.086 --> 00:21:40.966
+Se eu mudei o nome de dashboard para dashboard exemplo,
+
+00:21:42.326 --> 00:21:46.405
+isso aqui não mudaria se eu tivesse um link do projeto funcionando.
+
+00:21:47.326 --> 00:21:55.445
+Eu teria que fazer um commit, ou seja, salvar uma mudança do rascunho para o definitivo.
+
+00:21:55.445 --> 00:22:05.006
+E aí eu tenho que fazer um commit falando, olha, eu mudei a página de dashboard para colocar o nome de dashboard exemplo.
+
+00:22:06.306 --> 00:22:07.886
+Como que a gente faz isso?
+
+00:22:08.866 --> 00:22:11.866
+Você vai conseguir ver essas mudanças, não é?
+
+00:22:12.445 --> 00:22:13.086
+Bem aqui.
+
+00:22:15.826 --> 00:22:18.126
+Eu tenho que tirar esse aqui.
+
+00:22:20.645 --> 00:22:22.746
+Mas você consegue ver as mudanças aqui.
+
+00:22:22.746 --> 00:22:32.945
+E justamente se eu clicar aqui, ó, aula builders, que é onde eu estou, mudanças, vai aparecer aqui as mudanças.
+
+00:22:33.026 --> 00:22:39.046
+Eu posso clicar e olha só que interessante, ele me mostra exatamente o que eu mudei, dashboard para dashboard exemplo.
+
+00:22:40.905 --> 00:22:47.566
+E aí você pode revisar sempre as mudanças, mas você poderia colocar uma mensagem aqui e fazer o commit.
+
+00:22:47.566 --> 00:22:49.806
+ou mais fácil ainda falar assim
+
+00:22:49.806 --> 00:22:51.826
+perfeito
+
+00:22:51.826 --> 00:22:54.066
+preciso que você faça o commit
+
+00:22:54.066 --> 00:22:56.046
+então da mudança
+
+00:22:56.046 --> 00:22:57.665
+na página do dashboard
+
+00:22:57.665 --> 00:22:58.366
+por favor
+
+00:22:58.366 --> 00:23:00.626
+eu posso pedir isso para o cloud
+
+00:23:00.626 --> 00:23:04.026
+e ele já vai fazer o commit
+
+00:23:04.026 --> 00:23:07.486
+você vai ver que vai sumir isso aqui
+
+00:23:07.486 --> 00:23:08.106
+daqui
+
+00:23:08.106 --> 00:23:11.466
+então olha só o que ele está falando
+
+00:23:11.466 --> 00:23:15.645
+eu mudei o título do dashboard
+
+00:23:15.645 --> 00:23:17.346
+aí eu vou colocar yes
+
+00:23:17.346 --> 00:23:18.945
+Olha só o que vai acontecer.
+
+00:23:19.306 --> 00:23:19.826
+Sumiu.
+
+00:23:20.165 --> 00:23:20.626
+Sumiu.
+
+00:23:21.386 --> 00:23:23.405
+Isso aqui já está preparado.
+
+00:23:24.026 --> 00:23:26.366
+Já está salvo na sua máquina local.
+
+00:23:26.586 --> 00:23:28.606
+Agora você precisa de levar para o GitHub.
+
+00:23:29.326 --> 00:23:32.226
+Então eu vou colocar justamente isso.
+
+00:23:32.445 --> 00:23:32.766
+Push.
+
+00:23:33.425 --> 00:23:38.145
+Que é empurrar para o remoto.
+
+00:23:38.445 --> 00:23:43.546
+Que significa o GitHub que está lá no GitHub.
+
+00:23:43.806 --> 00:23:45.066
+Não aqui no meu computador.
+
+00:23:45.066 --> 00:23:47.106
+E aí quando eu faço isso.
+
+00:23:47.346 --> 00:23:55.746
+ele vai entender e vai fazer o push para o remoto.
+
+00:23:55.966 --> 00:23:57.046
+Então olha o que ele fez.
+
+00:23:57.766 --> 00:24:01.086
+Ele pegou o meu git, aula builders,
+
+00:24:02.026 --> 00:24:09.145
+e comitou as mudanças que eu fiz para o remoto.
+
+00:24:09.145 --> 00:24:16.925
+E aí, quando a gente conecta esse repositório no Cloudflare,
+
+00:24:17.346 --> 00:24:22.445
+por exemplo, ele já vai atualizar.
+
+00:24:23.226 --> 00:24:33.026
+Então, temos aqui um repositório, por exemplo, igual esse aqui.
+
+00:24:36.066 --> 00:24:42.685
+Eu tenho os deploys, que são as versões que foram construídas.
+
+00:24:42.726 --> 00:24:44.905
+E eu consigo ver aqui que são commits do GitHub.
+
+00:24:44.905 --> 00:24:49.506
+toda vez que você der um commit e esse repositório estiver conectado aqui dentro,
+
+00:24:49.925 --> 00:24:56.006
+ele vai escutar e, olha, teve uma atualização, ele vai atualizar a sua versão em um site.
+
+00:24:56.866 --> 00:25:03.766
+Então, antes que ficava localhost, agora a gente vai belo-toma.cloud,
+
+00:25:04.685 --> 00:25:11.546
+esse já estava conectado com o Cloudflare, e aí você vai ver que ele está funcionando,
+
+00:25:11.546 --> 00:25:18.246
+E que dentro daqui ele já estaria funcionando.
+
+00:25:19.006 --> 00:25:22.566
+Aqui eu não autorizei ele, não é?
+
+00:25:23.266 --> 00:25:30.526
+Mas o ponto é que ele já está atualizado e pelo Cloudflare ele já funcionaria.
+
+00:25:31.066 --> 00:25:38.846
+Ele já escutaria a versão do GitHub e atualizaria por um link que você já personalizou no Cloudflare.
+
+00:25:38.846 --> 00:25:40.806
+É isso.

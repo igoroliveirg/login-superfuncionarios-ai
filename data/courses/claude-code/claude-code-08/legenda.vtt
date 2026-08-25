@@ -1,0 +1,835 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Então vamos falar sobre o template da Cloudflare Builder.
+
+00:00:05.000 --> 00:00:13.000
+Esse template que eu usei para construir o Belo, que seria a nossa cópia do Trello na primeira aula ao vivo.
+
+00:00:13.000 --> 00:00:22.000
+E aqui eu vou te mostrar como usar esse template da forma correta e como que ele funciona por dentro,
+
+00:00:22.000 --> 00:00:24.000
+para você entender onde fica cada coisa.
+
+00:00:24.000 --> 00:00:26.000
+Então vamos lá.
+
+00:00:26.000 --> 00:00:31.359
+Primeira coisa, entrei no meu perfil e no repositório.
+
+00:00:32.359 --> 00:00:36.200
+Entrei aqui e aí eu tenho que usar esse template.
+
+00:00:36.759 --> 00:00:40.899
+Só clicar e criar um novo repositório.
+
+00:00:40.899 --> 00:00:48.439
+Com a sua conta logada, isso vai pedir qual é o nome.
+
+00:00:48.740 --> 00:00:52.880
+Então, você vai colocar qual que é o nome.
+
+00:00:52.880 --> 00:00:57.700
+Você pode dar o nome do seu app.
+
+00:00:59.079 --> 00:01:01.719
+E aqui vai ficar o seu usuário, né?
+
+00:01:01.899 --> 00:01:02.240
+Claro.
+
+00:01:03.600 --> 00:01:04.420
+E vai descrever.
+
+00:01:05.500 --> 00:01:07.480
+Exemplo de descrição.
+
+00:01:07.959 --> 00:01:08.840
+Nem precisa.
+
+00:01:10.640 --> 00:01:14.420
+Eu recomendo que você use privado aqui, tá bom?
+
+00:01:16.060 --> 00:01:18.280
+Porque sim.
+
+00:01:18.280 --> 00:01:21.959
+provavelmente você está usando
+
+00:01:21.959 --> 00:01:23.180
+uma das primeiras vezes
+
+00:01:23.180 --> 00:01:25.120
+então a gente quer que isso fique visível
+
+00:01:25.120 --> 00:01:25.980
+só para você
+
+00:01:25.980 --> 00:01:28.599
+pelo motivo de que é muito provável
+
+00:01:28.599 --> 00:01:30.879
+que haja
+
+00:01:30.879 --> 00:01:32.540
+alguma chave
+
+00:01:32.540 --> 00:01:33.659
+importante
+
+00:01:33.659 --> 00:01:36.780
+ou pode ter algum detalhe que você não queira
+
+00:01:36.780 --> 00:01:38.519
+deixar aberto para o mundo
+
+00:01:38.519 --> 00:01:39.959
+então deixa privado
+
+00:01:39.959 --> 00:01:41.260
+e aí
+
+00:01:41.260 --> 00:01:43.799
+você vai criar o repositório
+
+00:01:43.799 --> 00:01:47.000
+criou o seu repositório
+
+00:01:47.000 --> 00:01:49.980
+Você vai clicar aqui em criar.
+
+00:01:51.260 --> 00:01:53.739
+E eu vou clicar aqui só para mostrar para vocês.
+
+00:01:55.280 --> 00:01:56.180
+Criou o repositório.
+
+00:01:56.500 --> 00:01:57.760
+Ele já está gerando.
+
+00:01:58.920 --> 00:02:01.019
+Vai demorar pouquíssimo.
+
+00:02:02.219 --> 00:02:05.340
+E aí já tem aqui o nome do seu aplicativo, que vai ser aqui.
+
+00:02:05.480 --> 00:02:07.040
+E você vai vir aqui e copiar.
+
+00:02:07.980 --> 00:02:08.199
+Ok?
+
+00:02:08.199 --> 00:02:16.840
+E aí é isso que está mostrando a própria descrição aqui.
+
+00:02:17.000 --> 00:02:26.500
+então você vai clicar em usar esse template e vai usar isso aqui pra clonar o
+
+00:02:26.500 --> 00:02:30.919
+seu repositório que você acabou de colar de copiar o link aqui então você vai
+
+00:02:30.919 --> 00:02:43.400
+copiar esse link vai pro VS Code e aí você vai clicar na nova aba
+
+00:02:43.400 --> 00:02:45.319
+não vai aparecer essa aba aqui para você
+
+00:02:45.319 --> 00:02:47.180
+vai aparecer essa aba aqui para você
+
+00:02:47.180 --> 00:02:49.560
+e você vai clicar em clonar
+
+00:02:49.560 --> 00:02:51.319
+e vai copiar
+
+00:02:51.319 --> 00:02:52.360
+aqui
+
+00:02:52.360 --> 00:02:55.699
+o nome que você acabou
+
+00:02:55.699 --> 00:02:58.000
+de copiar
+
+00:02:58.000 --> 00:02:59.080
+você vai colar aqui
+
+00:02:59.080 --> 00:03:01.520
+e aí pronto
+
+00:03:01.520 --> 00:03:03.900
+vai abrir uma tela assim
+
+00:03:03.900 --> 00:03:05.099
+por exemplo
+
+00:03:05.099 --> 00:03:07.639
+para você, desse jeito
+
+00:03:07.639 --> 00:03:11.900
+eu vou me trocar de lugar aqui
+
+00:03:11.900 --> 00:03:14.199
+pra mostrar pra você
+
+00:03:14.199 --> 00:03:16.500
+agora o que é esse template
+
+00:03:16.500 --> 00:03:17.400
+tá
+
+00:03:17.400 --> 00:03:20.020
+vamos que vamos
+
+00:03:20.020 --> 00:03:21.460
+primeira coisa
+
+00:03:21.460 --> 00:03:23.719
+você vai ver aqui embaixo
+
+00:03:23.719 --> 00:03:25.740
+o que é isso Lucas
+
+00:03:25.740 --> 00:03:26.259
+vou aumentar
+
+00:03:26.259 --> 00:03:29.120
+está escrito main
+
+00:03:29.120 --> 00:03:32.460
+o que significa isso
+
+00:03:32.460 --> 00:03:34.240
+significa que ele conectou
+
+00:03:34.240 --> 00:03:35.159
+com o github
+
+00:03:35.159 --> 00:03:37.060
+está conectado com o github
+
+00:03:37.060 --> 00:03:38.620
+tá
+
+00:03:38.620 --> 00:03:39.560
+aqui ó
+
+00:03:39.560 --> 00:03:41.180
+cloudflare milder
+
+00:03:41.180 --> 00:03:42.580
+que é o nome do projeto.
+
+00:03:43.060 --> 00:03:47.039
+O seu vai chamar XPTO ou aplicativo.
+
+00:03:48.139 --> 00:03:49.840
+Vai aparecer o nome dele aqui.
+
+00:03:50.840 --> 00:03:52.460
+Git, como a gente viu a versão,
+
+00:03:53.460 --> 00:03:54.879
+no que a gente chama de braço.
+
+00:03:55.319 --> 00:03:56.900
+Um dos braços, é como se fosse
+
+00:03:56.900 --> 00:04:01.319
+um braço mesmo do seu documento.
+
+00:04:01.319 --> 00:04:02.699
+Pensa num Google Docs.
+
+00:04:02.919 --> 00:04:05.520
+Você fez a versão principal dele.
+
+00:04:07.360 --> 00:04:10.479
+E aí, você pode ter outras versões.
+
+00:04:10.479 --> 00:04:16.300
+você pode ter a primeira versão que era um rascunho, você pode ter uma versão que foi a revisão de um amigo seu,
+
+00:04:16.779 --> 00:04:21.160
+você pode ter outra versão que foi, não sei, qualquer coisa.
+
+00:04:22.519 --> 00:04:34.723
+O que a gente chama de main aqui o bra principal como se fosse a vers principal dele mesmo Acabou a luz vou ligar de novo Pronto E a aparece aqui
+
+00:04:35.723 --> 00:04:37.223
+Então, o que isso significa?
+
+00:04:37.322 --> 00:04:42.403
+Significa que você está no GitHub conectado com o seu projeto no braço, que a gente pode chamar de main.
+
+00:04:42.943 --> 00:04:44.802
+Ah, Lucas, como é que eu vejo isso no GitHub?
+
+00:04:45.343 --> 00:04:47.063
+Está aqui, vou te mostrar.
+
+00:04:48.063 --> 00:04:48.503
+Aqui.
+
+00:04:48.503 --> 00:04:51.443
+Você pode criar outras.
+
+00:04:51.443 --> 00:05:02.262
+E aí vai aparecer aqui, por exemplo, rascunho, que no caso as pessoas usam developer ou developer.
+
+00:05:02.903 --> 00:05:04.202
+Vai aparecer aqui.
+
+00:05:05.543 --> 00:05:09.083
+Então, acho que isso aqui já está explicado.
+
+00:05:09.322 --> 00:05:11.343
+Se tiverem dúvidas, pode só mandar.
+
+00:05:12.023 --> 00:05:16.223
+E aí a gente tem aqui os problemas e avisos.
+
+00:05:16.223 --> 00:05:21.322
+E clicando nesse botão aqui, vocês se lembram, abre o terminal.
+
+00:05:21.442 --> 00:05:25.202
+Abrindo o terminal, isso aqui não vai aparecer, obviamente
+
+00:05:25.202 --> 00:05:30.442
+Abrindo o terminal, vai aparecer isso aqui
+
+00:05:30.442 --> 00:05:33.163
+E aí você vai conseguir lançar o cloud
+
+00:05:33.163 --> 00:05:37.742
+E eu recomendo, sempre que você acabou de abrir um projeto
+
+00:05:37.742 --> 00:05:41.083
+Você pode perguntar mesmo assim
+
+00:05:41.083 --> 00:05:46.702
+Quero entender do que se trata esse template
+
+00:05:46.702 --> 00:05:50.642
+Onde ficam as coisas principais dele
+
+00:05:50.642 --> 00:05:53.963
+o que já existe configurado
+
+00:05:53.963 --> 00:05:55.882
+e o que ele me possibilita fazer
+
+00:05:55.882 --> 00:05:58.963
+posso fazer esse tipo de pergunta
+
+00:05:58.963 --> 00:06:00.783
+simples como essa
+
+00:06:00.783 --> 00:06:02.442
+e vocês vão ver que
+
+00:06:02.442 --> 00:06:05.603
+sem modo de planejamento
+
+00:06:05.603 --> 00:06:09.882
+isso aqui é uma base
+
+00:06:09.882 --> 00:06:14.423
+coisas importantes que com certeza ele vai ler
+
+00:06:14.423 --> 00:06:15.343
+ele vai ler
+
+00:06:15.343 --> 00:06:18.783
+esse arquivo aqui
+
+00:06:18.783 --> 00:06:19.742
+que é o readme
+
+00:06:19.742 --> 00:06:26.123
+E o que é o readme? Sempre é o arquivo que vai ficar como se fosse a apresentação do seu projeto para o mundo.
+
+00:06:27.702 --> 00:06:34.262
+Então, neste readme aqui, por exemplo, nós temos, eu vou colocar na visualização bonitinha,
+
+00:06:34.783 --> 00:06:38.423
+esse é um plugin de novo, que é um plugin.
+
+00:06:38.423 --> 00:06:44.623
+Você pode vir em extensão aqui e baixar a questão de Markdown.
+
+00:06:46.723 --> 00:06:51.822
+Para visualizar esse tipo de arquivo .omd aqui bonitinho.
+
+00:06:52.442 --> 00:06:53.742
+Mas está aqui a mesma coisa.
+
+00:06:54.362 --> 00:06:54.642
+Veja.
+
+00:06:55.903 --> 00:07:00.123
+Aqui ele está me dizendo, olha, o que é isso?
+
+00:07:00.242 --> 00:07:05.463
+Tem a autenticação pelo Google e também com link usando o Resend.
+
+00:07:05.463 --> 00:07:17.843
+Eu tenho um banco de dados, eu tenho forma de estocar, vamos dizer, armazenamento dedicado para imagem, vídeo.
+
+00:07:18.682 --> 00:07:27.343
+Eu tenho usando UI, eu não sei se vocês sabem o que é, mas é User Interface, ou seja, é o design.
+
+00:07:27.343 --> 00:07:30.023
+Vamos colocar assim de forma chula
+
+00:07:30.023 --> 00:07:33.002
+E aí usa isso aqui, Hero UI
+
+00:07:33.002 --> 00:07:34.442
+Que é uma biblioteca
+
+00:07:34.442 --> 00:07:36.882
+Vocês vão ver o que é essa biblioteca
+
+00:07:36.882 --> 00:07:38.202
+Eu vou mostrar aqui
+
+00:07:38.202 --> 00:07:45.083
+De componentes, ou seja, tem peças de design bonitas que alguém criou
+
+00:07:45.083 --> 00:07:47.702
+E disponibilizou para que você usasse
+
+00:07:47.702 --> 00:07:50.023
+E nesse caso aqui é a Hero UI
+
+00:07:50.023 --> 00:07:53.423
+Tem outra muito famosa que se chama ShadCN
+
+00:07:53.423 --> 00:07:55.963
+S-H-A-D-C-N
+
+00:07:55.963 --> 00:08:09.182
+E é muito famosa. Uma das maiores e mais respeitadas. E essa aqui é que eu particularmente gosto, que deixa os nossos projetos com cara clean, bonita.
+
+00:08:10.623 --> 00:08:17.882
+E aqui tem os detalhes, como é que funciona. Pré-requisitos, que você precisa de ter uma conta na Cloudflare.
+
+00:08:17.882 --> 00:08:20.343
+aí você já está entendendo sobre o que se trata
+
+00:08:20.343 --> 00:08:21.322
+esse template aqui
+
+00:08:21.322 --> 00:08:24.242
+e aí ele mostra até como fazer
+
+00:08:24.242 --> 00:08:25.302
+e etc
+
+00:08:25.302 --> 00:08:28.223
+e mostra como fazer deploy também
+
+00:08:28.223 --> 00:08:30.343
+que vocês vão saber daqui a pouco
+
+00:08:30.343 --> 00:08:32.822
+e olha só que interessante
+
+00:08:32.822 --> 00:08:34.582
+enquanto isso o Cloud
+
+00:08:34.582 --> 00:08:35.363
+já respondeu
+
+00:08:35.363 --> 00:08:36.883
+o que é?
+
+00:08:36.883 --> 00:08:38.883
+é um SaaS
+
+00:08:38.883 --> 00:08:40.962
+pronto para usar
+
+00:08:40.962 --> 00:08:41.663
+na Cloudflare
+
+00:08:41.663 --> 00:08:44.483
+com autenticação que é alt
+
+00:08:44.483 --> 00:08:46.503
+db que é banco de dados
+
+00:08:46.503 --> 00:09:05.426
+Storage que armazenamento UI que interface e deploy que seria colocar ao vivo para o mundo j configurados Voc clona roda o setup e come a construir as funcionalidades do seu produto em cima Ent um template mesmo que eu constru depois de muito tempo de experimentos
+
+00:09:06.025 --> 00:09:12.725
+que foi o que eu mais gostei para construir coisas rápidas, bonitas e eficientes, que funcionam.
+
+00:09:13.326 --> 00:09:15.186
+E aí tem o stack. O que é o stack?
+
+00:09:15.186 --> 00:09:21.765
+Stack é como se fosse uma pilha, obviamente, mas aqui são as tecnologias que a gente usa.
+
+00:09:21.765 --> 00:09:24.826
+então aqui repetiu o que eu falei
+
+00:09:24.826 --> 00:09:25.546
+para vocês
+
+00:09:25.546 --> 00:09:28.306
+e o que já existe pronto
+
+00:09:28.306 --> 00:09:30.446
+página de login
+
+00:09:30.446 --> 00:09:32.686
+com google e magic link por e-mail
+
+00:09:32.686 --> 00:09:34.346
+rotas protegidas
+
+00:09:34.346 --> 00:09:36.046
+layout
+
+00:09:36.046 --> 00:09:38.166
+sidebar que é
+
+00:09:38.166 --> 00:09:40.645
+aquela parte da página que mostra
+
+00:09:40.645 --> 00:09:41.865
+o menuzinho e volta
+
+00:09:41.865 --> 00:09:43.466
+colapsável
+
+00:09:43.466 --> 00:09:46.706
+bottom, ou seja, se você está no mobile
+
+00:09:46.706 --> 00:09:48.145
+no mobile do celular
+
+00:09:48.145 --> 00:09:50.446
+o menu vai ficar embaixo
+
+00:09:50.446 --> 00:09:58.206
+E aí tem toda a explicação, as APIs aqui, como é que funciona.
+
+00:09:58.326 --> 00:10:03.926
+Você tem duas páginas, dashboard, página vazia de boas-vindas e configurações do usuário.
+
+00:10:05.225 --> 00:10:07.605
+E aí tem o setup automatizado, isso aqui você vai ver.
+
+00:10:09.166 --> 00:10:09.966
+Então pronto.
+
+00:10:10.765 --> 00:10:14.605
+Se você tivesse qualquer pergunta, você poderia fazer aqui.
+
+00:10:15.506 --> 00:10:18.506
+E eu vou te mostrar na prática o projeto.
+
+00:10:18.506 --> 00:10:20.126
+Vamos lá, vamos lá, vamos lá.
+
+00:10:20.446 --> 00:10:34.885
+Então, pronto. Pessoal, essas files ou folders que temos aqui, que é .agent.cloud.next, são especiais.
+
+00:10:35.466 --> 00:10:38.985
+Aqui estão as configurações do agente do Cloud Code.
+
+00:10:39.826 --> 00:10:46.426
+Então, se você clicar aqui, você vai ver que ele já está permitido.
+
+00:10:46.426 --> 00:10:59.346
+Se você fosse usar, por exemplo, agentes ou personalizados ou personalizar o Cloud Code, as pastas vão ficar aqui dentro do Cloud.
+
+00:11:00.946 --> 00:11:03.426
+Por exemplo, deixa eu dar um exemplo básico.
+
+00:11:06.046 --> 00:11:09.206
+Deixa eu ver se eu consigo pegar de outro lugar.
+
+00:11:10.485 --> 00:11:15.605
+Pronto, eu vou importar aqui um agente que eu tenho particularmente.
+
+00:11:15.605 --> 00:11:18.285
+e uso às vezes para cá.
+
+00:11:18.666 --> 00:11:19.546
+Então, eu vou colocar assim.
+
+00:11:20.346 --> 00:11:24.426
+Preciso que você importe este agente para o repositório.
+
+00:11:25.605 --> 00:11:28.746
+E eu vou colocar, já que ele está no meu computador,
+
+00:11:29.145 --> 00:11:30.926
+o caminho, que é o path.
+
+00:11:31.186 --> 00:11:34.285
+Ou seja, você vai conseguir descobrir isso,
+
+00:11:34.586 --> 00:11:36.546
+de que forma, clicando com o botão direito
+
+00:11:36.546 --> 00:11:40.485
+e pegando aqui, copiar o caminho,
+
+00:11:40.485 --> 00:11:43.846
+que você vai ver e conseguir copiar e colar
+
+00:11:43.846 --> 00:11:48.865
+onde que é esse arquivo que fica dentro do seu computador.
+
+00:11:49.985 --> 00:11:55.626
+Então, eu vou colocar aqui, eu preciso que ele importe esse agente.
+
+00:11:55.626 --> 00:12:01.645
+Então, eu vou permitir que ele leia sobre esse agente, que chama MuskSolver,
+
+00:12:01.865 --> 00:12:04.985
+que é um framework de pensar como Elon Musk.
+
+00:12:05.826 --> 00:12:08.826
+E aí, eu copio.
+
+00:12:09.586 --> 00:12:11.946
+Então, olha só onde é que veio, veio aqui mesmo.
+
+00:12:11.946 --> 00:12:14.626
+Olha só que interessante.
+
+00:12:15.666 --> 00:12:25.905
+Então, só para você entender, os seus agentes, os seus comandos, os seus hooks, tudo do Cloud Code vai ficar aqui dentro, nessa pasta .cloud.
+
+00:12:26.145 --> 00:12:35.105
+E aí você pode tanto usar aqui ou usar no projeto ou no seu usuário.
+
+00:12:35.105 --> 00:12:43.586
+Eu posso ter esse agente em todas as seções do Cloud Code se eu instalar de forma global.
+
+00:12:43.785 --> 00:12:45.066
+Isso é depois que a gente vai falar.
+
+00:12:46.846 --> 00:12:51.105
+E aí a gente tem outras files aqui dentro.
+
+00:12:52.605 --> 00:12:57.746
+Essa aqui sempre vai aparecer depois que você iniciou o projeto.
+
+00:12:58.605 --> 00:13:00.105
+Que são os módulos do Node.
+
+00:13:00.105 --> 00:13:03.186
+Então tem um milhão de coisas aqui.
+
+00:13:03.186 --> 00:13:05.346
+Você vai ver que são as dependências.
+
+00:13:06.046 --> 00:13:07.246
+Estão todas aqui.
+
+00:13:07.426 --> 00:13:08.346
+Hero UI.
+
+00:13:09.166 --> 00:13:10.485
+Enfim, todas estão aqui.
+
+00:13:10.625 --> 00:13:12.066
+Isso aqui você não precisa se preocupar.
+
+00:13:13.525 --> 00:13:17.426
+E a gente tem o script de setup.
+
+00:13:18.466 --> 00:13:19.246
+Só isso.
+
+00:13:19.905 --> 00:13:21.166
+E essa aqui é bem importante.
+
+00:13:21.426 --> 00:13:36.068
+Voc vai ver que sempre via de regra em aplicativos como esse a gente vai ter essa pasta que se chama SRC E a dentro dela a gente normalmente tem o app em si
+
+00:13:36.349 --> 00:13:41.228
+e você vai ver que toda a estrutura do aplicativo está praticamente aqui dentro.
+
+00:13:42.068 --> 00:13:44.009
+A gente vai ter os componentes que são o quê?
+
+00:13:44.228 --> 00:13:52.248
+Ah, é um botão que você criou que é roxo e ele solta um barulho quando clica nele, etc.
+
+00:13:52.248 --> 00:13:58.009
+você vai ter um componente que vai ser usado em três páginas.
+
+00:13:58.108 --> 00:14:01.448
+Aí você pode usar o mesmo código do componente em três páginas.
+
+00:14:02.488 --> 00:14:04.368
+E aí temos aqui outras coisas.
+
+00:14:04.828 --> 00:14:08.048
+Mas o principal que eu queria te mostrar é isso aqui, app.
+
+00:14:08.688 --> 00:14:10.028
+E olha que interessante.
+
+00:14:11.428 --> 00:14:16.589
+Aqui você já tem o aplicativo para quem está autenticado
+
+00:14:16.589 --> 00:14:20.349
+e o aplicativo para quem está não autenticado.
+
+00:14:20.349 --> 00:14:26.228
+E aí dentro de quem está não autenticado vai ser o que? A página de vendas, não é?
+
+00:14:26.668 --> 00:14:37.608
+Então a página de vendas vai ser a básica e vai estar aqui.
+
+00:14:38.608 --> 00:14:43.589
+Então tem a página de login e vai ter a página principal.
+
+00:14:43.589 --> 00:14:45.469
+aqui
+
+00:14:45.469 --> 00:14:48.408
+out ready
+
+00:14:48.408 --> 00:14:50.308
+enfim, vai ter
+
+00:14:50.308 --> 00:14:51.769
+aqui, landing page
+
+00:14:51.769 --> 00:14:53.908
+enfim
+
+00:14:53.908 --> 00:14:56.849
+vai estar dentro de não autenticado
+
+00:14:56.849 --> 00:14:58.668
+porque é um usuário que não é autenticado
+
+00:14:58.668 --> 00:15:00.448
+depois que ele se autenticar vai estar onde?
+
+00:15:00.608 --> 00:15:01.668
+dentro de autenticado
+
+00:15:01.668 --> 00:15:03.908
+a gente tem a página do dashboard
+
+00:15:03.908 --> 00:15:05.469
+o que é dashboard?
+
+00:15:05.928 --> 00:15:07.149
+vocês vão ver que é
+
+00:15:07.149 --> 00:15:09.608
+o link do aplicativo
+
+00:15:09.608 --> 00:15:11.688
+vamos supor, cloudflare builder
+
+00:15:11.688 --> 00:15:13.048
+barra dashboard
+
+00:15:13.048 --> 00:15:14.969
+E aí vai ser essa página aqui.
+
+00:15:16.808 --> 00:15:23.068
+E esse conteúdo é o que vai aparecer para a pessoa quando ela está na página dashboard.
+
+00:15:23.389 --> 00:15:25.849
+Se ela clicar em configurações, ela vai para onde?
+
+00:15:26.769 --> 00:15:29.469
+Para settings, que é configurações.
+
+00:15:30.168 --> 00:15:36.908
+E aí a gente vai ter aqui qual que é a página de settings, que é uma seção que está autenticada.
+
+00:15:36.908 --> 00:15:48.188
+e a gente vai ver que vai aparecer o nome do usuário, vai aparecer o e-mail do usuário, vai aparecer a imagem do usuário, que é a foto de perfil nesta página.
+
+00:15:48.188 --> 00:16:11.948
+E aí a gente vai ter depois uma parte das configurações do cliente que mostra uma função das configurações do cliente e vai dar a opção dele escolher claro ou escuro.
+
+00:16:11.948 --> 00:16:16.068
+então, de forma resumida
+
+00:16:16.068 --> 00:16:20.389
+o que eu queria mostrar para vocês é que entendendo essa estrutura
+
+00:16:20.389 --> 00:16:23.769
+do template, vocês vão saber o que construir
+
+00:16:23.769 --> 00:16:27.048
+onde que as coisas ficam
+
+00:16:27.048 --> 00:16:30.608
+e aí você pode simplesmente ir perguntando mesmo
+
+00:16:30.608 --> 00:16:34.349
+então, olha assim, eu já tinha explicado
+
+00:16:34.349 --> 00:16:38.688
+o aplicativo, aí tem as rotas protegidas, que são as páginas
+
+00:16:38.688 --> 00:16:44.469
+os lugares que só pessoas autenticadas podem acessar,
+
+00:16:45.349 --> 00:16:50.448
+e tem a parte que é não autenticada, que é o login.
+
+00:16:51.368 --> 00:16:58.048
+E aí tem as APIs, isso aí é uma aula à parte,
+
+00:16:58.048 --> 00:17:02.149
+que a gente vai falar sobre como elas funcionam dentro do código.
+
+00:17:03.389 --> 00:17:07.048
+E aí a gente tem o servidor, como ele vai funcionar com as autorizações,
+
+00:17:07.048 --> 00:17:12.489
+como que ele vai receber uma autorização para permitir que o usuário entre.
+
+00:17:13.288 --> 00:17:15.108
+E a gente também tem o banco de dados aqui.
+
+00:17:15.328 --> 00:17:17.128
+Qual que é o banco de dados?
+
+00:17:18.348 --> 00:17:19.729
+Padrão, template aqui.
+
+00:17:20.009 --> 00:17:21.828
+Está pronto para você construir as coisas.
+
+00:17:22.989 --> 00:17:28.749
+Enfim, a gente já tem os padrões que o Cloud vai saber para construir.
+
+00:17:30.408 --> 00:17:34.808
+E ele basicamente vai te possibilitar pular toda a parte de infraestrutura
+
+00:17:34.808 --> 00:17:36.509
+e ir direto para construir seu produto.
+
+00:17:37.048 --> 00:17:41.528
+Você vai definir o seu aplicativo e ele já vai adicionando essas features.
+
+00:17:43.528 --> 00:17:49.548
+Seguindo, obviamente, uma forma antiburra de se planejar.
+
+00:17:50.449 --> 00:17:51.528
+E é isso, pessoal.
+
+00:17:52.469 --> 00:17:56.888
+Essa é a base do template para vocês explorarem e começarem a construir.

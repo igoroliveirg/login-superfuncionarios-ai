@@ -1,0 +1,1510 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.563
+ Então pessoal,
+
+00:00:02.563 --> 00:00:05.125
+na sessão aqui que a gente está,
+
+00:00:05.125 --> 00:00:07.688
+vamos cobrir todos os básicos do Cloud Code.
+
+00:00:07.688 --> 00:00:10.250
+E é o objetivo principal te deixar familiarizado
+
+00:00:10.250 --> 00:00:12.813
+com os principais componentes dele e o que
+
+00:00:12.813 --> 00:00:15.376
+ele tem como,
+
+00:00:15.376 --> 00:00:17.938
+vamos colocar como padrão.
+
+00:00:17.938 --> 00:00:20.501
+Então vamos começar a passar por eles.
+
+00:00:20.501 --> 00:00:23.064
+E o primeiro conceito que eu queria que
+
+00:00:23.064 --> 00:00:25.626
+vocês entendessem é o de sessões.
+
+00:00:25.626 --> 00:00:28.189
+e tudo que você tem disponível dentro da
+
+00:00:28.189 --> 00:00:30.751
+sessão do Cloud Code.
+
+00:00:30.751 --> 00:00:33.314
+Então,
+
+00:00:33.314 --> 00:00:35.877
+o que é uma sessão?
+
+00:00:35.877 --> 00:00:38.439
+É uma instância,
+
+00:00:38.439 --> 00:00:41.002
+uma conversa com o Cloud Code.
+
+00:00:41.002 --> 00:00:43.565
+Se eu sair dela,
+
+00:00:43.565 --> 00:00:46.127
+ela acabou.
+
+00:00:46.127 --> 00:00:48.690
+Vou mostrar na prática para vocês aqui.
+
+00:00:48.690 --> 00:00:51.252
+Se eu coloco o Cloud,
+
+00:00:51.252 --> 00:00:53.815
+eu tenho uma sessão.
+
+00:00:53.815 --> 00:00:56.378
+E essa sessão acabou de ser iniciada.
+
+00:00:56.378 --> 00:00:58.940
+Então ela é nova,
+
+00:00:58.940 --> 00:01:01.503
+é uma conversa novíssima,
+
+00:01:01.503 --> 00:01:04.066
+certo?
+
+00:01:04.066 --> 00:01:06.628
+Eu tenho aniversário do Claudio no dia que
+
+00:01:06.628 --> 00:01:09.191
+eu gravo o vídeo.
+
+00:01:09.191 --> 00:01:11.753
+E aí com isso eu posso mandar um
+
+00:01:11.753 --> 00:01:14.316
+oi.
+
+00:01:14.316 --> 00:01:16.879
+E aí com isso ele vai me responder
+
+00:01:16.879 --> 00:01:19.441
+e eu tenho essa sessão aqui que eu
+
+00:01:19.441 --> 00:01:22.004
+comecei a conversar com ele,
+
+00:01:22.004 --> 00:01:24.567
+certo?
+
+00:01:24.567 --> 00:01:27.129
+Se eu sair daqui,
+
+00:01:27.129 --> 00:01:29.692
+vou apertar Ctrl C,
+
+00:01:29.692 --> 00:01:32.254
+Ctrl C duas vezes.
+
+00:01:32.254 --> 00:01:34.817
+Essa sessão acabou.
+
+00:01:34.817 --> 00:01:37.380
+E ele até me ajuda,
+
+00:01:37.380 --> 00:01:39.942
+volte a essa sessão com Cloud,
+
+00:01:39.942 --> 00:01:42.505
+resume,
+
+00:01:42.505 --> 00:01:45.068
+etc.
+
+00:01:45.068 --> 00:01:47.630
+Então,
+
+00:01:47.630 --> 00:01:50.193
+com isso,
+
+00:01:50.193 --> 00:01:52.755
+a gente inicia o Cloud e abre uma
+
+00:01:52.755 --> 00:01:55.318
+nova sessão.
+
+00:01:55.318 --> 00:01:57.881
+E aí a gente consegue trabalhar no chat
+
+00:01:57.881 --> 00:02:00.443
+interativo.
+
+00:02:00.443 --> 00:02:03.006
+E vai conseguir delegar as tarefas,
+
+00:02:03.006 --> 00:02:05.569
+aprovar,
+
+00:02:05.569 --> 00:02:08.131
+iterar com a gente.
+
+00:02:08.131 --> 00:02:10.694
+E aí conseguimos encerrar,
+
+00:02:10.694 --> 00:02:13.256
+fechando a sessão.
+
+00:02:13.256 --> 00:02:15.819
+dentro da sessão a gente precisa de prestar
+
+00:02:15.819 --> 00:02:18.382
+atenção no tamanho dela então o cloud tem
+
+00:02:18.382 --> 00:02:20.944
+um contexto seria muito legal se a gente
+
+00:02:20.944 --> 00:02:23.507
+pudesse colocar todo o conhecimento do mundo e
+
+00:02:23.507 --> 00:02:26.070
+jogar um pdf inteiro e já conversar e
+
+00:02:26.070 --> 00:02:28.632
+ele sempre lembrar de tudo que a gente
+
+00:02:28.632 --> 00:02:31.195
+falou mas isso não acontece porque a sessão
+
+00:02:31.195 --> 00:02:33.757
+tem um limite que a gente pode usar
+
+00:02:33.757 --> 00:02:36.320
+para conversar com o Cloud,
+
+00:02:36.320 --> 00:02:38.883
+para que ele receba antes de dar uma
+
+00:02:38.883 --> 00:02:41.445
+resposta.
+
+00:02:41.445 --> 00:02:44.008
+Então é por isso,
+
+00:02:44.008 --> 00:02:46.571
+por exemplo,
+
+00:02:46.571 --> 00:02:49.133
+que quando eu envio um prompt maior,
+
+00:02:49.133 --> 00:02:51.696
+eu gasto mais tokens,
+
+00:02:51.696 --> 00:02:54.258
+e esses tokens são um limite.
+
+00:02:54.258 --> 00:02:56.821
+Cada modelo tem um limite de token,
+
+00:02:56.821 --> 00:02:59.384
+E tem alguns que,
+
+00:02:59.384 --> 00:03:01.946
+por exemplo,
+
+00:03:01.946 --> 00:03:04.509
+tem um limite de 1 milhão de tokens.
+
+00:03:04.509 --> 00:03:07.072
+Isso significa que eles conseguem aguentar bastante.
+
+00:03:07.072 --> 00:03:09.634
+Alguns tem um modelo de 128.
+
+00:03:09.634 --> 00:03:12.197
+Só para vocês entenderem,
+
+00:03:12.197 --> 00:03:14.759
+quando lançou o chat GPT,
+
+00:03:14.759 --> 00:03:17.322
+era muito pequeno.
+
+00:03:17.322 --> 00:03:19.885
+A gente tinha limite de 32 mil tokens.
+
+00:03:19.885 --> 00:03:22.447
+Hoje já tem modelos aí com modelos...
+
+00:03:22.447 --> 00:03:25.010
+O padrão é já ter um milhão de
+
+00:03:25.010 --> 00:03:27.573
+tokens,
+
+00:03:27.573 --> 00:03:30.135
+bons modelos,
+
+00:03:30.135 --> 00:03:32.698
+não é?
+
+00:03:32.698 --> 00:03:35.260
+Então,
+
+00:03:35.260 --> 00:03:37.823
+essa é a primeira coisa.
+
+00:03:37.823 --> 00:03:40.386
+E aí,
+
+00:03:40.386 --> 00:03:42.948
+vou voltar para o editor para mostrar.
+
+00:03:42.948 --> 00:03:45.511
+Se eu colocar cloud aqui,
+
+00:03:45.511 --> 00:03:48.074
+eu inicie uma nova sessão.
+
+00:03:48.074 --> 00:03:50.636
+Mas suponhamos que eu queria voltar para aquela
+
+00:03:50.636 --> 00:03:53.199
+sessão que a gente acabou de começar.
+
+00:03:53.199 --> 00:03:55.761
+Eu posso clicar aqui e digitar resume.
+
+00:03:55.761 --> 00:03:58.324
+Consegue ver?
+
+00:03:58.324 --> 00:04:00.887
+E aqui ele já até dá a dica.
+
+00:04:00.887 --> 00:04:03.449
+Vou voltar ou resumir uma conversa prévia.
+
+00:04:03.449 --> 00:04:06.012
+vai aparecer várias porque essa não foi a
+
+00:04:06.012 --> 00:04:08.575
+única conversa que eu tive com este cloud
+
+00:04:08.575 --> 00:04:11.137
+e eu consigo visualizar todas as conversas que
+
+00:04:11.137 --> 00:04:13.700
+estão aqui dentro desse meu projeto conversas de
+
+00:04:13.700 --> 00:04:16.262
+outros projetos eu não vou conseguir ouvir com
+
+00:04:16.262 --> 00:04:18.825
+esse comando aqui então olha só,
+
+00:04:18.825 --> 00:04:21.388
+vejo que tem todas as conversas e aqui
+
+00:04:21.388 --> 00:04:23.950
+tem a nossa conversa que eu usei Oi
+
+00:04:23.950 --> 00:04:26.513
+então vou dar Enter E olha só,
+
+00:04:26.513 --> 00:04:29.076
+voltou para a sessão que a gente acabou
+
+00:04:29.076 --> 00:04:31.638
+de iniciar.
+
+00:04:31.638 --> 00:04:34.201
+A gente retomou ela.
+
+00:04:34.201 --> 00:04:36.763
+Enfim,
+
+00:04:36.763 --> 00:04:39.326
+se eu estiver em uma sessão,
+
+00:04:39.326 --> 00:04:41.889
+eu posso limpar todo o contexto dela.
+
+00:04:41.889 --> 00:04:44.451
+E é o primeiro comando que eu queria
+
+00:04:44.451 --> 00:04:47.014
+cobrir,
+
+00:04:47.014 --> 00:04:49.577
+que é o clear.
+
+00:04:49.577 --> 00:04:52.139
+É como se eu começasse uma nova sessão
+
+00:04:52.139 --> 00:04:54.702
+sem precisar de abrir outra.
+
+00:04:54.702 --> 00:04:57.264
+Eu vou limpar tudo que eu tenho nela.
+
+00:04:57.264 --> 00:04:59.827
+Enfim.
+
+00:04:59.827 --> 00:05:02.390
+Vou começar de novo dentro da mesma seção.
+
+00:05:02.390 --> 00:05:04.952
+Então,
+
+00:05:04.952 --> 00:05:07.515
+se eu digitar isso aqui,
+
+00:05:07.515 --> 00:05:10.078
+clear,
+
+00:05:10.078 --> 00:05:12.640
+ele vai limpar tudo.
+
+00:05:12.640 --> 00:05:15.203
+Vamos ver?
+
+00:05:15.203 --> 00:05:17.765
+Limpou.
+
+00:05:17.765 --> 00:05:20.328
+Ele não consegue ver que eu tinha dado
+
+00:05:20.328 --> 00:05:22.891
+oi.
+
+00:05:22.891 --> 00:05:25.453
+É como se tivesse começado de novo.
+
+00:05:25.453 --> 00:05:28.016
+Certo?
+
+00:05:28.016 --> 00:05:30.579
+E aí,
+
+00:05:30.579 --> 00:05:33.141
+se eu digitar isso,
+
+00:05:33.141 --> 00:05:35.704
+ele vai resetar todo o contexto.
+
+00:05:35.704 --> 00:05:38.266
+Basicamente,
+
+00:05:38.266 --> 00:05:40.829
+começa um chat novo.
+
+00:05:40.829 --> 00:05:43.392
+E pensar em termos de sessões é importante,
+
+00:05:43.392 --> 00:05:45.954
+porque voc pode na verdade deix de lado
+
+00:05:45.954 --> 00:05:48.517
+pegar e retom depois E como a gente
+
+00:05:48.517 --> 00:05:51.080
+fez com o resumo E o pr comando
+
+00:05:51.080 --> 00:05:53.642
+que eu queria usar aqui o compact O
+
+00:05:53.642 --> 00:05:56.205
+compact é diferente do clear.
+
+00:05:56.205 --> 00:05:58.767
+Porque ele limpa seu histórico de conversa.
+
+00:05:58.767 --> 00:06:01.330
+Mas ele,
+
+00:06:01.330 --> 00:06:03.893
+na verdade,
+
+00:06:03.893 --> 00:06:06.455
+mantém um resumo.
+
+00:06:06.455 --> 00:06:09.018
+Então,
+
+00:06:09.018 --> 00:06:11.581
+uma das coisas que você vai ter notado
+
+00:06:11.581 --> 00:06:14.143
+é que quando a gente está usando o
+
+00:06:14.143 --> 00:06:16.706
+Cloud Code.
+
+00:06:16.706 --> 00:06:19.268
+ele vai fazer isso de forma automática quando
+
+00:06:19.268 --> 00:06:21.831
+ele chegar no limite de contexto que ele
+
+00:06:21.831 --> 00:06:24.394
+tem quando chega 90,
+
+00:06:24.394 --> 00:06:26.956
+100% ele já ativa a compactação mas você
+
+00:06:26.956 --> 00:06:29.519
+pode fazer isso antes mesmo de chegar aos
+
+00:06:29.519 --> 00:06:32.082
+90% então vou resumir outra conversa resumo e
+
+00:06:32.082 --> 00:06:34.644
+vou clicar nessa aqui se eu quiser resumir
+
+00:06:34.644 --> 00:06:37.207
+eu poderia fazer o compact e olha só
+
+00:06:37.207 --> 00:06:39.769
+o que vai acontecer ele vai limpar todo
+
+00:06:39.769 --> 00:06:42.332
+o histórico mas ele vai manter um resumo
+
+00:06:42.332 --> 00:06:44.895
+então ele fica aqui compacting conversation e aí
+
+00:06:44.895 --> 00:06:47.457
+ele vai resumir tudo que eu conversei com
+
+00:06:47.457 --> 00:06:50.020
+ele antes e vai começar com mais fôlego
+
+00:06:50.020 --> 00:06:52.583
+para lembrar de mais coisas,
+
+00:06:52.583 --> 00:06:55.145
+porque quanto maior é a sua conversa sem
+
+00:06:55.145 --> 00:06:57.708
+compactação,
+
+00:06:57.708 --> 00:07:00.270
+mais tende a ficar burra,
+
+00:07:00.270 --> 00:07:02.833
+mais tende a ficar ineficiente.
+
+00:07:02.833 --> 00:07:05.396
+Então esse compact eu uso sempre que eu
+
+00:07:05.396 --> 00:07:07.958
+estou numa conversa,
+
+00:07:07.958 --> 00:07:10.521
+ela está boa,
+
+00:07:10.521 --> 00:07:13.083
+eu percebo que ela está começando a ficar
+
+00:07:13.083 --> 00:07:15.646
+ruim e eu uso o compact antes de
+
+00:07:15.646 --> 00:07:18.209
+dar o auto compact.
+
+00:07:18.209 --> 00:07:20.771
+E olha só,
+
+00:07:20.771 --> 00:07:23.334
+ele mostra aqui que ele leu alguns arquivos
+
+00:07:23.334 --> 00:07:25.897
+e ele compactou.
+
+00:07:25.897 --> 00:07:28.459
+Se eu clicar CTRL O,
+
+00:07:28.459 --> 00:07:31.022
+eu vou ver o resumo.
+
+00:07:31.022 --> 00:07:33.584
+Então,
+
+00:07:33.584 --> 00:07:36.147
+olha que legal,
+
+00:07:36.147 --> 00:07:38.710
+ele realmente criou um resumo e ele diz,
+
+00:07:38.710 --> 00:07:41.272
+né,
+
+00:07:41.272 --> 00:07:43.835
+essa sessão está sendo continuada de uma antiga
+
+00:07:43.835 --> 00:07:46.398
+conversa que acabou o contexto.
+
+00:07:46.398 --> 00:07:48.960
+O resumo abaixo está lidando com a porção
+
+00:07:48.960 --> 00:07:51.523
+da conversa,
+
+00:07:51.523 --> 00:07:54.085
+mais inicial.
+
+00:07:54.085 --> 00:07:56.648
+E aí ele analisou a conversa inteira e
+
+00:07:56.648 --> 00:07:59.211
+fez esse resumo aqui.
+
+00:07:59.211 --> 00:08:01.773
+Entende?
+
+00:08:01.773 --> 00:08:04.336
+Então é muito legal mesmo.
+
+00:08:04.336 --> 00:08:06.899
+Você vê que ele consegue trabalhar muito tempo
+
+00:08:06.899 --> 00:08:09.461
+também por conta disso.
+
+00:08:09.461 --> 00:08:12.024
+Não quer dizer que é o ideal só
+
+00:08:12.024 --> 00:08:14.586
+trabalhar compactando.
+
+00:08:14.586 --> 00:08:17.149
+Eu uso várias seções diferentes Mas quando você
+
+00:08:17.149 --> 00:08:19.712
+precisa de compactar Ou de continuar dentro de
+
+00:08:19.712 --> 00:08:22.274
+uma seção Você está no meio de uma
+
+00:08:22.274 --> 00:08:24.837
+tarefa Ele vai conseguir continuar aqui De novo
+
+00:08:24.837 --> 00:08:27.400
+eu cliquei CTRL O De novo igual aqui
+
+00:08:27.400 --> 00:08:29.962
+Está dizendo CTRL O E ele voltou para
+
+00:08:29.962 --> 00:08:32.525
+cá Beleza?
+
+00:08:32.525 --> 00:08:35.087
+Então Enfim É uma forma de gerenciar o
+
+00:08:35.087 --> 00:08:37.650
+seu contexto E aí vamos continuar já vimos
+
+00:08:37.650 --> 00:08:40.213
+todos os comandos resume para retomar a sessão
+
+00:08:40.213 --> 00:08:42.775
+antiga volta para onde você parou estava conversando
+
+00:08:42.775 --> 00:08:45.338
+ontem eu voltei para a mesma conversa limpar
+
+00:08:45.338 --> 00:08:47.901
+para resetar o contexto ou seja,
+
+00:08:47.901 --> 00:08:50.463
+como se eu começasse um chat novo eu
+
+00:08:50.463 --> 00:08:53.026
+perco tudo que foi feito do que o
+
+00:08:53.026 --> 00:08:55.588
+Claudio pensou do que está no histórico dele
+
+00:08:55.588 --> 00:08:58.151
+E aqui o compactar,
+
+00:08:58.151 --> 00:09:00.714
+que seria justamente isso de limpar e guardar
+
+00:09:00.714 --> 00:09:03.276
+o resumo.
+
+00:09:03.276 --> 00:09:05.839
+Vamos para outra coisa.
+
+00:09:05.839 --> 00:09:08.402
+Essa aqui é uma feature que eu já
+
+00:09:08.402 --> 00:09:10.964
+usei na aula ao vivo 1 e eu
+
+00:09:10.964 --> 00:09:13.527
+vou mostrar aqui para vocês.
+
+00:09:13.527 --> 00:09:16.089
+Se eu dou um comando,
+
+00:09:16.089 --> 00:09:18.652
+faz o texto ficar azul e o cloud
+
+00:09:18.652 --> 00:09:21.215
+começa a trabalhar.
+
+00:09:21.215 --> 00:09:23.777
+Ah,
+
+00:09:23.777 --> 00:09:26.340
+estou editando os arquivos azul,
+
+00:09:26.340 --> 00:09:28.903
+mais edit,
+
+00:09:28.903 --> 00:09:31.465
+ele vai editando,
+
+00:09:31.465 --> 00:09:34.028
+editando.
+
+00:09:34.028 --> 00:09:36.590
+e eu queria que fosse verde eu não
+
+00:09:36.590 --> 00:09:39.153
+consegui parar mas eu tenho que ter a
+
+00:09:39.153 --> 00:09:41.716
+capacidade de parar um raciocínio se eu digitei
+
+00:09:41.716 --> 00:09:44.278
+uma coisa errada ou se eu estou vendo
+
+00:09:44.278 --> 00:09:46.841
+que ele está indo para um caminho errado
+
+00:09:46.841 --> 00:09:49.404
+então se você fala eu faço o texto
+
+00:09:49.404 --> 00:09:51.966
+azul e ele está editando eu posso apertar
+
+00:09:51.966 --> 00:09:54.529
+a tecla ESC do seu computador ele vai
+
+00:09:54.529 --> 00:09:57.091
+interromper e eu consigo mudar o comando e
+
+00:09:57.091 --> 00:09:59.654
+pedir para ele fazer em verde,
+
+00:09:59.654 --> 00:10:02.217
+por exemplo e eu vou mostrar aqui para
+
+00:10:02.217 --> 00:10:04.779
+vocês de novo,
+
+00:10:04.779 --> 00:10:07.342
+estou aqui eu posso dizer assim faz a
+
+00:10:07.342 --> 00:10:09.905
+página de landing page ficar azul e aí
+
+00:10:09.905 --> 00:10:12.467
+ele vai começar a trabalhar nisso aqui,
+
+00:10:12.467 --> 00:10:15.030
+eu vou deixar ele pensar um pouco,
+
+00:10:15.030 --> 00:10:17.592
+olha já está pesquisando e eu pensei,
+
+00:10:17.592 --> 00:10:20.155
+não,
+
+00:10:20.155 --> 00:10:22.718
+eu quero que seja verde vou apertar o
+
+00:10:22.718 --> 00:10:25.280
+S aqui em 3 2,
+
+00:10:25.280 --> 00:10:27.843
+1,
+
+00:10:27.843 --> 00:10:30.406
+pum olha o que aconteceu,
+
+00:10:30.406 --> 00:10:32.968
+interrompido então posso deixar depois pode deixar deixar
+
+00:10:32.968 --> 00:10:35.531
+verde por favor estou usando a ferramenta de
+
+00:10:35.531 --> 00:10:38.093
+digitado e ficou ruim né verde por favor
+
+00:10:38.093 --> 00:10:40.656
+e a ele vai continuar a trabalhar eu
+
+00:10:40.656 --> 00:10:43.219
+poderia deixar ele trabalhar e aqui ele est
+
+00:10:43.219 --> 00:10:45.781
+querendo mudar e eu n vou aceitar então,
+
+00:10:45.781 --> 00:10:48.344
+não beleza esse aqui é o ESC,
+
+00:10:48.344 --> 00:10:50.907
+é muito importante que você saiba fazer isso,
+
+00:10:50.907 --> 00:10:53.469
+você vai usar bastante confia em mim depois,
+
+00:10:53.469 --> 00:10:56.032
+temos o Double ESC o Double ESC é
+
+00:10:56.032 --> 00:10:58.594
+interessante porque ele E meio que funciona como
+
+00:10:58.594 --> 00:11:01.157
+o resumo,
+
+00:11:01.157 --> 00:11:03.720
+só que dentro da conversa.
+
+00:11:03.720 --> 00:11:06.282
+Então,
+
+00:11:06.282 --> 00:11:08.845
+quando ele está com o campo digitado,
+
+00:11:08.845 --> 00:11:11.408
+você digitou muita coisa,
+
+00:11:11.408 --> 00:11:13.970
+mas você quer limpar,
+
+00:11:13.970 --> 00:11:16.533
+você pode usar ESC duas vezes e ele
+
+00:11:16.533 --> 00:11:19.095
+vai limpar.
+
+00:11:19.095 --> 00:11:21.658
+Mas quando não tem nada digitado,
+
+00:11:21.658 --> 00:11:24.221
+quando você der ESC duas vezes,
+
+00:11:24.221 --> 00:11:26.783
+ele vai mostrar os inputs que você deu
+
+00:11:26.783 --> 00:11:29.346
+e você pode voltar a conversa para onde
+
+00:11:29.346 --> 00:11:31.909
+você estava.
+
+00:11:31.909 --> 00:11:34.471
+Quer ver?
+
+00:11:34.471 --> 00:11:37.034
+Então,
+
+00:11:37.034 --> 00:11:39.596
+vamos lá.
+
+00:11:39.596 --> 00:11:42.159
+Quero que seja ABC.
+
+00:11:42.159 --> 00:11:44.722
+Se eu der ESC duas vezes,
+
+00:11:44.722 --> 00:11:47.284
+olha o que vai acontecer.
+
+00:11:47.284 --> 00:11:49.847
+Limpou tudo,
+
+00:11:49.847 --> 00:11:52.410
+certo?
+
+00:11:52.410 --> 00:11:54.972
+Agora,
+
+00:11:54.972 --> 00:11:57.535
+se não tem nenhum texto e eu vou
+
+00:11:57.535 --> 00:12:00.097
+dar ESC duas vezes,
+
+00:12:00.097 --> 00:12:02.660
+o que vai acontecer?
+
+00:12:02.660 --> 00:12:05.223
+Ele vai me mostrar todas as formas de
+
+00:12:05.223 --> 00:12:07.785
+voltar,
+
+00:12:07.785 --> 00:12:10.348
+se fez uma coisa errada,
+
+00:12:10.348 --> 00:12:12.911
+ou enfim.
+
+00:12:12.911 --> 00:12:15.473
+Aconteceu alguma coisa e você quer voltar para
+
+00:12:15.473 --> 00:12:18.036
+quando eu fiz esse aqui,
+
+00:12:18.036 --> 00:12:20.598
+compact.
+
+00:12:20.598 --> 00:12:23.161
+Se eu clicar,
+
+00:12:23.161 --> 00:12:25.724
+olha o que vai acontecer.
+
+00:12:25.724 --> 00:12:28.286
+eu posso voltar com a conversa ou resumir
+
+00:12:28.286 --> 00:12:30.849
+daqui e dar contexto então eu posso falar
+
+00:12:30.849 --> 00:12:33.412
+assim queria que não houvesse mudança por exemplo
+
+00:12:33.412 --> 00:12:35.974
+e ou cancelar então vou clicar aqui de
+
+00:12:35.974 --> 00:12:38.537
+voltar a conversa e aí ele me mostra
+
+00:12:38.537 --> 00:12:41.099
+já no momento em que foi compactada e
+
+00:12:41.099 --> 00:12:43.662
+com o comando de compact que eu tinha
+
+00:12:43.662 --> 00:12:46.225
+dado.
+
+00:12:46.225 --> 00:12:48.787
+Então isso é bem importante você saber.
+
+00:12:48.787 --> 00:12:51.350
+O ESC.
+
+00:12:51.350 --> 00:12:53.913
+E aí a gente segue para o SHIFT-TAB.
+
+00:12:53.913 --> 00:12:56.475
+SHIFT-TAB é o quê?
+
+00:12:56.475 --> 00:12:59.038
+É clicar na tecla SHIFT e TAB junto.
+
+00:12:59.038 --> 00:13:01.600
+Não sei se vocês perceberam,
+
+00:13:01.600 --> 00:13:04.163
+mas se a gente está aqui e eu
+
+00:13:04.163 --> 00:13:06.726
+clico SHIFT-TAB,
+
+00:13:06.726 --> 00:13:09.288
+eu vou para esse modo de aceitar edições.
+
+00:13:09.288 --> 00:13:11.851
+Quando eu estou nesse modo,
+
+00:13:11.851 --> 00:13:14.414
+eu dou a liberdade para o Cloud fazer
+
+00:13:14.414 --> 00:13:16.976
+as coisas sem a minha permissão.
+
+00:13:16.976 --> 00:13:19.539
+Se eu clico Shift Tab de novo,
+
+00:13:19.539 --> 00:13:22.101
+eu entro no modo de planejamento,
+
+00:13:22.101 --> 00:13:24.664
+em que eu mando um plano para o
+
+00:13:24.664 --> 00:13:27.227
+Cloud fazer o plano sem mudar o código,
+
+00:13:27.227 --> 00:13:29.789
+mas fazendo um plano de trabalho.
+
+00:13:29.789 --> 00:13:32.352
+E aí com isso ele segue para que
+
+00:13:32.352 --> 00:13:34.915
+eu aceite ou não o plano.
+
+00:13:34.915 --> 00:13:37.477
+E se eu clicar de novo,
+
+00:13:37.477 --> 00:13:40.040
+Shift Tab,
+
+00:13:40.040 --> 00:13:42.602
+eu voltei para o modo normal.
+
+00:13:42.602 --> 00:13:45.165
+Então,
+
+00:13:45.165 --> 00:13:47.728
+você está no modo normal,
+
+00:13:47.728 --> 00:13:50.290
+tudo que ele mudar no código,
+
+00:13:50.290 --> 00:13:52.853
+ele vai te pedir permissão.
+
+00:13:52.853 --> 00:13:55.416
+Se você coloca Shift Tab,
+
+00:13:55.416 --> 00:13:57.978
+ele vai para o Auto Accept.
+
+00:13:57.978 --> 00:14:00.541
+Ele vai rodar livremente e não vai te
+
+00:14:00.541 --> 00:14:03.103
+pedir permissão a não ser para alguns comandos.
+
+00:14:03.103 --> 00:14:05.666
+E aí,
+
+00:14:05.666 --> 00:14:08.229
+por último,
+
+00:14:08.229 --> 00:14:10.791
+Shift Tab de novo,
+
+00:14:10.791 --> 00:14:13.354
+modo de planejamento.
+
+00:14:13.354 --> 00:14:15.917
+E aí com isso a gente tem as
+
+00:14:15.917 --> 00:14:18.479
+três formas de se trabalhar com o Cloud.
+
+00:14:18.479 --> 00:14:21.042
+Para muitas tarefas pequenas,
+
+00:14:21.042 --> 00:14:23.604
+o Auto é ótimo.
+
+00:14:23.604 --> 00:14:26.167
+Eu sempre uso o Plan Mode para me
+
+00:14:26.167 --> 00:14:28.730
+ajudar para tarefas médias e complexas.
+
+00:14:28.730 --> 00:14:31.292
+E para o modo normal,
+
+00:14:31.292 --> 00:14:33.855
+eu uso 50% do tempo,
+
+00:14:33.855 --> 00:14:36.417
+com 50% em Auto Accept.
+
+00:14:36.417 --> 00:14:38.980
+Eu.
+
+00:14:38.980 --> 00:14:41.543
+E aí,
+
+00:14:41.543 --> 00:14:44.105
+vamos para o Plan Mode.
+
+00:14:44.105 --> 00:14:46.668
+Como é que o Plan Mode funciona?
+
+00:14:46.668 --> 00:14:49.231
+Igual eu falei,
+
+00:14:49.231 --> 00:14:51.793
+Shift-Step duas vezes,
+
+00:14:51.793 --> 00:14:54.356
+e aí vai aparecer o Plan Mode,
+
+00:14:54.356 --> 00:14:56.918
+que pode ser verde ou pode ser roxo
+
+00:14:56.918 --> 00:14:59.481
+para você.
+
+00:14:59.481 --> 00:15:02.044
+de acordo com o seu tema do Cloud
+
+00:15:02.044 --> 00:15:04.606
+Code.
+
+00:15:04.606 --> 00:15:07.169
+Ele vai aparecer Plan Mode,
+
+00:15:07.169 --> 00:15:09.732
+igual a gente viu aqui.
+
+00:15:09.732 --> 00:15:12.294
+Shift Tab duas vezes,
+
+00:15:12.294 --> 00:15:14.857
+Plan Mode.
+
+00:15:14.857 --> 00:15:17.419
+Vai aparecer aqui.
+
+00:15:17.419 --> 00:15:19.982
+Ele já até fala Shift Tab para mudar.
+
+00:15:19.982 --> 00:15:22.545
+E aí,
+
+00:15:22.545 --> 00:15:25.107
+com isso,
+
+00:15:25.107 --> 00:15:27.670
+nós temos a etapa de descrever o que
+
+00:15:27.670 --> 00:15:30.233
+eu quero.
+
+00:15:30.233 --> 00:15:32.795
+Então,
+
+00:15:32.795 --> 00:15:35.358
+eu posso falar para ele,
+
+00:15:35.358 --> 00:15:37.920
+Cláudio,
+
+00:15:37.920 --> 00:15:40.483
+eu quero fazer com que a página seja
+
+00:15:40.483 --> 00:15:43.046
+em português.
+
+00:15:43.046 --> 00:15:45.608
+E ela está em inglês.
+
+00:15:45.608 --> 00:15:48.171
+então ele vai explorar o codebase e vai
+
+00:15:48.171 --> 00:15:50.734
+fazer um plano para isso para você revisar
+
+00:15:50.734 --> 00:15:53.296
+que é a etapa 3 ele vai te
+
+00:15:53.296 --> 00:15:55.859
+apresentar o plano e aí você vai ver
+
+00:15:55.859 --> 00:15:58.421
+o que ele propõe é muito interessante e
+
+00:15:58.421 --> 00:16:00.984
+com isso você decide se aceita ou rejeita
+
+00:16:00.984 --> 00:16:03.547
+ou você faz algum comentário então eu vou
+
+00:16:03.547 --> 00:16:06.109
+mostrar como se faz aqui E a voc
+
+00:16:06.109 --> 00:16:08.672
+aceitando ele vai executar o plano automaticamente Mas
+
+00:16:08.672 --> 00:16:11.235
+suponhamos quero fazer com que a p principal
+
+00:16:11.235 --> 00:16:13.797
+exista Preciso que tenha uma landing page para
+
+00:16:13.797 --> 00:16:16.360
+os não autenticados e que ela explique e
+
+00:16:16.360 --> 00:16:18.922
+entre aspas venda melhor este template.
+
+00:16:18.922 --> 00:16:21.485
+Então eu vou colocar aqui e você vai
+
+00:16:21.485 --> 00:16:24.048
+ver que ele vai pensar.
+
+00:16:24.048 --> 00:16:26.610
+Então ele vai explorar a estrutura da página
+
+00:16:26.610 --> 00:16:29.173
+e o que tem hoje.
+
+00:16:29.173 --> 00:16:31.736
+Vai ler as files.
+
+00:16:31.736 --> 00:16:34.298
+E aí eu vou mostrar uma coisa para
+
+00:16:34.298 --> 00:16:36.861
+vocês.
+
+00:16:36.861 --> 00:16:39.423
+Se você apertar Ctrl O,
+
+00:16:39.423 --> 00:16:41.986
+ele vai mostrar as coisas com mais detalhe.
+
+00:16:41.986 --> 00:16:44.549
+E você consegue ver praticamente tudo.
+
+00:16:44.549 --> 00:16:47.111
+E Ctrl E,
+
+00:16:47.111 --> 00:16:49.674
+você vê todos os detalhes.
+
+00:16:49.674 --> 00:16:52.237
+Ctrl E significa expandir então ele mostra todas
+
+00:16:52.237 --> 00:16:54.799
+as mensagens olha só então você vê todas
+
+00:16:54.799 --> 00:16:57.362
+as mensagens com todos os pensamentos do agente
+
+00:16:57.362 --> 00:16:59.924
+aí dentro também e eu vou dar Ctrl
+
+00:16:59.924 --> 00:17:02.487
+O de novo e voltei para a parte
+
+00:17:02.487 --> 00:17:05.050
+comprimida que eu vejo só a parte que
+
+00:17:05.050 --> 00:17:07.612
+ele está dando os usos da ferramenta e
+
+00:17:07.612 --> 00:17:10.175
+tal posso dar Ctrl O e olha só,
+
+00:17:10.175 --> 00:17:12.738
+eu vou ver tudo que ele está fazendo
+
+00:17:12.738 --> 00:17:15.300
+para criar esse plano.
+
+00:17:15.300 --> 00:17:17.863
+Então,
+
+00:17:17.863 --> 00:17:20.425
+ele está vendo quais são os padrões,
+
+00:17:20.425 --> 00:17:22.988
+ele está lendo o layout,
+
+00:17:22.988 --> 00:17:25.551
+está lendo a página principal,
+
+00:17:25.551 --> 00:17:28.113
+está lendo aqui o layout do autenticado,
+
+00:17:28.113 --> 00:17:30.676
+enfim,
+
+00:17:30.676 --> 00:17:33.239
+ele está lendo tudo para antes de fazer
+
+00:17:33.239 --> 00:17:35.801
+qualquer coisa.
+
+00:17:35.801 --> 00:17:38.364
+E aí,
+
+00:17:38.364 --> 00:17:40.926
+explorando,
+
+00:17:40.926 --> 00:17:43.489
+ele já vai montar o plano.
+
+00:17:43.489 --> 00:17:46.052
+Então ele acaba de dizer que a landing
+
+00:17:46.052 --> 00:17:48.614
+page que existe é mínima.
+
+00:17:48.614 --> 00:17:51.177
+Deixa eu fazer o design de uma adequada.
+
+00:17:51.177 --> 00:17:53.740
+E aí ele entrou para o plano e
+
+00:17:53.740 --> 00:17:56.302
+já está fazendo o plano.
+
+00:17:56.302 --> 00:17:58.865
+Olha só que interessante,
+
+00:17:58.865 --> 00:18:01.427
+ele já está fazendo o plano para que
+
+00:18:01.427 --> 00:18:03.990
+daqui a pouco a gente aceite.
+
+00:18:03.990 --> 00:18:06.553
+E aí pronto,
+
+00:18:06.553 --> 00:18:09.115
+isso aqui vai aparecer para vocês quando aparece
+
+00:18:09.115 --> 00:18:11.678
+o plano.
+
+00:18:11.678 --> 00:18:14.241
+Então olha que interessante,
+
+00:18:14.241 --> 00:18:16.803
+ele diz assim,
+
+00:18:16.803 --> 00:18:19.366
+pronto para fazer o código,
+
+00:18:19.366 --> 00:18:21.928
+aqui está o plano do Cloud.
+
+00:18:21.928 --> 00:18:24.491
+Aí ele mostra a estrutura,
+
+00:18:24.491 --> 00:18:27.054
+fala o que ele vai mudar,
+
+00:18:27.054 --> 00:18:29.616
+quais são as mudanças,
+
+00:18:29.616 --> 00:18:32.179
+que ele vai mudar a sua página.
+
+00:18:32.179 --> 00:18:34.742
+Aí vai colocar,
+
+00:18:34.742 --> 00:18:37.304
+sugerir as seções,
+
+00:18:37.304 --> 00:18:39.867
+então vai mostrar isso aqui,
+
+00:18:39.867 --> 00:18:42.429
+quais as seções da página,
+
+00:18:42.429 --> 00:18:44.992
+como que vai funcionar.
+
+00:18:44.992 --> 00:18:47.555
+usando o Hero UI,
+
+00:18:47.555 --> 00:18:50.117
+vai colocar a borda do jeito que eu
+
+00:18:50.117 --> 00:18:52.680
+gosto,
+
+00:18:52.680 --> 00:18:55.243
+e aí quando eu clicar sim,
+
+00:18:55.243 --> 00:18:57.805
+limpar contexto e aceitar mudanças,
+
+00:18:57.805 --> 00:19:00.368
+olha o que vai acontecer.
+
+00:19:00.368 --> 00:19:02.930
+Ele já vai entrar em Accept Edit,
+
+00:19:02.930 --> 00:19:05.493
+então ele já vai aceitar,
+
+00:19:05.493 --> 00:19:08.056
+ele já está funcionando de forma livre,
+
+00:19:08.056 --> 00:19:10.618
+porque ele entendeu,
+
+00:19:10.618 --> 00:19:13.181
+ok,
+
+00:19:13.181 --> 00:19:15.744
+ele me deu a permissão para executar esse
+
+00:19:15.744 --> 00:19:18.306
+plano,
+
+00:19:18.306 --> 00:19:20.869
+agora eu vou executar de forma livre.
+
+00:19:20.869 --> 00:19:23.431
+E aí ele vai desenvolver toda a página.
+
+00:19:23.431 --> 00:19:25.994
+Isso eu vou mostrar para vocês como está
+
+00:19:25.994 --> 00:19:28.557
+hoje.
+
+00:19:28.557 --> 00:19:31.119
+Vou mostrar para vocês como está hoje.
+
+00:19:31.119 --> 00:19:33.682
+Provavelmente eu estou logado.
+
+00:19:33.682 --> 00:19:36.245
+E aí a gente tem aqui já a
+
+00:19:36.245 --> 00:19:38.807
+página que ele fez do zero.
+
+00:19:38.807 --> 00:19:41.370
+Enfim,
+
+00:19:41.370 --> 00:19:43.932
+bem interessante mesmo.
+
+00:19:43.932 --> 00:19:46.495
+Pronto,
+
+00:19:46.495 --> 00:19:49.058
+então agora vamos para a próxima.
+
+00:19:49.058 --> 00:19:51.620
+Só vou verificar como está o trabalho dele
+
+00:19:51.620 --> 00:19:54.183
+aqui.
+
+00:19:54.183 --> 00:19:56.746
+E aí,
+
+00:19:56.746 --> 00:19:59.308
+ele já construiu a página e está 100%.
+
+00:19:59.308 --> 00:20:01.871
+Então,
+
+00:20:01.871 --> 00:20:04.433
+ele já mudou a página toda aqui.
+
+00:20:04.433 --> 00:20:06.996
+Não deu nem tempo de mostrar a versão
+
+00:20:06.996 --> 00:20:09.559
+antiga.
+
+00:20:09.559 --> 00:20:12.121
+Foi muito rápido,
+
+00:20:12.121 --> 00:20:14.684
+muito rápido mesmo.
+
+00:20:14.684 --> 00:20:17.247
+Era esperado para uma página dessa.
+
+00:20:17.247 --> 00:20:19.809
+E agora a gente vai para a próxima
+
+00:20:19.809 --> 00:20:22.372
+sessão e última desta aula,
+
+00:20:22.372 --> 00:20:24.934
+que é o Sheet.
+
+00:20:24.934 --> 00:20:27.497
+Só para vocês saberem.
+
+00:20:27.497 --> 00:20:30.060
+Ask para interromper.
+
+00:20:30.060 --> 00:20:32.622
+Double Ask,
+
+00:20:32.622 --> 00:20:35.185
+clicou duas vezes no Ask,
+
+00:20:35.185 --> 00:20:37.748
+você vai ou limpar o texto que você
+
+00:20:37.748 --> 00:20:40.310
+está lá dentro.
+
+00:20:40.310 --> 00:20:42.873
+Sem o texto,
+
+00:20:42.873 --> 00:20:45.435
+clicou duas vezes,
+
+00:20:45.435 --> 00:20:47.998
+você vai conseguir selecionar uma mensagem que você
+
+00:20:47.998 --> 00:20:50.561
+mandou antes ou depois para navegar.
+
+00:20:50.561 --> 00:20:53.123
+Ctrl R para expandir Ctrl R para expandir
+
+00:20:53.123 --> 00:20:55.686
+ou Ctrl O para expandir Shift Tab para
+
+00:20:55.686 --> 00:20:58.249
+trocar de modo aqui,
+
+00:20:58.249 --> 00:21:00.811
+esse Bash Mode provavelmente vocês não vão precisar
+
+00:21:00.811 --> 00:21:03.374
+de utilizar mas é quando eu preciso de
+
+00:21:03.374 --> 00:21:05.936
+rodar uma instalação por exemplo é só eu
+
+00:21:05.936 --> 00:21:08.499
+digitar isso aqui antes,
+
+00:21:08.499 --> 00:21:11.062
+que seria exclamação para rodar um comando Bash
+
+00:21:11.062 --> 00:21:13.624
+mas não precisem de preocupar com isso Clear,
+
+00:21:13.624 --> 00:21:16.187
+Compact,
+
+00:21:16.187 --> 00:21:18.750
+Resume e por último,
+
+00:21:18.750 --> 00:21:21.312
+não menos importante,
+
+00:21:21.312 --> 00:21:23.875
+Ctrl-C duas vezes encerra a sessão.
+
+00:21:23.875 --> 00:21:26.437
+Com isso a gente termina essa aulinha inicial
+
+00:21:26.437 --> 00:21:29.000
+do Cloud Code.

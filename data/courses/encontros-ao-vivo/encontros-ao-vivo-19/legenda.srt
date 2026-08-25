@@ -1,0 +1,1303 @@
+1
+00:00:00,000 --> 00:00:00,471
+Lucas Faria: Então vamos lá.
+
+2
+00:00:01,157 --> 00:00:03,317
+Lucas Faria: Vamos lá, vamos fazer o que as mulas fazem.
+
+3
+00:00:05,077 --> 00:00:08,477
+Lucas Faria: Pessoal, eu vi que vocês começaram já a construir.
+
+4
+00:00:09,537 --> 00:00:16,657
+Lucas Faria: Muitos construíram páginas HTML, muitos construíram análises internas dentro do VS Code.
+
+5
+00:00:17,857 --> 00:00:37,230
+Lucas Faria: E aí, eu vi uma necessidade de, analisando as conversas, de fazer desafio com aulas, construindo aplicativo full stack, que seria aplicativo completo, do começo ao fim, com segurança.
+
+6
+00:00:37,910 --> 00:00:39,650
+Lucas Faria: Então, eu vejo que eu consigo fazer.
+
+7
+00:00:39,650 --> 00:00:42,650
+Lucas Faria: isso em 10 dias, e isso vai.
+
+8
+00:00:42,650 --> 00:00:53,750
+Lucas Faria: ser exatamente o início dessa turma que a gente vai começar agora, depois desta semana, da próxima.
+
+9
+00:00:54,910 --> 00:00:57,976
+Lucas Faria: Fazer esse desafio, E aí, com os.
+
+10
+00:00:57,976 --> 00:01:12,996
+Lucas Faria: princípios do Claude Code, a gente vai construir aplicativo junto, do zero, usando o template, até poder receber pagamentos com segurança para aplicativo.
+
+11
+00:01:13,536 --> 00:01:17,556
+Lucas Faria: Que aí eu acho que realmente vai cobrir todos os pontos que eu vi.
+
+12
+00:01:17,556 --> 00:01:23,376
+Lucas Faria: que faltaram sobre como usar o VS Code, o que é banco de dados, essas coisas.
+
+13
+00:01:25,144 --> 00:01:41,584
+Lucas Faria: E aí hoje eu queria dar overview do funcionamento dos principais componentes de uma aplicação, incluindo o banco de dados, que eu vi que pra muita gente é bicho de sete cabeças ainda.
+
+14
+00:01:43,424 --> 00:01:44,404
+Lucas Faria: Estamos alinhados?
+
+15
+00:01:45,864 --> 00:01:47,404
+Lucas Faria: Boa.
+
+16
+00:01:48,204 --> 00:01:53,964
+Lucas Faria: Então a primeira coisa, eu vou mostrar uma aplicação que eu construí de exemplo aqui pra vocês.
+
+17
+00:01:55,418 --> 00:02:01,638
+Lucas Faria: Vocês vão ver a interface, e aí a gente vai entrar nas entranhas dela.
+
+18
+00:02:02,998 --> 00:02:09,018
+Lucas Faria: Uma aplicação que eu construí em pouquíssimo tempo, mas com uma ideia muito clara.
+
+19
+00:02:10,438 --> 00:02:13,138
+Lucas Faria: O que eu queria, e eu vou mostrar para vocês.
+
+20
+00:02:14,358 --> 00:02:19,538
+Lucas Faria: Eu queria lugar em que eu tivesse projetos.
+
+21
+00:02:21,321 --> 00:02:22,421
+Lucas Faria: Por exemplo, eu tenho.
+
+22
+00:02:22,421 --> 00:02:25,501
+Lucas Faria: projeto de cliente, eu tenho projeto de dois clientes, três clientes.
+
+23
+00:02:27,221 --> 00:02:30,941
+Lucas Faria: E pra cada cliente, concorda que pra.
+
+24
+00:02:30,941 --> 00:02:34,201
+Lucas Faria: fazer design, eu preciso de quais elementos?
+
+25
+00:02:35,341 --> 00:02:37,521
+Lucas Faria: Paulo pode responder aí.
+
+26
+00:02:37,781 --> 00:02:41,861
+Lucas Faria: Pra eu fazer criativo, pra você fazer criativo, você precisa de quais elementos?
+
+27
+00:02:42,061 --> 00:02:43,441
+Lucas Faria: Quem não entende, quem acredita é post.
+
+28
+00:02:44,521 --> 00:02:46,381
+Lucas Faria: Pra eu fazer post pra.
+
+29
+00:02:46,381 --> 00:02:51,101
+Lucas Faria: cliente, quais seriam os elementos, os átomos que eu precisaria pra construir?
+
+30
+00:02:56,218 --> 00:02:59,918
+Lucas Faria: sendo direto, sem falar genérico assim, a identidade do 18, não é isso?
+
+31
+00:03:00,218 --> 00:03:04,858
+Lucas Faria: paleta de cores, a marca em si e fotos dele, né?
+
+32
+00:03:05,098 --> 00:03:06,918
+Lucas Faria: e o texto, obviamente.
+
+33
+00:03:07,298 --> 00:03:07,678
+Lucas Faria: Exatamente.
+
+34
+00:03:08,698 --> 00:03:10,458
+Lucas Faria: Então, são esses atos.
+
+35
+00:03:10,598 --> 00:03:13,398
+Lucas Faria: Eu preciso da logo, da paleta de.
+
+36
+00:03:13,398 --> 00:03:17,818
+Lucas Faria: cor, de tipografia e de algumas fotos, né?
+
+37
+00:03:17,858 --> 00:03:19,258
+Lucas Faria: pra usar, porque senão tá difícil.
+
+38
+00:03:20,164 --> 00:03:26,324
+Lucas Faria: Então, é exatamente o que o Paulo fez boa parte do que ele construiu a marca dele, vocês entendem que foi isso.
+
+39
+00:03:26,704 --> 00:03:29,324
+Lucas Faria: Paleta de cor, tipografia, logo.
+
+40
+00:03:29,764 --> 00:03:31,784
+Lucas Faria: Se tem gente envolvida, pessoa.
+
+41
+00:03:32,824 --> 00:03:42,924
+Lucas Faria: E aí, pra isso, eu queria ter projeto que fizesse posts de acordo com padrão que eu defini, que eu acho legal.
+
+42
+00:03:43,904 --> 00:03:46,344
+Lucas Faria: Então, se eu entrar em qualquer post,
+
+43
+00:03:47,184 --> 00:03:53,943
+Lucas Faria: por exemplo, esses aqui eu vou ver que tem a logo identidade visual tem.
+
+44
+00:03:53,943 --> 00:04:05,663
+Lucas Faria: umas fotos que como eu fiz como script isso aqui é algumas eu coloquei para baixar como eu fiz como script algumas fotos que eu não queria foram como da clínica queria da.
+
+45
+00:04:05,663 --> 00:04:18,537
+Lucas Faria: pessoa só paleta de cor tipografia show até aqui tamo bem e aí para isso Eu só preciso de poucos detalhes.
+
+46
+00:04:19,957 --> 00:04:24,017
+Lucas Faria: Eu posso só, na teoria, colocar briefing do cliente.
+
+47
+00:04:24,337 --> 00:04:32,957
+Lucas Faria: Por exemplo, acabe com as dores que você tem com terapias que não são cirúrgicas, sem cirurgia.
+
+48
+00:04:33,677 --> 00:04:38,797
+Lucas Faria: Em algumas sessões, termine ou pare de acabar com as suas dores crônicas.
+
+49
+00:04:39,677 --> 00:04:40,297
+Lucas Faria: exemplo.
+
+50
+00:04:41,552 --> 00:04:52,432
+Lucas Faria: E aí, eu vou extrair os criativos disso aqui, ou extrair os posts que eu poderia fazer, porque eu treinei esse sistema para buscar e criar os posts para mim.
+
+51
+00:04:54,712 --> 00:04:59,272
+Lucas Faria: Ele está processando isso que eu escrevi.
+
+52
+00:04:59,872 --> 00:05:05,592
+Lucas Faria: Processando isso que eu escrevi, eu vou esperar ele acabar, porque pronto.
+
+53
+00:05:06,122 --> 00:05:12,682
+Lucas Faria: criou já três criativos, que seria acaba com suas dores crônicas, sem necessidade de cirurgia, resultado com poucas exceções, tratamento não.
+
+54
+00:05:12,682 --> 00:05:15,302
+Lucas Faria: invasivo, terapias não...
+
+55
+00:05:15,302 --> 00:05:19,822
+Lucas Faria: E eu vou deixar.
+
+56
+00:05:19,822 --> 00:05:22,282
+Lucas Faria: essa dois, que eu gostei.
+
+57
+00:05:22,462 --> 00:05:22,902
+Lucas Faria: Pronto.
+
+58
+00:05:23,062 --> 00:05:24,682
+Lucas Faria: Aí eu vou aprovar e gerar.
+
+59
+00:05:25,402 --> 00:05:29,982
+Lucas Faria: E com isso, ele já gera.
+
+60
+00:05:29,982 --> 00:05:34,682
+Lucas Faria: criativo pra mim, que seria exatamente isso que a gente conversou.
+
+61
+00:05:35,383 --> 00:05:38,903
+Lucas Faria: usar o meu template pra gerar criativo.
+
+62
+00:05:39,803 --> 00:05:41,443
+Lucas Faria: E aí fica como vocês estão vendo aqui.
+
+63
+00:05:42,563 --> 00:05:45,123
+Lucas Faria: Com a logo, a paleta de cor,
+
+64
+00:05:46,023 --> 00:05:50,263
+Lucas Faria: com o texto, com a pessoa, no.
+
+65
+00:05:50,263 --> 00:05:51,223
+Lucas Faria: padrão que eu queria.
+
+66
+00:05:52,743 --> 00:05:53,423
+Lucas Faria: Esse aqui também.
+
+67
+00:05:54,083 --> 00:05:56,363
+Lucas Faria: Logo, variação da logo, que existe.
+
+68
+00:05:57,463 --> 00:06:01,803
+Lucas Faria: O CRM, a imagem, pá, do jeito que eu queria.
+
+69
+00:06:02,873 --> 00:06:05,993
+Lucas Faria: E aí eu posso criar vários templates, quantos templates eu quiser.
+
+70
+00:06:06,113 --> 00:06:10,373
+Lucas Faria: Se eu quiser imitar anúncio que eu vi, eu vou conseguir fazer em poucos cliques aqui.
+
+71
+00:06:11,333 --> 00:06:13,093
+Lucas Faria: E eu posso fazer o que eu quiser.
+
+72
+00:06:13,553 --> 00:06:14,953
+Lucas Faria: É isso que eu estou querendo dizer para vocês.
+
+73
+00:06:16,193 --> 00:06:18,133
+Lucas Faria: Aqui, por exemplo, foi feito outro.
+
+74
+00:06:18,253 --> 00:06:20,213
+Lucas Faria: Não está usando a imagem do Carlos,
+
+75
+00:06:20,413 --> 00:06:23,653
+Lucas Faria: por problema no fluxo.
+
+76
+00:06:23,893 --> 00:06:26,353
+Lucas Faria: Mas, está aí.
+
+77
+00:06:27,273 --> 00:06:30,793
+Lucas Faria: Apesar de tudo, está gerando resultados ok.
+
+78
+00:06:32,438 --> 00:06:34,978
+Lucas Faria: Então, vocês entenderam o que é isso?
+
+79
+00:06:36,358 --> 00:06:40,257
+Lucas Faria: Vou mostrar isso daqui a pouquinho.
+
+80
+00:06:42,237 --> 00:06:43,338
+Lucas Faria: Beleza?
+
+81
+00:06:43,498 --> 00:06:46,318
+Lucas Faria: Aí daqui eu consigo baixar ou peço para editar.
+
+82
+00:06:46,518 --> 00:06:59,521
+Lucas Faria: Então eu faço assim, faça, por exemplo, diga a Deus a faculdade social, faça esse, mas com uma mulher se olhando.
+
+83
+00:06:59,521 --> 00:07:09,221
+Lucas Faria: no espelho, se olhando no espelho e puxando pele flácida, sei lá.
+
+84
+00:07:10,261 --> 00:07:13,061
+Lucas Faria: E eu posso gerar uma variação desse.
+
+85
+00:07:13,061 --> 00:07:16,920
+Lucas Faria: anúncio aqui, e ele vai gerar pra mim.
+
+86
+00:07:17,681 --> 00:07:22,261
+Lucas Faria: Enfim, vocês estão entendendo até agora, assim,
+
+87
+00:07:24,159 --> 00:07:25,000
+Lucas Faria: O que é isso?
+
+88
+00:07:25,300 --> 00:07:25,659
+Lucas Faria: Sim, né?
+
+89
+00:07:26,560 --> 00:07:31,660
+Lucas Faria: E eu poderia, tranquilamente, preparar essa plataforma para vender.
+
+90
+00:07:32,660 --> 00:07:43,160
+Lucas Faria: Ou seja, a pessoa vai entrar e a cada imagem que ela fizer, ou cada projeto que ela fizer com uma imagem, ela vai ser cobrada por valores maiores do que eu gasto com a API.
+
+91
+00:07:43,980 --> 00:07:51,500
+Lucas Faria: Por exemplo, ou eu cobro valor fixo, que eu sei que mesmo se ela fizesse 200 imagens, eu estaria no lucro.
+
+92
+00:07:52,375 --> 00:07:56,275
+Lucas Faria: é exatamente assim que o pessoal trabalha.
+
+93
+00:07:56,275 --> 00:08:00,315
+Lucas Faria: então aqui tá demora poderia ficar carregando.
+
+94
+00:08:00,315 --> 00:08:04,995
+Lucas Faria: virando imagens mas demora pouco aí.
+
+95
+00:08:04,995 --> 00:08:07,375
+Lucas Faria: olha só olha que loucura eu pedi.
+
+96
+00:08:07,375 --> 00:08:09,975
+Lucas Faria: para mudar só isso olha que legal.
+
+97
+00:08:09,975 --> 00:08:16,775
+Lucas Faria: olha isso tem condição negócio desses vocês.
+
+98
+00:08:16,775 --> 00:08:21,558
+Lucas Faria: conseguem fazer isso entende e podem gerar variações como quiser.
+
+99
+00:08:21,678 --> 00:08:23,598
+Lucas Faria: O cliente pediu pra ser homem.
+
+100
+00:08:24,578 --> 00:08:26,958
+Lucas Faria: Vem aqui editar, faça homem.
+
+101
+00:08:27,678 --> 00:08:29,518
+Lucas Faria: E aí você muda, entende?
+
+102
+00:08:29,618 --> 00:08:30,738
+Lucas Faria: Ele já gera pra você.
+
+103
+00:08:31,698 --> 00:08:34,778
+Lucas Faria: E você pode criar mais ainda.
+
+104
+00:08:34,938 --> 00:08:37,758
+Lucas Faria: Pode pegar imagens da internet.
+
+105
+00:08:38,398 --> 00:08:41,658
+Lucas Faria: Pode escolher qual template você quer usar de post antes.
+
+106
+00:08:41,858 --> 00:08:45,458
+Lucas Faria: Você pode usar uma foto da clínica ou do médico.
+
+107
+00:08:46,658 --> 00:08:48,198
+Lucas Faria: Cara, isso é infinito.
+
+108
+00:08:50,273 --> 00:08:51,953
+Lucas Faria: Mas onde que isso aqui tá?
+
+109
+00:08:52,233 --> 00:08:53,213
+Lucas Faria: Como é que isso aqui funciona?
+
+110
+00:08:53,513 --> 00:08:54,653
+Lucas Faria: Como que eu tô pagando?
+
+111
+00:08:54,933 --> 00:08:55,893
+Lucas Faria: Onde que eu tô pagando?
+
+112
+00:08:56,173 --> 00:08:58,593
+Lucas Faria: É isso que eu quero ensinar pra vocês.
+
+113
+00:09:00,333 --> 00:09:03,353
+Lucas Faria: Então, vamos lá.
+
+114
+00:09:03,733 --> 00:09:05,353
+Lucas Faria: Alguém tem dúvida sobre a interface?
+
+115
+00:09:05,993 --> 00:09:07,793
+Lucas Faria: Sobre o que tem ou não?
+
+116
+00:09:13,425 --> 00:09:15,425
+Lucas Faria: Você disse que tem essa interface aí, Lucas?
+
+117
+00:09:15,565 --> 00:09:18,365
+Lucas Faria: É, se tem alguma coisa que tem.
+
+118
+00:09:18,365 --> 00:09:21,025
+Lucas Faria: aqui que não testei...
+
+119
+00:09:21,025 --> 00:09:22,125
+Lucas Faria: Não.
+
+120
+00:09:22,345 --> 00:09:25,885
+Lucas Faria: Eu tenho dúvidas específicas sobre esse projeto, mas...
+
+121
+00:09:25,885 --> 00:09:26,205
+Lucas Faria: Boa.
+
+122
+00:09:26,205 --> 00:09:28,645
+Lucas Faria: A gente pode aprofundar ela pra lá, né?
+
+123
+00:09:28,805 --> 00:09:29,925
+Lucas Faria: Perfeito.
+
+124
+00:09:31,225 --> 00:09:33,165
+Lucas Faria: Então, vamos lá.
+
+125
+00:09:34,305 --> 00:09:37,445
+Lucas Faria: A gente tem o...
+
+126
+00:09:37,445 --> 00:09:38,425
+Lucas Faria: A ideia, né?
+
+127
+00:09:39,425 --> 00:09:40,505
+Lucas Faria: A ideia é muito simples.
+
+128
+00:09:42,130 --> 00:09:47,310
+Lucas Faria: Esse aqui eu posso mostrar ou não, mas tem setup, então vou ter exatamente isso.
+
+129
+00:09:47,370 --> 00:09:50,430
+Lucas Faria: As cores, tipografia, logo, as fotos profissionais.
+
+130
+00:09:50,870 --> 00:09:53,570
+Lucas Faria: Poderia ter a descrição da marca.
+
+131
+00:09:54,630 --> 00:09:59,030
+Lucas Faria: E aí, eu posso trabalhar com o modo estruturado, que foi o que eu fiz.
+
+132
+00:10:00,390 --> 00:10:04,010
+Lucas Faria: E ele gera o criativo.
+
+133
+00:10:04,490 --> 00:10:07,410
+Lucas Faria: Você pode editar e refinar e fazer o download.
+
+134
+00:10:08,790 --> 00:10:10,990
+Lucas Faria: Beleza, esse aqui não tem nada demais.
+
+135
+00:10:12,353 --> 00:10:14,693
+Lucas Faria: Só que aqui que tem.
+
+136
+00:10:15,373 --> 00:10:15,733
+Lucas Faria: Opa!
+
+137
+00:10:17,173 --> 00:10:17,693
+Lucas Faria: Esse aqui.
+
+138
+00:10:18,833 --> 00:10:23,173
+Lucas Faria: Aqui vocês veem as entranhas do negócio.
+
+139
+00:10:23,773 --> 00:10:25,973
+Lucas Faria: O que o usuário vê é só isso aqui, gente.
+
+140
+00:10:27,413 --> 00:10:29,973
+Lucas Faria: O que tá acontecendo por dentro é.
+
+141
+00:10:29,973 --> 00:10:32,513
+Lucas Faria: milhão de coisas.
+
+142
+00:10:33,973 --> 00:10:35,553
+Lucas Faria: Eu preciso de...
+
+143
+00:10:35,553 --> 00:10:40,493
+Lucas Faria: Quando fazer o upload de foto da pessoa, eu preciso de pegar e fazer upload pra lugar.
+
+144
+00:10:41,125 --> 00:10:42,425
+Lucas Faria: para que eu consiga utilizar.
+
+145
+00:10:43,825 --> 00:10:50,605
+Lucas Faria: Da mesma forma que quando a pessoa coloca briefing ou uma copy, precisa de usar o que?
+
+146
+00:10:51,345 --> 00:10:57,065
+Lucas Faria: Uma configuração toda para fazer o template, para fazer a copy, para usar os recursos.
+
+147
+00:10:58,605 --> 00:11:30,945
+Lucas Faria: Da mesma forma que eu preciso de, quando eu aceito fazer criativo, eu preciso criar fluxo para pegar qual que é o processo, usar aqui a API do Gemini, com prompt de texto, com a logo, com a foto, com a imagem de referência, e com isso gerar uma imagem final em lugar que o usuário consiga visualizar na galeria e baixar.
+
+148
+00:11:31,305 --> 00:11:38,745
+Lucas Faria: Então assim, é fluxo bem complexo, mas é muito simples, por baixo dos panos.
+
+149
+00:11:40,710 --> 00:11:43,610
+Lucas Faria: E aí como que eu criei isso,
+
+150
+00:11:44,230 --> 00:11:47,910
+Lucas Faria: só pra vocês verem a realidade, nua.
+
+151
+00:11:47,910 --> 00:11:52,190
+Lucas Faria: e crua, eu tenho aqui o meu VS Code.
+
+152
+00:11:53,070 --> 00:11:57,130
+Lucas Faria: Todo mundo está bem familiarizado com essa interface?
+
+153
+00:11:57,390 --> 00:11:58,110
+Lucas Faria: Já ou não?
+
+154
+00:11:59,110 --> 00:12:01,910
+Lucas Faria: Não sei se sim, não sei se não.
+
+155
+00:12:02,470 --> 00:12:08,850
+Lucas Faria: Mas vocês veem que eu, pessoalmente, gosto de trabalhar com pastas para os meus planos.
+
+156
+00:12:11,490 --> 00:12:16,430
+Lucas Faria: pastas que vão ter o conteúdo do que eu quero fazer, do que eu estou fazendo.
+
+157
+00:12:17,190 --> 00:12:17,510
+Lucas Faria: Entendem?
+
+158
+00:12:19,070 --> 00:12:24,250
+Lucas Faria: Não sei se vocês perceberam, mas o Claude gosta muito de criar arquivos.
+
+159
+00:12:24,670 --> 00:12:27,330
+Lucas Faria: Arquivos de texto.
+
+160
+00:12:28,610 --> 00:12:31,370
+Lucas Faria: E para a gente conseguir ter organização,
+
+161
+00:12:31,510 --> 00:12:34,110
+Lucas Faria: saber onde que a gente está, você.
+
+162
+00:12:34,110 --> 00:12:36,430
+Lucas Faria: precisa de ter instruções básicas que vão.
+
+163
+00:12:36,430 --> 00:12:39,050
+Lucas Faria: ser seguidas sempre para que o Claude.
+
+164
+00:12:39,050 --> 00:12:45,100
+Lucas Faria: crie os documentos nos lugares certos, certo?
+
+165
+00:12:47,060 --> 00:12:51,840
+Lucas Faria: Já aconteceu com alguns de vocês de criar vários arquivos desse azulzinho aqui, que.
+
+166
+00:12:51,840 --> 00:12:56,400
+Lucas Faria: a gente chama de markdown, em vários lugares, que você fala, nossa, mas tem...
+
+167
+00:12:56,400 --> 00:12:59,400
+Lucas Faria: o guia tá aqui, a cópia tá.
+
+168
+00:12:59,400 --> 00:13:01,420
+Lucas Faria: aqui, tem plano ali, tem outro.
+
+169
+00:13:01,420 --> 00:13:04,440
+Lucas Faria: que eu fiz depois, alguém passou por isso?
+
+170
+00:13:05,980 --> 00:13:08,040
+Victoria Amorim: Eu nem cliquei pra olhar.
+
+171
+00:13:09,420 --> 00:13:11,000
+Lucas Faria: Nem olhou.
+
+172
+00:13:13,168 --> 00:13:17,908
+Lucas Faria: Mas é isso, e aí a primeira.
+
+173
+00:13:17,908 --> 00:13:20,928
+Lucas Faria: coisa que eu traria pra vocês com.
+
+174
+00:13:20,928 --> 00:13:33,048
+Lucas Faria: essa realidade aqui é que eu tenho uma pasta que centraliza a minha documentação, os meus planos.
+
+175
+00:13:34,708 --> 00:13:38,428
+Lucas Faria: Existem formas de vocês fazerem isso?
+
+176
+00:13:38,948 --> 00:13:39,268
+Lucas Faria: Sim.
+
+177
+00:13:39,588 --> 00:13:40,728
+Lucas Faria: Qual que é a menos burra?
+
+178
+00:13:43,695 --> 00:13:54,495
+Lucas Faria: no seu CLAUDE.md, que sempre é essa file aqui, mas salvar na memória global do seu projeto.
+
+179
+00:13:55,655 --> 00:13:59,175
+Lucas Faria: Se eu vier aqui e perguntar, eu.
+
+180
+00:13:59,175 --> 00:14:00,775
+Lucas Faria: vou mostrar pra vocês como que é na minha.
+
+181
+00:14:03,395 --> 00:14:07,475
+Lucas Faria: Me mostre qual é o CLAUDE.md global.
+
+182
+00:14:08,735 --> 00:14:09,715
+Lucas Faria: Sua memória.
+
+183
+00:14:10,535 --> 00:14:13,455
+Lucas Faria: Aqui eu falo sobre concisão.
+
+184
+00:14:20,415 --> 00:14:25,235
+Lucas Faria: Então, aqui, no meu caso, eu uso essa aqui.
+
+185
+00:14:25,495 --> 00:14:26,455
+Lucas Faria: Nem vou precisar...
+
+186
+00:14:26,455 --> 00:14:27,295
+Lucas Faria: Opa, vai sim.
+
+187
+00:14:29,855 --> 00:14:31,195
+Lucas Faria: Ele vai ter que colocar.
+
+188
+00:14:33,115 --> 00:14:34,735
+Lucas Faria: Pronto, aqui ó.
+
+189
+00:14:35,015 --> 00:14:36,575
+Lucas Faria: Olha só como que é o meu.
+
+190
+00:14:37,015 --> 00:14:38,815
+Lucas Faria: E eu sugeri que vocês usassem isso.
+
+191
+00:14:39,075 --> 00:14:39,815
+Lucas Faria: Primeira linha.
+
+192
+00:14:41,595 --> 00:14:42,695
+Lucas Faria: Só pra vocês verem aqui ó.
+
+193
+00:14:42,775 --> 00:14:45,175
+Lucas Faria: O Claude Global já está carregado nesse contexto.
+
+194
+00:14:45,755 --> 00:14:46,955
+Lucas Faria: A parte sobre concisão.
+
+195
+00:14:48,647 --> 00:14:50,407
+Lucas Faria: E aí eu uso justamente isso aqui.
+
+196
+00:14:50,507 --> 00:14:52,967
+Lucas Faria: Nunca crie documento sem expressa literal pedido.
+
+197
+00:14:53,247 --> 00:14:55,047
+Lucas Faria: Ele cria, mas cria menos, assim.
+
+198
+00:14:56,767 --> 00:14:57,127
+Lucas Faria: Aqui.
+
+199
+00:14:57,627 --> 00:15:01,987
+Lucas Faria: Em todas as interações e mensagens de.
+
+200
+00:15:01,987 --> 00:15:11,627
+Lucas Faria: commit, seja muito conciso e sacrifique a gramática para privilegiar a concisão.
+
+201
+00:15:12,427 --> 00:15:14,767
+Lucas Faria: Exatamente.
+
+202
+00:15:16,170 --> 00:15:20,730
+Lucas Faria: Então, aqui eu tenho o meu.
+
+203
+00:15:21,430 --> 00:15:23,790
+Lucas Faria: Esse aqui é o que eu sempre uso.
+
+204
+00:15:24,350 --> 00:15:29,410
+Lucas Faria: Eu uso folder de tarefas, que são as tasks.
+
+205
+00:15:30,410 --> 00:15:31,570
+Lucas Faria: E aí coloco.
+
+206
+00:15:32,370 --> 00:15:37,170
+Lucas Faria: Use tarefas e ele vai criar todos os markdowns lá dentro.
+
+207
+00:15:37,973 --> 00:15:39,193
+Lucas Faria: E você vai criando o seu.
+
+208
+00:15:39,613 --> 00:15:45,413
+Lucas Faria: O principal que eu queria mostrar são essas duas linhas aqui que eu já vou colar aqui para vocês pedirem para.
+
+209
+00:15:45,413 --> 00:15:53,993
+Lucas Faria: o Claude vocês lembrarem disso e colocar no global.
+
+210
+00:15:54,693 --> 00:15:58,013
+Lucas Faria: Então, salve essas duas linhas aqui na.
+
+211
+00:15:58,013 --> 00:16:01,673
+Lucas Faria: minha memória global, no CLAUDE.md global.
+
+212
+00:16:02,513 --> 00:16:08,186
+Lucas Faria: Isso vai ajudar muito vocês para que ele seja conciso, para não ficar.
+
+213
+00:16:08,186 --> 00:16:13,546
+Lucas Faria: gastando verbo, falando demais igual eu falo.
+
+214
+00:16:14,186 --> 00:16:15,846
+Lucas Faria: Até aqui, alguma dúvida?
+
+215
+00:16:20,186 --> 00:16:21,706
+Lucas Faria: Boa.
+
+216
+00:16:21,886 --> 00:16:28,486
+Victoria Amorim: Só de direcionar com as duas linhas iniciais, ele já vai organizar certinho, igual estou fazendo para você, Lucas?
+
+217
+00:16:29,408 --> 00:16:38,048
+Lucas Faria: Então, vai melhorar, mas aí você vai ter que criar o seu sistema, você vai querer colocar as suas...
+
+218
+00:16:38,188 --> 00:16:38,968
+Lucas Faria: Porque aqui,
+
+219
+00:16:39,068 --> 00:16:44,008
+Lucas Faria: por exemplo, eu gosto de usar uma.
+
+220
+00:16:44,008 --> 00:16:50,528
+Lucas Faria: pasta de tarefas para ter os meus documentos de markdown, de documentação.
+
+221
+00:16:51,936 --> 00:16:58,436
+Lucas Faria: Você, eu não sei, você pode usar uma que se chama docs, ou documentação, ou planos.
+
+222
+00:16:58,936 --> 00:17:01,156
+Lucas Faria: Vai da forma que você trabalhar.
+
+223
+00:17:02,676 --> 00:17:05,856
+Lucas Faria: Mas, eu uso tarefas, né?
+
+224
+00:17:07,236 --> 00:17:16,616
+Lucas Faria: Tem uma skill de fazer planejamento de aplicativos, que tava fora do meu escopo.
+
+225
+00:17:18,996 --> 00:17:20,016
+Victoria Amorim: Pensei, obrigada.
+
+226
+00:17:23,543 --> 00:17:36,203
+gabriel riechi: Se eu estiver sendo redundante nas perguntas durante as aulas, pode falar, Riechi, que está sendo redundante.
+
+227
+00:17:36,543 --> 00:17:46,483
+gabriel riechi: Eu hoje, Lucas, estou com uma certa dificuldade em entender mais essa parte de terminal, global, por projeto.
+
+228
+00:17:47,263 --> 00:18:02,224
+gabriel riechi: Acho que todo mundo aqui deu início em Pegamos o VS Code, pegamos aquele repositório seu do GitHub para desenvolvimento de aplicativo, ou pelo menos o melhor template que você arrumou para começar alguma coisa.
+
+229
+00:18:02,404 --> 00:18:03,684
+gabriel riechi: Você disponibilizou isso para a gente.
+
+230
+00:18:04,284 --> 00:18:13,364
+gabriel riechi: A gente colocou ele dentro do terminal, colocou ele dentro do VS Code e começou a desenvolver o projeto dentro daquilo, certo?
+
+231
+00:18:13,824 --> 00:18:15,084
+gabriel riechi: Só que hoje acho que todo mundo.
+
+232
+00:18:15,084 --> 00:18:17,204
+Lucas Faria: aqui já sabe que o Claude Code.
+
+233
+00:18:17,204 --> 00:18:21,158
+gabriel riechi: e até tudo o que a gente está fazendo aqui vai muito além do.
+
+234
+00:18:21,158 --> 00:18:22,498
+Lucas Faria: que só a aplicação e o projeto.
+
+235
+00:18:22,498 --> 00:18:24,258
+Lucas Faria: que a gente está trabalhando em cima, certo?
+
+236
+00:18:24,598 --> 00:18:44,958
+gabriel riechi: Dito isso, para fazer esse projeto em paralelo que eu estou fazendo, eu peguei VS Code, abri uma nova janela, coloquei uma cópia do repositório lá dentro, zerado, sem o aplicativo que eu desenvolvi, zerado lá dentro para realmente fazer o.
+
+237
+00:18:44,958 --> 00:18:45,898
+Lucas Faria: que você está fazendo aí.
+
+238
+00:18:46,585 --> 00:18:51,065
+gabriel riechi: ter as minhas passas organizacionais, ter os meus agentes, as minhas skills.
+
+239
+00:18:52,405 --> 00:18:55,385
+gabriel riechi: É isso aí que a gente tá vendo?
+
+240
+00:18:55,485 --> 00:18:58,505
+gabriel riechi: É exatamente isso que a gente tá visualizando agora?
+
+241
+00:18:58,605 --> 00:19:04,725
+gabriel riechi: Tipo, Claude central que, tipo, a gente pode usar ele em várias outras janelas do VS Code?
+
+242
+00:19:04,985 --> 00:19:06,345
+Lucas Faria: Isso aí, isso aí.
+
+243
+00:19:07,565 --> 00:19:10,165
+Lucas Faria: O Claude, ele trabalha sempre...
+
+244
+00:19:10,165 --> 00:19:10,685
+Lucas Faria: Pense que.
+
+245
+00:19:10,685 --> 00:19:14,625
+Lucas Faria: ele sempre vai ter uma identidade.
+
+246
+00:19:15,846 --> 00:19:18,446
+Lucas Faria: Você é o Riechi, é o Claude na vida.
+
+247
+00:19:19,326 --> 00:19:21,246
+Lucas Faria: Quando ele entra dentro de uma sala.
+
+248
+00:19:21,246 --> 00:19:27,026
+Lucas Faria: de aula, ele vai se comportar como Riechi, mas com alguns comportamentos que são.
+
+249
+00:19:27,026 --> 00:19:29,266
+Lucas Faria: inerentes da sala de aula, que é.
+
+250
+00:19:29,266 --> 00:19:33,466
+Lucas Faria: uma vestimenta, uniforme, mas ainda é você.
+
+251
+00:19:34,324 --> 00:19:36,004
+Lucas Faria: Da mesma forma que se você for.
+
+252
+00:19:36,004 --> 00:19:38,204
+Lucas Faria: para o cinema, vai ser diferente.
+
+253
+00:19:38,564 --> 00:19:40,124
+Lucas Faria: Mas ainda é você.
+
+254
+00:19:40,424 --> 00:19:41,564
+Lucas Faria: É a mesma coisa do Claude.
+
+255
+00:19:41,884 --> 00:19:51,064
+Lucas Faria: O Claude tem a identidade dele, que fica no computador, e dentro de cada pasta você pode personalizar a experiência dele.
+
+256
+00:19:51,964 --> 00:19:52,264
+Lucas Faria: Então,
+
+257
+00:19:54,084 --> 00:19:55,484
+Lucas Faria: resumindo, é isso.
+
+258
+00:19:56,044 --> 00:19:57,024
+Lucas Faria: E você fez certo.
+
+259
+00:19:57,644 --> 00:19:59,764
+Lucas Faria: Inclusive, nesse desafio dos 10 dias, eu.
+
+260
+00:19:59,764 --> 00:20:08,188
+Lucas Faria: vou mostrar para vocês que a primeira coisa que a gente faz é criar o repositório no GitHub do zero, zerado.
+
+261
+00:20:08,448 --> 00:20:10,948
+Lucas Faria: A gente cria lá dentro, privado, certo?
+
+262
+00:20:11,688 --> 00:20:13,508
+Lucas Faria: Aí você pode copiar igual você fez.
+
+263
+00:20:13,508 --> 00:20:16,008
+Lucas Faria: certinho, copiou o template.
+
+264
+00:20:16,708 --> 00:20:22,548
+Lucas Faria: E a primeira coisa que a gente faz é apontar o que eu copiei para esse repositório que eu criei, para.
+
+265
+00:20:22,548 --> 00:20:29,384
+Lucas Faria: eu gravar também no GitHub é aquele.
+
+266
+00:20:29,384 --> 00:20:31,164
+Lucas Faria: template, é novo que vai ter.
+
+267
+00:20:31,164 --> 00:20:32,984
+Lucas Faria: sua identidade, que é uma pasta, né?
+
+268
+00:20:33,384 --> 00:20:34,624
+Lucas Faria: Mas isso é detalhe.
+
+269
+00:20:35,324 --> 00:20:38,304
+Lucas Faria: O ponto que você criou tá certinho.
+
+270
+00:20:38,884 --> 00:20:41,124
+Lucas Faria: Foi exatamente isso que eu fiz aqui, tá?
+
+271
+00:20:41,504 --> 00:20:43,344
+Lucas Faria: Eu não sei se vocês viram, mas.
+
+272
+00:20:43,344 --> 00:20:47,724
+Lucas Faria: esse é o template do CloudFlare Builder.
+
+273
+00:20:48,424 --> 00:20:52,664
+Lucas Faria: Então, o que eu fiz?
+
+274
+00:20:52,884 --> 00:20:58,434
+Lucas Faria: Eu usei essa skill que eu mandei aqui no chat pra vocês agora,
+
+275
+00:20:58,554 --> 00:20:59,994
+Lucas Faria: que é a Superpowers.
+
+276
+00:21:00,414 --> 00:21:04,654
+Lucas Faria: São 14 skills que são lindas pra.
+
+277
+00:21:04,654 --> 00:21:08,574
+Lucas Faria: você usar pra fazer o planejamento, o brainstorm, executar o plano.
+
+278
+00:21:08,874 --> 00:21:09,934
+Lucas Faria: O Riechi usou sábado.
+
+279
+00:21:10,534 --> 00:21:13,374
+Lucas Faria: E é só copiar e colar isso aqui no terminal que ela já vai.
+
+280
+00:21:13,374 --> 00:21:15,814
+Lucas Faria: instalar pra você e você vai conseguir usar.
+
+281
+00:21:17,094 --> 00:21:19,894
+Lucas Faria: O que eu fiz, então?
+
+282
+00:21:21,994 --> 00:21:24,354
+Lucas Faria: Alguém tem alguma dúvida sobre isso?
+
+283
+00:21:24,534 --> 00:21:26,214
+Lucas Faria: Sobre o que o Riechi falou, perguntou?
+
+284
+00:21:31,588 --> 00:21:32,068
+Lucas Faria: Sim ou não?
+
+285
+00:21:34,088 --> 00:21:37,088
+Lucas Faria: Boa.
+
+286
+00:21:37,928 --> 00:21:44,208
+Lucas Faria: O template já tem uma série de requisitos.
+
+287
+00:21:46,488 --> 00:21:51,768
+Lucas Faria: Então, eu sei que para autenticação ele usa o Google e o MagicLink.
+
+288
+00:21:51,908 --> 00:21:54,928
+Lucas Faria: Eu sei que para database, para banco de dados, ele usa CloudFlare.
+
+289
+00:21:55,528 --> 00:21:58,848
+Lucas Faria: Eu sei que para colocar imagens ele.
+
+290
+00:21:58,848 --> 00:22:01,128
+Lucas Faria: usa o R2, que é da CloudFlare também.
+
+291
+00:22:01,693 --> 00:22:08,153
+Lucas Faria: Eu sei que para criar os componentes ele usa Hero UI, que é uma biblioteca de componentes.
+
+292
+00:22:08,993 --> 00:22:12,593
+Lucas Faria: Eu sei que ele funciona na Cloudflare também.
+
+293
+00:22:13,713 --> 00:22:15,113
+Lucas Faria: Então, com isso, o que eu estou.
+
+294
+00:22:15,113 --> 00:22:15,833
+Lucas Faria: querendo dizer para vocês?
+
+295
+00:22:15,913 --> 00:22:21,873
+Lucas Faria: O template já tem uma série de coisas que você precisa considerar para criar o seu plano.
+
+296
+00:22:23,093 --> 00:22:32,223
+Lucas Faria: Não adianta você criar qualquer coisa sem considerar, fazer plano sem considerar qualquer arquitetura, do nosso repositório, o template.
+
+297
+00:22:32,643 --> 00:22:34,243
+Lucas Faria: Isso conta tudo na vida.
+
+298
+00:22:34,603 --> 00:22:42,403
+Lucas Faria: Com qualquer repositório que você fizer, você tem que entender qual é a tecnologia que ele está usando para que não tenha retrabalho.
+
+299
+00:22:43,343 --> 00:22:44,703
+Lucas Faria: Então, primeira coisa.
+
+300
+00:22:45,523 --> 00:22:47,663
+Lucas Faria: E aí, com isso, pessoal, com esse.
+
+301
+00:22:47,663 --> 00:22:51,443
+Lucas Faria: template, eu criei o plano para ter esse aplicativo aqui.
+
+302
+00:22:52,588 --> 00:22:56,008
+Lucas Faria: Como vocês conseguem ver, esse é o template do Builders.
+
+303
+00:22:56,308 --> 00:22:58,288
+Lucas Faria: Eu só configurei.
+
+304
+00:22:58,748 --> 00:23:02,448
+Lucas Faria: Inclusive, se eu sair aqui, vocês vão ver que eu não mudei nada na página.
+
+305
+00:23:03,408 --> 00:23:05,008
+Lucas Faria: Essa é a página principal dele.
+
+306
+00:23:06,948 --> 00:23:07,368
+Lucas Faria: Beleza?
+
+307
+00:23:07,868 --> 00:23:11,928
+Lucas Faria: Então, usando essa skill, Superpowers, que eu.
+
+308
+00:23:11,928 --> 00:23:16,910
+Lucas Faria: mandei para vocês, eu consegui desenvolver os.
+
+309
+00:23:16,910 --> 00:23:18,410
+Lucas Faria: Docs, que são os planos.
+
+310
+00:23:18,730 --> 00:23:21,690
+Lucas Faria: Então conseguem, vocês vão conseguir provavelmente ler.
+
+311
+00:23:21,690 --> 00:23:23,290
+Lucas Faria: aqui, vou aumentar pouquinho só pra.
+
+312
+00:23:23,290 --> 00:23:27,910
+Lucas Faria: vocês verem, que ele considerou exatamente tudo isso que eu tô falando pra vocês.
+
+313
+00:23:28,730 --> 00:23:30,270
+Lucas Faria: Aqui ó, vai ficar bonito assim.
+
+314
+00:23:32,410 --> 00:23:36,970
+Lucas Faria: Ele tá usando superpowers, executando planos, que.
+
+315
+00:23:36,970 --> 00:23:40,770
+Lucas Faria: é uma skill deles, pra implementar esse plano tarefa por tarefa.
+
+316
+00:23:41,410 --> 00:23:44,148
+Lucas Faria: Qual que é a O meu objetivo.
+
+317
+00:23:44,148 --> 00:23:47,448
+Lucas Faria: é ter aplicativo para produzir criativos.
+
+318
+00:23:47,448 --> 00:23:52,888
+Lucas Faria: estáticos para clientes médicos.
+
+319
+00:23:53,868 --> 00:24:04,028
+Lucas Faria: Ou seja, vou criar projetos, colocar briefings, a inteligência artificial extrai o texto e gera com o Gemini.
+
+320
+00:24:04,848 --> 00:24:07,988
+Lucas Faria: É isso, eu só tive ideia, só coloquei ideia.
+
+321
+00:24:08,508 --> 00:24:14,103
+Lucas Faria: E aí com isso ele considerou o template para criar com o banco de.
+
+322
+00:24:14,103 --> 00:24:15,703
+Lucas Faria: dados, com o R2, etc.
+
+323
+00:24:15,943 --> 00:24:19,823
+Lucas Faria: E aí ele vai explicando o que ele usa, que é exatamente isso aqui.
+
+324
+00:24:20,703 --> 00:24:23,603
+Lucas Faria: As decisões que eu tomei junto com ele.
+
+325
+00:24:24,163 --> 00:24:27,823
+Lucas Faria: Mostra qual que seriam os folders do projeto.
+
+326
+00:24:28,863 --> 00:24:30,943
+Lucas Faria: O que ele criaria, o que ele ia atualizar.

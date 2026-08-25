@@ -1,0 +1,563 @@
+1
+00:00:00,880 --> 00:00:03,379
+Vamos então para a nossa aula de memória.
+
+2
+00:00:03,639 --> 00:00:08,619
+Como você vai realmente fazer com que o Codex consiga melhorar com você?
+
+3
+00:00:09,119 --> 00:00:13,080
+Trabalhando, errando, acertando, ele lembrar dos seus erros e dos seus acertos.
+
+4
+00:00:13,559 --> 00:00:14,480
+Como que a gente vai fazer isso?
+
+5
+00:00:15,000 --> 00:00:17,300
+Então vamos lá, a gente vai falar sobre algumas coisas.
+
+6
+00:00:17,559 --> 00:00:23,480
+Primeiro, sobre o arquivo que a gente falou até na última aula, que seria o AGENTS.md.
+
+7
+00:00:24,300 --> 00:00:27,140
+Segundo, a gente vai falar sobre as memórias do próprio Codex,
+
+8
+00:00:27,140 --> 00:00:35,239
+que tem um sistema novo que você pode deixar que ele funcione, e também o comando que é barra memories.
+
+9
+00:00:35,759 --> 00:00:40,719
+Então, vamos ao que interessa. Primeira coisa, a gente tem dois sistemas de memória.
+
+10
+00:00:41,579 --> 00:00:48,039
+O primeiro é manual, até falei nas últimas aulas, quando eu falo para ele,
+
+11
+00:00:48,039 --> 00:00:53,280
+sempre me responda falando de forma sucinta.
+
+12
+00:00:53,859 --> 00:00:59,159
+Isso vai funcionar assim e ele vai guardar dentro de AGENTS.md.
+
+13
+00:00:59,879 --> 00:01:02,179
+Uma forma manual aqui embaixo.
+
+14
+00:01:03,039 --> 00:01:05,119
+Vocês conseguem ver na forma manual.
+
+15
+00:01:05,579 --> 00:01:07,700
+Então você vai colocar preferências do projeto,
+
+16
+00:01:08,280 --> 00:01:10,799
+regras do estilo ou da sua voz e formatação.
+
+17
+00:01:10,799 --> 00:01:16,679
+Se você quer que ele responda em um formato de arquivo específico.
+
+18
+00:01:16,680 --> 00:01:19,680
+enfim, são suas preferências mesmo.
+
+19
+00:01:20,299 --> 00:01:21,859
+E a gente tem a automática.
+
+20
+00:01:22,219 --> 00:01:23,540
+E a gente vai ver como isso funciona.
+
+21
+00:01:25,159 --> 00:01:31,280
+Primeiro, o AGENTS.md é um arquivo que fica dentro do projeto.
+
+22
+00:01:32,760 --> 00:01:34,140
+E o que ele funciona?
+
+23
+00:01:34,200 --> 00:01:36,099
+Ele funciona como se fosse um prompt base.
+
+24
+00:01:36,099 --> 00:01:40,920
+Prompt seria uma instrução que a gente dá, é um comando base, basal.
+
+25
+00:01:41,340 --> 00:01:44,900
+Então, toda vez que ele trabalhar dentro de um projeto,
+
+26
+00:01:44,900 --> 00:01:52,700
+ele vai ter isso como lembrança mesmo, ele vai ter essa memória e por isso não pode ser tão grande.
+
+27
+00:01:52,700 --> 00:02:01,319
+Eu sugeriria que você não tivesse mais de 200 comandos, até falaria 200 linhas dentro desse arquivo,
+
+28
+00:02:01,319 --> 00:02:17,302
+que n fosse uma coisa gigantesca porque sen ele vai esquecer de uma ou outra ele perde efici Mas se voc quer realmente que ele lembre por exemplo como que ele tem que responder qual que o formato que ele tem que responder uma coisa que ele n pode esquecer sobre o projeto que voc est o Agents
+
+29
+00:02:18,223 --> 00:02:22,603
+Então, é a memória do Codex dentro daquele projeto.
+
+30
+00:02:22,723 --> 00:02:25,402
+Para vocês entenderem na prática, vamos lá.
+
+31
+00:02:25,782 --> 00:02:32,303
+Se a gente tem aqui, por exemplo, o Hyperframes, veja que a gente tem o AGENTS.md.
+
+32
+00:02:32,303 --> 00:02:34,703
+Entende? Então dentro desse projeto
+
+33
+00:02:34,703 --> 00:02:35,483
+Que é essa pasta
+
+34
+00:02:35,483 --> 00:02:37,902
+Hyperframes
+
+35
+00:02:37,902 --> 00:02:40,122
+Eu vou ter o AGENTS.md
+
+36
+00:02:40,122 --> 00:02:41,943
+E eu consigo
+
+37
+00:02:41,943 --> 00:02:44,222
+Visualizar aqui
+
+38
+00:02:44,222 --> 00:02:46,222
+Tranquilamente com o próprio
+
+39
+00:02:46,222 --> 00:02:47,803
+Codex, eu consigo
+
+40
+00:02:47,803 --> 00:02:49,483
+Abrir aqui
+
+41
+00:02:49,483 --> 00:02:51,583
+Uma file
+
+42
+00:02:51,583 --> 00:02:53,962
+Que seria AGENTS.md
+
+43
+00:02:53,962 --> 00:02:55,862
+E a gente tem aqui
+
+44
+00:02:55,862 --> 00:02:58,023
+O arquivo, olha que interessante
+
+45
+00:02:58,023 --> 00:02:59,983
+Dá pra gente já ver do que se trata
+
+46
+00:02:59,983 --> 00:03:01,643
+Então o arquivo
+
+47
+00:03:01,643 --> 00:03:08,342
+que a gente tem como o projeto funciona, quais são os comandos, qual é a estrutura do projeto,
+
+48
+00:03:09,263 --> 00:03:13,502
+que ele tem que trabalhar com um Lint, que a gente fala, que é uma regra,
+
+49
+00:03:13,943 --> 00:03:18,103
+para garantir que a gente não tenha erro, quais são as regras principais desse projeto
+
+50
+00:03:18,103 --> 00:03:20,902
+e a documentação, caso ele precise de mais informações.
+
+51
+00:03:21,383 --> 00:03:22,143
+Então, olha que interessante.
+
+52
+00:03:22,443 --> 00:03:29,282
+Tudo que eu fizer nesse projeto Hyperframes, ele vai considerar essas instruções aqui.
+
+53
+00:03:29,282 --> 00:03:36,483
+Então é bem interessante que você tenha dentro de um projeto, que isso seja o seu cérebro e a sua memória do projeto.
+
+54
+00:03:36,943 --> 00:03:38,062
+Até aí tudo bem, certo?
+
+55
+00:03:38,682 --> 00:03:40,362
+Na documentação oficial, o que eles falaram?
+
+56
+00:03:40,562 --> 00:03:45,543
+Mantenha as orientações obrigatórias do time ou do seu projeto em Agents MD.
+
+57
+00:03:46,122 --> 00:03:48,743
+Trate as memórias como uma camada de apoio.
+
+58
+00:03:49,842 --> 00:03:52,583
+Então é um apoio, ele não é infalível não.
+
+59
+00:03:52,583 --> 00:04:03,562
+E o segundo tipo de memória é essa nova aqui, que vai ficar, só para vocês entenderem, esse é o lugar em que o aplicativo Codex fica dentro do seu computador, tá bom?
+
+60
+00:04:03,902 --> 00:04:12,583
+Então a gente fala que isso aqui é como se fosse na raiz do seu computador, da mesma forma que você instala qualquer aplicativo, a gente tem o .Codex.memories.
+
+61
+00:04:13,842 --> 00:04:26,545
+E como que a gente vai ativar t bom Ela vem desligada por padr ent voc vai ter que fazer esse processo aqui para ativar A gente vai em configura e eu posso simplesmente vir aqui e clicar em settings
+
+62
+00:04:27,745 --> 00:04:28,706
+Em settings.
+
+63
+00:04:29,565 --> 00:04:31,266
+E aí, olha só, personalização.
+
+64
+00:04:32,206 --> 00:04:35,305
+Se eu descer aqui, cliquei, ativei.
+
+65
+00:04:35,725 --> 00:04:36,206
+O que é isso aqui?
+
+66
+00:04:36,966 --> 00:04:37,985
+Permitir memórias.
+
+67
+00:04:38,446 --> 00:04:41,505
+Vou permitir que ele gere novas memórias dos meus chats.
+
+68
+00:04:41,505 --> 00:04:44,646
+e use em novos chats.
+
+69
+00:04:44,886 --> 00:04:47,166
+Ou seja, vocês já entenderam qual é a diferença.
+
+70
+00:04:47,766 --> 00:04:49,846
+Então, vamos para a prática.
+
+71
+00:04:51,365 --> 00:04:53,005
+Não está disponível em alguns lugares,
+
+72
+00:04:53,625 --> 00:04:56,125
+mas aqui você entende.
+
+73
+00:04:56,245 --> 00:04:58,786
+Ele vai trabalhar com esse arquivo aqui.
+
+74
+00:04:59,305 --> 00:05:00,766
+Para o Brasil já está, como vocês viram.
+
+75
+00:05:01,286 --> 00:05:03,805
+Mas ele vai ter essa estrutura aqui.
+
+76
+00:05:03,805 --> 00:05:05,906
+Ele vai ter um arquivo que se chama Memory.
+
+77
+00:05:07,045 --> 00:05:08,766
+A gente vai ter o Memory Summary,
+
+78
+00:05:08,946 --> 00:05:10,925
+que seria o resumo dessa memória maior.
+
+79
+00:05:11,505 --> 00:05:20,685
+as memórias brutas e os sumários, que seriam os resuminhos ao longo do tempo.
+
+80
+00:05:21,485 --> 00:05:23,406
+Então, como ele vai decidir?
+
+81
+00:05:23,586 --> 00:05:24,305
+Ele já vai funcionar.
+
+82
+00:05:24,466 --> 00:05:26,646
+Então, quando você está usando o Codex com a memória ativada,
+
+83
+00:05:26,786 --> 00:05:27,886
+desse jeito que a gente acabou de fazer,
+
+84
+00:05:28,925 --> 00:05:34,826
+ele vai ler os chats que terminaram e ele vai entender
+
+85
+00:05:34,826 --> 00:05:39,646
+o que eu posso aprender disso para lembrar para as próximas.
+
+86
+00:05:39,646 --> 00:05:43,065
+então é automático, ele vai funcionar por baixo dos panos
+
+87
+00:05:43,065 --> 00:05:45,225
+você não vai sentir nada de diferença
+
+88
+00:05:45,225 --> 00:05:48,185
+mas na prática você vai ver que faz diferença
+
+89
+00:05:48,185 --> 00:05:50,725
+o meu estava ativado e eu digo para vocês
+
+90
+00:05:50,725 --> 00:05:53,485
+realmente faz um pouco de diferença
+
+91
+00:05:53,485 --> 00:05:55,065
+não muda tudo, mas é bom
+
+92
+00:05:55,065 --> 00:05:57,485
+então pode mandar bala
+
+93
+00:05:57,485 --> 00:05:59,106
+e aí a gente consegue desativar
+
+94
+00:05:59,106 --> 00:06:02,305
+se a gente não quiser que ele leia o chat
+
+95
+00:06:02,305 --> 00:06:03,706
+alguma conversa
+
+96
+00:06:03,706 --> 00:06:06,425
+a gente pode digitar barra memories
+
+97
+00:06:06,425 --> 00:06:08,786
+e desligar a leitura
+
+98
+00:06:08,786 --> 00:06:13,925
+Então, se eu estou numa conversa aqui, por exemplo, no aplicativo, suponhamos que a gente
+
+99
+00:06:13,925 --> 00:06:21,425
+esteja aqui na Hyperframes de explicar o projeto, eu posso digitar barra Memories, olha só,
+
+100
+00:06:21,425 --> 00:06:32,988
+eu posso desativar aqui e ele n vai gerar mem t bom Isso s se voc tiver uma conversa sens Nunca usei mas eu estou mostrando para voc que tem como
+
+101
+00:06:33,209 --> 00:06:34,629
+e você gerencia a memória.
+
+102
+00:06:36,949 --> 00:06:39,348
+Igual eu falei aqui, eu sei que tem alguns de vocês aí
+
+103
+00:06:39,348 --> 00:06:43,168
+que trabalham com contratos de NDA, que seria de confidencialidade.
+
+104
+00:06:43,168 --> 00:06:45,029
+É bom desativar.
+
+105
+00:06:45,728 --> 00:06:49,548
+Então, é ótimo. O padrão é isso.
+
+106
+00:06:49,548 --> 00:06:55,009
+Quando você está trabalhando e você errou, é bom que você salve esse aprendizado.
+
+107
+00:06:55,668 --> 00:06:59,668
+E quando você tiver outra situação parecida, o Codex não vai errar de novo.
+
+108
+00:07:00,749 --> 00:07:03,548
+E aí só uma consideração sobre privacidade.
+
+109
+00:07:04,569 --> 00:07:08,029
+Já que em memórias a gente vai ter muitas coisas suas,
+
+110
+00:07:09,209 --> 00:07:14,369
+por vezes quando você for compartilhar a sua pasta no aplicativo Codex,
+
+111
+00:07:14,369 --> 00:07:16,788
+eles já
+
+112
+00:07:16,788 --> 00:07:19,209
+tem um padrão de segurança
+
+113
+00:07:19,209 --> 00:07:19,908
+que eles vão
+
+114
+00:07:19,908 --> 00:07:23,449
+impedir que algumas chaves
+
+115
+00:07:23,449 --> 00:07:24,869
+que seriam as suas senhas de API
+
+116
+00:07:24,869 --> 00:07:27,848
+que elas não sejam compartilhadas
+
+117
+00:07:27,848 --> 00:07:29,408
+então eles já tem um mecanismo
+
+118
+00:07:29,408 --> 00:07:30,889
+de segurança
+
+119
+00:07:30,889 --> 00:07:33,668
+mas se você tiver um nome de um cliente
+
+120
+00:07:33,668 --> 00:07:34,429
+algum conteúdo
+
+121
+00:07:34,429 --> 00:07:36,369
+pessoal
+
+122
+00:07:36,369 --> 00:07:37,869
+cara
+
+123
+00:07:37,869 --> 00:07:39,848
+vai compartilhar
+
+124
+00:07:39,848 --> 00:07:42,468
+então só tenha cuidado ao compartilhar
+
+125
+00:07:42,468 --> 00:07:43,689
+essa pasta Codex aqui
+
+126
+00:07:43,689 --> 00:07:47,548
+principalmente para os alunos builders que já estão construindo coisas maiores
+
+127
+00:07:47,548 --> 00:07:51,468
+quando vocês compartilham um repositório GitHub, um projeto
+
+128
+00:07:51,468 --> 00:07:55,449
+é só olhar mesmo e sanitizar
+
+129
+00:07:55,449 --> 00:07:59,608
+ter cuidado com a pasta Codex se você está trabalhando com as memórias
+
+130
+00:07:59,608 --> 00:08:03,908
+e aí a gente vai para a próxima aula, justamente quando você conseguir
+
+131
+00:08:03,908 --> 00:08:07,408
+responder qual é a diferença do AGENTS.md, um segredo
+
+132
+00:08:07,408 --> 00:08:11,149
+parece com o Claude Code, o Claude.md seria AGENTS.md
+
+133
+00:08:11,149 --> 00:08:14,129
+E o Codex Memories é justamente a memória global
+
+134
+00:08:14,129 --> 00:08:17,249
+Acho que você conseguiu captar a mensagem
+
+135
+00:08:17,249 --> 00:08:19,468
+A única diferença é que é automático
+
+136
+00:08:19,468 --> 00:08:22,429
+O Claude tem essa capacidade também
+
+137
+00:08:22,429 --> 00:08:24,788
+Mas eu quero mostrar para vocês como é aqui
+
+138
+00:08:24,788 --> 00:08:26,168
+Porque a estrutura é diferente
+
+139
+00:08:26,168 --> 00:08:29,608
+Aí a gente tem aqui, porque é experimental
+
+140
+00:08:29,608 --> 00:08:32,349
+E como você usaria as Memories
+
+141
+00:08:32,349 --> 00:08:34,948
+Então está super simples, bora para a próxima

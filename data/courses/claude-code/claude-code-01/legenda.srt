@@ -1,0 +1,411 @@
+1
+00:00:00,160 --> 00:00:02,390
+Pessoal, eu estou colocando esse vídeo aqui de fundo porque
+
+2
+00:00:02,390 --> 00:00:04,620
+é sobre ele que eu vou falar.
+
+3
+00:00:06,120 --> 00:00:09,640
+Esse vídeo foi gravado no ano passado, tá?
+
+4
+00:00:10,520 --> 00:00:12,800
+E quem está falando aí, quem vai começar a falar
+
+5
+00:00:12,800 --> 00:00:15,080
+agora, é o Boris.
+
+6
+00:00:15,560 --> 00:00:18,660
+Boris Churny, se eu pronuncio certo.
+
+7
+00:00:19,380 --> 00:00:22,230
+Mas ele trabalha na Antropic, que é o laboratório do
+
+8
+00:00:22,230 --> 00:00:25,080
+cloud, certo?
+
+9
+00:00:25,640 --> 00:00:29,700
+Isso aí foi no AI Engineer World's Fair.
+
+10
+00:00:30,000 --> 00:00:36,260
+que é um dos maiores eventos de AI do mundo.
+
+11
+00:00:36,660 --> 00:00:37,660
+Foi do ano passado.
+
+12
+00:00:38,660 --> 00:00:42,280
+E aí ele é o criador do Cloud Code, simplesmente.
+
+13
+00:00:42,900 --> 00:00:44,160
+Que a gente vai trabalhar e esse curso é sobre
+
+14
+00:00:44,160 --> 00:00:45,420
+o Cloud Code.
+
+15
+00:00:45,420 --> 00:00:47,980
+E aí dentro ele está explicando a filosofia por trás
+
+16
+00:00:47,980 --> 00:00:50,540
+do Cloud Code.
+
+17
+00:00:52,360 --> 00:00:54,700
+Enfim, na época ele até fala que o modelo, que
+
+18
+00:00:54,700 --> 00:00:57,040
+era o Cloud,
+
+19
+00:00:57,220 --> 00:00:59,900
+está evoluindo muito rápido, de forma exponencial,
+
+20
+00:01:00,000 --> 00:01:04,812
+O produto que o Cloud que a gente v o
+
+21
+00:01:04,812 --> 00:01:09,623
+Chat App ele est tentando acompanhar essa evolu para servir
+
+22
+00:01:09,623 --> 00:01:14,435
+as pessoas normais vamos dizer assim de forma legal na
+
+23
+00:01:14,435 --> 00:01:19,247
+mesma forma E o Cloud Code surgiu justamente para ser
+
+24
+00:01:19,247 --> 00:01:24,058
+simples e era uma ideia que o Boris tinha porque
+
+25
+00:01:24,058 --> 00:01:28,870
+ningu sabia qual ia ser a interface certa
+
+26
+00:01:28,870 --> 00:01:33,536
+E é engraçado porque ele nasceu programando e ele faz
+
+27
+00:01:33,536 --> 00:01:38,203
+um zoom out do histórico mostrando como a programação evoluiu
+
+28
+00:01:38,203 --> 00:01:42,870
+em três eixos.
+
+29
+00:01:44,210 --> 00:01:48,690
+As linguagens, tem várias linguagens de programação, para quem conhece.
+
+30
+00:01:49,990 --> 00:01:54,410
+Também existem várias formas de você interagir com a linguagem
+
+31
+00:01:54,410 --> 00:01:58,830
+de programação e a verificação.
+
+32
+00:01:59,830 --> 00:02:03,980
+E aí, esse aí é o gráfico que ele está
+
+33
+00:02:03,980 --> 00:02:08,130
+mostrando das linguagens, desde 1950, que tinha esses punch cards.
+
+34
+00:02:08,530 --> 00:02:10,310
+Teve o COBOL, teve gente aqui que eu sei que
+
+35
+00:02:10,310 --> 00:02:12,090
+já trabalhou com COBOL.
+
+36
+00:02:12,090 --> 00:02:19,170
+teve o C 1970, 1980, C++, obviamente, até chegar aqui.
+
+37
+00:02:21,570 --> 00:02:27,200
+As linguagens nivelaram, mas o modelo de inteligência artificial está
+
+38
+00:02:27,200 --> 00:02:32,830
+exponencial.
+
+39
+00:02:33,830 --> 00:02:37,313
+E a tem outro gr at vou passar um pouco
+
+40
+00:02:37,313 --> 00:02:40,796
+mais aqui exatamente aqui que mostra quais s as interfaces
+
+41
+00:02:40,796 --> 00:02:44,280
+de programa
+
+42
+00:02:45,200 --> 00:02:50,190
+Desde o primeiro editor de texto, aqui atrás, até o
+
+43
+00:02:50,190 --> 00:02:55,180
+Smalltalk, Copilot 2021, Devin, aí veio aqui o Cloud Code.
+
+44
+00:02:56,240 --> 00:02:59,880
+Eu usei muito o Cursor também e o Copilot.
+
+45
+00:02:59,880 --> 00:03:02,940
+e enfim, evoluiu muito
+
+46
+00:03:02,940 --> 00:03:04,800
+muito, muito, a gente começou com
+
+47
+00:03:04,800 --> 00:03:06,620
+um negócio completamente manual
+
+48
+00:03:06,620 --> 00:03:08,460
+e veio agora
+
+49
+00:03:08,460 --> 00:03:10,300
+enfim
+
+50
+00:03:10,300 --> 00:03:12,500
+para a Netflix usando
+
+51
+00:03:12,500 --> 00:03:14,420
+teste de caos
+
+52
+00:03:14,420 --> 00:03:15,800
+é uma coisa maluca
+
+53
+00:03:15,800 --> 00:03:18,420
+qual que é a filosofia do Cloud Code?
+
+54
+00:03:19,180 --> 00:03:20,740
+ele precisa de ser
+
+55
+00:03:20,740 --> 00:03:21,900
+geral
+
+56
+00:03:21,900 --> 00:03:24,000
+generalista
+
+57
+00:03:24,000 --> 00:03:26,640
+que trabalhe com todas as suas
+
+58
+00:03:26,640 --> 00:03:28,480
+ferramentas e que entre
+
+59
+00:03:28,480 --> 00:03:29,700
+dentro do seu workflow.
+
+60
+00:03:31,380 --> 00:03:33,100
+Então, ele tinha essa cabeça
+
+61
+00:03:33,100 --> 00:03:35,860
+de quanto mais generalista for,
+
+62
+00:03:36,560 --> 00:03:38,040
+mais vai dar certo.
+
+63
+00:03:38,660 --> 00:03:41,740
+E ele fala que o modelo que é mais generalista
+
+64
+00:03:41,740 --> 00:03:43,520
+vai ganhar,
+
+65
+00:03:44,280 --> 00:03:46,020
+porque ele vai ter mais capacidades.
+
+66
+00:03:46,860 --> 00:03:48,900
+E como é capacidade,
+
+67
+00:03:49,140 --> 00:03:50,940
+ele é especialista em tudo.
+
+68
+00:03:50,940 --> 00:03:54,372
+Ele vira realmente um generalista E tem essas quatro formas
+
+69
+00:03:54,372 --> 00:03:57,804
+de usar o Cloud Code que ele fala e a
+
+70
+00:03:57,804 --> 00:04:01,237
+gente vai entrar nisso agora Eu n vou entrar muito
+
+71
+00:04:01,237 --> 00:04:04,669
+mas s queria mostrar
+
+72
+00:04:04,669 --> 00:04:06,609
+isso pra vocês, que existe alguém que
+
+73
+00:04:06,609 --> 00:04:08,469
+criou o Cloud Code, essa pessoa
+
+74
+00:04:08,469 --> 00:04:10,569
+existe, tem Twitter, posta as coisas,
+
+75
+00:04:11,289 --> 00:04:12,649
+posta várias dicas, inclusive,
+
+76
+00:04:13,329 --> 00:04:14,489
+é o Boris Churny,
+
+77
+00:04:14,729 --> 00:04:15,869
+igual vocês viram aí,
+
+78
+00:04:16,509 --> 00:04:18,629
+e aí ele mostra, esse vídeo é super
+
+79
+00:04:18,629 --> 00:04:20,589
+legal, porque é um vídeo, eu acho que vai ser
+
+80
+00:04:20,589 --> 00:04:21,769
+um vídeo histórico mesmo.
+
+81
+00:04:22,629 --> 00:04:24,689
+que ele mostrando uma coisa que revolucionou.
+
+82
+00:04:25,249 --> 00:04:26,859
+De um ano para cá, foi o que revolucionou a
+
+83
+00:04:26,859 --> 00:04:28,469
+programação.
+
+84
+00:04:29,729 --> 00:04:32,719
+Só para vocês terem ideia, o pessoal diz que praticamente
+
+85
+00:04:32,719 --> 00:04:35,709
+20% de toda a programação,
+
+86
+00:04:35,709 --> 00:04:40,729
+de todos os commits que se fazem dentro do Git,
+
+87
+00:04:40,809 --> 00:04:42,739
+vai ser feita pelo Cloud Code até o final desse
+
+88
+00:04:42,739 --> 00:04:44,669
+ano.
+
+89
+00:04:45,109 --> 00:04:46,589
+Então é uma coisa muito, muito...
+
+90
+00:04:46,589 --> 00:04:49,089
+É como se a gente falasse que 20% de todos
+
+91
+00:04:49,089 --> 00:04:51,589
+os exames médicos seriam feitos por robôs.
+
+92
+00:04:51,589 --> 00:04:53,489
+essa é a comparação
+
+93
+00:04:53,489 --> 00:04:54,569
+então
+
+94
+00:04:54,569 --> 00:04:57,869
+pronto, quem quiser
+
+95
+00:04:57,869 --> 00:04:58,809
+ver
+
+96
+00:04:58,809 --> 00:05:00,709
+o vídeo está aí
+
+97
+00:05:00,709 --> 00:05:02,889
+e ele dá algumas dicas também
+
+98
+00:05:02,889 --> 00:05:05,669
+sobre como usar, claro que está um pouco
+
+99
+00:05:05,669 --> 00:05:07,689
+antigo, mas funciona muito e é
+
+100
+00:05:07,689 --> 00:05:09,669
+realmente um vídeo muito legal
+
+101
+00:05:09,669 --> 00:05:11,689
+muito legal
+
+102
+00:05:11,689 --> 00:05:13,709
+e aí agora vamos para a prática
+
+103
+00:05:13,709 --> 00:05:16,669
+vamos para o Cloud Code na prática

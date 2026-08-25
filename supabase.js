@@ -47,21 +47,30 @@
     return session;
   }
 
-  async function signIn(email, password) {
-    return saveSession(await auth('token?grant_type=password', 'POST', { email, password }));
+  async function signInWithMagicLink(email) {
+    return auth(`otp?redirect_to=${encodeURIComponent(`${siteUrl}/`)}`, 'POST', { email, data: {}, create_user: false, gotrue_meta_security: {} });
+  }
+
+  async function consumeAuthRedirect() {
+    const params = new URLSearchParams(location.hash.slice(1));
+    const accessToken = params.get('access_token');
+    const refreshToken = params.get('refresh_token');
+    if (!accessToken || !refreshToken) return null;
+    try {
+      const user = await auth('user', 'GET', null, accessToken);
+      const value = saveSession({ access_token: accessToken, refresh_token: refreshToken, expires_in: Number(params.get('expires_in')) || 3600, token_type: params.get('token_type') || 'bearer', user });
+      history.replaceState(null, '', `${location.pathname}${location.search}#home`);
+      return value;
+    } catch (error) {
+      saveSession(null);
+      history.replaceState(null, '', location.pathname);
+      throw error;
+    }
   }
 
   async function signOut() {
     if (session?.access_token) await auth('logout', 'POST', null, session.access_token).catch(() => {});
     saveSession(null);
-  }
-
-  async function recover(email) {
-    return auth('recover', 'POST', { email, redirect_to: `${siteUrl}/` });
-  }
-
-  async function updatePassword(accessToken, password) {
-    return auth('user', 'PUT', { password }, accessToken);
   }
 
   async function rest(table, query = '', options = {}, retry = true) {
@@ -87,5 +96,5 @@
   const upsert = (table, conflict, body) => rest(table, `on_conflict=${encodeURIComponent(conflict)}`, { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=representation' }, body: JSON.stringify(body) });
   const remove = (table, query) => rest(table, query, { method: 'DELETE' });
 
-  window.memberDb = { restore, signIn, signOut, recover, updatePassword, select, patch, upsert, remove, get session() { return session; } };
+  window.memberDb = { restore, signInWithMagicLink, consumeAuthRedirect, signOut, select, patch, upsert, remove, get session() { return session; } };
 })();

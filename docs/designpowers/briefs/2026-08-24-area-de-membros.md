@@ -10,7 +10,7 @@ Líderes e empresários acessando pelo celular ou computador, frequentemente com
 
 ## Direção aprovada
 
-Editorial futurista em azul-noite, dourado e creme, usando os mockups e assets aprovados. A assinatura visual é uma trilha luminosa de evolução, o Mapa da Virada e uma linha do tempo de progresso.
+Observatório operacional em azul-noite, ouro metálico e creme. Cada tela assume uma cena própria — portal de retomada, galeria de possibilidades, instrumento orbital de progresso e passaporte de operação — conectada por uma trajetória luminosa de evolução. O dourado representa energia e ação; o ciano aparece apenas como sinal de inteligência e sincronização.
 
 ## Restrições
 
@@ -29,6 +29,7 @@ Tokens em `assets/brand/tokens.css`, marca, ícones e imagens individuais em `as
 - Retomar a próxima aula em um clique.
 - Funcionar a 360 px e 1440 px, por mouse e teclado.
 - Não apresentar sobreposição, corte de conteúdo ou fundos repetitivos.
+- Produzir uma primeira dobra memorável sem transformar todos os conteúdos em cards ou efeitos concorrentes.
 
 ## Fora do escopo
 

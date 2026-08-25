@@ -1,0 +1,1143 @@
+1
+00:00:01,494 --> 00:00:03,234
+dele? Porque aqui eu entendi que tá
+
+2
+00:00:03,234 --> 00:00:04,694
+no Lucas Notes, certo?
+
+3
+00:00:05,154 --> 00:00:07,334
+Mas se eu abro um outro projeto, fazer uma outra coisa
+
+4
+00:00:07,334 --> 00:00:09,254
+e quero usar uma skill que tá aí, eu tenho que
+
+5
+00:00:09,254 --> 00:00:10,914
+criar lá ou eu consigo puxar?
+
+6
+00:00:11,114 --> 00:00:12,514
+Como funciona essa parte?
+
+7
+00:00:13,094 --> 00:00:15,574
+Você consegue puxar. A diferença
+
+8
+00:00:15,574 --> 00:00:17,134
+é instalação
+
+9
+00:00:17,134 --> 00:00:18,794
+global ou de projeto?
+
+10
+00:00:20,614 --> 00:00:20,854
+E
+
+11
+00:00:20,854 --> 00:00:23,154
+quando você vai criar
+
+12
+00:00:23,154 --> 00:00:25,174
+uma skill, deixa eu, por exemplo, tentar criar
+
+13
+00:00:25,174 --> 00:00:27,354
+uma skill aqui com vocês ao vivo.
+
+14
+00:00:32,134 --> 00:00:33,494
+Deixa eu pegar um processo
+
+15
+00:00:33,494 --> 00:00:34,434
+que eu fiz antes
+
+16
+00:00:34,434 --> 00:00:37,434
+e aí eu vou conseguir criar.
+
+17
+00:00:39,354 --> 00:00:41,074
+Claudio, quem não viu,
+
+18
+00:00:41,554 --> 00:00:43,074
+eu acabei de subir as aulas que
+
+19
+00:00:43,074 --> 00:00:45,354
+mostram esses comandos aqui, que eu consigo
+
+20
+00:00:45,354 --> 00:00:45,614
+ir
+
+21
+00:00:45,614 --> 00:00:49,074
+em outras
+
+22
+00:00:49,074 --> 00:00:51,274
+sessões que eu conversei com o Claudio
+
+23
+00:00:51,274 --> 00:00:53,074
+com resumir a sessão.
+
+24
+00:00:53,974 --> 00:00:54,634
+Então eu consigo
+
+25
+00:00:54,634 --> 00:00:55,694
+Vou vir aqui.
+
+26
+00:00:56,134 --> 00:00:56,914
+Então pronto.
+
+27
+00:00:57,894 --> 00:00:59,434
+Eu fiz um pipeline aqui.
+
+28
+00:00:59,954 --> 00:01:01,594
+Eu peguei vários PDFs.
+
+29
+00:01:01,594 --> 00:01:02,614
+Vou mostrar para vocês.
+
+30
+00:01:02,854 --> 00:01:05,794
+Eu peguei vários PDFs daqui de dentro.
+
+31
+00:01:06,674 --> 00:01:08,114
+Tinha esse Valtorta.
+
+32
+00:01:08,914 --> 00:01:11,694
+Aí tinham 10 livros de 500 páginas.
+
+33
+00:01:13,074 --> 00:01:14,094
+Então é muita coisa, né?
+
+34
+00:01:14,094 --> 00:01:15,314
+São 5 mil páginas.
+
+35
+00:01:16,314 --> 00:01:17,474
+E aqui está em PDF.
+
+36
+00:01:18,914 --> 00:01:20,174
+Então o que eu tive que fazer?
+
+37
+00:01:20,174 --> 00:01:23,394
+Eu tive que analisar a estrutura de cada um dos livros.
+
+38
+00:01:23,394 --> 00:01:29,294
+segui uma estrutura padrão, tive que usar uma ferramenta, uma biblioteca Python,
+
+39
+00:01:30,414 --> 00:01:37,574
+que extrai o PDF para texto, formatei, e aí olha o que aconteceu.
+
+40
+00:01:38,454 --> 00:01:49,994
+Eu consegui, no final desse workflow aqui dentro, ter uma tarefa da Valtorta,
+
+41
+00:01:49,994 --> 00:01:51,634
+que é essa autora
+
+42
+00:01:51,634 --> 00:01:54,494
+e aí tem os volumes, os 10 volumes aqui dentro
+
+43
+00:01:54,494 --> 00:01:55,534
+não sei se vocês estão conseguindo ver
+
+44
+00:01:55,534 --> 00:01:58,494
+e dentro de cada volume
+
+45
+00:01:58,494 --> 00:02:00,514
+eu tenho todos os capítulos
+
+46
+00:02:00,514 --> 00:02:03,114
+e isso já está separado por capítulo
+
+47
+00:02:03,114 --> 00:02:03,734
+então
+
+48
+00:02:03,734 --> 00:02:06,634
+eu tenho em todo o arquivo
+
+49
+00:02:06,634 --> 00:02:08,494
+o volume, o capítulo
+
+50
+00:02:08,494 --> 00:02:09,834
+o título, a data
+
+51
+00:02:09,834 --> 00:02:11,234
+a parte
+
+52
+00:02:11,234 --> 00:02:14,374
+referências bíblicas
+
+53
+00:02:14,374 --> 00:02:16,314
+que no caso aqui é uma questão espiritual
+
+54
+00:02:16,314 --> 00:02:18,394
+e tem aqui o capítulo
+
+55
+00:02:18,394 --> 00:02:21,354
+Então, tendo o jeito que está no PDF, está aqui.
+
+56
+00:02:22,394 --> 00:02:28,554
+Então, tem todo o texto organizado, sem erros de grafia, sem dificuldade.
+
+57
+00:02:29,974 --> 00:02:35,074
+E isso, pessoal, foram para 652 capítulos.
+
+58
+00:02:35,294 --> 00:02:37,254
+Fez em alguns minutos com o workflow certo.
+
+59
+00:02:40,174 --> 00:02:42,394
+Pronto. Isso foi feito.
+
+60
+00:02:42,394 --> 00:02:44,154
+e depois
+
+61
+00:02:44,154 --> 00:02:47,254
+eu correlacionei todos esses capítulos
+
+62
+00:02:47,254 --> 00:02:47,654
+com
+
+63
+00:02:47,654 --> 00:02:50,754
+os evangelhos
+
+64
+00:02:50,754 --> 00:02:51,974
+existentes
+
+65
+00:02:51,974 --> 00:02:54,354
+para quem não sabe teria uma correlação
+
+66
+00:02:54,354 --> 00:02:56,574
+desses 5 mil páginas com
+
+67
+00:02:56,574 --> 00:02:58,654
+os evangelhos
+
+68
+00:02:58,654 --> 00:03:00,574
+que existem, então tem que fazer
+
+69
+00:03:00,574 --> 00:03:01,994
+é um negócio absurdo
+
+70
+00:03:01,994 --> 00:03:04,954
+e aí eu fiz isso uma vez
+
+71
+00:03:04,954 --> 00:03:06,734
+mas eu não criei skill para isso
+
+72
+00:03:06,734 --> 00:03:08,594
+porque eu pensei que provavelmente
+
+73
+00:03:08,594 --> 00:03:10,514
+eu não ia usar de novo, mas suponhamos
+
+74
+00:03:10,514 --> 00:03:11,634
+que eu fosse usar
+
+75
+00:03:12,394 --> 00:03:19,654
+Então eu posso usar aqui o meu padrão, que seria de skills.
+
+76
+00:03:20,754 --> 00:03:22,734
+Então eu mesmo tenho...
+
+77
+00:03:22,734 --> 00:03:23,914
+Você vai falar alguma coisa?
+
+78
+00:03:24,114 --> 00:03:27,094
+Eu preciso ver a dúvida do English, que eu acho pertinente.
+
+79
+00:03:27,354 --> 00:03:27,954
+Fala English.
+
+80
+00:03:29,954 --> 00:03:34,734
+Acho que o ponto é que a maioria das alunas aqui estão com a cópia do template e trabalhando em cima dele.
+
+81
+00:03:35,074 --> 00:03:40,134
+Com esse entendimento do que está por dentro do cloud, terminá-lo por fora, pode estar meio confuso.
+
+82
+00:03:40,134 --> 00:03:42,274
+mas o que eu entendi é que...
+
+83
+00:03:42,274 --> 00:03:43,754
+Peraí que eu vou ler aqui porque
+
+84
+00:03:43,754 --> 00:03:44,774
+só não consegui.
+
+85
+00:03:49,094 --> 00:03:50,694
+O ponto que a maioria dos alunos
+
+86
+00:03:50,694 --> 00:03:53,114
+estão com a cópia do template
+
+87
+00:03:53,114 --> 00:03:54,514
+e trabalhando em cima dele.
+
+88
+00:03:54,814 --> 00:03:56,754
+Template, você fala o template...
+
+89
+00:03:58,694 --> 00:04:00,674
+O que a gente pegou no GitHub.
+
+90
+00:04:01,374 --> 00:04:02,774
+Ah, tá. Com isso, o entendimento
+
+91
+00:04:02,774 --> 00:04:04,634
+que está por dentro do cloud terminal por fora
+
+92
+00:04:04,634 --> 00:04:05,834
+pode estar meio confuso.
+
+93
+00:04:07,554 --> 00:04:08,734
+O entendimento que está
+
+94
+00:04:08,734 --> 00:04:10,594
+dentro do cloud e terminal
+
+95
+00:04:10,594 --> 00:04:12,834
+por fora?
+
+96
+00:04:13,694 --> 00:04:14,694
+Riaxão, você quer
+
+97
+00:04:14,694 --> 00:04:16,754
+explicar? Só porque eu
+
+98
+00:04:16,754 --> 00:04:18,194
+não consegui entender bem.
+
+99
+00:04:18,734 --> 00:04:19,514
+Tá, beleza.
+
+100
+00:04:20,454 --> 00:04:21,274
+Vamos lá.
+
+101
+00:04:22,114 --> 00:04:24,594
+De novo, pessoal, eu falando isso
+
+102
+00:04:24,594 --> 00:04:25,874
+como quem nunca
+
+103
+00:04:25,874 --> 00:04:28,674
+escreveu uma linha de código na vida.
+
+104
+00:04:31,474 --> 00:04:32,734
+Acho que todo mundo aqui
+
+105
+00:04:32,734 --> 00:04:34,514
+fez o que, Lucas?
+
+106
+00:04:34,514 --> 00:04:35,554
+A gente entrou no GitHub,
+
+107
+00:04:36,294 --> 00:04:37,674
+fez a cópia do template,
+
+108
+00:04:37,674 --> 00:04:41,834
+jogou para dentro do nosso VS Code
+
+109
+00:04:41,834 --> 00:04:44,134
+e assim está trabalhando ali dentro,
+
+110
+00:04:44,334 --> 00:04:45,854
+dentro de um projeto específico,
+
+111
+00:04:45,934 --> 00:04:46,914
+que é o nosso primeiro projeto.
+
+112
+00:04:47,374 --> 00:04:47,854
+Certo.
+
+113
+00:04:48,294 --> 00:04:48,734
+Certo.
+
+114
+00:04:51,274 --> 00:04:55,414
+Por algumas vezes, o próprio Claudio falou para mim,
+
+115
+00:04:55,594 --> 00:04:57,374
+cara, escreve isso dentro do terminal,
+
+116
+00:04:57,614 --> 00:04:59,014
+aqui não é para a gente conversar.
+
+117
+00:04:59,254 --> 00:05:00,854
+Tá, beleza, show de bola, vamos lá.
+
+118
+00:05:01,674 --> 00:05:04,194
+Então, assim, todas essas pastas,
+
+119
+00:05:04,194 --> 00:05:06,994
+essas skills que você está mostrando,
+
+120
+00:05:06,994 --> 00:05:07,634
+que
+
+121
+00:05:08,000 --> 00:05:14,000
+em tese, estão dentro do template que a gente copiou do GitHub,
+
+122
+00:05:14,300 --> 00:05:17,560
+porém esse é o seu, a gente copiou um virgem.
+
+123
+00:05:18,340 --> 00:05:23,680
+O que vocês copiaram vai ter um agente aqui, mas não vai ter skill.
+
+124
+00:05:24,420 --> 00:05:25,080
+Tá, tudo bem.
+
+125
+00:05:25,600 --> 00:05:30,340
+A partir disso, acho que até a minha dúvida lá do começo,
+
+126
+00:05:30,340 --> 00:05:32,040
+a dúvida da Vicky aqui é o quê?
+
+127
+00:05:33,760 --> 00:05:36,020
+Dentro do que você está mostrando aqui para a gente,
+
+128
+00:05:36,020 --> 00:05:38,020
+vamos levar em conta que isso é um ecossistema.
+
+129
+00:05:38,760 --> 00:05:41,220
+Esse ecossistema tem as skills dele,
+
+130
+00:05:41,700 --> 00:05:46,380
+e todos os projetos que são desenvolvidos por esse ecossistema,
+
+131
+00:05:46,980 --> 00:05:48,720
+eles estão à parte disso,
+
+132
+00:05:48,920 --> 00:05:52,400
+porém eles conseguem acessar isso a qualquer momento.
+
+133
+00:05:53,300 --> 00:05:58,840
+Então, eu vou importar as skills que eu tenho
+
+134
+00:05:58,840 --> 00:06:01,840
+para dentro do projeto, do template,
+
+135
+00:06:01,840 --> 00:06:07,420
+e você vai conseguir atualizar o template dentro do GitHub e ele vai ter tudo.
+
+136
+00:06:08,620 --> 00:06:08,920
+Entende?
+
+137
+00:06:09,580 --> 00:06:11,860
+Mas hoje não tem nada, né?
+
+138
+00:06:11,920 --> 00:06:15,640
+Quer dizer, hoje você dentro do seu repositório template,
+
+139
+00:06:16,260 --> 00:06:18,620
+ele não tinha pré-configurado nenhuma skill.
+
+140
+00:06:19,560 --> 00:06:19,980
+Isso.
+
+141
+00:06:20,660 --> 00:06:23,180
+E eu estou trabalhando apenas em cima de um projeto.
+
+142
+00:06:23,600 --> 00:06:28,880
+Se eu quiser, por exemplo, vou desenvolver algumas skills específicas,
+
+143
+00:06:28,880 --> 00:06:32,260
+vou começar a anotar as minhas reuniões aqui dentro,
+
+144
+00:06:32,400 --> 00:06:34,860
+vou começar a desenvolver um notes aqui dentro
+
+145
+00:06:34,860 --> 00:06:38,800
+para conseguir ter um acesso diferente do que eu já tenho hoje,
+
+146
+00:06:38,880 --> 00:06:41,200
+usar a tecnologia de um jeito diferente do que eu tenho hoje.
+
+147
+00:06:41,700 --> 00:06:46,640
+Isso não é para ser feito dentro do template do projeto que nós estamos fazendo hoje,
+
+148
+00:06:46,720 --> 00:06:51,000
+é para ser feito como se fosse uma cópia disso e aí sim trabalhado dentro dele.
+
+149
+00:06:51,560 --> 00:06:52,460
+É, exatamente.
+
+150
+00:06:52,680 --> 00:06:55,900
+Pensa que esse projeto aqui é para você construir um aplicativo.
+
+151
+00:06:56,400 --> 00:06:56,620
+Sim.
+
+152
+00:06:56,620 --> 00:07:03,540
+Você pode usar ele e usar para isso, mas você já está construindo um aplicativo.
+
+153
+00:07:04,300 --> 00:07:07,940
+Então, é exatamente essa lógica.
+
+154
+00:07:08,180 --> 00:07:11,440
+O meu Lucas Notes não está aqui dentro do template.
+
+155
+00:07:13,440 --> 00:07:16,640
+E ele não precisa de ser uma cópia do template.
+
+156
+00:07:17,760 --> 00:07:24,360
+Mas, se você quiser, você pode copiar o template e começar as suas notas dentro dele.
+
+157
+00:07:24,360 --> 00:07:27,080
+não sei se isso
+
+158
+00:07:27,080 --> 00:07:29,200
+esclarece, mas sim
+
+159
+00:07:29,200 --> 00:07:30,980
+você teria que criar um separado
+
+160
+00:07:30,980 --> 00:07:32,860
+para outra finalidade
+
+161
+00:07:32,860 --> 00:07:34,640
+que seja reuniões
+
+162
+00:07:34,640 --> 00:07:35,500
+por exemplo
+
+163
+00:07:35,500 --> 00:07:38,080
+mas sim
+
+164
+00:07:38,080 --> 00:07:40,960
+pelo que eu percebi
+
+165
+00:07:40,960 --> 00:07:44,060
+a skill vai depender muito do que você está trabalhando
+
+166
+00:07:44,060 --> 00:07:45,260
+se precisa ou não
+
+167
+00:07:45,260 --> 00:07:46,820
+então por exemplo
+
+168
+00:07:46,820 --> 00:07:47,820
+se eu estou fazendo
+
+169
+00:07:47,820 --> 00:07:50,740
+uma coisa que não tem nada a ver com vídeo
+
+170
+00:07:50,740 --> 00:07:51,540
+nem texto
+
+171
+00:07:51,540 --> 00:07:53,620
+essas skills aí
+
+172
+00:07:53,620 --> 00:07:55,600
+talvez não sejam interessantes
+
+173
+00:07:55,600 --> 00:07:57,420
+para mim. Exato.
+
+174
+00:07:57,780 --> 00:07:59,680
+Aí eu vou lá procurar no Antropic,
+
+175
+00:07:59,860 --> 00:08:01,380
+lá no GitHub, no Playbook,
+
+176
+00:08:01,520 --> 00:08:03,320
+outra que seja mais interessante.
+
+177
+00:08:03,780 --> 00:08:05,340
+Se você for fazer, por exemplo,
+
+178
+00:08:05,800 --> 00:08:07,400
+um aplicativo só de
+
+179
+00:08:07,400 --> 00:08:09,520
+roteiro, de roteirização, que você vai
+
+180
+00:08:09,520 --> 00:08:11,580
+suponhamos, você vai fazer um aplicativo
+
+181
+00:08:11,580 --> 00:08:13,580
+que você vai colocar um link
+
+182
+00:08:13,580 --> 00:08:15,740
+e ele vai gerar sempre os playbooks
+
+183
+00:08:15,740 --> 00:08:17,640
+e aí você vai ter uma coletânea de playbooks
+
+184
+00:08:17,640 --> 00:08:18,100
+seus.
+
+185
+00:08:19,620 --> 00:08:21,520
+Isso é muito diferente de um aplicativo de dashboard.
+
+186
+00:08:21,540 --> 00:08:27,700
+Então você teria que ter uma pasta dedicada para isso e começar a construir em cima com as habilidades,
+
+187
+00:08:27,900 --> 00:08:34,200
+igual a Larissa falou, utilizando as habilidades para o projeto.
+
+188
+00:08:35,160 --> 00:08:42,940
+Como você está construindo, suponhamos, com o template, um dashboard, por exemplo,
+
+189
+00:08:43,080 --> 00:08:47,860
+ou uma aplicação agêntica, vai fazer sentido você ter skill de revisar código,
+
+190
+00:08:47,860 --> 00:08:50,120
+vai fazer ter sentido mais de código
+
+191
+00:08:50,120 --> 00:08:52,960
+TypeScript, que é esse que a gente está usando no template
+
+192
+00:08:52,960 --> 00:08:55,540
+vai ter skill para criar
+
+193
+00:08:55,540 --> 00:08:58,780
+front-end, para deixar bonito
+
+194
+00:08:58,780 --> 00:09:00,700
+entende?
+
+195
+00:09:01,020 --> 00:09:03,620
+mas não vai fazer sentido você ter uma skill de
+
+196
+00:09:03,620 --> 00:09:04,980
+YouTube
+
+197
+00:09:04,980 --> 00:09:10,120
+mas eu acho que eu ainda não respondi a sua pergunta
+
+198
+00:09:15,120 --> 00:09:17,760
+vê se essa dúvida é isso
+
+199
+00:09:17,760 --> 00:09:22,220
+O que acontece? As skills, elas não estão dentro do template que você duplicou.
+
+200
+00:09:22,820 --> 00:09:26,500
+Você simplesmente vai ter outra pasta no seu computador, que você vai ter todas as skills,
+
+201
+00:09:26,620 --> 00:09:29,920
+e podem ter skills de todo tipo, inclusive que você não vai usar no projeto.
+
+202
+00:09:30,280 --> 00:09:32,200
+Quando você estiver no seu projeto, você vai acionar.
+
+203
+00:09:32,420 --> 00:09:36,020
+Falou, quero usar esse skill que está dentro de outra pasta, de outro universo que eu criei.
+
+204
+00:09:36,360 --> 00:09:37,480
+E ele vai acionar, entendeu?
+
+205
+00:09:38,740 --> 00:09:43,020
+A skill é como se fosse um índice que você vai criar em outra pasta, que ele vai poder buscar sempre.
+
+206
+00:09:44,300 --> 00:09:46,400
+Não está dentro do template, não é do projeto.
+
+207
+00:09:46,400 --> 00:09:47,460
+Você só tem um skill.
+
+208
+00:09:47,600 --> 00:09:48,940
+Você usa no que você quiser.
+
+209
+00:09:49,060 --> 00:09:51,360
+Você só precisa marcar arroba e chamar skill.
+
+210
+00:09:56,360 --> 00:10:00,160
+Da minha parte, a dúvida foi 100% tirada.
+
+211
+00:10:01,260 --> 00:10:01,780
+Boa.
+
+212
+00:10:02,080 --> 00:10:07,360
+De qualquer forma, eu vou falar depois sobre instalar globalmente.
+
+213
+00:10:08,260 --> 00:10:12,920
+Porque tem algumas skills que você quer usar sempre, independente do projeto que você esteja.
+
+214
+00:10:12,920 --> 00:10:18,880
+E aí, independente de qual pasta você esteja, ele vai conseguir usar.
+
+215
+00:10:20,060 --> 00:10:26,620
+Mas no template não tem nada que eu copiei.
+
+216
+00:10:26,820 --> 00:10:28,240
+Então, realmente está virgem.
+
+217
+00:10:32,040 --> 00:10:32,880
+Boa.
+
+218
+00:10:34,380 --> 00:10:38,120
+Alguém tem mais dúvidas sobre isso?
+
+219
+00:10:38,520 --> 00:10:39,520
+Não ficou tão claro?
+
+220
+00:10:42,920 --> 00:10:45,680
+Acho que a Ana soube resumir bem claramente.
+
+221
+00:10:46,560 --> 00:10:47,600
+Não sei se é que não.
+
+222
+00:10:50,200 --> 00:10:50,800
+Fechou.
+
+223
+00:10:51,760 --> 00:10:53,800
+Então eu poderia...
+
+224
+00:10:53,800 --> 00:10:58,360
+Olha só, eu posso listar as skills aqui.
+
+225
+00:10:59,400 --> 00:11:00,620
+E eu tenho várias skills.
+
+226
+00:11:02,280 --> 00:11:02,840
+Olha só.
+
+227
+00:11:03,800 --> 00:11:04,940
+Tenho 16 skills.
+
+228
+00:11:06,140 --> 00:11:08,520
+E aí, vou mostrar isso claramente para vocês.
+
+229
+00:11:08,520 --> 00:11:11,240
+As skills deste projeto estão aqui.
+
+230
+00:11:11,240 --> 00:11:16,080
+E eu tenho User Skills, que são do meu usuário.
+
+231
+00:11:17,160 --> 00:11:20,560
+Então, é que eu posso usar em qualquer repositório, entendeu?
+
+232
+00:11:21,800 --> 00:11:26,240
+Então, olha só, esse aqui está na instalação do Cloud Global.
+
+233
+00:11:27,040 --> 00:11:33,400
+Eu vou poder usar dentro do Cloudflare Builder, User Skills.
+
+234
+00:11:33,880 --> 00:11:37,160
+E essas aqui eu só vou usar dentro desse projeto, que eu criei só para esse projeto.
+
+235
+00:11:37,160 --> 00:11:40,160
+da mesma forma que se eu vier para cá
+
+236
+00:11:40,160 --> 00:11:40,860
+para o template
+
+237
+00:11:40,860 --> 00:11:43,200
+que é o nosso template
+
+238
+00:11:43,200 --> 00:11:45,780
+se eu clicar em skills
+
+239
+00:11:45,780 --> 00:11:47,300
+olha só, eu só vejo
+
+240
+00:11:47,300 --> 00:11:50,080
+user skills, porque eu não criei nenhuma
+
+241
+00:11:50,080 --> 00:11:50,580
+aqui dentro
+
+242
+00:11:50,580 --> 00:11:54,080
+então você pode criar uma skill
+
+243
+00:11:54,080 --> 00:11:56,640
+para o seu usuário
+
+244
+00:11:56,640 --> 00:11:58,240
+e eu consigo usar
+
+245
+00:11:58,240 --> 00:11:59,740
+porque está para o meu usuário
+
+246
+00:11:59,740 --> 00:12:01,760
+aqui, mas o projeto não tem
+
+247
+00:12:01,760 --> 00:12:03,540
+da mesma forma que
+
+248
+00:12:03,540 --> 00:12:06,400
+essas todas eu criei
+
+249
+00:12:06,400 --> 00:12:08,920
+para o meu projeto.
+
+250
+00:12:11,320 --> 00:12:12,820
+Está mais claro agora?
+
+251
+00:12:15,500 --> 00:12:18,020
+Todas você criou ou você importou algumas?
+
+252
+00:12:18,780 --> 00:12:22,420
+Algumas eu importei, mas a desse projeto aqui, todas eu criei.
+
+253
+00:12:22,500 --> 00:12:23,260
+Ah, uau.
+
+254
+00:12:24,500 --> 00:12:26,860
+Mas você vai ver, vocês vão criar muito mais.
+
+255
+00:12:26,860 --> 00:12:30,340
+E aqui um exemplo seria simplesmente,
+
+256
+00:12:30,340 --> 00:12:41,040
+Eu gostei muito do processo que fizemos para extrair PDFs e estruturá-los com índice organizado por capítulo.
+
+257
+00:12:42,100 --> 00:12:52,080
+E eu preciso de uma skill em que da próxima vez eu simplesmente mande o caminho do arquivo PDF e eu consiga criar essa mesma estrutura, só que não para Valtorta.
+
+258
+00:12:52,080 --> 00:12:53,540
+E aí pronto
+
+259
+00:12:53,540 --> 00:12:55,620
+Já falei aqui
+
+260
+00:12:55,620 --> 00:12:59,020
+Ele já vai criar a skill
+
+261
+00:12:59,020 --> 00:13:01,400
+E eu vou poder utilizar com qualquer PDF
+
+262
+00:13:01,400 --> 00:13:03,060
+Da próxima vez
+
+263
+00:13:03,060 --> 00:13:04,580
+Porque eu sei que funcionou
+
+264
+00:13:04,580 --> 00:13:04,940
+Então
+
+265
+00:13:04,940 --> 00:13:08,380
+Eu não usei a minha skill para criar skill
+
+266
+00:13:08,380 --> 00:13:10,860
+Mas aqui ele vê como elas
+
+267
+00:13:10,860 --> 00:13:12,680
+São estruturadas e segue o padrão
+
+268
+00:13:12,680 --> 00:13:14,540
+Mas no mais é isso
+
+269
+00:13:14,540 --> 00:13:17,220
+E eu vou compartilhar com vocês
+
+270
+00:13:17,220 --> 00:13:19,180
+Algumas que com certeza vai ser de
+
+271
+00:13:19,180 --> 00:13:21,300
+Tipo
+
+272
+00:13:21,300 --> 00:13:22,240
+como é que fala?
+
+273
+00:13:22,380 --> 00:13:23,060
+o negócio público?
+
+274
+00:13:23,800 --> 00:13:24,380
+domínio público?
+
+275
+00:13:24,600 --> 00:13:24,700
+não
+
+276
+00:13:24,700 --> 00:13:27,060
+utilidade pública
+
+277
+00:13:27,060 --> 00:13:27,920
+isso
+
+278
+00:13:27,920 --> 00:13:28,960
+utilidade pública
+
+279
+00:13:28,960 --> 00:13:30,180
+e aí ele
+
+280
+00:13:30,180 --> 00:13:31,240
+ele entrou em plano
+
+281
+00:13:31,240 --> 00:13:32,360
+em modo de plano
+
+282
+00:13:32,360 --> 00:13:33,200
+aqui pra isso
+
+283
+00:13:33,200 --> 00:13:33,820
+e tudo mais
+
+284
+00:13:33,820 --> 00:13:34,740
+e ele vai criar skill
+
+285
+00:13:34,740 --> 00:13:36,640
+e piece of cake
+
+286
+00:13:36,640 --> 00:13:38,000
+é muito bom mesmo

@@ -1,0 +1,793 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Esse aqui eu vou fazer com certeza absoluta, mas me inspirou muito.
+
+00:00:05.160 --> 00:00:05.860
+Olha que legal.
+
+00:00:07.800 --> 00:00:08.600
+Deixa eu ver aqui.
+
+00:00:08.680 --> 00:00:09.200
+Deixa eu aumentar.
+
+00:00:10.440 --> 00:00:11.600
+Eu vou aumentar.
+
+00:00:13.660 --> 00:00:21.760
+Pegou 2.500 entradas do diário dele, que é Apple Notes e conversas de iMessage,
+
+00:00:21.920 --> 00:00:24.880
+que seria tipo a gente fazer o upload do nosso WhatsApp lá dentro,
+
+00:00:24.880 --> 00:00:27.300
+que é super instantâneo, entendeu?
+
+00:00:27.360 --> 00:00:28.040
+É só conectar.
+
+00:00:28.040 --> 00:00:31.620
+fez 400 artigos
+
+00:00:31.620 --> 00:00:33.160
+detalhados sobre
+
+00:00:33.160 --> 00:00:34.820
+amigos, startups
+
+00:00:34.820 --> 00:00:37.340
+áreas de pesquisa
+
+00:00:37.340 --> 00:00:39.320
+até filmes favoritos
+
+00:00:39.320 --> 00:00:41.380
+impactos nele
+
+00:00:41.380 --> 00:00:42.040
+com o link
+
+00:00:42.040 --> 00:00:44.120
+estou dando só um exemplo
+
+00:00:44.120 --> 00:00:47.200
+enfim, e olha como que legal
+
+00:00:47.200 --> 00:00:47.620
+ficou
+
+00:00:47.620 --> 00:00:50.120
+ficou bem igual a Wikipedia
+
+00:00:50.120 --> 00:00:52.140
+isso é muito simples de fazer
+
+00:00:52.140 --> 00:00:53.760
+ficou exatamente igual
+
+00:00:53.760 --> 00:00:56.020
+então, olha que legal
+
+00:00:56.020 --> 00:00:58.020
+interessante é que
+
+00:00:58.020 --> 00:01:01.040
+por exemplo, quando ele vai pegar algum artigo
+
+00:01:01.040 --> 00:01:02.560
+por exemplo
+
+00:01:02.560 --> 00:01:03.840
+esse amigo dele
+
+00:01:03.840 --> 00:01:06.180
+olha que interessante
+
+00:01:06.180 --> 00:01:08.360
+fala sobre a pessoa
+
+00:01:08.360 --> 00:01:10.640
+mas fala
+
+00:01:10.640 --> 00:01:12.600
+sobre o que é a pessoa
+
+00:01:12.600 --> 00:01:14.260
+para você
+
+00:01:14.260 --> 00:01:19.040
+isso é perigoso
+
+00:01:19.040 --> 00:01:20.800
+mas aí que tá
+
+00:01:20.800 --> 00:01:22.100
+isso aqui é pra deixar
+
+00:01:22.100 --> 00:01:24.680
+é seu, é como se fosse
+
+00:01:24.680 --> 00:01:26.200
+é local
+
+00:01:26.200 --> 00:01:34.820
+É claro que você pode colocar no AVPS e deixar acessível, mas é muito doido.
+
+00:01:35.360 --> 00:01:36.540
+Que legal!
+
+00:01:37.860 --> 00:01:43.020
+Então pega, por exemplo, um conceito que é uma cidade, mas o que é a cidade para você?
+
+00:01:45.340 --> 00:01:49.060
+Então, é muito maluco isso.
+
+00:01:49.640 --> 00:01:51.560
+Nossa, isso para autoconhecimento é uma maravilha.
+
+00:01:51.560 --> 00:01:55.760
+Não é? Eu também penso assim.
+
+00:01:56.200 --> 00:01:57.780
+E esse aqui eu fiquei impressionado.
+
+00:01:58.200 --> 00:01:58.640
+Realmente.
+
+00:01:58.860 --> 00:02:01.900
+E sabe o que é mais assustador para você construir isso aqui?
+
+00:02:02.040 --> 00:02:03.520
+É só isso aqui.
+
+00:02:03.880 --> 00:02:04.200
+Espera aí.
+
+00:02:05.720 --> 00:02:09.080
+É só uma skill que você precisa com fluxo de ingestão.
+
+00:02:10.680 --> 00:02:11.220
+Olha só.
+
+00:02:12.040 --> 00:02:12.300
+Uma.
+
+00:02:12.560 --> 00:02:14.560
+Tem dois arquivos aqui.
+
+00:02:15.780 --> 00:02:16.640
+A skill.
+
+00:02:20.640 --> 00:02:22.680
+E só.
+
+00:02:22.680 --> 00:02:25.300
+Só tem outro arquivo aqui embaixo que eu vi.
+
+00:02:26.200 --> 00:02:30.040
+que é o de gerar a Wikipedia,
+
+00:02:31.160 --> 00:02:34.360
+que seria simplesmente fazer a interface da Wikipedia
+
+00:02:34.360 --> 00:02:37.500
+a partir da estrutura.
+
+00:02:38.500 --> 00:02:42.640
+E o que é legal é que isso pode estar no Obsidian,
+
+00:02:42.760 --> 00:02:43.500
+como a gente falou,
+
+00:02:45.320 --> 00:02:46.720
+mas você pode usar no Cloud Code.
+
+00:02:46.720 --> 00:02:48.900
+Então, por exemplo, aqui ele já dá um exemplo.
+
+00:02:49.700 --> 00:02:53.360
+Ele vai usar a skill dele, que é WikiQuery,
+
+00:02:53.560 --> 00:02:56.080
+que é uma busca na Wikipedia dele,
+
+00:02:56.200 --> 00:03:04.438
+e ele vai ler o index igual eu fiz com a ent eu vou mostrar aqui Mas d para fazer com tudo
+
+00:03:06.618 --> 00:03:07.638
+Nossa, genial.
+
+00:03:08.398 --> 00:03:08.958
+É genial.
+
+00:03:09.138 --> 00:03:11.118
+Isso aqui eu acho que toda empresa precisa ter.
+
+00:03:11.698 --> 00:03:18.338
+O que o Gregory estava construindo da estrutura de construir lançamento,
+
+00:03:18.858 --> 00:03:22.218
+precisa de ter, vai ter, com certeza absoluta.
+
+00:03:22.218 --> 00:03:41.438
+E não sei se o Paulo já fez isso e vai nos assustar aqui com o que construiu, mas eu vejo que realmente o futuro está muito relacionado com o que a gente chama de Markdown,
+
+00:03:41.438 --> 00:03:44.158
+que é um arquivo de texto
+
+00:03:44.158 --> 00:03:46.458
+estruturado, pesquisável
+
+00:03:46.458 --> 00:03:48.698
+que um cloud code vai conseguir
+
+00:03:48.698 --> 00:03:50.578
+fazer buscas muito eficientes
+
+00:03:50.578 --> 00:03:52.578
+até muito mais do que
+
+00:03:52.578 --> 00:03:54.238
+sistemas que antes a gente tinha que
+
+00:03:54.238 --> 00:03:56.558
+nossa, vocês não imaginam a dificuldade que é
+
+00:03:56.558 --> 00:03:58.558
+para construir um sistema de reg
+
+00:03:58.558 --> 00:04:00.718
+que você tem que ter um banco
+
+00:04:00.718 --> 00:04:02.558
+de dados vetorial, você tem que pegar
+
+00:04:02.558 --> 00:04:04.578
+um documento, quebrar ele em partes menores
+
+00:04:04.578 --> 00:04:06.578
+criar suas tags, fazer ingestão
+
+00:04:06.578 --> 00:04:09.018
+colocar ele num conhecimento
+
+00:04:09.018 --> 00:04:10.678
+e tal, esse aqui é muito mais
+
+00:04:10.678 --> 00:04:12.538
+simples e está se mostrando
+
+00:04:12.538 --> 00:04:13.638
+ser muito mais efetivo.
+
+00:04:14.938 --> 00:04:16.618
+Desde o começo
+
+00:04:16.618 --> 00:04:17.158
+desse ano.
+
+00:04:17.938 --> 00:04:19.658
+E eu vou falar para vocês que
+
+00:04:19.658 --> 00:04:22.198
+minha experiência desde o ano passado
+
+00:04:22.198 --> 00:04:23.638
+com isso aqui...
+
+00:04:28.438 --> 00:04:29.798
+Você é Lucas Pizia?
+
+00:04:31.838 --> 00:04:34.098
+Eu nem cheguei a ver como era antes, então tá bom.
+
+00:04:34.938 --> 00:04:36.178
+Você pôs um modelo
+
+00:04:36.178 --> 00:04:37.638
+para instalar
+
+00:04:38.338 --> 00:04:39.198
+no outro dia
+
+00:04:39.198 --> 00:04:42.718
+a gente fez aqui e acabou o negócio
+
+00:04:42.718 --> 00:04:44.678
+mas eu botei ele no grupo
+
+00:04:44.678 --> 00:04:46.238
+da minha família, ele fez a zona
+
+00:04:46.238 --> 00:04:48.398
+eu falei que ia tirar ele e ele pediu a ajuda dos outros
+
+00:04:48.398 --> 00:04:49.658
+ele é foda esse cara
+
+00:04:49.658 --> 00:04:53.758
+e hoje você está aí, Daniel
+
+00:04:53.758 --> 00:04:56.878
+é isso que eu ia perguntar, tem pessoas que eu não conheço
+
+00:04:56.878 --> 00:04:58.398
+hoje eu estou aqui
+
+00:04:58.398 --> 00:05:00.278
+na área, na outra vez eu não consegui
+
+00:05:00.278 --> 00:05:01.978
+participar, mas hoje estou aqui
+
+00:05:01.978 --> 00:05:03.638
+à disposição
+
+00:05:03.638 --> 00:05:05.578
+não vou poder ficar muito tempo porque
+
+00:05:05.578 --> 00:05:08.298
+18 horas eu tenho duas reuniões com o cliente
+
+00:05:08.298 --> 00:05:09.978
+17, 17, 45, 18
+
+00:05:09.978 --> 00:05:12.078
+mas até lá tô aqui
+
+00:05:12.078 --> 00:05:13.438
+depois eu vou ver a gravação
+
+00:05:13.438 --> 00:05:16.258
+eu fiquei curioso pra saber o que é que o Xará fazia
+
+00:05:16.258 --> 00:05:17.418
+que ele não faz agora
+
+00:05:17.418 --> 00:05:20.118
+porque antes o Xará
+
+00:05:20.118 --> 00:05:22.198
+ele era um cérebro muito mais inteligente
+
+00:05:22.198 --> 00:05:23.578
+o Lucas tá aí pra explicar
+
+00:05:23.578 --> 00:05:25.238
+quando eu tô falando que o Daniel tá aqui
+
+00:05:25.238 --> 00:05:27.858
+o pessoal tem que introduzir o Daniel pro pessoal
+
+00:05:27.858 --> 00:05:29.898
+eu só peguei a versão
+
+00:05:29.898 --> 00:05:31.018
+do Xará
+
+00:05:31.018 --> 00:05:33.418
+pós-owngrade
+
+00:05:33.418 --> 00:05:36.198
+nossa, ele ficou uma porteira
+
+00:05:36.198 --> 00:05:38.038
+é porque eu uso ele, o Lucas ele fez
+
+00:05:38.038 --> 00:05:41.418
+pra mim, eu uso ele como meu assistente também, que ele disponibilizou,
+
+00:05:41.418 --> 00:05:44.278
+porque se eu quiser acabar com a agenda do Lucas, eu consigo.
+
+00:05:44.278 --> 00:05:45.538
+Cara de pau.
+
+00:05:45.538 --> 00:05:47.418
+Cara de pau, que vergonha na cara.
+
+00:05:47.418 --> 00:05:49.918
+Eu uso os tokens dele de graça.
+
+00:05:49.918 --> 00:05:52.418
+Só que ele ficou burro, entendeu, né amor?
+
+00:05:52.418 --> 00:05:54.918
+Não, ele ficou burro, ele tá sem sal.
+
+00:05:54.918 --> 00:06:07.696
+porque o motor do Xar era o Opus 4 pra todos E a o que aconteceu foi que a Antropic ela baixou completamente a capacidade de eu ter
+
+00:06:07.696 --> 00:06:09.416
+uma assinatura e utilizar
+
+00:06:09.416 --> 00:06:11.376
+dos créditos da assinatura para usar em
+
+00:06:11.376 --> 00:06:13.556
+aplicativos terceiros. Era o Open Cloud
+
+00:06:13.556 --> 00:06:15.916
+que você usava. É, é o Open Cloud
+
+00:06:15.916 --> 00:06:17.836
+exatamente. Aí você teria
+
+00:06:17.836 --> 00:06:19.456
+que pagar os tokens
+
+00:06:19.456 --> 00:06:21.896
+a mais, né? Exato. E para eu
+
+00:06:21.896 --> 00:06:23.956
+ter isso, eu ia gastar por volta
+
+00:06:23.956 --> 00:06:25.696
+de 50 dólares por dia.
+
+00:06:26.276 --> 00:06:27.016
+É loucura.
+
+00:06:27.016 --> 00:06:28.896
+Então é muito salgado.
+
+00:06:29.076 --> 00:06:30.376
+E aí o que eu estou fazendo?
+
+00:06:30.476 --> 00:06:33.316
+Estou utilizando outros modelos, testando outros modelos,
+
+00:06:33.436 --> 00:06:35.296
+esperando o feedback de vocês.
+
+00:06:36.016 --> 00:06:43.096
+E neste momento eu estou usando o GPT 5.4 com o Thinking Max.
+
+00:06:43.216 --> 00:06:47.216
+Está alto ainda, mas fica bem mais barato mesmo.
+
+00:06:47.396 --> 00:06:49.836
+Mas ele é meio sem sal, sabe?
+
+00:06:49.836 --> 00:06:54.696
+Acho que a OpenAI realmente perde no sal.
+
+00:06:54.696 --> 00:06:57.916
+Mas é isso, acho que foi até o Gregory
+
+00:06:57.916 --> 00:06:58.936
+que trouxe isso, né?
+
+00:06:59.596 --> 00:07:02.176
+Que provavelmente a Anthropic
+
+00:07:02.176 --> 00:07:04.156
+está desenvolvendo alguma coisa semelhante
+
+00:07:04.156 --> 00:07:05.856
+ao OpenClaw para usar
+
+00:07:05.856 --> 00:07:06.836
+internamente, né, cara?
+
+00:07:07.016 --> 00:07:08.276
+Com certeza, com certeza.
+
+00:07:08.896 --> 00:07:11.796
+Eles não iam fazer isso à toa, tá ligado?
+
+00:07:12.296 --> 00:07:14.036
+Com certeza, desde o começo, tá?
+
+00:07:14.256 --> 00:07:15.896
+É porque o OpenClaw eu uso desde
+
+00:07:15.896 --> 00:07:18.156
+quando lançou mesmo, desde o momento
+
+00:07:18.156 --> 00:07:19.516
+que lançou, chamava CloudBot.
+
+00:07:20.736 --> 00:07:22.176
+E no momento que lançou
+
+00:07:22.176 --> 00:07:24.276
+a Anthropic entrou com processos
+
+00:07:24.276 --> 00:07:26.236
+legais e com um time gigantesco
+
+00:07:26.236 --> 00:07:28.336
+de advogado, né? Contra
+
+00:07:28.336 --> 00:07:30.096
+o criador do projeto
+
+00:07:30.096 --> 00:07:32.196
+que é open source, que é gratuito,
+
+00:07:32.296 --> 00:07:33.856
+né? Vamos dizer assim, que chamava CloudBot,
+
+00:07:34.216 --> 00:07:36.556
+pra mudar o nome, assim. Foi uma pressão absurda.
+
+00:07:37.556 --> 00:07:38.316
+Eles não quiseram
+
+00:07:38.316 --> 00:07:40.176
+surfar o movimento, não fizeram
+
+00:07:40.176 --> 00:07:42.276
+questão nenhuma do cara, que é o
+
+00:07:42.276 --> 00:07:44.096
+criador. E aí
+
+00:07:44.096 --> 00:07:45.916
+que gerou, assim, e ficou
+
+00:07:45.916 --> 00:07:48.216
+entendendo o que estava acontecendo,
+
+00:07:48.396 --> 00:07:50.076
+porque foi o maior projeto
+
+00:07:50.076 --> 00:07:52.016
+da história, o OpenClaw.
+
+00:07:52.776 --> 00:07:54.116
+Só pra vocês terem noção,
+
+00:07:54.276 --> 00:07:56.596
+o projeto que mais cresceu em toda a história,
+
+00:07:56.776 --> 00:08:01.256
+passou o React do Facebook em três meses, coisa de dez anos.
+
+00:08:02.596 --> 00:08:06.016
+E aí a OpenAI comprou o projeto.
+
+00:08:08.156 --> 00:08:12.796
+O Peter, que é o programador, ele praticamente foi comprado pela OpenAI.
+
+00:08:14.636 --> 00:08:18.596
+E a Antropic falou assim, não quero nem saber.
+
+00:08:20.156 --> 00:08:22.016
+E aí agora está dando um erro, né?
+
+00:08:22.016 --> 00:08:24.656
+Porque já dava erro com a assinatura,
+
+00:08:24.776 --> 00:08:26.676
+porque o que a gente paga hoje, gente,
+
+00:08:26.756 --> 00:08:29.176
+de 200 dólares, 100 dólares, vale muito a pena.
+
+00:08:30.756 --> 00:08:34.016
+Eles praticamente perdem dinheiro se a gente realmente usar muito.
+
+00:08:34.916 --> 00:08:37.576
+E aí o que está acontecendo é que todo mundo estava fazendo isso.
+
+00:08:37.736 --> 00:08:40.736
+Então foi um choque no mercado semana passada.
+
+00:08:41.876 --> 00:08:47.536
+Com o corte aí, eu acho que vai ficar cada vez mais seletivo, né?
+
+00:08:47.536 --> 00:08:48.916
+O que eles deixam ou não.
+
+00:08:48.916 --> 00:08:50.976
+Então, cara, muito bom.
+
+00:08:51.116 --> 00:08:52.116
+Seja muito bem-vindo.
+
+00:08:52.796 --> 00:08:54.636
+E acho que aqui tem de tudo, né?
+
+00:08:54.776 --> 00:08:56.616
+Tem o Filipão Abriuá.
+
+00:08:58.076 --> 00:09:09.194
+Bem Daniel Prazer Prazer meu amigo Espero aprender muito com voc a Eu at comentei no grupo pra voc terem um pouco de paci comigo mas pelo menos voc v precisar me explicar a coisa uma vez
+
+00:09:09.194 --> 00:09:11.374
+aí depois eu não pergunto de novo
+
+00:09:11.374 --> 00:09:12.894
+o que eu acho interessante
+
+00:09:12.894 --> 00:09:14.874
+da sua parte que me ensinou até sobre
+
+00:09:14.874 --> 00:09:16.594
+builders é que quem compra
+
+00:09:16.594 --> 00:09:18.214
+não dá pra entrar direto na live
+
+00:09:18.214 --> 00:09:20.714
+você passou por uma formação
+
+00:09:20.714 --> 00:09:21.254
+que você viu
+
+00:09:21.254 --> 00:09:24.334
+quem nunca programou
+
+00:09:24.334 --> 00:09:27.894
+viu do cloud code
+
+00:09:27.894 --> 00:09:32.694
+e já se aventurou, a gente teve também uma conversa
+
+00:09:32.694 --> 00:09:36.734
+e aí eu acho que você vai conseguir aproveitar bem mais a aula ao vivo
+
+00:09:36.734 --> 00:09:39.734
+e eu acho que isso deveria ser um requisito para todos os alunos.
+
+00:09:39.894 --> 00:09:43.514
+Quer dizer, uma pessoa entrar não dá para chegar direto na aula ao vivo.
+
+00:09:44.974 --> 00:09:49.114
+E eu acho que você fez um caminho que foi padrão ouro para mim.
+
+00:09:49.114 --> 00:09:51.334
+Então você me disse ficar perdido também.
+
+00:09:52.074 --> 00:09:52.314
+Fechou?
+
+00:09:52.914 --> 00:09:53.894
+Mas fechou, turma.
+
+00:09:53.894 --> 00:09:59.934
+Então, primeira coisa, só para a gente reforçar o ecossistema de contribuição
+
+00:09:59.934 --> 00:10:02.314
+O Gregory já mandou o ZAI
+
+00:10:02.314 --> 00:10:04.854
+E agora o que acabei de me lembrar aqui, Greg
+
+00:10:04.854 --> 00:10:08.474
+Que é do GLM, que é o modelo chinesão
+
+00:10:08.474 --> 00:10:14.314
+O 5, ele estava batendo de frente com o Minimax e com o Kimi
+
+00:10:14.314 --> 00:10:17.314
+Confesso para vocês que eu usei pouquíssimo
+
+00:10:17.314 --> 00:10:19.454
+Usei pelo Open Router mesmo
+
+00:10:19.454 --> 00:10:22.154
+Pode ser que realmente valha a pena
+
+00:10:22.154 --> 00:10:24.674
+aguardam ansiosamente esse feedback
+
+00:10:24.674 --> 00:10:27.214
+e eu estou usando
+
+00:10:27.214 --> 00:10:28.674
+hoje só para vocês saberem
+
+00:10:28.674 --> 00:10:30.974
+e todos
+
+00:10:30.974 --> 00:10:33.214
+deveriam ter também o Codex
+
+00:10:33.214 --> 00:10:35.314
+para quem tem a assinatura
+
+00:10:35.314 --> 00:10:36.894
+da OpenAI
+
+00:10:36.894 --> 00:10:39.334
+de 20 dólares do chat GPT
+
+00:10:39.334 --> 00:10:40.774
+vocês tem
+
+00:10:40.774 --> 00:10:42.634
+a mesma capacidade
+
+00:10:42.634 --> 00:10:44.874
+de fazer o que vocês fazem com o Cloud
+
+00:10:44.874 --> 00:10:47.354
+eles tem o CLI
+
+00:10:47.354 --> 00:10:48.874
+que é o Codex
+
+00:10:48.874 --> 00:10:50.354
+que é igual ao Cloud Code
+
+00:10:50.354 --> 00:10:54.474
+e você vai conseguir fazer a autenticação pela sua conta da OpenAI.
+
+00:10:55.374 --> 00:10:58.614
+Então, sempre que o Cloud der problema, ficar erro 500,
+
+00:10:58.814 --> 00:11:01.334
+você não conseguir, porque volta e meia isso acontece,
+
+00:11:01.894 --> 00:11:03.774
+vocês podem e devem ter o codex,
+
+00:11:03.874 --> 00:11:07.354
+é simplesmente instalar o codex e logar com a sua conta,
+
+00:11:07.434 --> 00:11:10.434
+que já vai funcionar perfeitamente igual ao Cloud Code.
+
+00:11:11.894 --> 00:11:16.694
+E para o OpenCloud, eu estou usando justamente a mesma estrutura
+
+00:11:16.694 --> 00:11:20.294
+que eu usava com a Anthropic,
+
+00:11:20.454 --> 00:11:22.034
+agora eu estou usando com a OpenAI.
+
+00:11:22.634 --> 00:11:24.054
+Eles não têm nenhuma restrição,
+
+00:11:24.174 --> 00:11:27.074
+até porque OpenClaw é deles.
+
+00:11:28.514 --> 00:11:29.634
+De deles, entre aspas.
+
+00:11:29.794 --> 00:11:31.274
+Mas eles compraram.
+
+00:11:31.894 --> 00:11:35.074
+Ah, então você consegue rodar OpenClaw
+
+00:11:35.074 --> 00:11:37.134
+com os modelos, tipo os tokens
+
+00:11:37.134 --> 00:11:39.254
+da sua assinatura do chat GPT, é isso?
+
+00:11:39.574 --> 00:11:39.914
+Isso.
+
+00:11:40.354 --> 00:11:41.334
+Ah, ótimo. Beleza.
+
+00:11:41.514 --> 00:11:42.034
+Positivo.
+
+00:11:42.754 --> 00:11:43.794
+E isso é bem interessante,
+
+00:11:43.794 --> 00:11:46.994
+porque vale a pena, né?
+
+00:11:48.654 --> 00:11:51.854
+Valeria a pena de qualquer jeito, é o melhor assistente que eu já vi
+
+00:11:51.854 --> 00:11:55.494
+e vocês vão ver que nas próximas semanas a gente vai falar sobre o Hermes também
+
+00:11:55.494 --> 00:11:57.694
+que é um que eu já estou testando já tem um tempo
+
+00:11:57.694 --> 00:12:03.514
+não o Hermes do Gregory, mas o Hermes que é um projeto de a gente que já tem aí
+
+00:12:03.514 --> 00:12:04.794
+vai fazer seus...

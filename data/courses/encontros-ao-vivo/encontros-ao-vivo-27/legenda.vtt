@@ -1,0 +1,1771 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.300
+A Anthropic teve uma repercussão tão negativa com o vazamento dessa informação dos usuários pró,
+
+00:00:09.300 --> 00:00:12.800
+que ela falou que era um teste para 2% dos usuários, primeiro,
+
+00:00:13.720 --> 00:00:19.100
+depois reverteu e, enfim, isso não vai acontecer.
+
+00:00:19.100 --> 00:00:23.200
+Eu não entendi se foi algo proposital.
+
+00:00:24.020 --> 00:00:29.040
+Tem uma justificativa por trás que eu vou explicar aqui, mas só para vocês ficarem tranquilos.
+
+00:00:30.000 --> 00:00:33.820
+Mano, como todo eu troquei de dispositivo, você falou que eles voltaram atrás?
+
+00:00:34.400 --> 00:00:34.700
+Sim.
+
+00:00:37.040 --> 00:00:37.520
+Exatamente.
+
+00:00:38.740 --> 00:00:39.660
+Correi com até tempo.
+
+00:00:40.460 --> 00:00:41.680
+É um negócio, gente.
+
+00:00:43.520 --> 00:00:45.240
+É uma conta que não fecha.
+
+00:00:45.320 --> 00:00:47.280
+Eu vou mostrar para vocês, mas...
+
+00:00:47.280 --> 00:00:49.780
+Pode falar, Filipe, quando você ia falar.
+
+00:00:51.320 --> 00:00:52.740
+Não era só para ver se a gente é de certo,
+
+00:00:52.740 --> 00:00:56.740
+porque aquela ideia de somente utilizar o Cloud com o Pro,
+
+00:00:57.380 --> 00:00:59.800
+que antes a gente podia utilizar, não ia poder,
+
+00:00:59.800 --> 00:01:02.260
+mas continuar utilizando, tem que mudar para o próximo plano.
+
+00:01:02.900 --> 00:01:03.480
+É isso aí.
+
+00:01:04.040 --> 00:01:05.500
+Os novos usuários, no caso.
+
+00:01:06.240 --> 00:01:06.760
+Sim.
+
+00:01:07.440 --> 00:01:08.640
+Tipo, o que acontece?
+
+00:01:09.060 --> 00:01:10.000
+E agora vocês vão entender.
+
+00:01:11.280 --> 00:01:18.220
+Hoje, a gente tem um grande problema de...
+
+00:01:18.220 --> 00:01:21.800
+Vou tentar fazer um exemplo aqui, mas...
+
+00:01:23.060 --> 00:01:25.800
+Se a gente fosse pegar um gráfico...
+
+00:01:25.800 --> 00:01:35.220
+E isso aqui é muito doido, porque vocês vão ver que isso vai impactar tudo na vida de inteligência artificial.
+
+00:01:35.680 --> 00:01:38.860
+A gente tem duas vertentes.
+
+00:01:39.000 --> 00:01:41.940
+Vou colocar aqui demanda, por exemplo.
+
+00:01:43.540 --> 00:01:49.620
+E vou colocar aqui, seria poder de computação.
+
+00:01:49.820 --> 00:01:52.600
+Vou colocar a palavra em inglês certa, que é compute.
+
+00:01:52.600 --> 00:02:01.520
+seria a capacidade de computação, quanto mais capacidade em gigawatts
+
+00:02:01.520 --> 00:02:06.560
+que a pessoa tem para funcionar a empresa.
+
+00:02:08.160 --> 00:02:15.960
+Idealmente, a gente teria aqui, vou colocar aqui,
+
+00:02:15.960 --> 00:02:18.400
+um ponto ótimo
+
+00:02:18.400 --> 00:02:19.820
+em que a gente teria
+
+00:02:19.820 --> 00:02:22.320
+uma demanda
+
+00:02:22.320 --> 00:02:24.080
+ok e a gente vai conseguir
+
+00:02:24.080 --> 00:02:25.700
+suprimir a demanda
+
+00:02:25.700 --> 00:02:28.460
+suprir, desculpa, a demanda
+
+00:02:28.460 --> 00:02:30.260
+aqui, nesse ponto
+
+00:02:30.260 --> 00:02:33.740
+só que qual que é o problema
+
+00:02:33.740 --> 00:02:36.540
+porque pensa assim, é a mesma coisa de ter um computador
+
+00:02:36.540 --> 00:02:37.940
+muito forte
+
+00:02:37.940 --> 00:02:39.120
+para uma pessoa que
+
+00:02:39.120 --> 00:02:41.700
+não usa o computador
+
+00:02:41.700 --> 00:02:43.280
+vai ficar por aqui
+
+00:02:43.280 --> 00:02:46.260
+E se a pessoa tiver um computador muito fraquinho,
+
+00:02:46.540 --> 00:02:48.840
+e se for um cientista de machine learning,
+
+00:02:48.980 --> 00:02:50.860
+que precisa de muita coisa,
+
+00:02:51.800 --> 00:02:54.580
+ou que joga muitos jogos desses jogos pesados,
+
+00:02:54.720 --> 00:02:59.420
+enfim, ela vai ficar ao contrário, não é aqui.
+
+00:03:01.280 --> 00:03:03.520
+Não sei se estou me fazendo entender,
+
+00:03:03.700 --> 00:03:09.000
+mas o ponto é que a gente tem quatro grandes exemplos.
+
+00:03:09.000 --> 00:03:11.480
+Aqui é... deixa eu usar outra cor.
+
+00:03:11.480 --> 00:03:14.560
+tem quatro grandes exemplos
+
+00:03:14.560 --> 00:03:15.740
+a gente tem aqui
+
+00:03:15.740 --> 00:03:19.200
+a XAI
+
+00:03:19.200 --> 00:03:23.480
+aqui para vocês terem noção
+
+00:03:23.480 --> 00:03:24.260
+eles tem
+
+00:03:24.260 --> 00:03:26.420
+muita computação
+
+00:03:26.420 --> 00:03:29.000
+eles construíram um dos maiores
+
+00:03:29.000 --> 00:03:30.500
+data centers do mundo
+
+00:03:30.500 --> 00:03:31.800
+em 18 meses
+
+00:03:31.800 --> 00:03:35.340
+e em computação eles vão ser muito grandes
+
+00:03:35.340 --> 00:03:37.120
+só que ninguém usa
+
+00:03:37.120 --> 00:03:38.340
+o modelo do GROC
+
+00:03:38.340 --> 00:03:40.080
+vocês usam?
+
+00:03:40.080 --> 00:03:40.580
+não sei
+
+00:03:40.580 --> 00:03:43.800
+já usei, assim, pontualmente
+
+00:03:43.800 --> 00:03:44.960
+exato
+
+00:03:44.960 --> 00:03:47.620
+mas na indústria não é
+
+00:03:47.620 --> 00:03:49.280
+usado
+
+00:03:49.280 --> 00:03:52.120
+já foi um pouco mais
+
+00:03:52.120 --> 00:03:53.100
+mas não é
+
+00:03:53.100 --> 00:03:54.920
+aí depois a gente tem
+
+00:03:54.920 --> 00:03:57.320
+o que aqui que vocês imaginam que está aqui
+
+00:03:57.320 --> 00:04:01.840
+chat APT?
+
+00:04:02.840 --> 00:04:05.520
+é quase
+
+00:04:05.520 --> 00:04:10.980
+a Google
+
+00:04:10.980 --> 00:04:12.600
+exato
+
+00:04:12.600 --> 00:04:15.540
+porque eles são gigantescos
+
+00:04:15.540 --> 00:04:17.900
+eles tem muita computação
+
+00:04:17.900 --> 00:04:19.680
+eles estão até
+
+00:04:19.680 --> 00:04:20.940
+alugando
+
+00:04:20.940 --> 00:04:23.760
+máquina para Antropic
+
+00:04:23.760 --> 00:04:27.620
+e estão ganhando
+
+00:04:27.620 --> 00:04:29.780
+de todos os jeitos, só que a demanda é grande
+
+00:04:29.780 --> 00:04:31.440
+do Google, só que não chega nem
+
+00:04:31.440 --> 00:04:33.380
+perto da capacidade que eles tem
+
+00:04:33.380 --> 00:04:34.740
+ok
+
+00:04:34.740 --> 00:04:40.740
+Aí a gente tem depois aqui justamente...
+
+00:04:41.400 --> 00:04:42.100
+O GPT.
+
+00:04:42.720 --> 00:04:43.740
+Exato, OpenAI.
+
+00:04:46.560 --> 00:04:50.080
+Que eles têm uma demanda muito grande.
+
+00:04:50.320 --> 00:04:51.600
+Caiu, mas é muito grande.
+
+00:04:53.300 --> 00:04:55.000
+Eles têm uma boa computação.
+
+00:04:56.540 --> 00:04:57.740
+E por último...
+
+00:04:57.740 --> 00:04:58.520
+Coitada.
+
+00:04:59.840 --> 00:05:01.920
+Aqui, bem no cantinho,
+
+00:05:01.920 --> 00:05:03.920
+nossa querida...
+
+00:05:04.740 --> 00:05:07.020
+Antropic. Oi, Vic.
+
+00:05:10.400 --> 00:05:11.700
+E aí, Vic?
+
+00:05:13.040 --> 00:05:16.340
+A gente está explicando o problema, o dilema do cloud.
+
+00:05:18.820 --> 00:05:23.180
+Então, aqui seria o óptimo, né? Ótimo.
+
+00:05:26.500 --> 00:05:29.700
+Então, isso ficou claro, assim?
+
+00:05:30.360 --> 00:05:30.760
+Ficou.
+
+00:05:31.440 --> 00:05:32.460
+É muito doido.
+
+00:05:32.460 --> 00:05:36.740
+porque hoje a gente viu claramente
+
+00:05:36.740 --> 00:05:39.340
+o cenário da inteligência artificial
+
+00:05:39.340 --> 00:05:42.980
+e isso é para ligar um alerta
+
+00:05:42.980 --> 00:05:46.960
+porque tem muita gente que está dependendo demais do cloud
+
+00:05:46.960 --> 00:05:49.560
+demais, demais, eu incluso
+
+00:05:49.560 --> 00:05:53.580
+mas tem gente que está dependendo muito mais
+
+00:05:53.580 --> 00:05:57.420
+e que não está olhando para o médio e longo prazo
+
+00:05:57.420 --> 00:05:59.360
+então
+
+00:05:59.360 --> 00:06:01.320
+o que que
+
+00:06:01.320 --> 00:06:02.500
+aconteceu
+
+00:06:02.500 --> 00:06:04.820
+XAI
+
+00:06:04.820 --> 00:06:07.580
+que é do Elon Musk
+
+00:06:07.580 --> 00:06:08.800
+eles
+
+00:06:08.800 --> 00:06:11.820
+como assim, compraram a opção
+
+00:06:11.820 --> 00:06:13.500
+de compra, é como se fosse isso
+
+00:06:13.500 --> 00:06:15.300
+como se eu falasse assim
+
+00:06:15.300 --> 00:06:17.900
+Larissa, eu vou fazer um contrato
+
+00:06:17.900 --> 00:06:20.060
+com você de parceria
+
+00:06:20.060 --> 00:06:21.880
+e que se eu
+
+00:06:21.880 --> 00:06:23.540
+não comprar você, eu vou
+
+00:06:23.540 --> 00:06:25.500
+pagar 10 bilhões, mas
+
+00:06:25.500 --> 00:06:27.760
+eu tenho direito de te comprar no futuro
+
+00:06:27.760 --> 00:06:29.180
+por 60 bilhões.
+
+00:06:30.480 --> 00:06:31.380
+É mais ou menos isso.
+
+00:06:32.660 --> 00:06:33.500
+Isso com o
+
+00:06:33.500 --> 00:06:34.660
+Cursor, que é
+
+00:06:34.660 --> 00:06:37.560
+acho que muitos de vocês já usaram,
+
+00:06:37.560 --> 00:06:39.620
+mas é tipo
+
+00:06:39.620 --> 00:06:40.480
+o VS Code
+
+00:06:40.480 --> 00:06:43.600
+com o
+
+00:06:43.600 --> 00:06:44.540
+agente de código
+
+00:06:44.540 --> 00:06:47.640
+que usa o Cloud, o GPT,
+
+00:06:48.400 --> 00:06:49.700
+mas é o agente do Cursor.
+
+00:06:50.920 --> 00:06:51.480
+Eles não têm
+
+00:06:51.480 --> 00:07:06.080
+nenhum modelo de intelig artificial Eles usam APIs de outros E a voc compra a assinatura do cursor e voc pode usar todos E muito bom s que o Cloud Code obviamente hoje n tem nem compara
+
+00:07:06.200 --> 00:07:07.520
+Por isso que ele ganhou tanta fama.
+
+00:07:10.100 --> 00:07:14.520
+Principalmente pela capacidade, mas mais ainda pelos limites.
+
+00:07:14.520 --> 00:07:19.200
+No Cloud Code você paga 100 dólares, mas você tem muito mais uso do que o cursor, por exemplo.
+
+00:07:19.200 --> 00:07:21.680
+então temos aí
+
+00:07:21.680 --> 00:07:23.900
+e aí a Antropic?
+
+00:07:24.480 --> 00:07:25.320
+olha que doideira
+
+00:07:25.320 --> 00:07:27.040
+e com o Cloud eu acho mais fácil também
+
+00:07:27.040 --> 00:07:29.440
+pode ser
+
+00:07:29.440 --> 00:07:32.100
+eu acho mais intuitivo pelo menos
+
+00:07:32.100 --> 00:07:33.960
+faz sentido
+
+00:07:33.960 --> 00:07:37.780
+eu aprendi os dois
+
+00:07:37.780 --> 00:07:40.320
+primeiro usei o cursor por muito tempo
+
+00:07:40.320 --> 00:07:42.620
+depois que o Cloud lançou eu só usei o Cloud
+
+00:07:42.620 --> 00:07:44.720
+eu achava o Cloud mais difícil
+
+00:07:44.720 --> 00:07:46.000
+quando eu comecei a usar o Cloud
+
+00:07:46.000 --> 00:07:48.380
+mas eu acho que é curva de aprendizado
+
+00:07:48.380 --> 00:07:51.120
+realmente hoje eu olhando
+
+00:07:51.120 --> 00:07:52.320
+concordo com você
+
+00:07:52.320 --> 00:07:55.400
+só que o Antropic fez
+
+00:07:55.400 --> 00:07:56.540
+há pouco tempo atrás
+
+00:07:56.540 --> 00:07:58.320
+não sei se vocês vão lembrar
+
+00:07:58.320 --> 00:08:01.020
+mas a gente estava com o Opus 4.6
+
+00:08:01.020 --> 00:08:06.960
+e aí eles lançaram
+
+00:08:06.960 --> 00:08:08.820
+o Opus 4.7
+
+00:08:08.820 --> 00:08:11.280
+e que se a gente
+
+00:08:11.280 --> 00:08:11.820
+for ver
+
+00:08:11.820 --> 00:08:14.920
+é um negócio muito doido
+
+00:08:14.920 --> 00:08:16.060
+porque isso aí
+
+00:08:16.060 --> 00:08:20.040
+me levou vários alertas.
+
+00:08:20.220 --> 00:08:20.460
+Olha aqui.
+
+00:08:20.900 --> 00:08:23.440
+Vou compartilhar a tela para vocês verem.
+
+00:08:25.380 --> 00:08:26.280
+Mas olha só.
+
+00:08:27.280 --> 00:08:28.860
+Se a gente...
+
+00:08:28.860 --> 00:08:31.440
+Card Opus 4.7.
+
+00:08:32.160 --> 00:08:33.180
+Se a gente for ver
+
+00:08:33.180 --> 00:08:34.820
+o
+
+00:08:34.820 --> 00:08:37.140
+Model Card, que é esse aqui.
+
+00:08:37.980 --> 00:08:38.960
+Deixa eu tirar.
+
+00:08:40.520 --> 00:08:41.440
+Vocês estão vendo? Não.
+
+00:08:42.000 --> 00:08:44.020
+É como se fosse a apresentação
+
+00:08:44.020 --> 00:08:46.240
+do Opus 4.7
+
+00:08:46.240 --> 00:08:49.460
+olha que doideira
+
+00:08:49.460 --> 00:08:51.080
+isso aqui eu li
+
+00:08:51.080 --> 00:08:53.120
+há pouco tempo
+
+00:08:53.120 --> 00:08:56.280
+eles mudaram a forma
+
+00:08:56.280 --> 00:08:58.280
+de contar os tokens
+
+00:08:58.280 --> 00:08:59.260
+que a gente gasta
+
+00:08:59.260 --> 00:09:03.460
+é como se eles falassem assim
+
+00:09:03.460 --> 00:09:06.220
+eu mudei a forma que eu vou
+
+00:09:06.220 --> 00:09:08.180
+cobrar o meu serviço
+
+00:09:08.180 --> 00:09:09.980
+e agora para fazer
+
+00:09:09.980 --> 00:09:11.120
+o mesmo serviço
+
+00:09:11.120 --> 00:09:14.540
+para esse novo modelo,
+
+00:09:14.860 --> 00:09:18.040
+ele pode ficar até 35% mais caro.
+
+00:09:19.160 --> 00:09:20.240
+Do nada.
+
+00:09:22.240 --> 00:09:23.120
+Do nada.
+
+00:09:23.580 --> 00:09:24.540
+E a outra coisa,
+
+00:09:24.880 --> 00:09:27.300
+eles lançaram o Opus 4.7
+
+00:09:27.300 --> 00:09:31.280
+com mais esforço de thinking,
+
+00:09:31.420 --> 00:09:32.160
+de pensamento.
+
+00:09:33.680 --> 00:09:34.940
+Isso gasta mais?
+
+00:09:36.400 --> 00:09:39.660
+Produz mais token de resposta.
+
+00:09:39.800 --> 00:09:40.320
+Exatamente.
+
+00:09:41.120 --> 00:09:42.260
+Olha que doideira.
+
+00:09:42.800 --> 00:09:46.220
+Então, assim, primeiro, eles não têm computação suficiente.
+
+00:09:48.400 --> 00:09:51.780
+A demanda explodiu, porque todo mundo descobriu o Cloud Code
+
+00:09:51.780 --> 00:09:54.300
+nos últimos meses.
+
+00:09:55.760 --> 00:09:58.100
+Acho que foi um pouquinho depois que a gente começou a Builders.
+
+00:09:58.960 --> 00:10:02.080
+Todo mundo começou a descobrir o Cloud Code,
+
+00:10:02.500 --> 00:10:03.700
+por mais que ninguém use direito.
+
+00:10:04.600 --> 00:10:05.160
+Mas começou.
+
+00:10:05.680 --> 00:10:07.940
+Também tem o negócio lá da guerra, né?
+
+00:10:08.000 --> 00:10:08.980
+Que eles não queriam.
+
+00:10:09.340 --> 00:10:10.680
+Exatamente, foi isso aí.
+
+00:10:11.120 --> 00:10:14.040
+Foi isso aí que deu o boom do cloud.
+
+00:10:14.280 --> 00:10:14.680
+Exato.
+
+00:10:15.740 --> 00:10:16.940
+E aí...
+
+00:10:17.940 --> 00:10:21.200
+Eu não sei se vocês repararam, mas todo dia a gente tinha aquele negócio,
+
+00:10:21.340 --> 00:10:23.440
+ah, o cloud está fora do ar, o cloud está fora do ar.
+
+00:10:23.860 --> 00:10:24.200
+Sim.
+
+00:10:24.720 --> 00:10:25.020
+Lembra?
+
+00:10:25.360 --> 00:10:28.440
+Olha só, se a gente for ver aqui, Antropic Status.
+
+00:10:29.760 --> 00:10:31.260
+Olha que doideira.
+
+00:10:33.580 --> 00:10:35.120
+Parece que está ótimo, né?
+
+00:10:35.460 --> 00:10:40.820
+98.8, 99.1, 99.0, certo?
+
+00:10:41.120 --> 00:10:44.480
+Mas isso é péssimo
+
+00:10:44.480 --> 00:10:46.860
+Péssimo, péssimo
+
+00:10:46.860 --> 00:10:49.620
+Isso que diz que tem pouca computação
+
+00:10:49.620 --> 00:10:53.460
+Se a gente for aqui, não tem nenhum que tem 99.9
+
+00:10:53.460 --> 00:10:55.120
+99.8
+
+00:10:55.120 --> 00:10:59.080
+Não, o maior que a gente tem aqui é 99.2
+
+00:10:59.080 --> 00:11:02.340
+Ou o Cowork 99.5
+
+00:11:02.340 --> 00:11:07.660
+Mas mesmo assim não dá para saber porque foi lançado só aqui em abril
+
+00:11:07.660 --> 00:11:10.960
+Então se a gente for pegar o Cloud Code
+
+00:11:10.960 --> 00:11:12.700
+99.2
+
+00:11:12.700 --> 00:11:15.320
+E aí vamos ver
+
+00:11:15.320 --> 00:11:16.200
+OpenAI
+
+00:11:16.200 --> 00:11:18.440
+Status
+
+00:11:18.440 --> 00:11:19.180
+Olha que doido
+
+00:11:19.180 --> 00:11:24.940
+99.99
+
+00:11:24.940 --> 00:11:28.380
+99.8
+
+00:11:28.380 --> 00:11:29.620
+99.98
+
+00:11:29.620 --> 00:11:30.920
+99.95
+
+00:11:30.920 --> 00:11:32.960
+Isso é o normal
+
+00:11:32.960 --> 00:11:35.580
+Então o que significa?
+
+00:11:36.600 --> 00:11:37.300
+Olha que loucura
+
+00:11:37.300 --> 00:11:38.560
+A gente está com o Cloud
+
+00:11:38.560 --> 00:11:43.320
+engasgando em capacidade de computação,
+
+00:11:43.580 --> 00:11:46.360
+que é o que a gente acabou de ver lá na linha.
+
+00:11:47.360 --> 00:11:51.580
+Ao mesmo tempo, eles lançam um modelo
+
+00:11:51.580 --> 00:11:54.440
+que consome muito mais,
+
+00:11:55.740 --> 00:11:58.180
+com uma tokenização que consome muito mais
+
+00:11:58.180 --> 00:12:04.880
+e ainda tira a capacidade...
+
+00:12:04.880 --> 00:12:08.100
+O meu sentimento com a Antropica é como se a gente estivesse pagando
+
+00:12:08.100 --> 00:12:09.940
+por um token não conseguisse
+
+00:12:09.940 --> 00:12:10.540
+usar
+
+00:12:10.540 --> 00:12:12.240
+todos
+
+00:12:12.240 --> 00:12:15.980
+e é realmente porque a quantidade
+
+00:12:15.980 --> 00:12:17.760
+de usuários é muito, muito grande
+
+00:12:17.760 --> 00:12:19.800
+e enfim
+
+00:12:19.800 --> 00:12:21.840
+a comunicação
+
+00:12:21.840 --> 00:12:23.720
+da Anthropik, se a gente for ver no Twitter
+
+00:12:23.720 --> 00:12:25.660
+é muito louca
+
+00:12:25.660 --> 00:12:26.620
+eles vêm primeiro
+
+00:12:26.620 --> 00:12:29.020
+vieram com uma notícia
+
+00:12:29.020 --> 00:12:31.480
+vamos aumentar o limite em duas vezes
+
+00:12:31.480 --> 00:12:33.640
+aí todo mundo ficou feliz, aí depois eles cortaram
+
+00:12:33.640 --> 00:12:35.740
+agora openclaw você não vai usar mais
+
+00:12:35.740 --> 00:12:37.120
+cortou
+
+00:12:38.100 --> 00:12:40.940
+E todo mundo ficou sem do norteado.
+
+00:12:41.440 --> 00:12:43.820
+Aí depois, mesma coisa,
+
+00:12:44.420 --> 00:12:50.240
+e cortou novamente a ideia de ir para o Pro, né?
+
+00:12:50.760 --> 00:12:54.680
+A questão do plano Pro não ser possível de utilizar com Cloud Code.
+
+00:12:54.780 --> 00:12:55.960
+Quer dizer, eu não posso nem gastar.
+
+00:12:57.460 --> 00:13:00.380
+E eu vejo isso tudo e eu fico com medo,
+
+00:13:00.560 --> 00:13:04.200
+porque a gente depende muito da Antropic em muitas coisas.
+
+00:13:04.200 --> 00:13:07.180
+E de um dia para o outro.
+
+00:13:07.180 --> 00:13:12.860
+sem avisar nada, de uma forma completamente trivial,
+
+00:13:13.240 --> 00:13:16.540
+anuncia uma mudança gigantesca, sem ser claro,
+
+00:13:16.800 --> 00:13:19.380
+sem falar como a gente está gastando os tokens.
+
+00:13:20.900 --> 00:13:24.960
+Eu amo o Cláudio, sou o maior defensor,
+
+00:13:25.900 --> 00:13:31.000
+mas o ponto é que a concorrência está chegando forte.
+
+00:13:31.000 --> 00:13:34.060
+E eu não sei se vocês viram,
+
+00:13:34.060 --> 00:13:38.520
+mas o Sam Altman, que é o CEO da OpenAI
+
+00:13:38.520 --> 00:13:42.720
+já lançou várias vezes esse comunicado
+
+00:13:42.720 --> 00:13:44.780
+de que ele está resetando os limites
+
+00:13:44.780 --> 00:13:47.840
+e toda vez que bater mais de 1 milhão
+
+00:13:47.840 --> 00:14:03.080
+a cada 1 milh de usu a mais no Codex ele vai resetar o limite Ent a OpenAI est aproveitando muito e nos Estados Unidos contando para voc
+
+00:14:03.080 --> 00:14:05.780
+o Codex está ganhando muita força.
+
+00:14:07.680 --> 00:14:13.600
+E o preço deles é previsível e é um negócio que não fica fora do ar.
+
+00:14:13.600 --> 00:14:16.720
+e apesar de tudo
+
+00:14:16.720 --> 00:14:20.500
+eles são muito estáveis
+
+00:14:20.500 --> 00:14:23.300
+então apesar de tudo
+
+00:14:23.300 --> 00:14:25.340
+o OpenClaw funciona estável
+
+00:14:25.340 --> 00:14:27.340
+com GPT
+
+00:14:27.340 --> 00:14:29.780
+apesar de tudo
+
+00:14:29.780 --> 00:14:32.300
+o Codex sempre funciona estável
+
+00:14:32.300 --> 00:14:36.120
+da mesma forma que eles tem mais abertura
+
+00:14:36.120 --> 00:14:38.120
+também do que a Antropic
+
+00:14:38.120 --> 00:14:39.540
+a Antropic é muito fechada
+
+00:14:39.540 --> 00:14:41.700
+você não tem nenhum modelo aberto da Antropic
+
+00:14:41.700 --> 00:14:43.740
+você não tem nada, nada, nada
+
+00:14:43.740 --> 00:14:45.240
+o código do cloud que
+
+00:14:45.240 --> 00:14:47.000
+apareceu aí, que foi
+
+00:14:47.000 --> 00:14:49.320
+pessoal, descobriram o cloud e tal
+
+00:14:49.320 --> 00:14:52.040
+o da OpenAI
+
+00:14:52.040 --> 00:14:53.900
+já é aberto pra todo mundo
+
+00:14:53.900 --> 00:14:55.040
+já tem, sempre foi
+
+00:14:55.040 --> 00:14:57.200
+o codex
+
+00:14:57.200 --> 00:14:59.480
+no GitHub, se a gente for no GitHub tem um aberto
+
+00:14:59.480 --> 00:15:01.500
+por que
+
+00:15:01.500 --> 00:15:03.100
+eu estou dizendo tudo isso?
+
+00:15:04.560 --> 00:15:05.080
+porque
+
+00:15:05.080 --> 00:15:07.180
+eu vejo que a barreira
+
+00:15:07.180 --> 00:15:09.000
+que eles vão enfrentar agora
+
+00:15:09.000 --> 00:15:10.500
+daqui pra frente, Anthropic
+
+00:15:10.500 --> 00:15:12.700
+vai ser grande
+
+00:15:12.700 --> 00:15:15.740
+a concorrência vai chegar com muita
+
+00:15:15.740 --> 00:15:16.220
+força
+
+00:15:16.220 --> 00:15:19.520
+e a gente deveria começar a prestar
+
+00:15:19.520 --> 00:15:20.260
+atenção
+
+00:15:20.260 --> 00:15:22.940
+no codex
+
+00:15:22.940 --> 00:15:25.020
+e quiçá
+
+00:15:25.020 --> 00:15:27.100
+obviamente, não é todo mundo aqui
+
+00:15:27.100 --> 00:15:28.140
+já usa o Gemini
+
+00:15:28.140 --> 00:15:31.500
+mas começar a prestar atenção
+
+00:15:31.500 --> 00:15:32.240
+nesse cenário
+
+00:15:32.240 --> 00:15:35.620
+começar a pensar em não depender
+
+00:15:35.620 --> 00:15:37.820
+tanto só de uma ferramenta
+
+00:15:37.820 --> 00:15:39.340
+porque principalmente
+
+00:15:39.340 --> 00:15:41.340
+Antropic, ela não
+
+00:15:41.340 --> 00:15:43.540
+tem os recursos que o
+
+00:15:43.540 --> 00:15:45.440
+Google tem, nem que o Elon Musk
+
+00:15:45.440 --> 00:15:45.780
+tem
+
+00:15:45.780 --> 00:15:51.500
+e a gente pode estar fadado
+
+00:15:51.500 --> 00:15:53.300
+a ser
+
+00:15:53.300 --> 00:15:55.300
+assustado, porque da mesma forma que
+
+00:15:55.300 --> 00:15:57.120
+o Uber
+
+00:15:57.120 --> 00:15:58.940
+funcionou no prejuízo
+
+00:15:58.940 --> 00:16:00.700
+da mesma forma que
+
+00:16:00.700 --> 00:16:03.260
+quase toda startup funciona no prejuízo
+
+00:16:03.260 --> 00:16:05.100
+porque tem capital
+
+00:16:05.100 --> 00:16:06.360
+sendo aportado
+
+00:16:06.360 --> 00:16:09.300
+a gente não sabe dia de amanhã
+
+00:16:09.300 --> 00:16:11.480
+então
+
+00:16:11.480 --> 00:16:14.380
+é a mesma coisa, quando começa o Uber
+
+00:16:14.380 --> 00:16:16.280
+tinha gente que ganhava
+
+00:16:16.280 --> 00:16:18.480
+iPhone, motorista de Uber que ganhava iPhone
+
+00:16:18.480 --> 00:16:20.480
+tinha motorista de Uber que tinha
+
+00:16:20.480 --> 00:16:22.440
+não sei se vocês
+
+00:16:22.440 --> 00:16:24.220
+lembram disso, que tinha
+
+00:16:24.220 --> 00:16:26.500
+água, bala
+
+00:16:26.500 --> 00:16:27.980
+até café
+
+00:16:27.980 --> 00:16:30.260
+e hoje em dia mal
+
+00:16:30.260 --> 00:16:32.060
+tem ar-condicionado
+
+00:16:32.060 --> 00:16:32.800
+é uma coisa
+
+00:16:32.800 --> 00:16:35.820
+é porque o Uber
+
+00:16:35.820 --> 00:16:38.280
+opera no prejuízo desde sempre
+
+00:16:38.280 --> 00:16:41.420
+e a Antropic opera no prejuízo
+
+00:16:41.420 --> 00:16:42.840
+então é
+
+00:16:42.840 --> 00:16:47.180
+não é que vou fazer terror, não
+
+00:16:47.180 --> 00:16:49.880
+mas é só para a gente ter essa consciência
+
+00:16:49.880 --> 00:16:51.360
+de contexto
+
+00:16:51.360 --> 00:16:54.140
+porque eu me ferrei
+
+00:16:54.140 --> 00:16:56.100
+desculpa falar essa palavra, mas eu me dei mal
+
+00:16:56.100 --> 00:16:58.660
+por ter muitos fluxos
+
+00:16:58.660 --> 00:17:00.620
+que dependiam da Antropic
+
+00:17:00.620 --> 00:17:02.240
+para funcionar perfeitamente
+
+00:17:02.240 --> 00:17:04.700
+e quando foram cortados
+
+00:17:04.700 --> 00:17:07.000
+eu senti muito
+
+00:17:07.000 --> 00:17:09.980
+Teve coisa que eu até larguei mão
+
+00:17:09.980 --> 00:17:14.320
+ou não tive tempo ainda de olhar com calma para reconstruir
+
+00:17:14.320 --> 00:17:16.420
+porque dependia 100% da Antropic.
+
+00:17:16.540 --> 00:17:22.240
+Não tinha nenhum teste validado com outra rota.
+
+00:17:24.240 --> 00:17:25.480
+E acontece.
+
+00:17:26.560 --> 00:17:27.140
+Me escutam?
+
+00:17:27.620 --> 00:17:27.880
+Sim.
+
+00:17:29.980 --> 00:17:32.460
+Desculpa primeiro que hoje eu não consigo ligar a câmera,
+
+00:17:33.220 --> 00:17:36.060
+mas é uma dúvida exatamente sobre o que você estava trazendo, Lucas.
+
+00:17:36.060 --> 00:17:36.600
+Por quê?
+
+00:17:37.000 --> 00:17:39.540
+Eu lembro que quando...
+
+00:17:39.540 --> 00:17:42.220
+Não sei se era no início, mas no Codex,
+
+00:17:42.600 --> 00:17:44.060
+você já tinha começado a utilizar,
+
+00:17:44.440 --> 00:17:46.200
+você me direcionou para começar a usar também,
+
+00:17:46.280 --> 00:17:49.160
+porque eu achei muito mais complexo do que o Cloud Code.
+
+00:17:49.380 --> 00:17:52.160
+Porque o Cloud Code, a gente conversa normal e ele desenvolve tudo.
+
+00:17:52.340 --> 00:17:54.600
+O Codex, a gente tinha que colocar os códigos, etc.
+
+00:17:55.680 --> 00:18:00.520
+Por que você acha que mesmo o Codex sendo mais instável,
+
+00:18:01.120 --> 00:18:04.000
+tendo as mesmas possibilidades do Cloud Code, etc.,
+
+00:18:04.000 --> 00:18:06.640
+o Cloud Code chegou
+
+00:18:06.640 --> 00:18:09.300
+mexeu no mercado desse jeito
+
+00:18:09.300 --> 00:18:10.880
+e agora
+
+00:18:10.880 --> 00:18:13.240
+as pessoas externas
+
+00:18:13.240 --> 00:18:14.900
+que não estavam olhando para isso
+
+00:18:14.900 --> 00:18:16.940
+estão começando a considerar
+
+00:18:16.940 --> 00:18:18.820
+o Codex e outras ferramentas
+
+00:18:18.820 --> 00:18:20.820
+eu levei um susto, por exemplo, quando eu entrei no Twitter
+
+00:18:20.820 --> 00:18:22.980
+essa semana e vi lá que já tem pacote
+
+00:18:22.980 --> 00:18:26.440
+para contratar o agente deles
+
+00:18:26.440 --> 00:18:28.440
+mas tipo, isso foi agora
+
+00:18:28.440 --> 00:18:29.480
+recentíssimo, né?
+
+00:18:30.500 --> 00:18:32.580
+Então, é interessante
+
+00:18:32.580 --> 00:18:33.400
+porque o mercado
+
+00:18:33.400 --> 00:18:35.660
+ele é muito
+
+00:18:35.660 --> 00:18:37.960
+fluido, por exemplo, no ano passado
+
+00:18:37.960 --> 00:18:39.440
+o Grock
+
+00:18:39.440 --> 00:18:41.360
+lançou um modelo, mas ninguém vai lembrar
+
+00:18:41.360 --> 00:18:43.740
+provavelmente de vocês
+
+00:18:43.740 --> 00:18:45.400
+ou vai saber
+
+00:18:45.400 --> 00:18:47.580
+porque foi usado
+
+00:18:47.580 --> 00:18:49.500
+muito, muito, muito, mas em questão
+
+00:18:49.500 --> 00:18:51.820
+de dois meses evaporou
+
+00:18:51.820 --> 00:18:53.700
+e eu acho
+
+00:18:53.700 --> 00:18:55.460
+que é muito questão de sazonalidade
+
+00:18:55.460 --> 00:18:57.300
+mas principalmente, tá Vicky Reza
+
+00:18:57.300 --> 00:18:59.180
+a resposta óbvia é porque o
+
+00:18:59.180 --> 00:19:00.480
+Cloud Code
+
+00:19:00.480 --> 00:19:03.300
+ele opera com os modelos
+
+00:19:03.300 --> 00:19:05.140
+da Antropic e os modelos da Antropic
+
+00:19:05.140 --> 00:19:06.720
+tem mais gosto, mais
+
+00:19:06.720 --> 00:19:09.380
+taste, eles são
+
+00:19:09.380 --> 00:19:13.020
+mais humanos, vamos dizer assim,
+
+00:19:13.080 --> 00:19:15.320
+do que os outros.
+
+00:19:15.620 --> 00:19:15.900
+E são
+
+00:19:15.900 --> 00:19:19.480
+mais acessíveis mesmo.
+
+00:19:19.680 --> 00:19:20.600
+Eu digo que
+
+00:19:20.600 --> 00:19:23.460
+é como se o cérebro, vou comparar
+
+00:19:23.460 --> 00:19:25.400
+como se cada empresa tivesse um cérebro
+
+00:19:25.400 --> 00:19:26.240
+que fosse o modelo.
+
+00:19:26.940 --> 00:19:28.300
+Na OpenAI é o GPT,
+
+00:19:28.920 --> 00:19:31.340
+na Antropic é o Cloud, tem o Sonnet
+
+00:19:31.340 --> 00:19:33.280
+e o Opus.
+
+00:19:33.300 --> 00:19:39.940
+E, evidentemente, o primeiro agente de código foi o Cloud Code.
+
+00:19:40.420 --> 00:19:44.020
+Então, na comunidade dos desenvolvedores, as pessoas já usavam.
+
+00:19:45.520 --> 00:19:53.260
+A equipe da Antropic trabalhou muito para democratizar esse acesso.
+
+00:19:53.260 --> 00:19:59.360
+o modelo da Antropic Opus
+
+00:19:59.360 --> 00:20:05.240
+é, de novo, tem mais sensibilidade do que o GPT
+
+00:20:05.240 --> 00:20:07.380
+que é um pouco mais frio, vamos dizer assim
+
+00:20:07.380 --> 00:20:10.900
+e explodiu depois do que a Larissa falou
+
+00:20:10.900 --> 00:20:14.380
+que foi a questão do departamento de guerra
+
+00:20:14.380 --> 00:20:18.980
+depois que teve a notícia do departamento de guerra
+
+00:20:18.980 --> 00:20:27.200
+da Antropic negando participar do Departamento de Guerra dos Estados Unidos
+
+00:20:27.200 --> 00:20:30.640
+e a OpenAI participando,
+
+00:20:31.420 --> 00:20:33.980
+isso foi um revés muito grande para o chat GPT
+
+00:20:33.980 --> 00:20:37.360
+e as pessoas descobriram o cloud.
+
+00:20:38.000 --> 00:20:41.820
+Então algumas pessoas muito famosas começaram a postar
+
+00:20:41.820 --> 00:20:43.900
+que estavam migrando para o cloud,
+
+00:20:44.040 --> 00:20:54.880
+que isso era uma quest de intelig E a quem usava o chat gpt teve um impacto com essa humanidade do cloud
+
+00:20:54.880 --> 00:21:02.440
+dentro do próprio aplicativo tá não tô falando cloud code não dentro do próprio aplicativo e aí
+
+00:21:02.440 --> 00:21:13.600
+depois na minha visão é que tinha o cloud também é muito bom para construir é artefatos páginas
+
+00:21:13.600 --> 00:21:14.840
+que funcionavam.
+
+00:21:15.620 --> 00:21:17.020
+Então isso deu um boom
+
+00:21:17.020 --> 00:21:20.120
+e aí os experts em AI
+
+00:21:20.120 --> 00:21:22.440
+que nasceram junto com esse boom
+
+00:21:22.440 --> 00:21:25.240
+eles começaram a falar muito de
+
+00:21:25.240 --> 00:21:28.840
+como eu faço 100 anúncios em um minuto
+
+00:21:28.840 --> 00:21:31.140
+e por trás disso era só o Cloud Code.
+
+00:21:31.560 --> 00:21:33.260
+Como eu substituo a minha equipe
+
+00:21:33.260 --> 00:21:36.820
+com um agente de IA por trás disso
+
+00:21:36.820 --> 00:21:37.700
+era o Cloud Code
+
+00:21:37.700 --> 00:21:39.140
+porque eles começaram a descobrir
+
+00:21:39.140 --> 00:21:41.020
+que era possível usar o Cloud Code
+
+00:21:41.020 --> 00:21:47.220
+de forma com o co-work, com o próprio plugin.
+
+00:21:48.740 --> 00:21:50.920
+Então, ficou mais acessível.
+
+00:21:51.060 --> 00:21:53.020
+É como se as pessoas...
+
+00:21:54.140 --> 00:21:55.580
+E veio o Open Cloud também.
+
+00:21:56.920 --> 00:22:00.560
+Então, foi um monte de coisas confluindo por um momento só,
+
+00:22:01.440 --> 00:22:04.520
+que o Open Cloud, obviamente, pelo nome vocês conseguem,
+
+00:22:04.640 --> 00:22:05.600
+Open Cloud.
+
+00:22:05.600 --> 00:22:09.580
+E todo mundo associava o Cloud Code com o Open Cloud.
+
+00:22:11.020 --> 00:22:21.360
+E no imaginar público, é como se esse evento tomou uma força e todo mundo começou a usar.
+
+00:22:22.560 --> 00:22:28.620
+E eu digo, a maioria das pessoas fala que usa o Cloud Code, mas 90% não usa igual a gente usa.
+
+00:22:29.880 --> 00:22:33.960
+Eles usam o plugin, ou às vezes o Cloud Code dentro do aplicativo, do cloud,
+
+00:22:34.720 --> 00:22:39.200
+mas ninguém entende o que está fazendo direito.
+
+00:22:39.200 --> 00:22:42.600
+porque é um assustador mesmo
+
+00:22:42.600 --> 00:22:43.720
+o que ele é capaz de fazer
+
+00:22:43.720 --> 00:22:45.460
+então
+
+00:22:45.460 --> 00:22:48.120
+o boca a boca fica forte
+
+00:22:48.120 --> 00:22:49.700
+e vai nessa
+
+00:22:49.700 --> 00:22:51.400
+coisa maluca
+
+00:22:51.400 --> 00:22:54.240
+e só pra fechar
+
+00:22:54.240 --> 00:22:55.280
+que eu estou falando demais
+
+00:22:55.280 --> 00:22:58.120
+como a gente vê
+
+00:22:58.120 --> 00:23:01.100
+cortes no open claw
+
+00:23:01.100 --> 00:23:04.520
+então a Antropic falou assim
+
+00:23:04.520 --> 00:23:05.520
+ninguém vai mais usar
+
+00:23:05.520 --> 00:23:06.740
+de um dia pro outro
+
+00:23:06.740 --> 00:23:09.560
+depois a gente vê
+
+00:23:09.560 --> 00:23:11.940
+essas coisas de contexto
+
+00:23:11.940 --> 00:23:13.740
+às vezes você faz uma pergunta
+
+00:23:13.740 --> 00:23:16.080
+e já atingiu o seu limite de contexto
+
+00:23:16.080 --> 00:23:16.640
+do dia
+
+00:23:16.640 --> 00:23:18.900
+aí você não sabe por que
+
+00:23:18.900 --> 00:23:20.580
+aí depois
+
+00:23:20.580 --> 00:23:22.580
+começa a
+
+00:23:22.580 --> 00:23:25.420
+ser assim
+
+00:23:25.420 --> 00:23:28.260
+restritivo
+
+00:23:28.260 --> 00:23:30.320
+com vários pontos
+
+00:23:30.320 --> 00:23:32.140
+começa a trazer esse medo
+
+00:23:32.140 --> 00:23:34.500
+por exemplo, vou cortar o cloud code
+
+00:23:34.500 --> 00:23:35.640
+para os usuários PRO
+
+00:23:35.640 --> 00:23:46.360
+Então, ao mesmo tempo, e eu já acompanho isso já tem muito tempo, nos últimos 3, 4 meses, as pessoas falam muito bem do Codex.
+
+00:23:46.900 --> 00:23:49.580
+Principalmente do aplicativo do Codex, que é esse aqui.
+
+00:23:52.160 --> 00:23:54.140
+Vou mostrar para vocês aqui.
+
+00:23:54.500 --> 00:23:54.740
+Pronto.
+
+00:23:57.880 --> 00:24:00.440
+Que é esse aplicativo aqui.
+
+00:24:00.440 --> 00:24:03.840
+então você tem os seus projetos
+
+00:24:03.840 --> 00:24:05.460
+já está conectado no GitHub
+
+00:24:05.460 --> 00:24:07.840
+e aí você consegue ver as suas sessões
+
+00:24:07.840 --> 00:24:08.540
+aqui dentro
+
+00:24:08.540 --> 00:24:10.940
+e aí
+
+00:24:10.940 --> 00:24:13.720
+com isso você vê
+
+00:24:13.720 --> 00:24:15.160
+a conversa aqui como se fosse
+
+00:24:15.160 --> 00:24:17.400
+no GPT, no aplicativo
+
+00:24:17.400 --> 00:24:18.360
+chat GPT
+
+00:24:18.360 --> 00:24:21.580
+só que ele está rodando dentro do VS Code
+
+00:24:21.580 --> 00:24:23.040
+você consegue abrir no VS Code
+
+00:24:23.040 --> 00:24:25.260
+você consegue ver o terminal
+
+00:24:25.260 --> 00:24:27.900
+você consegue ver as mudanças
+
+00:24:27.900 --> 00:24:29.440
+nas suas files
+
+00:24:29.440 --> 00:24:32.660
+É a mesma coisa do Cloud Code, só que dentro de uma interface.
+
+00:24:33.540 --> 00:24:35.900
+E aí você consegue rodar na nuvem.
+
+00:24:36.120 --> 00:24:37.380
+É muito bom mesmo.
+
+00:24:37.800 --> 00:24:43.400
+Os modelos da OpenAI são muito bons para código.
+
+00:24:44.200 --> 00:24:47.120
+Podem ser sem alma, mas são muito bons para código.
+
+00:24:47.660 --> 00:24:54.320
+Então, os maiores e melhores desenvolvedores, eles usam muito o Codex.
+
+00:24:55.020 --> 00:24:57.520
+Não para tudo, mas usam muito.
+
+00:24:57.520 --> 00:25:13.800
+E aí, por ter todo esse cenário, o Sam Altman, que é o CEO do chat EPT, da OpenAI, ele está aumentando os limites, trazendo clareza sobre os seus tokens.
+
+00:25:14.520 --> 00:25:18.960
+Você consegue ver que você está usando de verdade, você não tem nenhuma restrição.
+
+00:25:20.180 --> 00:25:22.780
+É muito mais clara a comunicação do que a Antropic.
+
+00:25:22.780 --> 00:25:25.700
+então eu acho que é por isso
+
+00:25:25.700 --> 00:25:28.760
+meu parecer
+
+00:25:28.760 --> 00:25:31.460
+e assim, no Twitter eles estão brigando
+
+00:25:31.460 --> 00:25:33.080
+se você for ver hoje
+
+00:25:33.080 --> 00:25:35.840
+é um negócio engraçado
+
+00:25:35.840 --> 00:25:37.620
+não sei se vocês viram
+
+00:25:37.620 --> 00:25:38.880
+chegaram a ver alguma coisa dessa
+
+00:25:38.880 --> 00:25:41.360
+mas assim
+
+00:25:41.360 --> 00:25:43.460
+dá pra claramente ver que um
+
+00:25:43.460 --> 00:25:44.800
+tá pisando no calo do outro
+
+00:25:44.800 --> 00:25:46.880
+se eu vim aqui
+
+00:25:46.880 --> 00:25:50.620
+que é o Sam Altman
+
+00:25:50.620 --> 00:25:52.540
+que é o
+
+00:25:52.540 --> 00:25:54.020
+CEO
+
+00:25:54.020 --> 00:25:58.460
+aí já lançaram coisa nova
+
+00:25:58.460 --> 00:26:00.880
+mas eles estão juntos do OpenCloud
+
+00:26:00.880 --> 00:26:01.480
+mas
+
+00:26:01.480 --> 00:26:02.600
+então
+
+00:26:02.600 --> 00:26:06.740
+estão juntos com o fundador do OpenCloud
+
+00:26:06.740 --> 00:26:08.300
+comprou, você vê aqui
+
+00:26:08.300 --> 00:26:12.620
+mas aqui, olha aqui
+
+00:26:12.620 --> 00:26:14.680
+eu não sei o que eles estão fazendo
+
+00:26:14.680 --> 00:26:15.900
+eles estão fazendo lá
+
+00:26:15.900 --> 00:26:18.060
+mas o Codex vai continuar
+
+00:26:18.060 --> 00:26:19.960
+a ser disponível
+
+00:26:19.960 --> 00:26:22.020
+tanto para gratuitos quanto
+
+00:26:22.020 --> 00:26:26.040
+nós temos a capacidade
+
+00:26:26.040 --> 00:26:28.120
+e os modelos eficientes para suportar
+
+00:26:28.120 --> 00:26:30.120
+olha que doido, está pisando na Antropic
+
+00:26:30.120 --> 00:26:31.920
+esse aqui é o pessoal da Antropic
+
+00:26:31.920 --> 00:26:34.220
+que é o Amol
+
+00:26:34.220 --> 00:26:36.020
+ele trabalha na Antropic, ele estava falando assim
+
+00:26:36.020 --> 00:26:38.140
+para esclarecer, estamos fazendo
+
+00:26:38.140 --> 00:26:40.200
+um teste, esse aqui que os
+
+00:26:40.200 --> 00:26:40.920
+usuários Pro
+
+00:26:40.920 --> 00:26:43.440
+não vão ter o Max
+
+00:26:43.440 --> 00:26:45.620
+só para 2% dos
+
+00:26:45.620 --> 00:26:47.080
+novos
+
+00:26:47.080 --> 00:26:50.140
+clientes, como é que o cara faz
+
+00:26:50.140 --> 00:26:51.800
+isso e deixa todo mundo ver
+
+00:26:51.800 --> 00:26:54.060
+e muda toda a documentação.
+
+00:26:54.260 --> 00:26:55.160
+Não faz sentido nenhum.
+
+00:26:55.400 --> 00:26:56.320
+Não tem credibilidade.
+
+00:26:59.200 --> 00:27:01.220
+Está mudando as regras no meio do jogo.
+
+00:27:01.880 --> 00:27:02.240
+É.
+
+00:27:02.240 --> 00:27:03.800
+Todo mundo surpreso.
+
+00:27:04.820 --> 00:27:05.420
+Exatamente.
+
+00:27:05.980 --> 00:27:07.260
+E depois volta atrás.
+
+00:27:08.660 --> 00:27:09.120
+Exatamente.
+
+00:27:09.300 --> 00:27:09.600
+E aqui,
+
+00:27:09.920 --> 00:27:12.480
+Codex bateu 4 milhões de usuários.
+
+00:27:13.020 --> 00:27:13.960
+Menos de uma semana.
+
+00:27:15.460 --> 00:27:16.400
+Estávamos em 3.
+
+00:27:17.000 --> 00:27:18.700
+Vamos resetar os seus limites.
+
+00:27:18.840 --> 00:27:20.680
+Vocês vão poder usar mais ainda.
+
+00:27:21.800 --> 00:27:31.460
+é como é que confia nesse não dá não dá para confiar exato é muito doido para mim o melhor
+
+00:27:31.460 --> 00:27:42.440
+modelo que tem mas é difícil colocar todas as nossas fichas e garantir que sempre vai estar
+
+00:27:42.440 --> 00:27:45.700
+funcionando e que vai ser isso

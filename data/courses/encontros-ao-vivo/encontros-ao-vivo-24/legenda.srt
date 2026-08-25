@@ -1,0 +1,1291 @@
+1
+00:00:00,000 --> 00:00:04,220
+dois meses e meio, e é bem interessante.
+
+2
+00:00:04,600 --> 00:00:06,700
+Mas, vamos lá.
+
+3
+00:00:07,760 --> 00:00:10,860
+Ainda pensando no nosso ecossistema colaborativo,
+
+4
+00:00:11,020 --> 00:00:14,020
+falamos sobre base de conhecimento,
+
+5
+00:00:15,140 --> 00:00:17,820
+que eu acho que é uma coisa que todo mundo aqui vai usar pra caramba,
+
+6
+00:00:18,080 --> 00:00:20,760
+todo mundo aqui precisa de usar base de conhecimento.
+
+7
+00:00:21,480 --> 00:00:26,700
+E aí, Gabriel Riesch, no grupo, falou sobre o Obsidian.
+
+8
+00:00:27,700 --> 00:00:29,360
+Todo mundo aqui sabe o que é Obsidian?
+
+9
+00:00:30,000 --> 00:00:33,840
+não, sim, não
+
+10
+00:00:33,840 --> 00:00:37,060
+vamos lá, Obsidian é uma empresa que tem 3 funcionários
+
+11
+00:00:37,060 --> 00:00:37,980
+que vale mais
+
+12
+00:00:37,980 --> 00:00:41,120
+de 75 milhões, se não me engano
+
+13
+00:00:41,120 --> 00:00:43,820
+ou teve uma rodada de 75 milhões
+
+14
+00:00:43,820 --> 00:00:45,160
+os caras são muito grandes
+
+15
+00:00:45,160 --> 00:00:47,040
+mas é, simplesmente um
+
+16
+00:00:47,040 --> 00:00:49,320
+um aplicativo
+
+17
+00:00:49,320 --> 00:00:50,420
+um interface que
+
+18
+00:00:50,420 --> 00:00:53,180
+funciona tanto na web quanto no aplicativo
+
+19
+00:00:53,180 --> 00:00:54,360
+tanto no seu celular
+
+20
+00:00:54,360 --> 00:00:56,860
+que você vai conseguir gerenciar
+
+21
+00:00:56,860 --> 00:00:59,000
+arquivos, mas igual como se fosse
+
+22
+00:00:59,000 --> 00:01:01,020
+um Apple Notes, que a gente tem o Notes
+
+23
+00:01:01,020 --> 00:01:03,200
+ou o Docs, o Obsidian funciona assim.
+
+24
+00:01:03,980 --> 00:01:04,720
+Essa é a interface.
+
+25
+00:01:05,500 --> 00:01:07,240
+Vocês conseguem ver aí?
+
+26
+00:01:08,640 --> 00:01:08,900
+Sim.
+
+27
+00:01:09,900 --> 00:01:10,340
+Boa.
+
+28
+00:01:11,020 --> 00:01:13,180
+Então, como vocês
+
+29
+00:01:13,180 --> 00:01:15,040
+conseguem ver, é igual ao Apple Notes.
+
+30
+00:01:15,180 --> 00:01:17,180
+Eu tenho aqui os meus arquivos,
+
+31
+00:01:17,660 --> 00:01:19,320
+só que parece muito
+
+32
+00:01:19,320 --> 00:01:21,260
+que o próprio
+
+33
+00:01:21,260 --> 00:01:21,920
+VS Code, né?
+
+34
+00:01:23,440 --> 00:01:24,240
+Tem aqui
+
+35
+00:01:24,240 --> 00:01:28,180
+algumas...
+
+36
+00:01:28,180 --> 00:01:29,880
+Eu tenho até o terminal aqui.
+
+37
+00:01:30,000 --> 00:01:30,800
+Eu consigo...
+
+38
+00:01:30,800 --> 00:01:33,300
+Não é o terminal, é uma paleta de comando.
+
+39
+00:01:33,780 --> 00:01:35,420
+Que eu consigo usar comandos.
+
+40
+00:01:35,540 --> 00:01:38,980
+É um negócio que é como se fosse um Apple Notes para programador.
+
+41
+00:01:39,780 --> 00:01:40,460
+O que é legal?
+
+42
+00:01:41,420 --> 00:01:42,400
+Olha que interessante.
+
+43
+00:01:42,400 --> 00:01:47,400
+Você consegue criar e ter uma visão de cérebro.
+
+44
+00:01:48,400 --> 00:01:51,560
+De correlações, de grafos entre arquivos.
+
+45
+00:01:52,240 --> 00:01:54,640
+Então, isso aqui é o conhecimento do Lucas.
+
+46
+00:01:54,640 --> 00:01:57,220
+durante vários
+
+47
+00:01:57,220 --> 00:01:59,320
+meses eu criei
+
+48
+00:01:59,320 --> 00:02:01,200
+muitos arquivos
+
+49
+00:02:01,200 --> 00:02:02,200
+como vocês conseguem ver
+
+50
+00:02:02,200 --> 00:02:04,620
+que fazem uma rede de conexão neural
+
+51
+00:02:04,620 --> 00:02:07,260
+que nada mais é do que tag
+
+52
+00:02:07,260 --> 00:02:09,280
+é como se eu colocasse
+
+53
+00:02:09,280 --> 00:02:10,680
+sei lá
+
+54
+00:02:10,680 --> 00:02:12,880
+casa e vários arquivos
+
+55
+00:02:12,880 --> 00:02:14,380
+tivessem a palavra casa
+
+56
+00:02:14,380 --> 00:02:16,820
+e aí eles vão se conectar
+
+57
+00:02:16,820 --> 00:02:18,320
+então são muitas conexões
+
+58
+00:02:18,320 --> 00:02:19,460
+como vocês conseguem ver
+
+59
+00:02:19,460 --> 00:02:21,880
+isso aqui é muito mais para
+
+60
+00:02:21,880 --> 00:02:23,780
+fazer
+
+61
+00:02:23,780 --> 00:02:26,320
+story e falar assim,
+
+62
+00:02:26,380 --> 00:02:27,820
+meu segundo cérebro,
+
+63
+00:02:27,960 --> 00:02:29,000
+grandes coisas.
+
+64
+00:02:30,220 --> 00:02:31,740
+O uso disso aqui,
+
+65
+00:02:32,320 --> 00:02:34,400
+prático, é que uma LLM
+
+66
+00:02:34,400 --> 00:02:35,380
+como o Cloud Code,
+
+67
+00:02:35,500 --> 00:02:38,260
+um agente de código
+
+68
+00:02:38,260 --> 00:02:40,040
+como o Cloud Code ou qualquer outro,
+
+69
+00:02:40,540 --> 00:02:42,380
+vai conseguir se navegar
+
+70
+00:02:42,380 --> 00:02:44,540
+por essas tags, vai conseguir achar
+
+71
+00:02:44,540 --> 00:02:46,140
+arquivos
+
+72
+00:02:46,140 --> 00:02:48,100
+que se correlacionam dentro
+
+73
+00:02:48,100 --> 00:02:50,320
+de um ecossistema gigantesco como esse aqui.
+
+74
+00:02:51,960 --> 00:02:53,680
+E aí vocês conseguem ver que tem
+
+75
+00:02:53,680 --> 00:02:55,000
+clusters, que são
+
+76
+00:02:55,000 --> 00:02:57,760
+fontes que
+
+77
+00:02:57,760 --> 00:02:59,820
+se relacionam muito entre si,
+
+78
+00:02:59,940 --> 00:03:01,540
+como essas todas aqui.
+
+79
+00:03:02,820 --> 00:03:03,380
+E o Obsidian,
+
+80
+00:03:03,780 --> 00:03:05,240
+ele consegue,
+
+81
+00:03:06,320 --> 00:03:08,140
+olha que legal, ele relaciona
+
+82
+00:03:08,140 --> 00:03:09,820
+todas as fontes,
+
+83
+00:03:10,040 --> 00:03:11,560
+todos os arquivos. Cada bolinha
+
+84
+00:03:11,560 --> 00:03:13,780
+disso aqui é um arquivo e cada linha
+
+85
+00:03:13,780 --> 00:03:16,100
+é uma conexão entre
+
+86
+00:03:16,100 --> 00:03:18,040
+uma tag
+
+87
+00:03:18,040 --> 00:03:19,440
+dentro de um arquivo.
+
+88
+00:03:19,680 --> 00:03:21,040
+Olha que maluco.
+
+89
+00:03:21,400 --> 00:03:22,800
+Tem muita coisa solta também.
+
+90
+00:03:22,800 --> 00:03:25,640
+isso aqui não vai parar de crescer porque tem muita coisa
+
+91
+00:03:25,640 --> 00:03:26,920
+minha mesmo
+
+92
+00:03:26,920 --> 00:03:30,060
+é isso aí que o pessoal fala sobre criar um cérebro
+
+93
+00:03:30,060 --> 00:03:30,780
+para o seu cloud
+
+94
+00:03:30,780 --> 00:03:32,840
+entre as conexões
+
+95
+00:03:32,840 --> 00:03:34,500
+de certa forma
+
+96
+00:03:34,500 --> 00:03:36,260
+de certa forma
+
+97
+00:03:36,260 --> 00:03:37,140
+porque
+
+98
+00:03:37,140 --> 00:03:40,380
+o que é um cérebro
+
+99
+00:03:40,380 --> 00:03:42,640
+é uma forma eficiente
+
+100
+00:03:42,640 --> 00:03:44,540
+do seu agente conseguir consultar
+
+101
+00:03:44,540 --> 00:03:46,460
+o seu
+
+102
+00:03:46,460 --> 00:03:49,140
+conhecimento
+
+103
+00:03:49,140 --> 00:03:51,340
+isso é um cérebro
+
+104
+00:03:51,340 --> 00:03:53,760
+é algum mecanismo
+
+105
+00:03:53,760 --> 00:03:55,020
+que eu vou ter
+
+106
+00:03:55,020 --> 00:04:06,061
+que eu vou dar para o meu agente para que ele consiga encontrar as informa relevantes para me ajudar Ent por exemplo se eu perguntar quem a Ana J para o meu Cloud Code
+
+107
+00:04:06,801 --> 00:04:10,861
+se ele for eficiente, ele vai conseguir ler, igual a gente estava falando ali,
+
+108
+00:04:10,961 --> 00:04:17,321
+que a Ana é a noiva do Lucas, que ela está, ele se conhecia em tal lugar, o primeiro encontro foi isso.
+
+109
+00:04:18,361 --> 00:04:23,981
+Se ele processasse, por exemplo, a nossa conversa do WhatsApp, ele conseguiria extrair vários fatos.
+
+110
+00:04:23,981 --> 00:04:33,161
+E aí, se isso estivesse organizado, se eu perguntar qualquer coisa sobre isso, ele vai conseguir buscar.
+
+111
+00:04:34,741 --> 00:04:41,781
+Então, o cérebro é isso, em outras palavras. Mas pode falar, Larissa.
+
+112
+00:04:42,841 --> 00:04:52,341
+Essas informações todas do seu cérebro, ele pegou dos seus documentos, das suas conversas,
+
+113
+00:04:52,341 --> 00:04:54,301
+de tudo que você tem no computador?
+
+114
+00:04:55,441 --> 00:04:56,361
+Então, exatamente.
+
+115
+00:04:56,701 --> 00:05:00,481
+Qual é a diferença entre o que o Paulo provavelmente deve estar construindo
+
+116
+00:05:00,481 --> 00:05:01,261
+e o que eu tenho aqui?
+
+117
+00:05:02,141 --> 00:05:06,441
+Eu escrevi, eu organizei, eu decidi a estrutura.
+
+118
+00:05:06,701 --> 00:05:09,361
+O Cloud Code me ajudou com coisas pontuais.
+
+119
+00:05:10,361 --> 00:05:15,961
+Por exemplo, ele me ajudou a ter um processo para eu extrair artigos da web
+
+120
+00:05:15,961 --> 00:05:19,721
+ou um tweet, a gerar um roteiro.
+
+121
+00:05:19,721 --> 00:05:24,721
+mas as notas ainda são de certa forma escritas por mim, sabe?
+
+122
+00:05:25,241 --> 00:05:29,581
+Eu crio as pastas, eu tenho muito controle sobre isso.
+
+123
+00:05:31,001 --> 00:05:36,121
+E aí eu tenho meu index que eu faço com o Cloud Code.
+
+124
+00:05:37,241 --> 00:05:42,321
+E eu também tenho um mecanismo de busca que eu já vou passar para vocês aqui,
+
+125
+00:05:42,501 --> 00:05:44,981
+que todo mundo pode instalar, que eu já falei uma vez,
+
+126
+00:05:45,061 --> 00:05:48,961
+que é do CEO da Shopify, chama QMD, que ele ajuda muito.
+
+127
+00:05:49,721 --> 00:05:53,021
+A diferença, então, respondendo a supermermoto, fui eu que fiz tudo.
+
+128
+00:05:53,141 --> 00:05:55,301
+Eu fui inserindo as coisas ao longo do tempo.
+
+129
+00:05:55,301 --> 00:06:05,261
+Então, tudo que eu vou fazendo, eu tenho como se fosse essa pasta de projetos,
+
+130
+00:06:05,401 --> 00:06:10,001
+que é a Lucas Notes, que são todas as notas e arquivos que eu tenho.
+
+131
+00:06:10,901 --> 00:06:13,561
+A partir deles eu referencio meus outros projetos.
+
+132
+00:06:14,401 --> 00:06:18,581
+A partir dele eu consigo criar conteúdo para a aula, processar a aula.
+
+133
+00:06:18,581 --> 00:06:20,241
+Então ele tem tudo da minha vida
+
+134
+00:06:20,241 --> 00:06:21,901
+É tipo
+
+135
+00:06:21,901 --> 00:06:24,761
+Tudo que eu consumo
+
+136
+00:06:24,761 --> 00:06:26,321
+Tudo que eu uso
+
+137
+00:06:26,321 --> 00:06:27,261
+Tudo que eu crio
+
+138
+00:06:27,261 --> 00:06:29,161
+Ele consegue saber o que é
+
+139
+00:06:29,161 --> 00:06:32,501
+E isso foi um processo
+
+140
+00:06:32,501 --> 00:06:33,901
+Que eu fiz meio que naturalmente
+
+141
+00:06:33,901 --> 00:06:34,801
+Desde o ano passado
+
+142
+00:06:34,801 --> 00:06:37,421
+Não tinha saído tudo isso de obsidian
+
+143
+00:06:37,421 --> 00:06:39,081
+Legal
+
+144
+00:06:39,081 --> 00:06:41,681
+Pode falar, Paulo, desculpa
+
+145
+00:06:41,681 --> 00:06:44,101
+Eu não tenho nada construído ainda
+
+146
+00:06:44,101 --> 00:06:46,721
+Só estou com algumas ideias em mente
+
+147
+00:06:46,721 --> 00:06:48,401
+Mas o que eu queria fazer era justamente isso
+
+148
+00:06:48,401 --> 00:06:51,701
+para ele poder ter um contexto mais inteligente de tudo
+
+149
+00:06:51,701 --> 00:06:54,101
+ao invés de ficar usando aquela memória dele lá mesmo.
+
+150
+00:06:54,601 --> 00:06:57,241
+É, isso aí ajuda demais.
+
+151
+00:06:57,581 --> 00:06:58,421
+Demais mesmo.
+
+152
+00:06:58,901 --> 00:07:01,781
+Hoje o seu vault está na VPS?
+
+153
+00:07:02,821 --> 00:07:03,341
+Aí que está.
+
+154
+00:07:03,581 --> 00:07:05,381
+Isso que é a beleza da coisa, Paulo.
+
+155
+00:07:05,461 --> 00:07:05,861
+Você falou.
+
+156
+00:07:06,341 --> 00:07:12,401
+Porque o GitHub me possibilitou sincronizar com Obsidian Cloud.
+
+157
+00:07:12,401 --> 00:07:22,061
+cloud, então eu tenho a sincronização do meu vault do obsidian, mas eu nem precisaria de ter obsidian, tá pessoal?
+
+158
+00:07:22,741 --> 00:07:30,321
+Eu poderia ter só os documentos sincronizados com o github, e sincronizados com o github eu consigo clonar ele dentro da VPS,
+
+159
+00:07:31,161 --> 00:07:36,441
+e editar ele da VPS, ou do meu cloud board, ou do open claw, ou editar ele no meu pc.
+
+160
+00:07:36,441 --> 00:07:43,661
+Então, o centro para mim hoje é o GitHub e eu consigo trabalhar dentro da VPS,
+
+161
+00:07:43,781 --> 00:07:49,501
+trabalhar de fora e tudo que eu atualizo aqui, eu posso atualizar lá e ele vai atualizando pelo GitHub.
+
+162
+00:07:51,261 --> 00:08:03,702
+Vai ser uma forma ancestral ainda que eu uso mas funciona bom Melhor do que botar dentro l da minha VPS Eu sugeri v d de como que eu ia acessar no meu celular
+
+163
+00:08:05,462 --> 00:08:07,282
+Eu consulto
+
+164
+00:08:07,282 --> 00:08:09,362
+pelo GitHub, porque eu gosto
+
+165
+00:08:09,362 --> 00:08:10,922
+e funciona pra mim.
+
+166
+00:08:12,142 --> 00:08:13,162
+Eu não uso
+
+167
+00:08:13,162 --> 00:08:15,262
+Obsidian dentro do meu celular, por exemplo.
+
+168
+00:08:16,202 --> 00:08:17,242
+Eu uso aqui
+
+169
+00:08:17,242 --> 00:08:19,322
+só pra apresentar uma coisa,
+
+170
+00:08:19,322 --> 00:08:21,442
+pra editar, porque eu uso direto o VS Code,
+
+171
+00:08:21,842 --> 00:08:23,302
+o GitHub e
+
+172
+00:08:23,302 --> 00:08:26,202
+o OpenClaw tenha acesso a ele também.
+
+173
+00:08:27,122 --> 00:08:27,262
+Então,
+
+174
+00:08:28,702 --> 00:08:29,982
+mas isso aí que
+
+175
+00:08:29,982 --> 00:08:32,042
+está o ponto. Hoje a gente tem
+
+176
+00:08:32,042 --> 00:08:33,502
+recursos de gerar uma
+
+177
+00:08:33,502 --> 00:08:35,022
+nova versão
+
+178
+00:08:35,022 --> 00:08:37,422
+desse banco de dados.
+
+179
+00:08:38,422 --> 00:08:40,042
+Que eu imagino que você estava
+
+180
+00:08:40,042 --> 00:08:42,142
+querendo fazer também com o Obsidian.
+
+181
+00:08:43,762 --> 00:08:44,182
+Mas
+
+182
+00:08:44,182 --> 00:08:46,162
+alguém teve dúvida até
+
+183
+00:08:46,162 --> 00:08:46,542
+aqui?
+
+184
+00:08:50,422 --> 00:08:51,622
+Tipo, do que é
+
+185
+00:08:51,622 --> 00:08:52,842
+arquiteturalmente?
+
+186
+00:08:53,302 --> 00:08:58,702
+porque, sendo bem sincero,
+
+187
+00:08:59,882 --> 00:09:02,242
+eu posso fazer um template,
+
+188
+00:09:03,322 --> 00:09:04,362
+e tem template,
+
+189
+00:09:05,602 --> 00:09:08,562
+mas a primeira coisa que vocês vão ter que fazer é pensar assim,
+
+190
+00:09:09,802 --> 00:09:12,442
+hoje, como vocês fazem as notas,
+
+191
+00:09:12,562 --> 00:09:13,722
+ou fazem suas notas,
+
+192
+00:09:13,862 --> 00:09:15,262
+ou organizam seus pensamentos?
+
+193
+00:09:15,262 --> 00:09:17,642
+É no papel? É no Apple Notes?
+
+194
+00:09:18,242 --> 00:09:19,982
+É no Google Docs?
+
+195
+00:09:20,142 --> 00:09:21,322
+Os processos, por exemplo,
+
+196
+00:09:21,362 --> 00:09:22,902
+você quer fazer isso aqui para a sua empresa?
+
+197
+00:09:23,302 --> 00:09:26,682
+Está misturado? Está dentro do drive?
+
+198
+00:09:29,022 --> 00:09:29,862
+Enfim.
+
+199
+00:09:31,642 --> 00:09:38,602
+E de acordo com as suas bases ou os seus dados, que seja esporte de chat do WhatsApp.
+
+200
+00:09:40,042 --> 00:09:52,502
+Tudo isso precisa de ser ingerido para um lugar que você vai fazer essa manutenção e usar como o seu recurso.
+
+201
+00:09:53,302 --> 00:09:56,542
+Então, vou dar um exemplo.
+
+202
+00:09:57,342 --> 00:09:59,022
+Isso aqui não tem certo e errado.
+
+203
+00:10:00,622 --> 00:10:02,702
+Mas eu vou mostrar aqui, na prática.
+
+204
+00:10:03,742 --> 00:10:10,982
+Eu tenho uma pasta para um autor de livro, que eu já falei com vocês antes.
+
+205
+00:10:12,182 --> 00:10:14,682
+E aí eu tenho os índex, que são o quê?
+
+206
+00:10:14,682 --> 00:10:20,562
+como o agente vai consultar para trabalhar com todos os conteúdos,
+
+207
+00:10:20,662 --> 00:10:23,482
+que são centenas de conteúdos.
+
+208
+00:10:25,262 --> 00:10:28,102
+Então, se eu perguntar uma coisa para o Claudio, por exemplo,
+
+209
+00:10:29,482 --> 00:10:34,942
+ah, suponhamos, local,
+
+210
+00:10:34,942 --> 00:10:38,782
+o que aconteceu
+
+211
+00:10:38,782 --> 00:10:46,922
+na beira do lago do mar da Galileia
+
+212
+00:10:46,922 --> 00:10:48,822
+ele vai conseguir já referenciar
+
+213
+00:10:48,822 --> 00:10:51,342
+esse capítulo aqui
+
+214
+00:10:51,342 --> 00:10:54,042
+se eu perguntar
+
+215
+00:10:54,042 --> 00:10:55,842
+o que aconteceu
+
+216
+00:10:55,842 --> 00:10:58,102
+ou qual foi
+
+217
+00:10:58,102 --> 00:10:59,782
+o milagre
+
+218
+00:10:59,782 --> 00:11:01,982
+da cura do João
+
+219
+00:11:01,982 --> 00:11:04,802
+ele vai conseguir referenciar o capítulo
+
+220
+00:11:04,802 --> 00:11:08,882
+e vai buscar esse dado.
+
+221
+00:11:09,442 --> 00:11:11,822
+Não sei se vocês estão entendendo até agora.
+
+222
+00:11:13,782 --> 00:11:15,362
+Mas é a mesma coisa.
+
+223
+00:11:15,942 --> 00:11:17,602
+Pessoas, mesma coisa.
+
+224
+00:11:17,602 --> 00:11:21,622
+Eu tenho todos os capítulos dessa obra aqui.
+
+225
+00:11:21,782 --> 00:11:29,602
+Então, eu tenho um índex que o meu agente consegue lidar
+
+226
+00:11:29,602 --> 00:11:32,702
+como
+
+227
+00:11:32,702 --> 00:11:34,602
+como navegar
+
+228
+00:11:34,602 --> 00:11:36,522
+dentro desse
+
+229
+00:11:36,522 --> 00:11:39,102
+acervo inteiro
+
+230
+00:11:39,102 --> 00:11:40,802
+de forma eficiente
+
+231
+00:11:40,802 --> 00:11:43,342
+você criou esses
+
+232
+00:11:43,342 --> 00:11:44,882
+index aí ou você deu acesso
+
+233
+00:11:44,882 --> 00:11:46,182
+para o seu agente e ele criou o Lucas?
+
+234
+00:11:46,982 --> 00:11:48,882
+não, eu criei junto com o meu agente
+
+235
+00:11:48,882 --> 00:11:50,642
+com o Cloud no caso?
+
+236
+00:11:51,462 --> 00:11:52,562
+exato, é o Cloud Code
+
+237
+00:11:52,562 --> 00:11:54,902
+então eu tinha
+
+238
+00:11:54,902 --> 00:12:05,363
+todo o material bruto e assim gente tem Tem formas de voc fazer isso de forma autom Tem Vai funcionar Vai Mas contudo todavia entretanto
+
+239
+00:12:05,523 --> 00:12:07,083
+eu prefiro fazer o começo
+
+240
+00:12:07,083 --> 00:12:09,063
+manual, pra eu trazer
+
+241
+00:12:09,063 --> 00:12:11,283
+mais critério pro processo, verificar
+
+242
+00:12:11,283 --> 00:12:13,083
+se o processo tá coerente ou não.
+
+243
+00:12:14,223 --> 00:12:15,283
+Se ele tá, por exemplo,
+
+244
+00:12:16,483 --> 00:12:17,203
+classificando uma
+
+245
+00:12:17,203 --> 00:12:17,683
+coisa
+
+246
+00:12:17,683 --> 00:12:20,683
+errada ou não,
+
+247
+00:12:21,023 --> 00:12:23,343
+uma pessoa de forma errada ou não,
+
+248
+00:12:23,343 --> 00:12:27,283
+do que deixar ele fazer tudo de forma automática.
+
+249
+00:12:28,363 --> 00:12:32,843
+Mas então assim, isso aí tudo à esquerda são as pastas do seu computador?
+
+250
+00:12:33,123 --> 00:12:36,563
+Esse 0.07, 0.08, é como se fosse um projeto diferente.
+
+251
+00:12:37,323 --> 00:12:39,283
+Aí cada projeto você cria um índex.
+
+252
+00:12:40,903 --> 00:12:43,303
+Sim, e eu tenho o índex de todos os projetos.
+
+253
+00:12:43,423 --> 00:12:44,983
+Então tem de tudo.
+
+254
+00:12:44,983 --> 00:12:48,343
+Eu tenho de cada pasta, tenho o índex.
+
+255
+00:12:48,483 --> 00:12:50,203
+De cada pasta, a mãe também tem.
+
+256
+00:12:50,203 --> 00:12:52,003
+e aí
+
+257
+00:12:52,003 --> 00:12:54,043
+vai virando
+
+258
+00:12:54,043 --> 00:12:56,283
+tudo, né?
+
+259
+00:12:56,443 --> 00:12:58,583
+Não sei se isso fica claro também.
+
+260
+00:12:59,063 --> 00:13:00,763
+Mas é porque o meu já está
+
+261
+00:13:00,763 --> 00:13:01,443
+muito grande.
+
+262
+00:13:02,263 --> 00:13:04,563
+Eu posso fazer um exemplo menor aqui.
+
+263
+00:13:06,323 --> 00:13:06,483
+Mas
+
+264
+00:13:06,483 --> 00:13:10,263
+é como se
+
+265
+00:13:10,263 --> 00:13:12,723
+cada pasta fosse
+
+266
+00:13:12,723 --> 00:13:14,703
+uma coisa e eu tenho
+
+267
+00:13:14,703 --> 00:13:16,563
+no que for necessário eu tenho
+
+268
+00:13:16,563 --> 00:13:18,403
+um índex. Mas eu vou mostrar aqui
+
+269
+00:13:18,403 --> 00:13:20,203
+o processo bonitinho
+
+270
+00:13:20,203 --> 00:13:21,683
+pra vocês verem
+
+271
+00:13:21,683 --> 00:13:23,843
+é só a ferramenta em si, Lucas?
+
+272
+00:13:24,063 --> 00:13:26,663
+eu pedi na hora que você falou
+
+273
+00:13:26,663 --> 00:13:28,003
+diz que é o Obsidian
+
+274
+00:13:28,003 --> 00:13:29,543
+ah, pergunto
+
+275
+00:13:29,543 --> 00:13:32,543
+é o próprio Obsidian
+
+276
+00:13:32,543 --> 00:13:34,843
+então
+
+277
+00:13:34,843 --> 00:13:37,483
+qual que é a diferença
+
+278
+00:13:37,483 --> 00:13:38,703
+e o que eu vou fazer hoje
+
+279
+00:13:38,703 --> 00:13:41,203
+e o que o Paulo vai conseguir fazer
+
+280
+00:13:41,203 --> 00:13:42,703
+e todo mundo aqui vai conseguir fazer
+
+281
+00:13:42,703 --> 00:13:45,023
+dá pra usar o Obsidian
+
+282
+00:13:45,023 --> 00:13:46,803
+ou dá pra usar o VS Code
+
+283
+00:13:46,803 --> 00:13:48,483
+mas
+
+284
+00:13:48,483 --> 00:13:51,003
+todo mundo está falando muito bem
+
+285
+00:13:51,003 --> 00:13:52,323
+de usar o Obsidian
+
+286
+00:13:52,323 --> 00:13:55,103
+como o Valt
+
+287
+00:13:55,103 --> 00:13:57,463
+esse aqui é o QMD
+
+288
+00:13:57,463 --> 00:13:58,963
+que é
+
+289
+00:13:58,963 --> 00:14:00,903
+um mecanismo de busca
+
+290
+00:14:00,903 --> 00:14:01,803
+que ele vai conseguir
+
+291
+00:14:01,803 --> 00:14:05,123
+indexar todos os seus arquivos
+
+292
+00:14:05,123 --> 00:14:06,983
+e ajudar também como se fosse
+
+293
+00:14:06,983 --> 00:14:09,143
+um index automático
+
+294
+00:14:09,143 --> 00:14:10,023
+muito bom
+
+295
+00:14:10,023 --> 00:14:15,743
+pode falar
+
+296
+00:14:15,743 --> 00:14:18,643
+só me explica o que seria QMD
+
+297
+00:14:18,643 --> 00:14:20,743
+QMD é
+
+298
+00:14:20,743 --> 00:14:22,523
+uma ferramenta
+
+299
+00:14:22,523 --> 00:14:24,123
+de busca
+
+300
+00:14:24,123 --> 00:14:27,603
+de arquivo
+
+301
+00:14:27,603 --> 00:14:30,783
+então quem criou foi o CEO
+
+302
+00:14:30,783 --> 00:14:32,203
+do Shopify que chama Toby
+
+303
+00:14:32,203 --> 00:14:35,003
+e ele usa
+
+304
+00:14:35,003 --> 00:14:36,763
+um mecanismo de busca que chama
+
+305
+00:14:36,763 --> 00:14:37,703
+BM25
+
+306
+00:14:37,703 --> 00:14:40,943
+que é como se fosse o ranqueamento
+
+307
+00:14:40,943 --> 00:14:42,903
+que o próprio Google também já usou por um tempo
+
+308
+00:14:42,903 --> 00:14:44,623
+você pesquisa uma coisa no Google
+
+309
+00:14:44,623 --> 00:14:48,803
+o que vai aparecer, qual é a ordem de relevância das coisas.
+
+310
+00:14:49,603 --> 00:14:52,123
+Então ele consegue fazer isso com seus arquivos.
+
+311
+00:14:53,563 --> 00:14:56,823
+E ele tem outra coisa que se chama busca vetorial.
+
+312
+00:14:57,143 --> 00:15:00,643
+Então ele pega os seus arquivos e processa
+
+313
+00:15:00,643 --> 00:15:06,803
+e fica mais preciso do que só o BM25.
+
+314
+00:15:08,063 --> 00:15:12,043
+Então ele faz isso sem você precisar de preocupar nada.
+
+315
+00:15:12,043 --> 00:15:21,603
+Ele faz automaticamente com todos os seus arquivos de Markdown, que são de texto.
+
+316
+00:15:23,363 --> 00:15:28,743
+E aí você vai conseguir usar essa ferramenta, que se chama QMD, ela já vai estar instalada.
+
+317
+00:15:29,543 --> 00:15:33,743
+Você vai conseguir fazer uma busca sem gastar token quase nenhum.
+
+318
+00:15:33,743 --> 00:15:42,843
+Você vai conseguir falar assim, quais são os arquivos que falam sobre o processo de criação de headline.
+
+319
+00:15:43,583 --> 00:15:48,003
+E ele vai conseguir fazer como se fosse uma pesquisa no Google, só que dos seus arquivos.
+
+320
+00:15:49,403 --> 00:15:50,403
+Muito eficiente.
+
+321
+00:15:50,943 --> 00:15:56,603
+E ele já vai retornar a lista com o conteúdo direto, de forma imediata.
+
+322
+00:15:56,763 --> 00:15:58,163
+Então é um negócio absurdo.
+
+323
+00:15:59,443 --> 00:15:59,743
+E é de graça.

@@ -1,0 +1,627 @@
+1
+00:00:00,000 --> 00:00:06,919
+Boa pessoal, então qual que foi a ideia aqui? Só pra fazer, pra mostrar pra vocês, tá?
+
+2
+00:00:07,900 --> 00:00:13,580
+Primeiro, eu comecei com o script, vou usar até o em português.
+
+3
+00:00:14,400 --> 00:00:19,760
+Um frade entrou sozinho no acampamento muçulmano, sem armas, só uma proposta.
+
+4
+00:00:21,379 --> 00:00:27,079
+Em 1219, um frade descalço entrou sozinho no acampamento do sultão, no meio da quinta cruzada.
+
+5
+00:00:27,079 --> 00:00:33,619
+Francisco ficou diante deles e disse, acende uma fogueira bem grande, eu vou entrar nela com seus sacerdotes.
+
+6
+00:00:34,100 --> 00:00:36,960
+Quem queimar, essa é a fé falsa.
+
+7
+00:00:37,719 --> 00:00:39,820
+Os sacerdotes do sultão fugiram na hora.
+
+8
+00:00:40,380 --> 00:00:42,179
+Francisco disse, eu entro sozinho.
+
+9
+00:00:42,759 --> 00:00:50,920
+E o sultão recusou, não porque duvidava do milagre, porque tinha medo do que acontecesse, e se seu reino não sobreviveria.
+
+10
+00:00:51,500 --> 00:00:54,280
+Mandou Francisco embora com toda reverência e segurança.
+
+11
+00:00:54,280 --> 00:00:57,740
+Esse é o verdadeiro Francisco de Assis.
+
+12
+00:00:58,259 --> 00:00:59,520
+Estou dando só um exemplo.
+
+13
+00:01:00,060 --> 00:01:01,240
+É uma prova de fogo.
+
+14
+00:01:01,939 --> 00:01:04,700
+Francisco entrou no acampamento muçulmano.
+
+15
+00:01:05,420 --> 00:01:06,780
+E aí eu fiz esse roteiro.
+
+16
+00:01:07,480 --> 00:01:11,400
+Eu fiz esse roteiro e com isso eu usei as skills.
+
+17
+00:01:12,099 --> 00:01:19,299
+Então nós temos as skills de, como vocês viram, de direção, de tudo.
+
+18
+00:01:19,560 --> 00:01:20,799
+Então a primeira qual que é?
+
+19
+00:01:21,700 --> 00:01:22,799
+Dá para a gente fazer o brief.
+
+20
+00:01:22,799 --> 00:01:36,079
+Então com isso, temos aqui o Reef, short form, 35 a 38 segundos com 8 shots, cinemático, foto realista, Nolan Gibson, era isso que eu queria.
+
+21
+00:01:36,879 --> 00:01:42,939
+Vocês vão ver que eu só mandei o roteiro e falei, ele foi me perguntando e ele gerou esse arquivo aqui.
+
+22
+00:01:43,359 --> 00:01:47,000
+Eu não sei nada técnico, ele criou isso.
+
+23
+00:01:47,000 --> 00:01:51,000
+E aí colocou que tem dois personagens.
+
+24
+00:01:52,280 --> 00:01:59,060
+E ele justamente falou, vou criar os personagens, depois as imagens, depois vou animar e gerar.
+
+25
+00:01:59,780 --> 00:02:06,859
+E aí, com isso, com esse brief aqui, eu segui para gerar o quê? Os personagens.
+
+26
+00:02:07,939 --> 00:02:09,580
+Então, o que aconteceu?
+
+27
+00:02:09,580 --> 00:02:20,300
+primeiro se gerou as referências pensando nos personagens.
+
+28
+00:02:20,500 --> 00:02:35,459
+Então o primeiro foi Francisco de Assis por exemplo aqui A gente viu que estava bem assim de frente a de lado mesma coisa para o sult
+
+29
+00:02:35,459 --> 00:02:46,459
+assim, temos aqui o sultão com a espada, a faca árabe, e aqui ele de lado, por exemplo,
+
+30
+00:02:46,459 --> 00:02:49,519
+já temos todas as estruturas
+
+31
+00:02:49,519 --> 00:02:52,239
+e ele criou o arquivo de personagens
+
+32
+00:02:52,239 --> 00:02:55,118
+protagonista de 37 anos
+
+33
+00:02:55,118 --> 00:02:56,239
+Francisco de Assis
+
+34
+00:02:56,239 --> 00:02:57,338
+falando do físico
+
+35
+00:02:57,338 --> 00:02:59,019
+falando do guarda-roupa dele
+
+36
+00:02:59,019 --> 00:02:59,718
+do que ele tem
+
+37
+00:02:59,718 --> 00:03:01,479
+expressão
+
+38
+00:03:01,479 --> 00:03:03,438
+e pronto-tisencial
+
+39
+00:03:03,438 --> 00:03:05,618
+qual que seria para gerar
+
+40
+00:03:05,618 --> 00:03:07,878
+mesma coisa para o
+
+41
+00:03:07,878 --> 00:03:10,139
+cadê o sultão
+
+42
+00:03:10,139 --> 00:03:11,378
+pronto, o sultão está aqui
+
+43
+00:03:11,378 --> 00:03:13,838
+39 anos
+
+44
+00:03:13,838 --> 00:03:16,058
+o físico está com todas
+
+45
+00:03:16,058 --> 00:03:23,979
+descrições com prompt inicial e turn around com identity lock que é o que a
+
+46
+00:03:23,979 --> 00:03:31,878
+gente falou e aí com isso ele vai criar a partir da estrutura que a gente tem do
+
+47
+00:03:31,878 --> 00:03:33,519
+storyboard
+
+48
+00:03:33,519 --> 00:03:35,579
+que está
+
+49
+00:03:35,579 --> 00:03:37,199
+cadê
+
+50
+00:03:37,199 --> 00:03:38,799
+roteiro
+
+51
+00:03:38,799 --> 00:03:42,098
+brief, temos aqui o áudio
+
+52
+00:03:42,098 --> 00:03:43,438
+as referências
+
+53
+00:03:43,438 --> 00:03:48,058
+e aqui, pronto, ele gerou
+
+54
+00:03:48,058 --> 00:03:49,359
+também o local
+
+55
+00:03:49,359 --> 00:03:53,718
+mas com isso
+
+56
+00:03:53,718 --> 00:03:55,878
+nós temos justamente
+
+57
+00:03:55,878 --> 00:03:58,179
+tudo que precisamos para fazer o vídeo
+
+58
+00:03:58,179 --> 00:04:01,758
+então a partir do brief com os
+
+59
+00:04:01,758 --> 00:04:05,239
+personagens e eu vou gerar as frames, isso aqui com o nano banana.
+
+60
+00:04:05,498 --> 00:04:12,859
+Então, a gente criou o local, primeiro, esse aqui era o local da cena, que era no acampamento
+
+61
+00:04:12,859 --> 00:04:19,778
+muçulmano, esse aqui era na tenda do sultão, e a gente gerou os shots.
+
+62
+00:04:20,278 --> 00:04:26,179
+Então, primeiro o São Francisco chegando, aí depois ele entrando de frente com o sultão,
+
+63
+00:04:26,179 --> 00:04:28,199
+depois a fogueira
+
+64
+00:04:28,199 --> 00:04:30,338
+depois o sultão
+
+65
+00:04:30,338 --> 00:04:33,939
+depois o sultão de novo
+
+66
+00:04:33,939 --> 00:04:35,918
+depois o sultão de novo
+
+67
+00:04:35,918 --> 00:04:37,478
+então bem simples
+
+68
+00:04:37,478 --> 00:04:41,578
+sem nenhuma dificuldade
+
+69
+00:04:41,578 --> 00:04:44,918
+e com isso a gente geração os clipes
+
+70
+00:04:45,578 --> 00:04:49,798
+então a gente usa o filme animate
+
+71
+00:04:49,798 --> 00:05:02,218
+e cada frame vira um clip como você conseguem ver aqui com aquela animação que foi falada com eles aqui
+
+72
+00:05:02,218 --> 00:05:05,377
+Então ficou bem interessante mesmo.
+
+73
+00:05:06,757 --> 00:05:09,677
+E aí a gente geração o áudio depois disso.
+
+74
+00:05:10,918 --> 00:05:11,358
+Tá aqui.
+
+75
+00:05:11,358 --> 00:05:20,538
+Eu fiz bem rápido mesmo
+
+76
+00:05:20,538 --> 00:05:22,197
+E coloquei uma trilha
+
+77
+00:05:22,197 --> 00:05:26,418
+E aí joguei tudo isso no CapCut
+
+78
+00:05:26,418 --> 00:05:30,437
+E eu vou mostrar pra vocês como é que ficou
+
+79
+00:05:30,437 --> 00:05:34,598
+E esse foi o resultado final
+
+80
+00:05:34,598 --> 00:05:37,577
+Do nosso vídeo
+
+81
+00:05:41,358 --> 00:05:57,338
+Francisco ficou diante dele e disse, acende uma fogueira bem grande. Eu vou entrar nela com os teus sacerdotes. Tem queimar? Essa é a fé falsa. Os sacerdotes do sultão fungiram na hora.
+
+82
+00:05:57,338 --> 00:05:58,978
+Francisco disse
+
+83
+00:05:58,978 --> 00:06:00,838
+Eu entro sozinho
+
+84
+00:06:00,838 --> 00:06:02,918
+O sultão recusou
+
+85
+00:06:02,918 --> 00:06:05,718
+Não porque duvidava do milagre
+
+86
+00:06:05,718 --> 00:06:08,757
+Porque tinha medo de que acontecesse
+
+87
+00:06:08,757 --> 00:06:10,937
+E seu reino não sobreviveria
+
+88
+00:06:10,937 --> 00:06:13,218
+Mandou Francisco embora
+
+89
+00:06:13,218 --> 00:06:15,298
+Com toda reverência e segurança
+
+90
+00:06:15,298 --> 00:06:19,137
+Esse é o verdadeiro Francisco de Assis
+
+91
+00:06:19,137 --> 00:06:22,637
+Então sim, eu não achei ruim
+
+92
+00:06:22,637 --> 00:06:23,877
+De jeito nenhum
+
+93
+00:06:23,877 --> 00:06:26,017
+Aqui dá pra ver com mais qualidade
+
+94
+00:06:26,017 --> 00:06:29,577
+mas justamente o que a gente falou
+
+95
+00:06:29,577 --> 00:06:33,177
+é claro que se eu fizesse com muita calma
+
+96
+00:06:33,177 --> 00:06:37,577
+eu regeneraria algumas cenas, adicionaria outras
+
+97
+00:06:37,577 --> 00:06:41,958
+mas dá pra ver que ficou algo interessante
+
+98
+00:06:41,958 --> 00:06:44,538
+no frigir dos ovos
+
+99
+00:06:44,538 --> 00:06:48,817
+só pra mostrar pra vocês, eu só fiz o shot
+
+100
+00:06:48,817 --> 00:06:51,737
+então não gastei quase nada, eu fiz direto assim
+
+101
+00:06:51,737 --> 00:06:55,098
+e aqui obviamente eu coloquei no cap cut
+
+102
+00:06:55,098 --> 00:06:56,677
+eu cortei os áudios
+
+103
+00:06:56,677 --> 00:06:59,577
+coloquei a música mais devagar
+
+104
+00:06:59,577 --> 00:07:03,038
+e coloquei legendas automáticas
+
+105
+00:07:03,038 --> 00:07:04,877
+como vocês conseguem ver, está legendado
+
+106
+00:07:04,877 --> 00:07:06,697
+então fica um vídeo bem interessante
+
+107
+00:07:06,697 --> 00:07:09,398
+eu achei que te dá uma capacidade
+
+108
+00:07:09,398 --> 00:07:10,538
+bem grande de trabalhar
+
+109
+00:07:10,538 --> 00:07:13,257
+e é só usando essas skills
+
+110
+00:07:13,257 --> 00:07:16,617
+são essas skills mesmo
+
+111
+00:07:16,617 --> 00:07:19,197
+primeiro a gente tem
+
+112
+00:07:19,197 --> 00:07:35,297
+director depois concept depois cast pr depois a gente tem os frames depois a gente tem animação e terminou
+
+113
+00:07:35,956 --> 00:07:46,437
+Nós temos todas as skills aqui para você usar e com isso gerar filmes assim ou enfim mais complexos ou menos.
+
+114
+00:07:46,437 --> 00:07:49,417
+tá na mão, a gente vai precisar
+
+115
+00:07:49,417 --> 00:07:50,797
+com certeza
+
+116
+00:07:50,797 --> 00:07:51,417
+das
+
+117
+00:07:51,417 --> 00:07:54,857
+APIs, então
+
+118
+00:07:54,857 --> 00:07:56,417
+não se estranhe
+
+119
+00:07:56,417 --> 00:07:58,757
+de gastar, porque realmente
+
+120
+00:07:58,757 --> 00:08:01,156
+você vai precisar de gastar, uma delas
+
+121
+00:08:01,156 --> 00:08:02,857
+é Google AI
+
+122
+00:08:02,857 --> 00:08:04,577
+Studio, que é pra quê?
+
+123
+00:08:04,656 --> 00:08:06,677
+pra você ter a API do Google, vou colocar
+
+124
+00:08:06,677 --> 00:08:08,697
+aqui, pra gente gerar
+
+125
+00:08:08,697 --> 00:08:10,577
+os frames, você precisa de ter
+
+126
+00:08:10,577 --> 00:08:13,137
+a API
+
+127
+00:08:13,137 --> 00:08:14,977
+então aqui você tem
+
+128
+00:08:14,977 --> 00:08:17,297
+a chave de API, você tem que criar
+
+129
+00:08:17,297 --> 00:08:18,697
+uma
+
+130
+00:08:18,697 --> 00:08:20,956
+chave de API e vai
+
+131
+00:08:20,956 --> 00:08:22,456
+usar dentro do Cloud Code
+
+132
+00:08:22,456 --> 00:08:25,077
+você consegue ver os seus custos aqui
+
+133
+00:08:25,077 --> 00:08:27,336
+e a outra
+
+134
+00:08:27,336 --> 00:08:28,896
+para geração
+
+135
+00:08:28,896 --> 00:08:30,896
+de voz é do Eleven
+
+136
+00:08:30,896 --> 00:08:31,817
+Labs
+
+137
+00:08:31,817 --> 00:08:34,636
+então com o Eleven Labs
+
+138
+00:08:34,636 --> 00:08:36,557
+você vai ter aqui
+
+139
+00:08:36,557 --> 00:08:38,897
+e vai realmente fazer o login
+
+140
+00:08:38,897 --> 00:08:39,957
+e
+
+141
+00:08:39,957 --> 00:08:42,697
+ter a API aqui, que é justamente
+
+142
+00:08:42,697 --> 00:08:44,957
+essa aqui, com os preços
+
+143
+00:08:44,957 --> 00:08:57,496
+Se você já tem uma conta pagante, seja de 5 dólares ou maior, porque tem níveis de preços, é só você usar a API.
+
+144
+00:08:57,496 --> 00:09:04,717
+E para gerar os vídeos, eu usei essa aqui, que é a Fall AI.
+
+145
+00:09:04,717 --> 00:09:20,496
+Então, muito simples, é só criar a sua conta, pegar a API e configurar a API dentro do seu Cloud Code, que é dentro do seu ambiente, do seu projeto.
+
+146
+00:09:21,297 --> 00:09:30,537
+E com isso você vai conseguir ter o Cloud trabalhando 100% para você, para gerar já os resultados diretamente do terminal.
+
+147
+00:09:30,537 --> 00:09:31,917
+tá bom? então
+
+148
+00:09:31,917 --> 00:09:35,076
+no mais, é isso, espero que vocês tenham gostado
+
+149
+00:09:35,076 --> 00:09:36,876
+dessa aula e aproveitem muito
+
+150
+00:09:36,876 --> 00:09:38,837
+façam realmente coisas e
+
+151
+00:09:38,837 --> 00:09:40,837
+isso aqui é
+
+152
+00:09:40,837 --> 00:09:41,777
+constante evolução
+
+153
+00:09:41,777 --> 00:09:44,937
+então daqui a dois meses com certeza a gente vai ter
+
+154
+00:09:44,937 --> 00:09:46,317
+um framework cada vez mais
+
+155
+00:09:46,317 --> 00:09:48,917
+inteligente, eu espero que vocês contribuam
+
+156
+00:09:48,917 --> 00:09:50,437
+pra isso também, fechou?
+
+157
+00:09:50,996 --> 00:09:51,837
+grande abraço

@@ -1,0 +1,408 @@
+{
+  "library_id": 736464,
+  "generated_at": "2026-08-25T12:39:15.724Z",
+  "videos": {
+    "agente-social-media-ia__01-introducao-clonar-repositorio.mp4": {
+      "guid": "7282abcf-9591-4057-92a6-70d9af77f3bf",
+      "status": 3,
+      "length": 159,
+      "player_url": "https://player.mediadelivery.net/embed/736464/7282abcf-9591-4057-92a6-70d9af77f3bf"
+    },
+    "agente-social-media-ia__02-instalacao-e-apis.mp4": {
+      "guid": "674f25fe-8381-461d-8ee2-32fbef8b2b46",
+      "status": 3,
+      "length": 260,
+      "player_url": "https://player.mediadelivery.net/embed/736464/674f25fe-8381-461d-8ee2-32fbef8b2b46"
+    },
+    "agente-social-media-ia__03-perfis-e-identidade-de-marca.mp4": {
+      "guid": "3ad718e6-f2f7-47a7-ba1a-511e01ddd67a",
+      "status": 3,
+      "length": 209,
+      "player_url": "https://player.mediadelivery.net/embed/736464/3ad718e6-f2f7-47a7-ba1a-511e01ddd67a"
+    },
+    "agente-social-media-ia__04-referencias-com-cobalt.mp4": {
+      "guid": "ce6d8ab9-c803-42bc-9f30-1e2c33d69589",
+      "status": 3,
+      "length": 131,
+      "player_url": "https://player.mediadelivery.net/embed/736464/ce6d8ab9-c803-42bc-9f30-1e2c33d69589"
+    },
+    "agente-social-media-ia__05-gerando-os-posts.mp4": {
+      "guid": "ba3d89d8-6985-42fc-aa6b-fdaf111c62b4",
+      "status": 3,
+      "length": 466,
+      "player_url": "https://player.mediadelivery.net/embed/736464/ba3d89d8-6985-42fc-aa6b-fdaf111c62b4"
+    },
+    "agente-social-media-ia__06-resultado-e-indo-alem.mp4": {
+      "guid": "81242121-23fc-4aa9-b6c6-bc2ac5f7928e",
+      "status": 3,
+      "length": 359,
+      "player_url": "https://player.mediadelivery.net/embed/736464/81242121-23fc-4aa9-b6c6-bc2ac5f7928e"
+    },
+    "aos-que-nunca-programaram__bem-vindo.mp4": {
+      "guid": "35d1eec7-26f4-41f8-8d1e-c3c0ddea03c2",
+      "status": 3,
+      "length": 266,
+      "player_url": "https://player.mediadelivery.net/embed/736464/35d1eec7-26f4-41f8-8d1e-c3c0ddea03c2"
+    },
+    "aos-que-nunca-programaram__chat-apps.mp4": {
+      "guid": "a02dfc73-d689-45ef-ba67-7911fc8db308",
+      "status": 3,
+      "length": 331,
+      "player_url": "https://player.mediadelivery.net/embed/736464/a02dfc73-d689-45ef-ba67-7911fc8db308"
+    },
+    "aos-que-nunca-programaram__command-line-e-terminal.mp4": {
+      "guid": "4fa8d41d-8338-442a-8f37-74bc0ccb1b83",
+      "status": 3,
+      "length": 296,
+      "player_url": "https://player.mediadelivery.net/embed/736464/4fa8d41d-8338-442a-8f37-74bc0ccb1b83"
+    },
+    "aos-que-nunca-programaram__git-e-version-control.mp4": {
+      "guid": "da11de00-2db1-406a-8efd-1db01a1b33cd",
+      "status": 3,
+      "length": 295,
+      "player_url": "https://player.mediadelivery.net/embed/736464/da11de00-2db1-406a-8efd-1db01a1b33cd"
+    },
+    "aos-que-nunca-programaram__github.mp4": {
+      "guid": "bf41f53f-839c-456e-a7a0-90a3ab6565d2",
+      "status": 3,
+      "length": 475,
+      "player_url": "https://player.mediadelivery.net/embed/736464/bf41f53f-839c-456e-a7a0-90a3ab6565d2"
+    },
+    "aos-que-nunca-programaram__recomendacoes.mp4": {
+      "guid": "5cf3e3ee-f656-4226-8f7a-8b0f6316eb99",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/5cf3e3ee-f656-4226-8f7a-8b0f6316eb99"
+    },
+    "aos-que-nunca-programaram__segredos-do-github.mp4": {
+      "guid": "c3ffb78c-c212-45d5-b465-bd33a4517bab",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/c3ffb78c-c212-45d5-b465-bd33a4517bab"
+    },
+    "claude-code__boris-o-criador.mp4": {
+      "guid": "3b4bee76-08d7-4260-b3c4-68a1ef04162f",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/3b4bee76-08d7-4260-b3c4-68a1ef04162f"
+    },
+    "claude-code__claude-code-de-graca.mp4": {
+      "guid": "75120773-19d7-4277-a1e6-2bfeee1e714f",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/75120773-19d7-4277-a1e6-2bfeee1e714f"
+    },
+    "claude-code__contexto-e-imagens.mp4": {
+      "guid": "eb7d3df6-a4a1-4cec-b9eb-2708ce90a39c",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/eb7d3df6-a4a1-4cec-b9eb-2708ce90a39c"
+    },
+    "claude-code__do-html-ao-app-compartilhavel.mp4": {
+      "guid": "bc8aa360-fa26-46b8-88e7-794fa7998407",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/bc8aa360-fa26-46b8-88e7-794fa7998407"
+    },
+    "claude-code__dominio-e-cloudflare.mp4": {
+      "guid": "ad2ab7ec-d6e5-4fe6-bf7d-ed2ee165ec3d",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/ad2ab7ec-d6e5-4fe6-bf7d-ed2ee165ec3d"
+    },
+    "claude-code__entendendo-o-template.mp4": {
+      "guid": "59422651-4e31-4f1c-a07b-f10147d74e27",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/59422651-4e31-4f1c-a07b-f10147d74e27"
+    },
+    "claude-code__instalacao.mp4": {
+      "guid": "3f827ecf-d4c2-4554-b44a-651cd340ac46",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/3f827ecf-d4c2-4554-b44a-651cd340ac46"
+    },
+    "claude-code__introducao.mp4": {
+      "guid": "e13d31b8-0614-43bd-ae9c-5c24b52ef166",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/e13d31b8-0614-43bd-ae9c-5c24b52ef166"
+    },
+    "claude-code__o-que-e-claude-code.mp4": {
+      "guid": "d5aa4395-83a3-4bc5-84e1-430281534420",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/d5aa4395-83a3-4bc5-84e1-430281534420"
+    },
+    "claude-code__planos-e-precos.mp4": {
+      "guid": "b95a110c-7919-4af8-9d45-42ba2a79ec3b",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/b95a110c-7919-4af8-9d45-42ba2a79ec3b"
+    },
+    "claude-code__sessoes-e-comandos.mp4": {
+      "guid": "7db0eb75-941d-4ca2-a41f-0c93ed9b65c4",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/7db0eb75-941d-4ca2-a41f-0c93ed9b65c4"
+    },
+    "claude-code__veja-isso-antes-de-comecar.mp4": {
+      "guid": "d0a75a66-6b49-4c64-affc-ba35e524a454",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/d0a75a66-6b49-4c64-affc-ba35e524a454"
+    },
+    "dominando-codex__aula-1-codex.mp4": {
+      "guid": "27cb0568-7d1a-4c44-be2c-88a8bf846cfb",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/27cb0568-7d1a-4c44-be2c-88a8bf846cfb"
+    },
+    "dominando-codex__aula-2-codex.mp4": {
+      "guid": "84ef22b6-ac60-40af-8fde-64e9aa8b70e1",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/84ef22b6-ac60-40af-8fde-64e9aa8b70e1"
+    },
+    "dominando-codex__aula-3-codex.mp4": {
+      "guid": "63849966-56b0-4c74-a502-3e5cf616013e",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/63849966-56b0-4c74-a502-3e5cf616013e"
+    },
+    "dominando-codex__aula-4-codex.mp4": {
+      "guid": "74794a4a-5353-4ba8-8ca1-f644c3980d3b",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/74794a4a-5353-4ba8-8ca1-f644c3980d3b"
+    },
+    "dominando-codex__aula-5-codex.mp4": {
+      "guid": "c69f0ab7-e03c-4687-bc13-a9f42a9a4074",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/c69f0ab7-e03c-4687-bc13-a9f42a9a4074"
+    },
+    "dominando-codex__aula-6-codex.mp4": {
+      "guid": "9429fbca-8186-4823-9d73-b91c9545ddde",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/9429fbca-8186-4823-9d73-b91c9545ddde"
+    },
+    "encontros-ao-vivo__01-abertura-apresentacoes.mp4": {
+      "guid": "48582b84-2424-4224-9118-50aa2303c6f0",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/48582b84-2424-4224-9118-50aa2303c6f0"
+    },
+    "encontros-ao-vivo__01-abertura-novidades.mp4": {
+      "guid": "a26bae5d-4550-4543-a87f-2bf38157a846",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/a26bae5d-4550-4543-a87f-2bf38157a846"
+    },
+    "encontros-ao-vivo__01-abertura-seguranca-digital.mp4": {
+      "guid": "0862d9db-21c7-4733-88ad-80ac6b29c6cd",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/0862d9db-21c7-4733-88ad-80ac6b29c6cd"
+    },
+    "encontros-ao-vivo__01-chrome-mcp-automacao-browser.mp4": {
+      "guid": "d22bc4e5-8436-42b7-8823-a581dd903bd0",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/d22bc4e5-8436-42b7-8823-a581dd903bd0"
+    },
+    "encontros-ao-vivo__02-ecossistema-ai-antropic-codex.mp4": {
+      "guid": "15db7ac6-fc5a-4124-ab72-648edf8e5820",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/15db7ac6-fc5a-4124-ab72-648edf8e5820"
+    },
+    "encontros-ao-vivo__02-obsidian-qmd-segundo-cerebro.mp4": {
+      "guid": "9a2e065b-afcc-4070-adbb-6200d1e6b4e5",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/9a2e065b-afcc-4070-adbb-6200d1e6b4e5"
+    },
+    "encontros-ao-vivo__02-setup-do-projeto.mp4": {
+      "guid": "a1926262-3ecd-4677-b158-16eea2a6f429",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/a1926262-3ecd-4677-b158-16eea2a6f429"
+    },
+    "encontros-ao-vivo__02-vscode-git-github.mp4": {
+      "guid": "385e2f3a-c528-4948-9a10-409d2aba7599",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/385e2f3a-c528-4948-9a10-409d2aba7599"
+    },
+    "encontros-ao-vivo__03-ingestao-estrutura-pratica.mp4": {
+      "guid": "aeef1cd4-37ee-48ae-a2fd-18dd9b7136f1",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/aeef1cd4-37ee-48ae-a2fd-18dd9b7136f1"
+    },
+    "encontros-ao-vivo__03-modo-dev-variaveis-ambiente.mp4": {
+      "guid": "ad8d93ae-7b0d-4fcb-9248-428eab3ffee7",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/ad8d93ae-7b0d-4fcb-9248-428eab3ffee7"
+    },
+    "encontros-ao-vivo__03-nano-banana-posts-instagram.mp4": {
+      "guid": "25d2a155-360a-4aad-98df-74c397e5127d",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/25d2a155-360a-4aad-98df-74c397e5127d"
+    },
+    "encontros-ao-vivo__03-primeiro-app-funcionando.mp4": {
+      "guid": "15ad56da-3637-4916-a5f9-f28015b298c5",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/15ad56da-3637-4916-a5f9-f28015b298c5"
+    },
+    "encontros-ao-vivo__04-clonando-trello-ao-vivo.mp4": {
+      "guid": "75934ccd-8563-47f9-87cc-e46e35597a05",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/75934ccd-8563-47f9-87cc-e46e35597a05"
+    },
+    "encontros-ao-vivo__04-skills-a-partir-do-conhecimento.mp4": {
+      "guid": "6611de04-85c9-486b-a222-78d35f2bd1a8",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/6611de04-85c9-486b-a222-78d35f2bd1a8"
+    },
+    "encontros-ao-vivo__04-skills-conceito-estrutura.mp4": {
+      "guid": "121fb29a-0a40-46bd-91bf-87418355a7e1",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/121fb29a-0a40-46bd-91bf-87418355a7e1"
+    },
+    "encontros-ao-vivo__05-abertura-projetos-alunos.mp4": {
+      "guid": "69e16e29-b79c-4342-9207-51520b873dee",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/69e16e29-b79c-4342-9207-51520b873dee"
+    },
+    "encontros-ao-vivo__05-skills-demo-reels-playbook.mp4": {
+      "guid": "42e55797-7d96-46ce-8411-afe6597bd8ce",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/42e55797-7d96-46ce-8411-afe6597bd8ce"
+    },
+    "encontros-ao-vivo__06-componentes-extensao-projetos.mp4": {
+      "guid": "8450dad7-c816-46a3-884d-5f8af637e306",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/8450dad7-c816-46a3-884d-5f8af637e306"
+    },
+    "encontros-ao-vivo__06a-skills-conceito.mp4": {
+      "guid": "1c646009-d057-4803-8360-9feab086fd7a",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/1c646009-d057-4803-8360-9feab086fd7a"
+    },
+    "encontros-ao-vivo__06b-skills-demos.mp4": {
+      "guid": "9e3fc881-2071-4ad3-87c8-2cbaae099ddc",
+      "status": 2,
+      "length": 0,
+      "player_url": "https://player.mediadelivery.net/embed/736464/9e3fc881-2071-4ad3-87c8-2cbaae099ddc"
+    },
+    "encontros-ao-vivo__06c-skills-qa.mp4": {
+      "guid": "da4549ff-0012-4c2a-b151-b425fb450d20",
+      "status": 4,
+      "length": 812,
+      "player_url": "https://player.mediadelivery.net/embed/736464/da4549ff-0012-4c2a-b151-b425fb450d20"
+    },
+    "encontros-ao-vivo__07-abertura-projetos-alunos.mp4": {
+      "guid": "b4d5d248-c352-463c-9109-b349a7bb739f",
+      "status": 4,
+      "length": 853,
+      "player_url": "https://player.mediadelivery.net/embed/736464/b4d5d248-c352-463c-9109-b349a7bb739f"
+    },
+    "encontros-ao-vivo__07-projetos-ao-vivo-ui.mp4": {
+      "guid": "0a4a0540-957d-4fd9-8ab8-c06861011c46",
+      "status": 4,
+      "length": 829,
+      "player_url": "https://player.mediadelivery.net/embed/736464/0a4a0540-957d-4fd9-8ab8-c06861011c46"
+    },
+    "encontros-ao-vivo__08-github-encerramento.mp4": {
+      "guid": "1d420ce8-3a25-4cbd-a648-9fc8a7de358a",
+      "status": 4,
+      "length": 756,
+      "player_url": "https://player.mediadelivery.net/embed/736464/1d420ce8-3a25-4cbd-a648-9fc8a7de358a"
+    },
+    "encontros-ao-vivo__08-openrouter-modelos-ia.mp4": {
+      "guid": "b07260dd-e133-4e5c-a7ba-af761b80f0aa",
+      "status": 4,
+      "length": 519,
+      "player_url": "https://player.mediadelivery.net/embed/736464/b07260dd-e133-4e5c-a7ba-af761b80f0aa"
+    },
+    "encontros-ao-vivo__09-demo-creative-post-claude-md.mp4": {
+      "guid": "acadb1c5-6540-4aa7-9a21-61b83f6dc979",
+      "status": 4,
+      "length": 1468,
+      "player_url": "https://player.mediadelivery.net/embed/736464/acadb1c5-6540-4aa7-9a21-61b83f6dc979"
+    },
+    "encontros-ao-vivo__10-banco-dados-schema-migracoes.mp4": {
+      "guid": "dd0d5acc-f97b-4a2d-b3ab-b94f00bf93b2",
+      "status": 4,
+      "length": 835,
+      "player_url": "https://player.mediadelivery.net/embed/736464/dd0d5acc-f97b-4a2d-b3ab-b94f00bf93b2"
+    },
+    "encontros-ao-vivo__11-cloudflare-d1-r2-supabase.mp4": {
+      "guid": "c0fea8c8-3dc5-45ce-8058-fc8ed5fc8e52",
+      "status": 4,
+      "length": 1167,
+      "player_url": "https://player.mediadelivery.net/embed/736464/c0fea8c8-3dc5-45ce-8058-fc8ed5fc8e52"
+    },
+    "encontros-ao-vivo__12-apis-especialidade-custos-rag.mp4": {
+      "guid": "2190c7ed-7524-4dac-a045-43b8db5ceeab",
+      "status": 4,
+      "length": 1113,
+      "player_url": "https://player.mediadelivery.net/embed/736464/2190c7ed-7524-4dac-a045-43b8db5ceeab"
+    },
+    "faca-filmes-com-ia__02-briefing-roteiro.mp4": {
+      "guid": "491ed6cd-e7bd-493d-879c-b2f050e06399",
+      "status": 4,
+      "length": 415,
+      "player_url": "https://player.mediadelivery.net/embed/736464/491ed6cd-e7bd-493d-879c-b2f050e06399"
+    },
+    "faca-filmes-com-ia__03-personagens-frames-animacao.mp4": {
+      "guid": "fa3614bc-63ce-45c3-807c-d743041c8dec",
+      "status": 4,
+      "length": 599,
+      "player_url": "https://player.mediadelivery.net/embed/736464/fa3614bc-63ce-45c3-807c-d743041c8dec"
+    },
+    "faca-filmes-com-ia__04-demo-edicao.mp4": {
+      "guid": "23f1332a-da9c-44fa-a5b0-0a6f0152ab55",
+      "status": 4,
+      "length": 589,
+      "player_url": "https://player.mediadelivery.net/embed/736464/23f1332a-da9c-44fa-a5b0-0a6f0152ab55"
+    },
+    "masterizando-remotion__aula-1.mp4": {
+      "guid": "1f245b9e-ad31-4bf3-9eba-c6f98092f870",
+      "status": 4,
+      "length": 725,
+      "player_url": "https://player.mediadelivery.net/embed/736464/1f245b9e-ad31-4bf3-9eba-c6f98092f870"
+    },
+    "masterizando-remotion__aula-2.mp4": {
+      "guid": "3626500b-5025-4144-a3dd-cf01c1d6b260",
+      "status": 4,
+      "length": 321,
+      "player_url": "https://player.mediadelivery.net/embed/736464/3626500b-5025-4144-a3dd-cf01c1d6b260"
+    },
+    "masterizando-remotion__aula-3.mp4": {
+      "guid": "f39f8271-43c0-4b7f-a41f-c3b1cad1eab9",
+      "status": 4,
+      "length": 574,
+      "player_url": "https://player.mediadelivery.net/embed/736464/f39f8271-43c0-4b7f-a41f-c3b1cad1eab9"
+    },
+    "seu-proprio-calendly__clone-calendly-cloudflare.mp4": {
+      "guid": "5ee54ab2-0475-41e8-b689-603dbd39731e",
+      "status": 4,
+      "length": 1184,
+      "player_url": "https://player.mediadelivery.net/embed/736464/5ee54ab2-0475-41e8-b689-603dbd39731e"
+    }
+  }
+}
