@@ -30,7 +30,7 @@ values = {
     'SMTP_PORT': '465',
     'SMTP_USER': 'resend',
     'SMTP_PASS': os.environ['RESEND_KEY'],
-    'SMTP_SENDER_NAME': 'Super Funcionarios',
+    'SMTP_SENDER_NAME': 'Super Funcionários',
     'SMTP_ADMIN_EMAIL': 'contato@superfuncionarios.ai',
 }
 lines = path.read_text().splitlines()
@@ -53,12 +53,16 @@ text = compose.read_text()
 anchor = '      GOTRUE_SMTP_SENDER_NAME: ${SMTP_SENDER_NAME}\n'
 addition = (
     "      GOTRUE_MAILER_TEMPLATES_MAGIC_LINK: 'https://login.superfuncionarios.ai/auth/magic-link'\n"
-    "      GOTRUE_MAILER_SUBJECTS_MAGIC_LINK: 'Seu acesso a Imersao IA'\n"
+    "      GOTRUE_MAILER_SUBJECTS_MAGIC_LINK: 'Seu acesso à Imersão IA'\n"
 )
 if 'GOTRUE_MAILER_TEMPLATES_MAGIC_LINK:' not in text:
     if anchor not in text:
         raise SystemExit('SMTP anchor not found in docker-compose.yml')
     text = text.replace(anchor, anchor + addition)
+else:
+    import re
+    text = re.sub(r"^\s*GOTRUE_MAILER_TEMPLATES_MAGIC_LINK:.*$", "      GOTRUE_MAILER_TEMPLATES_MAGIC_LINK: 'https://login.superfuncionarios.ai/auth/magic-link'", text, flags=re.M)
+    text = re.sub(r"^\s*GOTRUE_MAILER_SUBJECTS_MAGIC_LINK:.*$", "      GOTRUE_MAILER_SUBJECTS_MAGIC_LINK: 'Seu acesso à Imersão IA'", text, flags=re.M)
 compose.write_text(text)
 PY
 

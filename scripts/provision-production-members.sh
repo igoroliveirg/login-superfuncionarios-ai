@@ -58,6 +58,11 @@ create temporary table incoming_member_access (
   source_ref text
 );
 \copy incoming_member_access from '/tmp/confirmed-members.csv' with (format csv, header true)
+update public.member_access
+set active = false, updated_at = now()
+where source = 'participant'
+  and email not in (select lower(btrim(email)) from incoming_member_access);
+
 insert into public.member_access (email, full_name, source, source_ref, active, updated_at)
 select lower(btrim(email)), coalesce(full_name, ''), coalesce(source, 'participant'), source_ref, true, now()
 from incoming_member_access
