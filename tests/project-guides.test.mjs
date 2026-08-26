@@ -37,9 +37,33 @@ test('project guide content is written in Portuguese and avoids technical prereq
 });
 
 test('every learner instruction offers Codex and Claude together',()=>{
-  const learnerCopy={description:project.description,missions:project.missions.map(({resources,...mission})=>mission)};
-  assert.doesNotMatch(JSON.stringify(learnerCopy),/Codex(?! ou Claude)/);
+  for(const mission of project.missions){
+    for(const step of mission.guide.steps){
+      const copy=JSON.stringify(step);
+      if(/Codex/.test(copy)) assert.match(copy,/Claude/,`${mission.id}: ${step.title} mentions both options`);
+    }
+  }
   assert.equal(Array.from(project.stack.slice(0,2),item=>item.name).join('|'),'Codex|Claude');
   assert.match(appSource,/Mensagem pronta para Codex ou Claude/);
   assert.match(appSource,/Codex ou Claude na nuvem/);
+});
+
+test('environment guide gives beginners official download actions and visual instructions',()=>{
+  const environment=project.missions.find(mission=>mission.id==='ambiente');
+  assert.ok(environment.guide.steps.length>=8);
+  const [choiceStep]=environment.guide.steps;
+  assert.deepEqual(Array.from(choiceStep.choices,choice=>choice.name),['Codex','Claude Code']);
+  assert.equal(choiceStep.choices[0].actions[0].href,'https://chatgpt.com/download/');
+  assert.equal(choiceStep.choices[1].actions[0].href,'https://claude.com/download');
+  assert.ok(environment.guide.steps.filter(step=>step.cues).length>=4);
+  assert.match(appSource,/guide-tool-choices/);
+  assert.match(appSource,/guide-action-links/);
+});
+
+test('external setup actions open the correct product screen from inside the guide',()=>{
+  const actionLinks=project.missions.flatMap(mission=>mission.guide.steps.flatMap(step=>step.links||[]));
+  const destinations=new Set(actionLinks.map(link=>link.href));
+  for(const href of ['https://github.com/signup','https://github.com/new','https://supabase.com/dashboard/projects','https://vercel.com/new','https://vercel.com/dashboard']){
+    assert.ok(destinations.has(href),`${href} is available at the step that needs it`);
+  }
 });
