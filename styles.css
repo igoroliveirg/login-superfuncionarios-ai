@@ -904,3 +904,160 @@ html,body{overflow-x:clip}
   .node-copy strong{display:-webkit-box;min-height:2.6em;padding-inline:9px;overflow:hidden;font-family:var(--immersao-font-display);font-size:1rem;font-weight:400;line-height:1.25;white-space:normal;-webkit-box-orient:vertical;-webkit-line-clamp:2}
   .map-coordinate{display:none}
 }
+
+/* Light theme — Stardust Daylight
+   The app chrome becomes mineral and luminous while cinematic content keeps its dark art direction. */
+.theme-toggle{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:11px;width:100%;margin:auto 0 12px;padding:11px 12px;border:1px solid rgba(154,171,189,.13);border-radius:14px;background:rgba(255,255,255,.025);color:#dce5ec;text-align:left;transition:border-color .25s ease,background-color .25s ease,transform .25s ease}
+.theme-toggle+.sidebar-bottom{margin-top:0}
+.theme-toggle:hover{border-color:rgba(239,185,79,.28);background:rgba(239,185,79,.055);transform:translateY(-1px)}
+.theme-toggle>span:last-child{display:grid;gap:2px}.theme-toggle strong{font-size:.7rem;font-weight:720}.theme-toggle small{color:#778da0;font-size:.49rem;line-height:1.25}
+.theme-toggle-orbit{position:relative;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(239,185,79,.26);border-radius:50%;background:#071421;box-shadow:inset 0 0 18px rgba(97,216,206,.04)}
+.theme-toggle-orbit::before{content:"";position:absolute;inset:6px;border:1px solid rgba(154,171,189,.28);border-radius:50%}
+.theme-toggle-orbit i{position:relative;width:8px;height:8px;border-radius:50%;background:#efb94f;box-shadow:0 0 12px rgba(239,185,79,.48);transition:transform .45s cubic-bezier(.16,1,.3,1),background-color .3s ease,box-shadow .3s ease}
+.theme-toggle[aria-pressed="true"] .theme-toggle-orbit i{background:#f5f8fa;box-shadow:-4px 0 0 1px #071421,0 0 12px rgba(245,248,250,.45);transform:translateX(3px)}
+.theme-toggle-compact{display:none;align-items:center;gap:7px;min-height:40px;padding:7px 10px;border:1px solid rgba(154,171,189,.18);border-radius:999px;background:transparent;color:var(--immersao-muted)}
+.theme-toggle-compact>span{position:relative;width:16px;height:16px;border:1px solid currentColor;border-radius:50%}.theme-toggle-compact>span::after{content:"";position:absolute;top:3px;right:2px;width:6px;height:6px;border-radius:50%;background:currentColor}
+.theme-toggle-compact b{font-size:.62rem;font-weight:760}
+
+html[data-theme="light"]{color-scheme:light}
+html[data-theme="light"] body{background:#e9eff3}
+html[data-theme="light"] .app{
+  --immersao-bg:#e9eff3;
+  --immersao-surface:#f8fafb;
+  --immersao-surface-raised:#ffffff;
+  --immersao-gold:#9a6200;
+  --immersao-gold-deep:#7b4b00;
+  --immersao-cream:#102330;
+  --immersao-muted:#586d7d;
+  --immersao-cyan:#087873;
+  --immersao-border:rgba(113,83,28,.2);
+  --immersao-shadow:0 28px 80px rgba(25,51,67,.12);
+  color:var(--immersao-cream);
+  background:#e9eff3;
+}
+html[data-theme="light"] main{background:
+  radial-gradient(circle at 78% 4%,rgba(206,158,62,.12),transparent 26%),
+  radial-gradient(circle at 16% 34%,rgba(39,145,146,.07),transparent 30%),
+  linear-gradient(180deg,#f5f8fa 0%,#e9eff3 42%,#eef3f6 100%)}
+html[data-theme="light"] .app::before{opacity:.16;filter:saturate(.45)}
+html[data-theme="light"] .app::after{opacity:.2}
+html[data-theme="light"] .view{color:#102330}
+html[data-theme="light"] h1,html[data-theme="light"] h2,html[data-theme="light"] h3{color:#102330}
+html[data-theme="light"] .muted{color:#586d7d}
+html[data-theme="light"] .eyebrow{color:#8b5900}
+
+/* The dark sidebar remains the observatory rail and anchors the light workspace. */
+html[data-theme="light"] .sidebar{
+  --immersao-cream:#f4ede3;--immersao-muted:#9aabbd;--immersao-gold:#efb94f;--immersao-cyan:#61d8ce;
+  color:#f4ede3;background:linear-gradient(180deg,#06121e,#071722 58%,#05101a);border-right-color:rgba(15,47,65,.22);box-shadow:18px 0 55px rgba(34,57,69,.08)
+}
+html[data-theme="light"] .sidebar::before{opacity:.38}
+html[data-theme="light"] .sidebar h1,html[data-theme="light"] .sidebar h2,html[data-theme="light"] .sidebar h3{color:#f4ede3}
+html[data-theme="light"] .theme-toggle[aria-pressed="true"]{border-color:rgba(239,185,79,.3);background:rgba(239,185,79,.07)}
+
+/* Light chrome and controls */
+html[data-theme="light"] .topbar{border-bottom-color:rgba(40,72,91,.13);background:rgba(247,250,251,.88);box-shadow:0 12px 34px rgba(38,61,74,.08)}
+html[data-theme="light"] .topbar>a{border-radius:50%;background:#071421;box-shadow:0 8px 22px rgba(30,53,66,.13)}
+html[data-theme="light"] .topbar .avatar{background:#fff6e1;color:#815000;border-color:rgba(154,98,0,.28)}
+html[data-theme="light"] .theme-toggle-compact{border-color:rgba(57,84,101,.18);background:rgba(255,255,255,.72);color:#3f596a}
+html[data-theme="light"] .theme-toggle-compact[aria-pressed="true"]{border-color:rgba(154,98,0,.3);color:#815000}
+html[data-theme="light"] .mobile-nav{border-color:rgba(45,74,92,.16);background:rgba(250,252,253,.94);box-shadow:0 18px 52px rgba(35,57,70,.18)}
+html[data-theme="light"] .mobile-nav a{color:#607584}html[data-theme="light"] .mobile-nav a.active{color:#895600}
+html[data-theme="light"] .chip{border-color:rgba(50,79,96,.2);color:#536a79;background:rgba(255,255,255,.54)}
+html[data-theme="light"] .chip:hover,html[data-theme="light"] .chip.active{border-color:rgba(154,98,0,.32);background:#fff4da;color:#7c4d00}
+html[data-theme="light"] .button-secondary{border-color:rgba(29,59,76,.22);background:rgba(255,255,255,.58);color:#1e3949}
+html[data-theme="light"] .button-secondary:hover{border-color:#9a6200;color:#714600}
+html[data-theme="light"] .button-primary{background:linear-gradient(145deg,#f0bb54,#d99a27);color:#15110a;box-shadow:0 10px 26px rgba(154,98,0,.18)}
+
+/* Daylight surfaces */
+html[data-theme="light"] .surface,
+html[data-theme="light"] .timeline,
+html[data-theme="light"] .profile-card,
+html[data-theme="light"] .achievements,
+html[data-theme="light"] .settings-form,
+html[data-theme="light"] .account-card,
+html[data-theme="light"] .goal-card,
+html[data-theme="light"] .tab-content,
+html[data-theme="light"] .module-list,
+html[data-theme="light"] .resources-toolbar,
+html[data-theme="light"] .evidence-strip,
+html[data-theme="light"] dialog{border-color:rgba(48,77,94,.14);background:rgba(255,255,255,.78);box-shadow:0 24px 70px rgba(31,57,71,.1),inset 0 1px rgba(255,255,255,.9)}
+html[data-theme="light"] .settings-form input,html[data-theme="light"] .settings-form select,html[data-theme="light"] .dialog-input,html[data-theme="light"] dialog textarea{border-color:rgba(45,75,92,.2);background:#f8fbfc;color:#183241}
+html[data-theme="light"] .settings-form input::placeholder,html[data-theme="light"] .dialog-input::placeholder,html[data-theme="light"] dialog textarea::placeholder{color:#718594}
+html[data-theme="light"] dialog{color:#102330}html[data-theme="light"] dialog::backdrop{background:rgba(20,36,46,.48)}
+html[data-theme="light"] .dialog-body p,html[data-theme="light"] .dialog-close{color:#596e7d}
+html[data-theme="light"] .search-results a{border-color:rgba(48,77,94,.13);color:#173140}
+html[data-theme="light"] .search-results a:hover{background:#f6f0e3}
+
+/* Courses: light editorial framing, cinematic worlds preserved inside. */
+html[data-theme="light"] .worlds-view::before{background:radial-gradient(circle at 72% 28%,rgba(20,134,135,.08),transparent 22%),radial-gradient(circle at 36% 32%,rgba(190,130,20,.1),transparent 27%)}
+html[data-theme="light"] .worlds-heading>p{color:#566d7c}
+html[data-theme="light"] .worlds-toolbar{border-color:rgba(47,77,94,.16)}
+html[data-theme="light"] .worlds-toolbar>span{color:#607687}
+html[data-theme="light"] .world-card{--immersao-cream:#f4ede3;--immersao-muted:#9aabbd;--immersao-gold:#efb94f;color:#f4ede3;box-shadow:0 22px 54px rgba(28,48,60,.18)}
+html[data-theme="light"] .world-card h2{color:#f4ede3}
+html[data-theme="light"] .world-card:hover{box-shadow:0 32px 78px rgba(26,45,56,.25),0 0 42px color-mix(in srgb,var(--accent) 9%,transparent)}
+html[data-theme="light"] .empty-state{border-color:rgba(47,77,94,.18);background:rgba(255,255,255,.62)}
+
+/* Dark visual instruments are content, not chrome, and keep their intended contrast. */
+html[data-theme="light"] .constellation-hero,
+html[data-theme="light"] .progress-instrument,
+html[data-theme="light"] .course-hero,
+html[data-theme="light"] .video-shell,
+html[data-theme="light"] .world-card,
+html[data-theme="light"] .case-card,
+html[data-theme="light"] .resource-art,
+html[data-theme="light"] .journey-seal,
+html[data-theme="light"] .next-capability{
+  --immersao-cream:#f4ede3;--immersao-muted:#9aabbd;--immersao-gold:#efb94f;--immersao-cyan:#61d8ce;color:#f4ede3
+}
+html[data-theme="light"] .constellation-hero h1,html[data-theme="light"] .constellation-hero h2,html[data-theme="light"] .constellation-hero h3,
+html[data-theme="light"] .progress-instrument h1,html[data-theme="light"] .progress-instrument h2,html[data-theme="light"] .progress-instrument h3,
+html[data-theme="light"] .course-hero h1,html[data-theme="light"] .course-hero h2,
+html[data-theme="light"] .case-card h2,html[data-theme="light"] .next-capability h2{color:#f4ede3}
+
+/* Progress, profile, resources and lessons */
+html[data-theme="light"] .progress-hero{border-color:rgba(50,80,97,.15);background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(232,240,244,.9));box-shadow:0 30px 80px rgba(35,57,69,.1)}
+html[data-theme="light"] .progress-hero::before{opacity:.45}
+html[data-theme="light"] .progress-hero p:last-child,html[data-theme="light"] .page-heading>p:last-child,html[data-theme="light"] .lesson-lead{color:#526979}
+html[data-theme="light"] .achievement-list article{border-color:rgba(50,79,96,.15);background:rgba(255,255,255,.52)}
+html[data-theme="light"] .achievement-list article:not(.earned){opacity:.72}
+html[data-theme="light"] .achievement-list p{color:#587080}
+html[data-theme="light"] .timeline-item:not(:last-child)::before{background:rgba(57,86,102,.2)}
+html[data-theme="light"] .timeline-item>span{background:#f7fafb}
+html[data-theme="light"] .profile-hero{border-color:rgba(48,78,95,.14);background:linear-gradient(135deg,rgba(255,255,255,.86),rgba(229,238,242,.8))}
+html[data-theme="light"] .profile-manifesto{border-left-color:rgba(48,78,95,.15)}
+html[data-theme="light"] .profile-manifesto p,html[data-theme="light"] .settings-form small{color:#5e7382}
+html[data-theme="light"] .resources-hero{border-color:rgba(47,77,94,.14);background:linear-gradient(140deg,rgba(255,255,255,.86),rgba(229,238,242,.8))}
+html[data-theme="light"] .resources-copy>p:last-of-type{color:#536a79}
+html[data-theme="light"] .resource-entry{border-color:rgba(48,77,94,.13)}
+html[data-theme="light"] .resource-entry:hover{background:radial-gradient(circle at 18% 50%,rgba(154,98,0,.08),transparent 34%),rgba(255,255,255,.55)}
+html[data-theme="light"] .resource-entry h3{color:#162e3d}
+html[data-theme="light"] .resource-entry p{color:#5a7180}
+html[data-theme="light"] .resource-entry small,html[data-theme="light"] .resource-entry a{color:#825200}
+html[data-theme="light"] .resource-index{color:#6d8291}
+html[data-theme="light"] .resource-search{border-color:rgba(48,77,94,.14)}
+html[data-theme="light"] .resource-search input{color:#173140}html[data-theme="light"] .resource-search input::placeholder{color:#718594}
+html[data-theme="light"] .resource-filters button{color:#5d7281}html[data-theme="light"] .resource-filters button:hover{color:#1c3848}
+html[data-theme="light"] .resource-filters button.active{border-color:rgba(154,98,0,.28);background:#fff4da;color:#7c4d00}
+html[data-theme="light"] .lesson-tabs{border-color:rgba(48,77,94,.16)}
+html[data-theme="light"] .tab-content p,html[data-theme="light"] .tab-content li{color:#4f6676}
+html[data-theme="light"] .module-list>a,html[data-theme="light"] .module-list>button{border-color:rgba(48,77,94,.12);color:#5c7281}
+html[data-theme="light"] .module-list>a strong,html[data-theme="light"] .module-list>button strong{color:#1b3544}
+html[data-theme="light"] .module-list>a.active,html[data-theme="light"] .module-list>button.active{background:#fff4da;color:#815000}
+
+/* Cases and dossier reading surfaces */
+html[data-theme="light"] .cases-hero,html[data-theme="light"] .case-dossier-copy{color:#102330}
+html[data-theme="light"] .cases-hero p,html[data-theme="light"] .case-dossier-copy>p{color:#536a79}
+html[data-theme="light"] .case-dossier-grid{--case-line:rgba(48,77,94,.14)}
+html[data-theme="light"] .case-section p,html[data-theme="light"] .case-section li,html[data-theme="light"] .case-dossier-aside p:not(.eyebrow),html[data-theme="light"] .case-dossier-aside li{color:#506777}
+html[data-theme="light"] .case-architecture>div,html[data-theme="light"] .case-metrics>div{background:rgba(255,255,255,.68)}
+html[data-theme="light"] .case-sources a{color:#1d3949}
+
+@media(max-width:760px){
+  .theme-toggle{display:none}.theme-toggle-compact{display:flex}
+  .topbar .theme-toggle-compact [data-theme-label]{font-size:0}
+  .topbar .theme-toggle-compact [data-theme-label]::after{content:"Claro";font-size:.62rem}
+  .topbar .theme-toggle-compact[aria-pressed="true"] [data-theme-label]::after{content:"Escuro"}
+}
+@media(prefers-reduced-motion:reduce){.theme-toggle,.theme-toggle-orbit i{transition:none!important}}
