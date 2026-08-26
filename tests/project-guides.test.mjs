@@ -35,3 +35,11 @@ test('project guide content is written in Portuguese and avoids technical prereq
   assert.match(appSource,/Sem experiência técnica/);
   assert.match(appSource,/Não avance enquanto/);
 });
+
+test('every learner instruction offers Codex and Claude together',()=>{
+  const learnerCopy={description:project.description,missions:project.missions.map(({resources,...mission})=>mission)};
+  assert.doesNotMatch(JSON.stringify(learnerCopy),/Codex(?! ou Claude)/);
+  assert.equal(Array.from(project.stack.slice(0,2),item=>item.name).join('|'),'Codex|Claude');
+  assert.match(appSource,/Mensagem pronta para Codex ou Claude/);
+  assert.match(appSource,/Codex ou Claude na nuvem/);
+});
