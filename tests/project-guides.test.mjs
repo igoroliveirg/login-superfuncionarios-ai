@@ -67,3 +67,10 @@ test('external setup actions open the correct product screen from inside the gui
     assert.ok(destinations.has(href),`${href} is available at the step that needs it`);
   }
 });
+
+test('completing a guide advances to the next mission automatically',()=>{
+  assert.match(appSource,/data-project-advance/);
+  assert.match(appSource,/advance:target\.hasAttribute\('data-project-advance'\)/);
+  assert.match(appSource,/location\.hash=next\?`project\/\$\{projectId\}\/\$\{next\.id\}`:`project\/\$\{projectId\}`/);
+  assert.match(appSource,/Missão concluída\. Abrindo o próximo passo\./);
+});
