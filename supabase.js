@@ -48,9 +48,29 @@
   }
 
   async function signInWithMagicLink(email) {
+    return auth(`otp?redirect_to=${encodeURIComponent(redirectUrl())}`, 'POST', { email, data: {}, create_user: false, gotrue_meta_security: {} });
+  }
+
+  function redirectUrl() {
     const localHosts = new Set(['localhost', '127.0.0.1', '::1']);
     const redirectOrigin = localHosts.has(location.hostname) ? location.origin : siteUrl;
-    return auth(`otp?redirect_to=${encodeURIComponent(`${redirectOrigin}/`)}`, 'POST', { email, data: {}, create_user: false, gotrue_meta_security: {} });
+    return `${redirectOrigin}/`;
+  }
+
+  async function signInWithPassword(email, password) {
+    return saveSession(await auth('token?grant_type=password', 'POST', { email, password }));
+  }
+
+  async function requestPasswordReset(email) {
+    return auth(`recover?redirect_to=${encodeURIComponent(redirectUrl())}`, 'POST', { email, gotrue_meta_security: {} });
+  }
+
+  async function updatePassword(password) {
+    if (!session?.access_token) throw new Error('O link para definir a senha expirou. Solicite um novo.');
+    const user = await auth('user', 'PUT', { password }, session.access_token);
+    session.user = user;
+    saveSession(session);
+    return session;
   }
 
   async function consumeAuthRedirect() {
@@ -59,10 +79,11 @@
     const refreshToken = params.get('refresh_token');
     if (!accessToken || !refreshToken) return null;
     try {
+      const authType = params.get('type') || 'magiclink';
       const user = await auth('user', 'GET', null, accessToken);
       const value = saveSession({ access_token: accessToken, refresh_token: refreshToken, expires_in: Number(params.get('expires_in')) || 3600, token_type: params.get('token_type') || 'bearer', user });
-      history.replaceState(null, '', `${location.pathname}${location.search}#home`);
-      return value;
+      history.replaceState(null, '', authType === 'recovery' ? `${location.pathname}${location.search}` : `${location.pathname}${location.search}#home`);
+      return { ...value, authType };
     } catch (error) {
       saveSession(null);
       history.replaceState(null, '', location.pathname);
@@ -98,5 +119,5 @@
   const upsert = (table, conflict, body) => rest(table, `on_conflict=${encodeURIComponent(conflict)}`, { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=representation' }, body: JSON.stringify(body) });
   const remove = (table, query) => rest(table, query, { method: 'DELETE' });
 
-  window.memberDb = { restore, signInWithMagicLink, consumeAuthRedirect, signOut, select, patch, upsert, remove, get session() { return session; } };
+  window.memberDb = { restore, signInWithMagicLink, signInWithPassword, requestPasswordReset, updatePassword, consumeAuthRedirect, signOut, select, patch, upsert, remove, get session() { return session; } };
 })();
