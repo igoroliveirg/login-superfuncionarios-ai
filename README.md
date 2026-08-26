@@ -10,6 +10,8 @@ python3 -m http.server 4174
 
 Acesse `http://localhost:4174`.
 
+Magic links solicitados em `localhost:4174` ou `127.0.0.1:4174` retornam ao mesmo ambiente local. Esses endereços também precisam estar na allowlist de redirects do GoTrue/Supabase.
+
 ## Recursos
 
 - Login sem senha por magic link, sem criação pública de contas.

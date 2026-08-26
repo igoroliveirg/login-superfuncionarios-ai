@@ -48,7 +48,9 @@
   }
 
   async function signInWithMagicLink(email) {
-    return auth(`otp?redirect_to=${encodeURIComponent(`${siteUrl}/`)}`, 'POST', { email, data: {}, create_user: false, gotrue_meta_security: {} });
+    const localHosts = new Set(['localhost', '127.0.0.1', '::1']);
+    const redirectOrigin = localHosts.has(location.hostname) ? location.origin : siteUrl;
+    return auth(`otp?redirect_to=${encodeURIComponent(`${redirectOrigin}/`)}`, 'POST', { email, data: {}, create_user: false, gotrue_meta_security: {} });
   }
 
   async function consumeAuthRedirect() {

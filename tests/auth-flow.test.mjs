@@ -5,14 +5,21 @@ import vm from 'node:vm';
 
 const source = await readFile(new URL('../supabase.js', import.meta.url), 'utf8');
 
-function harness(hash = '') {
+function harness(hash = '', locationOverrides = {}) {
   const requests = [];
   const storage = new Map();
   const context = {
     URLSearchParams,
     Date,
     encodeURIComponent,
-    location: { hash, pathname: '/', search: '' },
+    location: {
+      hash,
+      pathname: '/',
+      search: '',
+      hostname: 'login.example.com',
+      origin: 'https://login.example.com',
+      ...locationOverrides
+    },
     history: { replaceState: (...args) => { context.replaced = args[2]; } },
     localStorage: {
       getItem: key => storage.get(key) ?? null,
@@ -38,6 +45,12 @@ test('magic link never creates an unknown user and returns to the member domain'
   assert.equal(requests.length, 1);
   assert.equal(requests[0].url, 'https://supabase.example.com/auth/v1/otp?redirect_to=https%3A%2F%2Flogin.example.com%2F');
   assert.deepEqual(JSON.parse(requests[0].options.body), { email: 'member@example.com', data: {}, create_user: false, gotrue_meta_security: {} });
+});
+
+test('magic link requested locally returns to the same local origin', async () => {
+  const { db, requests } = harness('', { hostname: '127.0.0.1', origin: 'http://127.0.0.1:4174' });
+  await db.signInWithMagicLink('member@example.com');
+  assert.equal(requests[0].url, 'https://supabase.example.com/auth/v1/otp?redirect_to=http%3A%2F%2F127.0.0.1%3A4174%2F');
 });
 
 test('magic-link redirect is exchanged for a persisted session and scrubbed from the URL', async () => {
