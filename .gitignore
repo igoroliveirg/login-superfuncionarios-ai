@@ -1,4 +1,10 @@
 .DS_Store
 .secrets/
+.env
+.env.local
+.env.*.local
 qa-*.png
 smoke.mjs
+.dev-server.pid
+.vercel
+.env*

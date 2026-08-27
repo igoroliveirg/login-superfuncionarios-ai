@@ -1,1 +1,10 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "functions": {
+    "api/super-ai.js": {
+      "maxDuration": 300
+    }
+  }
+}

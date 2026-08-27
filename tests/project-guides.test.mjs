@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import test from 'node:test';
 import vm from 'node:vm';
 
 const catalogSource=await readFile(new URL('../projects-catalog.js',import.meta.url),'utf8');
 const appSource=await readFile(new URL('../app.js',import.meta.url),'utf8');
+const stylesSource=await readFile(new URL('../styles.css',import.meta.url),'utf8');
 const context={window:{}};
 vm.runInNewContext(catalogSource,context);
 const [project]=context.window.MEMBER_PROJECTS;
@@ -58,6 +59,24 @@ test('environment guide gives beginners official download actions and visual ins
   assert.ok(environment.guide.steps.filter(step=>step.cues).length>=4);
   assert.match(appSource,/guide-tool-choices/);
   assert.match(appSource,/guide-action-links/);
+  assert.match(stylesSource,/html\[data-theme="light"\] \.guide-tool-choices a\.primary/);
+  assert.match(stylesSource,/color:#fff8e9/);
+});
+
+test('all forty-two actions have unique concrete illustrations and micro instructions',async()=>{
+  const steps=project.missions.flatMap(mission=>mission.guide.steps);
+  assert.equal(steps.length,42);
+  assert.equal(new Set(steps.map(step=>step.visual.image)).size,42);
+  for(const step of steps){
+    assert.ok(step.walkthrough.length>=3,`${step.title} has at least three micro actions`);
+    assert.ok(step.walkthrough.every(item=>item.label&&item.detail),`${step.title} explains every micro action`);
+    assert.match(step.visual.image,/assets\/images\/projects\/software-guide\/.+\.webp$/);
+    assert.ok(step.visual.title&&step.visual.caption,`${step.title} gives the illustration context`);
+    await access(new URL(`../${step.visual.image}`,import.meta.url));
+  }
+  assert.match(appSource,/guide-illustration/);
+  assert.match(appSource,/Faça exatamente assim/);
+  assert.doesNotMatch(catalogSource,/software-journey-stardust/);
 });
 
 test('external setup actions open the correct product screen from inside the guide',()=>{
