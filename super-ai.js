@@ -266,7 +266,7 @@
     const hasFailedAnswer=data.messages.some(message=>message.role==='user'&&message.stage===currentStage().id&&message.delivery==='failed');
     if(data.status==='working'||data.ready||hasFailedAnswer||!data.suggestions?.length) return '';
     const swap=optionsSwapClass(optionsSignature(data.suggestions),renderedOptionsSignature);
-    return `<div class="super-ai-message-options ${swap}" aria-label="Respostas possíveis">${data.suggestions.slice(0,3).map(option=>`<button type="button" data-super-choice="${escapeHtml(option)}">${escapeHtml(option)}</button>`).join('')}<button class="custom" type="button" data-super-custom>Outra resposta</button></div>`;
+    return `<div class="super-ai-message-options ${swap}" aria-label="Respostas possíveis">${data.suggestions.slice(0,3).map(option=>`<button type="button" data-super-choice="${escapeHtml(option)}">${escapeHtml(option)}${option===data.recommended?'<span class="super-ai-reco">Recomendada</span>':''}</button>`).join('')}<button class="custom" type="button" data-super-custom>Outra resposta</button></div>`;
   }
   function screenNames() {
     const defined=(data.summary.screens||[]).map(item=>String(item).split(/[:—-]/)[0].trim()).filter(Boolean);
@@ -441,6 +441,7 @@
       if(result.question && result.question!==result.message) data.messages.push({role:'assistant',stage:stage.id,text:result.question});
       data.turns={...data.turns,[stage.id]:nextTurn};
       data.suggestions=result.question_type==='closed'&&Array.isArray(result.options)?result.options.slice(0,3):[];
+      data.recommended=typeof result.recommended==='string'&&data.suggestions.includes(result.recommended)?result.recommended:'';
       data.ready=Boolean(result.ready_to_approve);
       if(result.thread_id)data.threadId=result.thread_id;
     } catch(error) { message.delivery='failed';message.error=error.message;data.suggestions=previousSuggestions; }
