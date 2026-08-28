@@ -272,12 +272,20 @@
       ${data.ready&&!outputStage?`<footer class="super-ai-approval"><div><small>${escapeHtml(stage.label)} CONSOLIDADO</small><strong>Está correto para avançarmos à próxima etapa?</strong></div><div class="super-ai-approval-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button button-primary" type="button" data-super-approve>Confirmar e avançar</button></div></footer>`:''}
     </section>`;
   }
+  // Ticket 117-13: pacotes novos trazem kit_entry {answers,entry_prompt}; a aba
+  // "Entrada do kit" vira a saída principal. Pacotes antigos (sem kit_entry)
+  // seguem exatamente como antes.
+  function promptText(key) {
+    if(key==='kit_entry') return data.finalPrompts?.kit_entry?.entry_prompt||'';
+    return data.finalPrompts?.[key]||'';
+  }
   function promptTabs() {
-    const tabs=[['project_brief','Briefing mestre'],['frontend_prompt','Front-end'],['backend_prompt','Back-end'],['deploy_prompt','Deploy']];
+    const tabs=[...(data.finalPrompts?.kit_entry?[['kit_entry','Entrada do kit']]:[]),['project_brief','Briefing mestre'],['frontend_prompt','Front-end'],['backend_prompt','Back-end'],['deploy_prompt','Deploy']];
     return tabs.map(([key,label])=>`<button class="${data.activePrompt===key?'active':''}" type="button" role="tab" aria-selected="${data.activePrompt===key}" data-super-prompt-tab="${key}">${label}</button>`).join('');
   }
   function executionPanel() {
-    const prompt=data.finalPrompts?.[data.activePrompt]||'';
+    if(data.activePrompt==='kit_entry'&&!data.finalPrompts?.kit_entry) data.activePrompt='frontend_prompt';
+    const prompt=promptText(data.activePrompt);
     return `<section class="super-ai-workbench super-ai-execution" aria-labelledby="super-ai-stage-title">
       <header class="super-ai-workbench-head"><div><p>JORNADA CONCLUÍDA</p><h2 id="super-ai-stage-title">Seu pacote de execução está pronto.</h2></div></header>
       <div class="super-ai-execution-body"><div class="super-ai-handoff"><span class="super-ai-orb super-ai-orb--handoff" aria-hidden="true"><i></i></span><div><small>PROMPTS DE EXECUÇÃO</small><h3>Um projeto, três entregas controladas</h3><p>Comece pelo front-end. Depois de aprovado, execute o back-end. Publique somente quando os critérios técnicos e visuais estiverem validados.</p></div></div>
@@ -431,13 +439,13 @@
     data.status='working'; data.error=''; renderPage();
     try {
       const result=await request({action:'final_prompt',stage:'deploy',summary:compactSummary(),approvals:data.approvals,messages:data.messages.slice(-20)});
-      data.finalPrompts=result;data.activePrompt='frontend_prompt';save();
+      data.finalPrompts=result;data.activePrompt=result.kit_entry?'kit_entry':'frontend_prompt';save();
     } catch(error) { data.error=error.message; }
     data.status='idle'; renderPage();
   }
   async function copyFinal(button) {
     const key=button.dataset.superCopy||data.activePrompt;
-    const prompt=data.finalPrompts?.[key]||'';
+    const prompt=promptText(key);
     try { const original=button.dataset.copyLabel||button.textContent;button.dataset.copyLabel=original;await navigator.clipboard.writeText(prompt); button.textContent='Prompt copiado ✓'; setTimeout(()=>{if(button.isConnected)button.textContent=original;},1600); }
     catch { data.error='Não foi possível copiar automaticamente. Selecione o texto do prompt.'; renderPage(); }
   }

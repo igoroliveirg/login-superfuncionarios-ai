@@ -4,6 +4,7 @@ const os=require('node:os');
 const path=require('node:path');
 const {spawn}=require('node:child_process');
 const {createStore}=require('./lib/super-ai-store');
+const {kitEntryFromSummary}=require('./lib/kit-entry');
 const JOURNEY='super-ia';
 const rateWindow=new Map();
 const stages=new Set(['diagnosis','solution','wireframe','screens','frontend','backend','deploy']);
@@ -206,12 +207,20 @@ function cloudflareDeployGuide(){return `
 - Pare e peça confirmação humana imediatamente antes da publicação pública. Somente depois da confirmação execute \`npx wrangler deploy\`.
 - Após publicar, valide a URL real, repita os smoke tests e registre versão, horário, evidências e procedimento de rollback. Um comando sem erro ou preview local não prova produção.`;}
 
-function enrichFinalPackage(result){return {
-  ...result,
-  frontend_prompt:`${result.frontend_prompt}${frontendExecutionGuide()}`,
-  backend_prompt:`${result.backend_prompt}${backendExecutionGuide()}`,
-  deploy_prompt:`${result.deploy_prompt}${cloudflareDeployGuide()}`
-};}
+// Ticket 117-13: o pacote final carrega kit_entry {answers,entry_prompt},
+// derivado deterministicamente do resumo, sem LLM. Fail-open: resumo inválido
+// mantém o pacote de hoje intacto, apenas sem kit_entry.
+function enrichFinalPackage(result,summary){
+  const enriched={
+    ...result,
+    frontend_prompt:`${result.frontend_prompt}${frontendExecutionGuide()}`,
+    backend_prompt:`${result.backend_prompt}${backendExecutionGuide()}`,
+    deploy_prompt:`${result.deploy_prompt}${cloudflareDeployGuide()}`
+  };
+  try{enriched.kit_entry=kitEntryFromSummary(summary);}
+  catch(error){console.error('super-ai kit entry generation failed (fail-open):',error.message);}
+  return enriched;
+}
 
 async function finalPromptAction(body){
   const system=`Você transforma decisões aprovadas em um pacote operacional para uma pessoa não técnica executar com Codex ou Claude. Retorne somente os quatro campos definidos pelo schema de Structured Outputs.
@@ -241,7 +250,7 @@ REGRAS DE EXECUÇÃO
 ESTILO
 Português brasileiro claro, direto e detalhado. Use títulos funcionais e checklists curtos. Mantenha cada prompt entre 700 e 1.200 palavras. O usuário deve conseguir copiar um prompt, colar e acompanhar o trabalho sem conhecimento técnico.`;
   const result=await openAIJson({system,input:{summary:body.summary,approvals:body.approvals,messages:body.messages},schema:finalSchema,name:'super_ia_execution_package',maxOutput:12000});
-  return enrichFinalPackage(result);
+  return enrichFinalPackage(result,body.summary);
 }
 
 module.exports=async function handler(req,res){
