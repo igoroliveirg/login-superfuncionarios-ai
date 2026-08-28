@@ -2,10 +2,12 @@ const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
 const superAI=require('../api/super-ai.js');
+const kitCallback=require('../api/kit-callback.js');
 
 const root=path.resolve(__dirname,'..');
 const port=Number(process.env.PORT||4174);
-const host='127.0.0.1';
+const host=process.env.HOST||'127.0.0.1';
+const maxBodyBytes=256*1024;
 // Prefer the Responses API when a key is available. Spawning a fresh Codex CLI
 // process for every turn remains a useful offline fallback, but is materially
 // slower and can exceed an interactive response budget.
@@ -21,11 +23,15 @@ function loadPublicConfig(){
   if(key)process.env.SUPABASE_ANON_KEY=key[1];
 }
 
-async function body(req){
+async function rawBody(req){
   const chunks=[];
-  for await(const chunk of req){chunks.push(chunk);if(chunks.reduce((sum,item)=>sum+item.length,0)>100_000)throw new Error('BODY_TOO_LARGE');}
-  const raw=Buffer.concat(chunks).toString('utf8');
-  return raw?JSON.parse(raw):{};
+  let size=0;
+  for await(const chunk of req){
+    size+=chunk.length;
+    if(size>maxBodyBytes)throw new Error('BODY_TOO_LARGE');
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks).toString('utf8');
 }
 
 function staticFile(req,res){
@@ -41,12 +47,22 @@ function staticFile(req,res){
 }
 
 loadPublicConfig();
+const apiHandlers=new Map([
+  ['/api/super-ai',superAI],
+  ['/api/kit-callback',kitCallback]
+]);
 const server=http.createServer(async(req,res)=>{
   try{
-    if(new URL(req.url,`http://${host}:${port}`).pathname==='/api/super-ai'){
-      req.body=await body(req);
+    const pathname=new URL(req.url,`http://${host}:${port}`).pathname;
+    if(pathname==='/healthz'){
+      res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});
+      return res.end(JSON.stringify({status:'ok'}));
+    }
+    const handler=apiHandlers.get(pathname);
+    if(handler){
+      req.body=await rawBody(req);
       res.status=code=>{res.statusCode=code;return res;};
-      return await superAI(req,res);
+      return await handler(req,res);
     }
     if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405);return res.end('Method not allowed');}
     return staticFile(req,res);
@@ -57,4 +73,4 @@ const server=http.createServer(async(req,res)=>{
   }
 });
 
-server.listen(port,host,()=>console.log(`Super IA local: http://${host}:${port}/#super-ia`));
+server.listen(port,host,()=>console.log(`Area de membros: http://${host}:${port}/`));

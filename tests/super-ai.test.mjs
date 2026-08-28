@@ -119,6 +119,20 @@ test('local development prefers the faster Responses API and keeps Codex as a fa
   assert.match(api,/AbortSignal\.timeout\(timeout\)/);
 });
 
+test('VPS wrapper serves health and forwards raw request bodies to both API handlers',async()=>{
+  const server=await read('scripts/dev-server.js');
+  const dockerfile=await read('Dockerfile.vps');
+  assert.match(server,/process\.env\.HOST\|\|'127\.0\.0\.1'/);
+  assert.match(server,/const maxBodyBytes=256\*1024/);
+  assert.match(server,/\['\/api\/super-ai',superAI\]/);
+  assert.match(server,/\['\/api\/kit-callback',kitCallback\]/);
+  assert.match(server,/req\.body=await rawBody\(req\)/);
+  assert.doesNotMatch(server,/JSON\.parse\(raw\)/,'the wrapper leaves parsing to each handler');
+  assert.match(server,/pathname==='\/healthz'/);
+  assert.match(dockerfile,/HEALTHCHECK/);
+  assert.match(dockerfile,/CMD \["node", "scripts\/dev-server\.js"\]/);
+});
+
 test('image readiness is checked before the visual generation action is released',async()=>{
   const client=await read('super-ai.js');
   const api=await read('api/super-ai.js');
