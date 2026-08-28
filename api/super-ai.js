@@ -269,6 +269,12 @@ module.exports=async function handler(req,res){
       try{return send(res,200,{ok:true,...await journeyStore().recordReset({token:bearer(req),userId:user.id,journey:JOURNEY})});}
       catch(error){console.error('super-ai reset event failed (fail-open):',error.message);return send(res,200,{ok:false,degraded:true});}
     }
+    // Ticket 117-17: historico de jornadas fail-open, antes do gate da chave do
+    // modelo. Erro = lista vazia degradada e a UI se comporta como sem historico.
+    if(action==='journeys'){
+      try{return send(res,200,{journeys:await journeyStore().listJourneys({token:bearer(req),userId:user.id,journey:JOURNEY})});}
+      catch(error){console.error('super-ai journeys load failed (fail-open):',error.message);return send(res,200,{journeys:[],degraded:true});}
+    }
     const localCodex=process.env.SUPER_AI_LOCAL_CODEX==='1';
     if(!process.env.OPENAI_API_KEY&&!localCodex)return send(res,503,{error:'A Super IA ainda não foi conectada ao modelo neste ambiente.'});
     if(!allowed(user.id))return send(res,429,{error:'Muitas tentativas em pouco tempo. Aguarde um minuto.'});

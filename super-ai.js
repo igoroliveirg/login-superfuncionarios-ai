@@ -81,6 +81,60 @@
     const persisted={...data,status:'idle',error:'',image:null,imageStage:'',artifacts:{screensImage:null}};
     try { localStorage.setItem(storageKey(),JSON.stringify(persisted)); } catch {}
   }
+  // Ticket 117-17: histórico de jornadas em modo leitura. O viewmodel é uma
+  // função pura e testável: recebe as jornadas do servidor e devolve null
+  // quando não existe jornada anterior (estado vazio honesto: sem seção).
+  // Nenhum caminho daqui escreve em thread não-ativa; é leitura, sempre.
+  let journeyHistory=[];
+  let openHistoryId=null;
+  const historyStatusLabels={active:'Ativa',reset:'Resetada',completed:'Concluída'};
+  const historySummaryLabels={business_context:'Contexto do negócio',constraint:'Gargalo',metric:'Métrica',solution:'Solução',palette_name:'Paleta',visual_direction:'Direção visual',evidence:'Evidências',users:'Usuários',essential:'Escopo essencial',out_of_scope:'Fora do escopo',workflow:'Fluxo',acceptance_criteria:'Critérios de aceite',screens:'Telas definidas',palette:'Cores',frontend_requirements:'Requisitos de front-end',data_entities:'Entidades de dados',business_rules:'Regras de negócio',integrations:'Integrações',security_requirements:'Requisitos de segurança',deploy_requirements:'Requisitos de deploy'};
+  function historyDate(value){const date=new Date(value||'');return Number.isNaN(date.getTime())?'':date.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'});}
+  function historySummaryFields(summary){
+    const fields=[];
+    for(const [key,label] of Object.entries(historySummaryLabels)){
+      const value=summary?.[key];
+      if(Array.isArray(value)){const items=value.map(item=>String(item)).filter(Boolean);if(items.length)fields.push({key,label,value:items});}
+      else if(value)fields.push({key,label,value:String(value)});
+    }
+    return fields;
+  }
+  function historyViewModel(journeys){
+    const rows=(Array.isArray(journeys)?journeys:[]).filter(item=>item&&item.id&&item.status);
+    if(!rows.some(item=>item.status!=='active'))return null;
+    const items=[...rows]
+      .sort((a,b)=>(a.status==='active'?0:1)-(b.status==='active'?0:1)||String(b.created_at||'').localeCompare(String(a.created_at||'')))
+      .map(item=>({
+        id:item.id,
+        isActive:item.status==='active',
+        statusLabel:historyStatusLabels[item.status]||item.status,
+        dateLabel:historyDate(item.created_at),
+        stageLabel:(stages.find(stage=>stage.id===item.stage)||{}).label||String(item.stage||''),
+        details:stages.filter(stage=>item.summaries?.[stage.id]).map(stage=>({stageLabel:stage.label,fields:historySummaryFields(item.summaries[stage.id])}))
+      }));
+    return {items,previousCount:items.filter(item=>!item.isActive).length};
+  }
+  async function loadJourneyHistory(){
+    if(palettePreview) return;
+    try{
+      const result=await request({action:'journeys'});
+      if(result?.degraded||!Array.isArray(result?.journeys)) return;
+      journeyHistory=result.journeys;
+      renderPage();
+    }catch{}
+  }
+  function journeyHistorySection(){
+    const model=historyViewModel(journeyHistory);
+    if(!model) return '';
+    const open=openHistoryId?model.items.find(item=>item.id===openHistoryId&&!item.isActive):null;
+    const list=model.items.map(item=>{
+      const opened=Boolean(open&&open.id===item.id);
+      const action=item.isActive?'<small>Em andamento no fluxo acima</small>':`<button type="button" data-super-history="${escapeHtml(item.id)}" aria-expanded="${opened}">${opened?'Fechar decisões':'Ver decisões'}</button>`;
+      return `<li class="${item.isActive?'is-active':''} ${opened?'open':''}"><div><strong>${escapeHtml(item.dateLabel||'Sem data')}</strong><span class="super-ai-history-status ${item.isActive?'is-active':''}">${escapeHtml(item.statusLabel)}</span></div><p>Etapa alcançada: ${escapeHtml(item.stageLabel)}</p>${action}</li>`;
+    }).join('');
+    const detail=open?`<div class="super-ai-history-detail" aria-label="Decisões da jornada em modo leitura"><header><small>MODO LEITURA</small><strong>Jornada de ${escapeHtml(open.dateLabel||'data desconhecida')} · ${escapeHtml(open.statusLabel)}</strong><p>Registro histórico das decisões por etapa. A jornada ativa continua no fluxo acima.</p></header>${open.details.length?open.details.map(group=>`<section><h4>${escapeHtml(group.stageLabel)}</h4><dl>${group.fields.map(field=>`<div><dt>${escapeHtml(field.label)}</dt><dd>${Array.isArray(field.value)?`<ul>${field.value.slice(0,8).map(entry=>`<li>${escapeHtml(entry)}</li>`).join('')}</ul>`:escapeHtml(field.value)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="super-ai-empty">Esta jornada terminou antes de consolidar um resumo.</p>'}</div>`:'';
+    return `<section class="super-ai-history" aria-labelledby="super-ai-history-title"><header><div><p id="super-ai-history-title">JORNADAS ANTERIORES</p><span>Revisite as decisões das suas jornadas passadas em modo leitura</span></div><b>${model.previousCount} ${model.previousCount===1?'jornada anterior':'jornadas anteriores'}</b></header><ul class="super-ai-history-list">${list}</ul>${detail}</section>`;
+  }
   // Jornada server-side (ticket 117-08): localStorage é cache; o servidor guarda
   // threads, mensagens e resumos por etapa. Sem rede ou sem tabelas, tudo abaixo
   // falha em silêncio e a página se comporta exatamente como antes.
@@ -319,6 +373,7 @@
       <ol class="super-ai-stages super-ai-stages--seven" aria-label="Etapas da Super IA">${stageRail()}</ol>
       <div class="super-ai-layout">${workbench()}</div>
       ${decisionLedger()}
+      ${journeyHistorySection()}
       ${artifactDialog()}
     </div>`;
     host.querySelector('#super-ai-answer')?.setAttribute('autocomplete','off');
@@ -497,8 +552,9 @@
   });
   document.addEventListener('click',event=>{
     if(event.target.matches?.('[data-super-lightbox]')){event.target.close();return;}
-    const target=event.target.closest('[data-super-approve],[data-super-adjust],[data-super-image],[data-super-final],[data-super-copy],[data-super-reset],[data-super-choice],[data-super-custom],[data-super-palette],[data-super-palette-confirm],[data-super-prompt-tab],[data-super-retry],[data-super-delete],[data-super-expand],[data-super-lightbox-close],[data-super-readiness]');
+    const target=event.target.closest('[data-super-approve],[data-super-adjust],[data-super-image],[data-super-final],[data-super-copy],[data-super-reset],[data-super-choice],[data-super-custom],[data-super-palette],[data-super-palette-confirm],[data-super-prompt-tab],[data-super-retry],[data-super-delete],[data-super-expand],[data-super-lightbox-close],[data-super-readiness],[data-super-history]');
     if(!target) return;
+    if(target.hasAttribute('data-super-history')){openHistoryId=openHistoryId===target.dataset.superHistory?null:target.dataset.superHistory;renderPage();return;}
     if(target.hasAttribute('data-super-lightbox-close')){target.closest('dialog')?.close();return;}
     if(target.hasAttribute('data-super-readiness')){checkReadiness();return;}
     if(target.hasAttribute('data-super-expand')){openArtifact(target.dataset.superExpand);return;}
@@ -514,7 +570,7 @@
     if(target.hasAttribute('data-super-image')) generateImage(target.dataset.imageKind||currentStage().id);
     if(target.hasAttribute('data-super-final')) generateFinal();
     if(target.hasAttribute('data-super-copy')) copyFinal(target);
-    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
+    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();journeyHistory=journeyHistory.map(item=>item.status==='active'?{...item,status:'reset'}:item);openHistoryId=null;save();renderPage();}
   });
-  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();},_test:{sha256Hex,armKitCallbacks}};
+  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();loadJourneyHistory();},_test:{sha256Hex,armKitCallbacks,historyViewModel,historyDate}};
 })();

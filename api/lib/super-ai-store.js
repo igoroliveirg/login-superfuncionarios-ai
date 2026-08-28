@@ -67,7 +67,25 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return {thread,messages:Array.isArray(messages)?messages:[],summary:Array.isArray(summaries)&&summaries[0]?summaries[0].summary:null};
   }
 
-  return {ensureThread,recordTurn,recordReset,loadActiveJourney,findActiveThread,loadDossier};
+  // Ticket 117-17: historico de jornadas do aluno. Todas as threads (ativa,
+  // resetadas, concluidas) mais a ultima versao do resumo de cada etapa.
+  // Duas requisicoes no total: threads e depois summaries via in.(), nunca N+1.
+  async function listJourneys({token,userId,journey=DEFAULT_JOURNEY}){
+    const threads=await rest(token,`member_agent_threads?select=id,journey,stage,status,created_at,updated_at&user_id=eq.${encodeURIComponent(userId)}&journey=eq.${encodeURIComponent(journey)}&order=created_at.desc`);
+    const rows=Array.isArray(threads)?threads:[];
+    if(!rows.length)return [];
+    const ids=rows.map(row=>encodeURIComponent(row.id)).join(',');
+    const summaries=await rest(token,`member_agent_stage_summaries?select=thread_id,stage,summary,created_at&thread_id=in.(${ids})&order=created_at.desc`);
+    const byThread=new Map(rows.map(row=>[row.id,{}]));
+    for(const item of Array.isArray(summaries)?summaries:[]){
+      const stages=byThread.get(item.thread_id);
+      if(stages&&!(item.stage in stages))stages[item.stage]=item.summary;
+    }
+    rows.sort((a,b)=>(a.status==='active'?0:1)-(b.status==='active'?0:1)||String(b.created_at||'').localeCompare(String(a.created_at||'')));
+    return rows.map(row=>({...row,summaries:byThread.get(row.id)||{}}));
+  }
+
+  return {ensureThread,recordTurn,recordReset,loadActiveJourney,listJourneys,findActiveThread,loadDossier};
 }
 
 module.exports={createStore,DEFAULT_JOURNEY};
