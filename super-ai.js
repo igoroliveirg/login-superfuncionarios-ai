@@ -33,6 +33,14 @@
   let runtimeReadiness = {status:'checking',text:false,image:false,message:''};
   let palettePreview = false;
   const artifactDbName='immersao-super-ia-artifacts';
+  // Ticket 117-18: motion via classes de entrada one-shot. renderPage recria o
+  // DOM inteiro por innerHTML, então estas variáveis guardam o que JÁ estava na
+  // tela no render anterior; as funções puras logo antes de transcript() decidem
+  // quem é novo NESTE render e só o elemento novo ganha classe de animação.
+  let renderedMessages=Number.MAX_SAFE_INTEGER;
+  let renderedApprovals=null;
+  let renderedPanels={ready:false,history:null};
+  let renderedOptionsSignature='';
 
   const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
   const messageId = () => globalThis.crypto?.randomUUID?.() || `message-${Date.now()}-${Math.random().toString(16).slice(2)}`;
@@ -132,7 +140,7 @@
       const action=item.isActive?'<small>Em andamento no fluxo acima</small>':`<button type="button" data-super-history="${escapeHtml(item.id)}" aria-expanded="${opened}">${opened?'Fechar decisões':'Ver decisões'}</button>`;
       return `<li class="${item.isActive?'is-active':''} ${opened?'open':''}"><div><strong>${escapeHtml(item.dateLabel||'Sem data')}</strong><span class="super-ai-history-status ${item.isActive?'is-active':''}">${escapeHtml(item.statusLabel)}</span></div><p>Etapa alcançada: ${escapeHtml(item.stageLabel)}</p>${action}</li>`;
     }).join('');
-    const detail=open?`<div class="super-ai-history-detail" aria-label="Decisões da jornada em modo leitura"><header><small>MODO LEITURA</small><strong>Jornada de ${escapeHtml(open.dateLabel||'data desconhecida')} · ${escapeHtml(open.statusLabel)}</strong><p>Registro histórico das decisões por etapa. A jornada ativa continua no fluxo acima.</p></header>${open.details.length?open.details.map(group=>`<section><h4>${escapeHtml(group.stageLabel)}</h4><dl>${group.fields.map(field=>`<div><dt>${escapeHtml(field.label)}</dt><dd>${Array.isArray(field.value)?`<ul>${field.value.slice(0,8).map(entry=>`<li>${escapeHtml(entry)}</li>`).join('')}</ul>`:escapeHtml(field.value)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="super-ai-empty">Esta jornada terminou antes de consolidar um resumo.</p>'}</div>`:'';
+    const detail=open?`<div class="super-ai-history-detail ${panelOpenClass(true,renderedPanels.history===open.id)}" aria-label="Decisões da jornada em modo leitura"><header><small>MODO LEITURA</small><strong>Jornada de ${escapeHtml(open.dateLabel||'data desconhecida')} · ${escapeHtml(open.statusLabel)}</strong><p>Registro histórico das decisões por etapa. A jornada ativa continua no fluxo acima.</p></header>${open.details.length?open.details.map(group=>`<section><h4>${escapeHtml(group.stageLabel)}</h4><dl>${group.fields.map(field=>`<div><dt>${escapeHtml(field.label)}</dt><dd>${Array.isArray(field.value)?`<ul>${field.value.slice(0,8).map(entry=>`<li>${escapeHtml(entry)}</li>`).join('')}</ul>`:escapeHtml(field.value)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="super-ai-empty">Esta jornada terminou antes de consolidar um resumo.</p>'}</div>`:'';
     return `<section class="super-ai-history" aria-labelledby="super-ai-history-title"><header><div><p id="super-ai-history-title">JORNADAS ANTERIORES</p><span>Revisite as decisões das suas jornadas passadas em modo leitura</span></div><b>${model.previousCount} ${model.previousCount===1?'jornada anterior':'jornadas anteriores'}</b></header><ul class="super-ai-history-list">${list}</ul>${detail}</section>`;
   }
   // Jornada server-side (ticket 117-08): localStorage é cache; o servidor guarda
@@ -223,18 +231,28 @@
     return `<span class="super-ai-substeps" aria-label="${progress}% desta etapa">${stage.substeps.map((substep,subIndex)=>`<i class="${progress>=((subIndex+1)/stage.substeps.length)*100?'complete':index===data.stage&&subIndex===firstPending?'current':''}"><b>${escapeHtml(substep)}</b></i>`).join('')}</span>`;
   }
   function stageRail() {
-    return stages.map((stage,index)=>{const done=data.approvals.includes(stage.id);return `<li class="${index===data.stage?'active':''} ${done?'done':''}"${index===data.stage?' aria-current="step"':''} aria-label="Etapa ${stage.number}: ${escapeHtml(stage.label)}${done?', concluída':''}"><div class="super-ai-stage-medallion">${stageGlyph(stage.id)}${done?'<i aria-hidden="true">✓</i>':''}</div><div class="super-ai-stage-copy"><small>${stage.number}</small><b title="${escapeHtml(stage.label)}">${escapeHtml(stage.shortLabel)}</b>${index===data.stage?substepRail(stage,index):''}</div></li>`;}).join('');
+    return stages.map((stage,index)=>{const done=data.approvals.includes(stage.id);return `<li class="${index===data.stage?'active':''} ${done?'done':''}"${index===data.stage?' aria-current="step"':''} aria-label="Etapa ${stage.number}: ${escapeHtml(stage.label)}${done?', concluída':''}"><div class="super-ai-stage-medallion ${approvalPopClass(stage.id,data.approvals,renderedApprovals)}">${stageGlyph(stage.id)}${done?'<i aria-hidden="true">✓</i>':''}</div><div class="super-ai-stage-copy"><small>${stage.number}</small><b title="${escapeHtml(stage.label)}">${escapeHtml(stage.shortLabel)}</b>${index===data.stage?substepRail(stage,index):''}</div></li>`;}).join('');
   }
+  // Ticket 117-18: funções puras de classe de motion (testadas em _test).
+  // Cada uma devolve o nome da classe de entrada quando o elemento é novo
+  // neste render, ou '' quando ele já estava na tela (sem replay de animação).
+  const messageEntranceClass=(index,renderedCount)=>index>=renderedCount?'super-ai-enter':'';
+  const optionsSignature=options=>(Array.isArray(options)?options:[]).map(String).join('\u0001');
+  const optionsSwapClass=(signature,renderedSignature)=>signature&&signature!==renderedSignature?'super-ai-options-swap':'';
+  const panelOpenClass=(open,alreadyOpen)=>open&&!alreadyOpen?'super-ai-panel-open':'';
+  const approvalPopClass=(stageId,approvals,rendered)=>Array.isArray(rendered)&&(approvals||[]).includes(stageId)&&!rendered.includes(stageId)?'super-ai-pop':'';
   function transcript() {
     const items=data.messages.slice(-30);
-    const messages=items.map(message=>{
-      if(message.role==='transition') return `<div class="super-ai-stage-transition" role="separator" aria-label="${escapeHtml(message.text)}"><i></i><span><small>Etapa ${escapeHtml(message.from)} concluída</small><strong>Agora: ${escapeHtml(message.to)}</strong></span><i></i></div>`;
+    const offset=data.messages.length-items.length;
+    const messages=items.map((message,itemIndex)=>{
+      const enter=messageEntranceClass(offset+itemIndex,renderedMessages);
+      if(message.role==='transition') return `<div class="super-ai-stage-transition ${enter}" role="separator" aria-label="${escapeHtml(message.text)}"><i></i><span><small>Etapa ${escapeHtml(message.from)} concluída</small><strong>Agora: ${escapeHtml(message.to)}</strong></span><i></i></div>`;
       const failed=message.role==='user'&&message.delivery==='failed';
       const sending=message.role==='user'&&message.delivery==='sending';
       const delivery=failed?`<footer class="super-ai-message-delivery" role="alert"><span><i aria-hidden="true">!</i><b>Mensagem não enviada</b><small>${escapeHtml(message.error||'Não foi possível conectar à Super IA.')}</small></span><div><button type="button" data-super-retry="${escapeHtml(message.id)}">Tentar novamente</button><button type="button" data-super-delete="${escapeHtml(message.id)}">Excluir mensagem</button></div></footer>`:sending?'<footer class="super-ai-message-delivery sending" role="status"><span><i aria-hidden="true"></i><b>Enviando…</b></span></footer>':'';
-      return `<article class="super-ai-message ${message.role} ${failed?'failed':sending?'sending':''}"><small>${message.role==='assistant'?'SUPER IA':'VOCÊ'}</small><p>${escapeHtml(message.text)}</p>${delivery}</article>`;
+      return `<article class="super-ai-message ${message.role} ${failed?'failed':sending?'sending':''} ${enter}"><small>${message.role==='assistant'?'SUPER IA':'VOCÊ'}</small><p>${escapeHtml(message.text)}</p>${delivery}</article>`;
     }).join('');
-    const typing=data.status==='working'?'<article class="super-ai-message assistant super-ai-typing" aria-label="A Super IA está analisando"><small>SUPER IA</small><span aria-hidden="true"><i></i><i></i><i></i></span></article>':'';
+    const typing=data.status==='working'?'<article class="super-ai-message assistant super-ai-typing super-ai-enter" aria-label="A Super IA está analisando"><small>SUPER IA</small><span class="super-ai-thinking" aria-hidden="true" data-text="Analisando sua resposta…">Analisando sua resposta…</span></article>':'';
     return messages+typing+(typing?'':answerSuggestions());
   }
   function questionProgress(stage) {
@@ -247,7 +265,8 @@
   function answerSuggestions() {
     const hasFailedAnswer=data.messages.some(message=>message.role==='user'&&message.stage===currentStage().id&&message.delivery==='failed');
     if(data.status==='working'||data.ready||hasFailedAnswer||!data.suggestions?.length) return '';
-    return `<div class="super-ai-message-options" aria-label="Respostas possíveis">${data.suggestions.slice(0,3).map(option=>`<button type="button" data-super-choice="${escapeHtml(option)}">${escapeHtml(option)}</button>`).join('')}<button class="custom" type="button" data-super-custom>Outra resposta</button></div>`;
+    const swap=optionsSwapClass(optionsSignature(data.suggestions),renderedOptionsSignature);
+    return `<div class="super-ai-message-options ${swap}" aria-label="Respostas possíveis">${data.suggestions.slice(0,3).map(option=>`<button type="button" data-super-choice="${escapeHtml(option)}">${escapeHtml(option)}</button>`).join('')}<button class="custom" type="button" data-super-custom>Outra resposta</button></div>`;
   }
   function screenNames() {
     const defined=(data.summary.screens||[]).map(item=>String(item).split(/[:—-]/)[0].trim()).filter(Boolean);
@@ -280,7 +299,7 @@
   }
   function outputGate(stage) {
     const wireframe=stage.id==='wireframe',hasImage=Boolean(data.image&&data.imageStage==='screens'),working=data.status==='working';
-    if(wireframe) return `<footer class="super-ai-output-gate"><div><small>ENTREGA DE WIREFRAME</small><strong>O fluxo está pronto para validação</strong><p>Revise a sequência e as decisões antes de criar as telas finais.</p></div><div class="super-ai-output-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button button-primary" type="button" data-super-approve data-approval-text="Aprovo este wireframe.">Aprovar wireframe e criar telas</button></div></footer>`;
+    if(wireframe) return `<footer class="super-ai-output-gate ${panelOpenClass(data.ready,renderedPanels.ready)}"><div><small>ENTREGA DE WIREFRAME</small><strong>O fluxo está pronto para validação</strong><p>Revise a sequência e as decisões antes de criar as telas finais.</p></div><div class="super-ai-output-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button button-primary" type="button" data-super-approve data-approval-text="Aprovo este wireframe.">Aprovar wireframe e criar telas</button></div></footer>`;
     const checking=runtimeReadiness.status==='checking';
     const readinessError=runtimeReadiness.status==='error';
     const imageUnavailable=runtimeReadiness.status==='ready'&&!runtimeReadiness.image;
@@ -288,7 +307,7 @@
     const title=hasImage?'Primeiras telas prontas para revisão':imageUnavailable?'Conecte a geração visual antes de continuar':'Transforme o wireframe em telas reais';
     const generateLabel=working?'Gerando...':checking?'Verificando geração...':readinessBlocked?'Geração visual indisponível':hasImage?'Gerar nova direção':'Gerar primeiras telas';
     const readinessMessage=imageUnavailable?'<p class="super-ai-readiness-note" role="status">A conversa está disponível, mas este ambiente ainda não tem geração de imagens. Conecte a chave no servidor e verifique novamente.</p>':readinessError?`<p class="super-ai-readiness-note" role="status">Não foi possível verificar a geração visual: ${escapeHtml(runtimeReadiness.message||'tente novamente.')}</p>`:'';
-    return `<footer class="super-ai-output-gate"><div><small>ENTREGA VISUAL</small><strong>${title}</strong><p>A direção visual seguirá a paleta ${escapeHtml(data.summary.palette_name||'aprovada')} e o wireframe já validado.</p>${readinessMessage}</div><div class="super-ai-output-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button ${hasImage?'button-secondary':'button-primary'}" type="button" data-super-image data-image-kind="screens" ${working||readinessBlocked?'disabled':''}>${generateLabel}</button>${readinessError||imageUnavailable?'<button class="button button-secondary" type="button" data-super-readiness>Verificar novamente</button>':''}${hasImage?`<button class="button button-primary" type="button" data-super-approve data-approval-text="Aprovo estas telas.">Aprovar telas e especificar front-end</button>`:''}</div></footer>`;
+    return `<footer class="super-ai-output-gate ${panelOpenClass(data.ready,renderedPanels.ready)}"><div><small>ENTREGA VISUAL</small><strong>${title}</strong><p>A direção visual seguirá a paleta ${escapeHtml(data.summary.palette_name||'aprovada')} e o wireframe já validado.</p>${readinessMessage}</div><div class="super-ai-output-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button ${hasImage?'button-secondary':'button-primary'}" type="button" data-super-image data-image-kind="screens" ${working||readinessBlocked?'disabled':''}>${generateLabel}</button>${readinessError||imageUnavailable?'<button class="button button-secondary" type="button" data-super-readiness>Verificar novamente</button>':''}${hasImage?`<button class="button button-primary" type="button" data-super-approve data-approval-text="Aprovo estas telas.">Aprovar telas e especificar front-end</button>`:''}</div></footer>`;
   }
 
   function artifactDialog(){
@@ -323,7 +342,7 @@
       <div class="super-ai-transcript ${choosingPalette?'super-ai-transcript--tool':''}" role="log" aria-live="polite" aria-relevant="additions text">${choosingPalette?palettePicker():`${transcript()}${stage.id==='wireframe'&&data.ready?wireframePreview():''}${generatedPreview(stage)}`}</div>
       ${data.error?`<p class="super-ai-error" role="alert">${escapeHtml(data.error)}</p>`:''}
       ${choosingPalette?'':data.ready&&outputStage?outputGate(stage):data.ready?'':`<form class="super-ai-composer" data-super-form><label for="super-ai-answer">Sua resposta</label><div class="super-ai-compose-row"><textarea id="super-ai-answer" name="answer" rows="2" maxlength="3000" placeholder="Escreva sua resposta..." required ${data.status==='working'?'disabled':''}></textarea><button class="button button-primary" type="submit" ${data.status==='working'?'disabled':''}><span>${data.status==='working'?'Analisando':'Enviar'}</span> <b aria-hidden="true">→</b></button></div><p>Uma pergunta por vez. Responda com fatos e números quando souber.</p></form>`}
-      ${data.ready&&!outputStage?`<footer class="super-ai-approval"><div><small>${escapeHtml(stage.label)} CONSOLIDADO</small><strong>Está correto para avançarmos à próxima etapa?</strong></div><div class="super-ai-approval-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button button-primary" type="button" data-super-approve>Confirmar e avançar</button></div></footer>`:''}
+      ${data.ready&&!outputStage?`<footer class="super-ai-approval ${panelOpenClass(data.ready,renderedPanels.ready)}"><div><small>${escapeHtml(stage.label)} CONSOLIDADO</small><strong>Está correto para avançarmos à próxima etapa?</strong></div><div class="super-ai-approval-actions"><button class="button button-secondary" type="button" data-super-adjust>Quero ajustar</button><button class="button button-primary" type="button" data-super-approve>Confirmar e avançar</button></div></footer>`:''}
     </section>`;
   }
   // Ticket 117-13: pacotes novos trazem kit_entry {answers,entry_prompt}; a aba
@@ -376,6 +395,10 @@
       ${journeyHistorySection()}
       ${artifactDialog()}
     </div>`;
+    renderedMessages=data.messages.length;
+    renderedApprovals=[...data.approvals];
+    renderedPanels={ready:data.ready,history:openHistoryId};
+    renderedOptionsSignature=optionsSignature(data.suggestions);
     host.querySelector('#super-ai-answer')?.setAttribute('autocomplete','off');
     scrollConversation();
   }
@@ -572,5 +595,5 @@
     if(target.hasAttribute('data-super-copy')) copyFinal(target);
     if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();journeyHistory=journeyHistory.map(item=>item.status==='active'?{...item,status:'reset'}:item);openHistoryId=null;save();renderPage();}
   });
-  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();loadJourneyHistory();},_test:{sha256Hex,armKitCallbacks,historyViewModel,historyDate}};
+  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();loadJourneyHistory();},_test:{sha256Hex,armKitCallbacks,historyViewModel,historyDate,messageEntranceClass,optionsSignature,optionsSwapClass,panelOpenClass,approvalPopClass}};
 })();
