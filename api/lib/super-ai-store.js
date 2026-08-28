@@ -51,6 +51,14 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return {resetThreadIds:(Array.isArray(rows)?rows:[]).map(row=>row.id)};
   }
 
+  // Dossiê compilado (ticket 117-12): leitura com o token do aluno, a RLS
+  // select-own autoriza. Só a coluna data (JSON estruturado); o markdown é
+  // para humanos e não entra no turno.
+  async function loadDossier({token,userId}){
+    const rows=await rest(token,`member_dossiers?select=data&user_id=eq.${encodeURIComponent(userId)}&limit=1`);
+    return Array.isArray(rows)&&rows[0]?rows[0].data:null;
+  }
+
   async function loadActiveJourney({token,userId,journey=DEFAULT_JOURNEY}){
     const thread=await findActiveThread({token,userId,journey});
     if(!thread)return null;
@@ -59,7 +67,7 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return {thread,messages:Array.isArray(messages)?messages:[],summary:Array.isArray(summaries)&&summaries[0]?summaries[0].summary:null};
   }
 
-  return {ensureThread,recordTurn,recordReset,loadActiveJourney,findActiveThread};
+  return {ensureThread,recordTurn,recordReset,loadActiveJourney,findActiveThread,loadDossier};
 }
 
 module.exports={createStore,DEFAULT_JOURNEY};
