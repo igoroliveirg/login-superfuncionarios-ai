@@ -115,9 +115,10 @@
   }
 
   const select = (table, query) => rest(table, query);
+  const insert = (table, body) => rest(table, '', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify(body) });
   const patch = (table, query, body) => rest(table, query, { method: 'PATCH', headers: { Prefer: 'return=representation' }, body: JSON.stringify(body) });
   const upsert = (table, conflict, body) => rest(table, `on_conflict=${encodeURIComponent(conflict)}`, { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=representation' }, body: JSON.stringify(body) });
   const remove = (table, query) => rest(table, query, { method: 'DELETE' });
 
-  window.memberDb = { restore, signInWithMagicLink, signInWithPassword, requestPasswordReset, updatePassword, consumeAuthRedirect, signOut, select, patch, upsert, remove, get session() { return session; } };
+  window.memberDb = { restore, signInWithMagicLink, signInWithPassword, requestPasswordReset, updatePassword, consumeAuthRedirect, signOut, select, insert, patch, upsert, remove, get session() { return session; } };
 })();
