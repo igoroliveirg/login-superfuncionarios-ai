@@ -12,6 +12,10 @@
 // D9: nenhum dado do aluno atravessa para o repositório do kit; a entrada
 // gerada roda inteira na máquina do aluno.
 //
+// Ticket 117-14: os callbacks de marco entram por placeholders estáticos
+// {{CALLBACK_TOKEN}} e {{CALLBACK_URL}}; quem resolve os dois é o front
+// (super-ai.js) na hora de entregar o pacote. A função continua pura.
+//
 // Campos ausentes no resumo recebem default determinístico e viram nota na
 // seção de hipóteses do entry. Nunca viram pergunta na instalação.
 
@@ -190,6 +194,27 @@ O deploy só acontece depois de aprovação humana explícita, rodando:
 Hoje essa fase falha honestamente com status "not-implemented" (exit 4), sem
 tocar nada remoto. Informe o humano de que o app local está pronto e o deploy
 aguarda a fase gated do kit.
+
+## Passo 5: reportar marcos à plataforma (callbacks)
+A plataforma acompanha o progresso deste projeto por marcos. O token deste
+projeto é: {{CALLBACK_TOKEN}}
+
+Depois de cada marco abaixo, rode o curl correspondente, trocando somente o
+campo "milestone":
+
+- install_done: a instalação local terminou (o install.sh parou em gate-deploy).
+- deploy_approved: o humano aprovou o deploy no passo 4.
+- app_live: o app está publicado e o smoke test passou.
+
+    curl -sS -X POST '{{CALLBACK_URL}}/api/kit-callback' \\
+      -H 'Content-Type: application/json' \\
+      -d '{"token":"{{CALLBACK_TOKEN}}","milestone":"install_done"}'
+
+A resposta {"ok":true} confirma o registro. Honestidade operacional: se a
+máquina estiver sem rede, se a resposta vier {"ok":false} ou se o token acima
+aparecer como TOKEN-INDISPONIVEL, siga em frente sem reportar. Anote o marco
+pendente em MILESTONES.md no diretório do projeto e reenvie o curl quando
+houver conexão. Marcos pendentes nunca travam a instalação nem o deploy.
 
 ${hypotheses}
 `;

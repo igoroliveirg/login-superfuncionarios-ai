@@ -434,11 +434,33 @@
     } catch(error) { data.error=error.message; }
     data.status='idle'; renderPage();
   }
+  // Ticket 117-14: o pacote com kit_entry ganha um token de capacidade por
+  // projeto. O token viaja em claro dentro do entry (o agente do aluno usa no
+  // terminal, sem JWT); o servidor guarda apenas o hash sha256 em
+  // member_kit_tokens. Qualquer falha = fail-open: o placeholder vira
+  // TOKEN-INDISPONIVEL e o próprio entry explica que os marcos ficam pendentes
+  // sem travar nada.
+  const hexFromBytes=bytes=>[...bytes].map(byte=>byte.toString(16).padStart(2,'0')).join('');
+  async function sha256Hex(text){return hexFromBytes(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text))));}
+  function callbackUrl(){return String(window.MEMBER_CONFIG?.siteUrl||location.origin).replace(/\/+$/,'');}
+  async function armKitCallbacks(kitEntry){
+    let token='TOKEN-INDISPONIVEL';
+    try{
+      const userId=window.memberDb?.session?.user?.id;
+      if(!userId) throw new Error('sem sessão para registrar o token do kit');
+      const minted=hexFromBytes(crypto.getRandomValues(new Uint8Array(32)));
+      await window.memberDb.insert('member_kit_tokens',[{user_id:userId,token_hash:await sha256Hex(minted),label:`super-ia ${kitEntry.answers?.slug||''}`.trim().slice(0,120)}]);
+      token=minted;
+    }catch{}
+    kitEntry.entry_prompt=kitEntry.entry_prompt.replaceAll('{{CALLBACK_TOKEN}}',token).replaceAll('{{CALLBACK_URL}}',callbackUrl());
+    return kitEntry;
+  }
   async function generateFinal() {
     if(data.status==='working') return;
     data.status='working'; data.error=''; renderPage();
     try {
       const result=await request({action:'final_prompt',stage:'deploy',summary:compactSummary(),approvals:data.approvals,messages:data.messages.slice(-20)});
+      if(result.kit_entry) await armKitCallbacks(result.kit_entry);
       data.finalPrompts=result;data.activePrompt=result.kit_entry?'kit_entry':'frontend_prompt';save();
     } catch(error) { data.error=error.message; }
     data.status='idle'; renderPage();
@@ -494,5 +516,5 @@
     if(target.hasAttribute('data-super-copy')) copyFinal(target);
     if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
   });
-  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();}};
+  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();},_test:{sha256Hex,armKitCallbacks}};
 })();
