@@ -3,6 +3,8 @@ const fs=require('node:fs/promises');
 const os=require('node:os');
 const path=require('node:path');
 const {spawn}=require('node:child_process');
+const {createStore}=require('./lib/super-ai-store');
+const JOURNEY='super-ia';
 const rateWindow=new Map();
 const stages=new Set(['diagnosis','solution','wireframe','screens','frontend','backend','deploy']);
 const IMAGE_HEARTBEAT_MS=12_000;
@@ -27,6 +29,17 @@ async function authenticate(req){
   const access=await fetch(`${supabaseUrl}/rest/v1/member_access?select=email&email=eq.${encodeURIComponent(user.email)}&active=eq.true`,{headers});
   if(!access.ok||(await access.json()).length===0)throw Object.assign(new Error('Este acesso não está habilitado para a Super IA.'),{status:403});
   return user;
+}
+
+function journeyStore(){return createStore({supabaseUrl:process.env.SUPABASE_URL,anonKey:process.env.SUPABASE_ANON_KEY});}
+
+// Fail-open por contrato do ticket 117-08: persistência NUNCA derruba o turno
+// do aluno. Quem chama envolve em try/catch, loga e segue.
+async function persistTurn(req,user,body,result){
+  const userText=[...(body.messages||[])].reverse().find(item=>item&&item.role==='user'&&item.text)?.text||'';
+  const assistantTexts=[result.message,result.question&&result.question!==result.message?result.question:''].filter(Boolean);
+  const persisted=await journeyStore().recordTurn({token:bearer(req),userId:user.id,email:user.email,journey:JOURNEY,stage:body.stage,userText,assistantTexts,summary:result.summary});
+  return persisted.threadId;
 }
 
 const summarySchema={type:'object',additionalProperties:false,properties:{
@@ -230,6 +243,14 @@ module.exports=async function handler(req,res){
     const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{},action=body.action;
     const user=await authenticate(req);
     if(action==='readiness')return send(res,200,readinessStatus());
+    if(action==='journey'){
+      try{return send(res,200,{journey:await journeyStore().loadActiveJourney({token:bearer(req),userId:user.id,journey:JOURNEY})});}
+      catch(error){console.error('super-ai journey load failed (fail-open):',error.message);return send(res,200,{journey:null,degraded:true});}
+    }
+    if(action==='reset_event'){
+      try{return send(res,200,{ok:true,...await journeyStore().recordReset({token:bearer(req),userId:user.id,journey:JOURNEY})});}
+      catch(error){console.error('super-ai reset event failed (fail-open):',error.message);return send(res,200,{ok:false,degraded:true});}
+    }
     const localCodex=process.env.SUPER_AI_LOCAL_CODEX==='1';
     if(!process.env.OPENAI_API_KEY&&!localCodex)return send(res,503,{error:'A Super IA ainda não foi conectada ao modelo neste ambiente.'});
     if(!allowed(user.id))return send(res,429,{error:'Muitas tentativas em pouco tempo. Aguarde um minuto.'});
@@ -243,8 +264,10 @@ module.exports=async function handler(req,res){
     const result=await openAIJson({system:baseSystem(body.stage,questionNumber,questionLimit),input:{summary:body.summary,approvals:body.approvals,messages:body.messages,question_number:questionNumber,question_limit:questionLimit},schema:turnSchema,name:'super_ia_guided_turn'});
     if(result.question_type==='closed'){result.options=(result.options||[]).slice(0,3);if(result.options.length<2){result.question_type='open';result.options=[];}}
     if(questionNumber>=questionLimit){result.ready_to_approve=true;result.question_type='open';result.options=[];}
+    try{result.thread_id=await persistTurn(req,user,body,result);}
+    catch(error){console.error('super-ai turn persistence failed (fail-open):',error.message);}
     return send(res,200,result);
   }catch(error){return send(res,error.status||500,{error:error.status?error.message:'A Super IA encontrou um erro temporário. Tente novamente.'});}
 };
 
-module.exports._test={limitValue,outputText,localCodexJson,enrichFinalPackage,frontendExecutionGuide,backendExecutionGuide,cloudflareDeployGuide,readinessStatus,IMAGE_HEARTBEAT_MS};
+module.exports._test={limitValue,outputText,localCodexJson,enrichFinalPackage,frontendExecutionGuide,backendExecutionGuide,cloudflareDeployGuide,readinessStatus,persistTurn,IMAGE_HEARTBEAT_MS,JOURNEY};

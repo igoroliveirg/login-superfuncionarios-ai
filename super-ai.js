@@ -39,7 +39,7 @@
   const storageKey = () => `immersao-super-ia:${currentUser?.id || 'local'}`;
   const currentStage = () => stages[data.stage] || stages[0];
   const freshState = () => ({
-    version:3, stage:0, status:'idle', ready:false, error:'', summary:{...blankSummary}, approvals:[], paletteConfirmed:false,
+    version:3, threadId:null, stage:0, status:'idle', ready:false, error:'', summary:{...blankSummary}, approvals:[], paletteConfirmed:false,
     turns:{diagnosis:0,solution:0,wireframe:0,screens:0,frontend:0,backend:0,deploy:0}, suggestions:[...stages[0].initialOptions],
     messages:[{role:'assistant',stage:'diagnosis',text:stages[0].prompt}], image:null, imageStage:'', artifacts:{screensImage:null}, finalPrompts:null, activePrompt:'frontend_prompt'
   });
@@ -80,6 +80,46 @@
     if(palettePreview) return;
     const persisted={...data,status:'idle',error:'',image:null,imageStage:'',artifacts:{screensImage:null}};
     try { localStorage.setItem(storageKey(),JSON.stringify(persisted)); } catch {}
+  }
+  // Jornada server-side (ticket 117-08): localStorage é cache; o servidor guarda
+  // threads, mensagens e resumos por etapa. Sem rede ou sem tabelas, tudo abaixo
+  // falha em silêncio e a página se comporta exatamente como antes.
+  const journeyScore = state => (state.approvals?.length||0)*1000+(state.stage||0)*100+Object.values(state.turns||{}).reduce((sum,value)=>sum+(Number(value)||0),0);
+  function stateFromJourney(journey) {
+    const thread=journey?.thread;
+    const stageIndex=stages.findIndex(item=>item.id===thread?.stage);
+    if(stageIndex<0) return null;
+    const base=freshState();
+    const turns={...base.turns};
+    const messages=[];
+    for(let index=0;index<=stageIndex;index++){
+      const stage=stages[index];
+      const stageMessages=(journey.messages||[]).filter(item=>item&&item.stage===stage.id&&(item.role==='user'||item.role==='assistant')&&item.content);
+      turns[stage.id]=stageMessages.filter(item=>item.role==='user').length;
+      if(index>0) messages.push({role:'transition',from:stages[index-1].label,to:stage.label,text:`Etapa ${stages[index-1].label} concluída. Agora: ${stage.label}.`});
+      if(stage.prompt&&(stage.id!=='screens'||stageMessages.length)) messages.push({role:'assistant',stage:stage.id,text:stage.prompt});
+      for(const item of stageMessages) messages.push({id:messageId(),role:item.role,stage:stage.id,text:item.content});
+    }
+    return {...base,threadId:thread.id,stage:stageIndex,approvals:stages.slice(0,stageIndex).map(item=>item.id),
+      summary:{...blankSummary,...(journey.summary||{})},turns,messages,
+      suggestions:turns[stages[stageIndex].id]===0?[...(stages[stageIndex].initialOptions||[])]:[],
+      paletteConfirmed:stageIndex>3||(thread.stage==='screens'&&turns.screens>0)};
+  }
+  async function loadServerJourney() {
+    if(palettePreview) return;
+    try {
+      const result=await request({action:'journey'});
+      if(result?.degraded||data.status==='working') return;
+      if(!result?.journey?.thread){
+        if(data.threadId){volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
+        return;
+      }
+      const rebuilt=stateFromJourney(result.journey);
+      if(!rebuilt) return;
+      const resetElsewhere=Boolean(data.threadId)&&result.journey.thread.id!==data.threadId;
+      if(resetElsewhere||journeyScore(rebuilt)>journeyScore(data)){data=rebuilt;save();renderPage();}
+      else if(!data.threadId){data.threadId=result.journey.thread.id;save();}
+    } catch {}
   }
   function artifactStore(){
     return new Promise((resolve,reject)=>{
@@ -316,6 +356,7 @@
       data.turns={...data.turns,[stage.id]:nextTurn};
       data.suggestions=result.question_type==='closed'&&Array.isArray(result.options)?result.options.slice(0,3):[];
       data.ready=Boolean(result.ready_to_approve);
+      if(result.thread_id)data.threadId=result.thread_id;
     } catch(error) { message.delivery='failed';message.error=error.message;data.suggestions=previousSuggestions; }
     data.status='idle'; save(); renderPage();
   }
@@ -443,7 +484,7 @@
     if(target.hasAttribute('data-super-image')) generateImage(target.dataset.imageKind||currentStage().id);
     if(target.hasAttribute('data-super-final')) generateFinal();
     if(target.hasAttribute('data-super-copy')) copyFinal(target);
-    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
+    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
   });
-  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();}};
+  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();}};
 })();
