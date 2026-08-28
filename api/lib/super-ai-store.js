@@ -26,15 +26,36 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return Array.isArray(rows)&&rows[0]?rows[0]:null;
   }
 
-  async function ensureThread({token,userId,email,journey=DEFAULT_JOURNEY,stage}){
-    const existing=await findActiveThread({token,userId,journey});
-    if(existing)return existing;
+  // Ticket 117-20: busca por id sempre filtrada pelo dono na propria query; a
+  // RLS (token do aluno) faz thread alheia voltar vazia, nunca a de outro aluno.
+  async function findThreadById({token,userId,threadId}){
+    const rows=await rest(token,`member_agent_threads?select=id,journey,stage,status,created_at,updated_at&id=eq.${encodeURIComponent(threadId)}&user_id=eq.${encodeURIComponent(userId)}&limit=1`);
+    return Array.isArray(rows)&&rows[0]?rows[0]:null;
+  }
+
+  // Ticket 117-20: criacao explicita de thread nova ("nova jornada"), sem
+  // reutilizar a ativa. O ensureThread sem threadId segue reutilizando.
+  async function createThread({token,userId,email,journey=DEFAULT_JOURNEY,stage}){
     const created=await rest(token,'member_agent_threads',{method:'POST',prefer:'return=representation',body:{user_id:userId,email:String(email||'').toLowerCase(),journey,stage:stage||'diagnosis',status:'active'}});
     return Array.isArray(created)?created[0]:created;
   }
 
-  async function recordTurn({token,userId,email,journey=DEFAULT_JOURNEY,stage,userText,assistantTexts,summary}){
-    const thread=await ensureThread({token,userId,email,journey,stage});
+  // Com threadId explicito o servidor nunca adivinha a thread ativa: usa aquela
+  // thread ou falha claro. Thread resetada/concluida recusa turno novo.
+  async function ensureThread({token,userId,email,journey=DEFAULT_JOURNEY,stage,threadId}){
+    if(threadId){
+      const thread=await findThreadById({token,userId,threadId});
+      if(!thread)throw Object.assign(new Error('Esta jornada não está disponível para a sua conta.'),{status:404});
+      if(thread.status!=='active')throw Object.assign(new Error('Esta jornada foi encerrada e não aceita novas mensagens. Continue em uma jornada ativa ou crie uma nova.'),{status:409});
+      return thread;
+    }
+    const existing=await findActiveThread({token,userId,journey});
+    if(existing)return existing;
+    return createThread({token,userId,email,journey,stage});
+  }
+
+  async function recordTurn({token,userId,email,journey=DEFAULT_JOURNEY,stage,threadId,userText,assistantTexts,summary}){
+    const thread=await ensureThread({token,userId,email,journey,stage,threadId});
     const rows=[];
     if(userText)rows.push({thread_id:thread.id,role:'user',content:String(userText),stage});
     for(const text of assistantTexts||[])if(text)rows.push({thread_id:thread.id,role:'assistant',content:String(text),stage});
@@ -46,8 +67,11 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
 
   // Reset é um EVENTO: a thread ativa vira status='reset' e fica preservada
   // inteira (mensagens e resumos continuam legíveis). Nada é apagado.
-  async function recordReset({token,userId,journey=DEFAULT_JOURNEY}){
-    const rows=await rest(token,`member_agent_threads?user_id=eq.${encodeURIComponent(userId)}&journey=eq.${encodeURIComponent(journey)}&status=eq.active`,{method:'PATCH',prefer:'return=representation',body:{status:'reset',updated_at:new Date().toISOString()}});
+  // Ticket 117-20: com threadId, o reset encerra SO aquela thread; sem, mantem
+  // o comportamento original (todas as ativas da jornada, compat).
+  async function recordReset({token,userId,journey=DEFAULT_JOURNEY,threadId}){
+    const scope=threadId?`id=eq.${encodeURIComponent(threadId)}&user_id=eq.${encodeURIComponent(userId)}`:`user_id=eq.${encodeURIComponent(userId)}&journey=eq.${encodeURIComponent(journey)}`;
+    const rows=await rest(token,`member_agent_threads?${scope}&status=eq.active`,{method:'PATCH',prefer:'return=representation',body:{status:'reset',updated_at:new Date().toISOString()}});
     return {resetThreadIds:(Array.isArray(rows)?rows:[]).map(row=>row.id)};
   }
 
@@ -59,12 +83,31 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return Array.isArray(rows)&&rows[0]?rows[0].data:null;
   }
 
-  async function loadActiveJourney({token,userId,journey=DEFAULT_JOURNEY}){
-    const thread=await findActiveThread({token,userId,journey});
-    if(!thread)return null;
+  async function journeyOfThread(token,thread){
     const messages=await rest(token,`member_agent_messages?select=role,content,stage,created_at&thread_id=eq.${encodeURIComponent(thread.id)}&order=created_at.asc`);
     const summaries=await rest(token,`member_agent_stage_summaries?select=stage,summary,created_at&thread_id=eq.${encodeURIComponent(thread.id)}&order=created_at.desc&limit=1`);
     return {thread,messages:Array.isArray(messages)?messages:[],summary:Array.isArray(summaries)&&summaries[0]?summaries[0].summary:null};
+  }
+
+  async function loadActiveJourney({token,userId,journey=DEFAULT_JOURNEY}){
+    const thread=await findActiveThread({token,userId,journey});
+    if(!thread)return null;
+    return journeyOfThread(token,thread);
+  }
+
+  // Ticket 117-20: jornada de uma thread especifica (qualquer status), mesmo
+  // shape do loadActiveJourney, que segue como fallback de compat.
+  async function loadJourney({token,userId,threadId}){
+    const thread=await findThreadById({token,userId,threadId});
+    if(!thread)return null;
+    return journeyOfThread(token,thread);
+  }
+
+  // Ticket 117-20: conversa completa de uma thread, ordenada, read-only.
+  // A RLS select-own ja cobre: thread de outro aluno volta lista vazia.
+  async function loadTranscript({token,threadId}){
+    const messages=await rest(token,`member_agent_messages?select=role,content,stage,created_at&thread_id=eq.${encodeURIComponent(threadId)}&order=created_at.asc`);
+    return Array.isArray(messages)?messages:[];
   }
 
   // Ticket 117-17: historico de jornadas do aluno. Todas as threads (ativa,
@@ -85,7 +128,7 @@ function createStore({supabaseUrl,anonKey,fetchImpl}){
     return rows.map(row=>({...row,summaries:byThread.get(row.id)||{}}));
   }
 
-  return {ensureThread,recordTurn,recordReset,loadActiveJourney,listJourneys,findActiveThread,loadDossier};
+  return {ensureThread,createThread,recordTurn,recordReset,loadActiveJourney,loadJourney,loadTranscript,listJourneys,findActiveThread,loadDossier};
 }
 
 module.exports={createStore,DEFAULT_JOURNEY};

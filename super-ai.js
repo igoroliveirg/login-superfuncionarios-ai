@@ -44,7 +44,34 @@
 
   const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
   const messageId = () => globalThis.crypto?.randomUUID?.() || `message-${Date.now()}-${Math.random().toString(16).slice(2)}`;
-  const storageKey = () => `immersao-super-ia:${currentUser?.id || 'local'}`;
+  // Ticket 117-20: estado local POR THREAD. O cache da jornada selecionada vive
+  // em uma chave com sufixo da thread; um ponteiro guarda a thread selecionada e
+  // um indice leve lista os caches locais (troca instantanea entre jornadas).
+  // Aluno antigo sem ponteiro segue na chave legada, com a experiencia de hoje.
+  let selectedThreadId=null;
+  const baseStorageKey = () => `immersao-super-ia:${currentUser?.id || 'local'}`;
+  const threadStorageKey = (base,threadId) => threadId?`${base}:t:${threadId}`:base;
+  const storageKey = () => threadStorageKey(baseStorageKey(),selectedThreadId);
+  const selectedThreadKey = () => `${baseStorageKey()}:selected`;
+  const threadIndexKey = () => `${baseStorageKey()}:threads`;
+  // Turno e reset sempre carregam a thread selecionada; payload sem thread
+  // selecionada segue byte-identico ao de hoje (compat total no servidor).
+  const threadScopedPayload = (payload,threadId) => payload&&(payload.action==='turn'||payload.action==='reset_event')&&payload.thread_id===undefined&&threadId?{...payload,thread_id:threadId}:payload;
+  function readThreadIndex(){ try{const parsed=JSON.parse(localStorage.getItem(threadIndexKey()));return parsed&&typeof parsed==='object'&&!Array.isArray(parsed)?parsed:{};}catch{return {};} }
+  function writeThreadIndex(index){ try{localStorage.setItem(threadIndexKey(),JSON.stringify(index));}catch{} }
+  function selectThread(threadId){
+    selectedThreadId=threadId||null;
+    try{ threadId?localStorage.setItem(selectedThreadKey(),threadId):localStorage.removeItem(selectedThreadKey()); }catch{}
+    if(threadId)writeThreadIndex({...readThreadIndex(),[threadId]:Date.now()});
+  }
+  function forgetSelectedJourneyCache(){
+    if(selectedThreadId){
+      try{localStorage.removeItem(threadStorageKey(baseStorageKey(),selectedThreadId));}catch{}
+      const index=readThreadIndex();delete index[selectedThreadId];writeThreadIndex(index);
+    }
+    try{localStorage.removeItem(baseStorageKey());}catch{}
+    selectThread(null);
+  }
   const currentStage = () => stages[data.stage] || stages[0];
   const freshState = () => ({
     version:3, threadId:null, stage:0, status:'idle', ready:false, error:'', summary:{...blankSummary}, approvals:[], paletteConfirmed:false,
@@ -52,6 +79,7 @@
     messages:[{role:'assistant',stage:'diagnosis',text:stages[0].prompt}], image:null, imageStage:'', artifacts:{screensImage:null}, finalPrompts:null, activePrompt:'frontend_prompt'
   });
   function load() {
+    try{selectedThreadId=localStorage.getItem(selectedThreadKey())||null;}catch{selectedThreadId=null;}
     try {
       const parsed=JSON.parse(localStorage.getItem(storageKey()));
       if(parsed?.version===3){
@@ -86,6 +114,7 @@
   }
   function save() {
     if(palettePreview) return;
+    if(data.threadId&&selectedThreadId!==data.threadId)selectThread(data.threadId);
     const persisted={...data,status:'idle',error:'',image:null,imageStage:'',artifacts:{screensImage:null}};
     try { localStorage.setItem(storageKey(),JSON.stringify(persisted)); } catch {}
   }
@@ -107,9 +136,12 @@
     }
     return fields;
   }
-  function historyViewModel(journeys){
+  // Ticket 117-20: o viewmodel vira o hub de troca. Com uma unica jornada ativa
+  // ele continua devolvendo null (experiencia de hoje); com 2+ jornadas ou
+  // qualquer jornada anterior, lista tudo e marca a selecionada (isCurrent).
+  function historyViewModel(journeys,selectedId){
     const rows=(Array.isArray(journeys)?journeys:[]).filter(item=>item&&item.id&&item.status);
-    if(!rows.some(item=>item.status!=='active'))return null;
+    if(rows.length<2&&!rows.some(item=>item.status!=='active'))return null;
     const items=[...rows]
       .sort((a,b)=>(a.status==='active'?0:1)-(b.status==='active'?0:1)||String(b.created_at||'').localeCompare(String(a.created_at||'')))
       .map(item=>({
@@ -120,7 +152,9 @@
         stageLabel:(stages.find(stage=>stage.id===item.stage)||{}).label||String(item.stage||''),
         details:stages.filter(stage=>item.summaries?.[stage.id]).map(stage=>({stageLabel:stage.label,fields:historySummaryFields(item.summaries[stage.id])}))
       }));
-    return {items,previousCount:items.filter(item=>!item.isActive).length};
+    const currentId=selectedId&&items.some(item=>item.id===selectedId&&item.isActive)?selectedId:((items.find(item=>item.isActive)||{}).id||null);
+    for(const item of items)item.isCurrent=item.isActive&&item.id===currentId;
+    return {items,previousCount:items.filter(item=>!item.isActive).length,activeCount:items.filter(item=>item.isActive).length};
   }
   async function loadJourneyHistory(){
     if(palettePreview) return;
@@ -131,17 +165,77 @@
       renderPage();
     }catch{}
   }
+  // Ticket 117-20: hub de jornadas. Ativas ganham "Continuar" (troca o chat
+  // inteiro de thread) e "Nova jornada" cria outra thread SEM encerrar a atual.
+  // Jornadas nao-ativas ganham a conversa completa read-only via transcript.
+  let historyTranscripts={};
+  let openTranscriptId=null;
+  async function loadThreadTranscript(threadId){
+    if(!threadId||historyTranscripts[threadId])return;
+    try{
+      const result=await request({action:'transcript',thread_id:threadId});
+      if(result?.degraded||!Array.isArray(result?.messages))return;
+      historyTranscripts={...historyTranscripts,[threadId]:result.messages};
+      renderPage();
+    }catch{}
+  }
+  function switchToThread(threadId){
+    if(!threadId||threadId===data.threadId||data.status==='working')return;
+    save();
+    volatileImage=null;volatileImageStage='';
+    selectThread(threadId);
+    load();
+    data.threadId=threadId;
+    openHistoryId=null;openTranscriptId=null;
+    renderedMessages=Number.MAX_SAFE_INTEGER;renderedApprovals=null;renderedPanels={ready:false,history:null};renderedOptionsSignature='';
+    save();renderPage();
+    restoreArtifactImage();
+    loadServerJourney();
+  }
+  async function createNewJourney(){
+    if(data.status==='working')return;
+    if(!confirm('Começar uma nova jornada agora? A jornada atual continua ativa e salva no hub.'))return;
+    try{
+      const result=await request({action:'new_journey'});
+      if(!result?.thread_id)throw new Error('nova jornada indisponível');
+      save();
+      volatileImage=null;volatileImageStage='';
+      selectThread(result.thread_id);
+      data=freshState();data.threadId=result.thread_id;
+      openHistoryId=null;openTranscriptId=null;
+      renderedMessages=Number.MAX_SAFE_INTEGER;renderedApprovals=null;renderedPanels={ready:false,history:null};renderedOptionsSignature='';
+      save();renderPage();
+      loadJourneyHistory();
+    }catch{
+      data.error='Não foi possível criar uma nova jornada agora. Tente novamente.';
+      renderPage();
+    }
+  }
+  function historyTranscriptSection(item){
+    const opened=openTranscriptId===item.id;
+    const toggle=`<button type="button" data-super-transcript="${escapeHtml(item.id)}" aria-expanded="${opened}">${opened?'Fechar conversa':'Ver conversa completa'}</button>`;
+    if(!opened)return `<footer class="super-ai-history-transcript">${toggle}</footer>`;
+    const messages=historyTranscripts[item.id];
+    const body=messages===undefined
+      ?'<p class="super-ai-empty">Carregando a conversa...</p>'
+      :messages.length
+        ?messages.map(message=>`<article class="super-ai-history-message ${message.role==='user'?'user':'assistant'}"><small>${message.role==='user'?'VOCÊ':'SUPER IA'}</small><p>${escapeHtml(message.content)}</p></article>`).join('')
+        :'<p class="super-ai-empty">Sem mensagens registradas nesta jornada.</p>';
+    return `<footer class="super-ai-history-transcript open">${toggle}<div class="super-ai-history-conversation" aria-label="Conversa completa em modo leitura">${body}</div></footer>`;
+  }
   function journeyHistorySection(){
-    const model=historyViewModel(journeyHistory);
+    const model=historyViewModel(journeyHistory,data.threadId);
     if(!model) return '';
     const open=openHistoryId?model.items.find(item=>item.id===openHistoryId&&!item.isActive):null;
     const list=model.items.map(item=>{
       const opened=Boolean(open&&open.id===item.id);
-      const action=item.isActive?'<small>Em andamento no fluxo acima</small>':`<button type="button" data-super-history="${escapeHtml(item.id)}" aria-expanded="${opened}">${opened?'Fechar decisões':'Ver decisões'}</button>`;
+      const action=item.isActive
+        ?(item.isCurrent?'<small>Em andamento no fluxo acima</small>':`<button type="button" data-super-continue="${escapeHtml(item.id)}">Continuar</button>`)
+        :`<button type="button" data-super-history="${escapeHtml(item.id)}" aria-expanded="${opened}">${opened?'Fechar decisões':'Ver decisões'}</button>`;
       return `<li class="${item.isActive?'is-active':''} ${opened?'open':''}"><div><strong>${escapeHtml(item.dateLabel||'Sem data')}</strong><span class="super-ai-history-status ${item.isActive?'is-active':''}">${escapeHtml(item.statusLabel)}</span></div><p>Etapa alcançada: ${escapeHtml(item.stageLabel)}</p>${action}</li>`;
     }).join('');
-    const detail=open?`<div class="super-ai-history-detail ${panelOpenClass(true,renderedPanels.history===open.id)}" aria-label="Decisões da jornada em modo leitura"><header><small>MODO LEITURA</small><strong>Jornada de ${escapeHtml(open.dateLabel||'data desconhecida')} · ${escapeHtml(open.statusLabel)}</strong><p>Registro histórico das decisões por etapa. A jornada ativa continua no fluxo acima.</p></header>${open.details.length?open.details.map(group=>`<section><h4>${escapeHtml(group.stageLabel)}</h4><dl>${group.fields.map(field=>`<div><dt>${escapeHtml(field.label)}</dt><dd>${Array.isArray(field.value)?`<ul>${field.value.slice(0,8).map(entry=>`<li>${escapeHtml(entry)}</li>`).join('')}</ul>`:escapeHtml(field.value)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="super-ai-empty">Esta jornada terminou antes de consolidar um resumo.</p>'}</div>`:'';
-    return `<section class="super-ai-history" aria-labelledby="super-ai-history-title"><header><div><p id="super-ai-history-title">JORNADAS ANTERIORES</p><span>Revisite as decisões das suas jornadas passadas em modo leitura</span></div><b>${model.previousCount} ${model.previousCount===1?'jornada anterior':'jornadas anteriores'}</b></header><ul class="super-ai-history-list">${list}</ul>${detail}</section>`;
+    const detail=open?`<div class="super-ai-history-detail ${panelOpenClass(true,renderedPanels.history===open.id)}" aria-label="Decisões da jornada em modo leitura"><header><small>MODO LEITURA</small><strong>Jornada de ${escapeHtml(open.dateLabel||'data desconhecida')} · ${escapeHtml(open.statusLabel)}</strong><p>Registro histórico das decisões por etapa. A jornada ativa continua no fluxo acima.</p></header>${open.details.length?open.details.map(group=>`<section><h4>${escapeHtml(group.stageLabel)}</h4><dl>${group.fields.map(field=>`<div><dt>${escapeHtml(field.label)}</dt><dd>${Array.isArray(field.value)?`<ul>${field.value.slice(0,8).map(entry=>`<li>${escapeHtml(entry)}</li>`).join('')}</ul>`:escapeHtml(field.value)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="super-ai-empty">Esta jornada terminou antes de consolidar um resumo.</p>'}${historyTranscriptSection(open)}</div>`:'';
+    return `<section class="super-ai-history" aria-labelledby="super-ai-history-title"><header><div><p id="super-ai-history-title">SUAS JORNADAS</p><span>Continue uma jornada ativa ou revisite as decisões e conversas das anteriores</span></div><div class="super-ai-history-head-actions"><b>${model.previousCount?`${model.previousCount} ${model.previousCount===1?'jornada anterior':'jornadas anteriores'}`:`${model.activeCount} jornadas ativas`}</b><button type="button" data-super-new-journey>Nova jornada</button></div></header><ul class="super-ai-history-list">${list}</ul>${detail}</section>`;
   }
   // Jornada server-side (ticket 117-08): localStorage é cache; o servidor guarda
   // threads, mensagens e resumos por etapa. Sem rede ou sem tabelas, tudo abaixo
@@ -170,10 +264,17 @@
   async function loadServerJourney() {
     if(palettePreview) return;
     try {
-      const result=await request({action:'journey'});
+      const selected=data.threadId;
+      const result=await request(selected?{action:'journey',thread_id:selected}:{action:'journey'});
       if(result?.degraded||data.status==='working') return;
       if(!result?.journey?.thread){
-        if(data.threadId){volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();save();renderPage();}
+        if(data.threadId){volatileImage=null;volatileImageStage='';clearArtifactImage();forgetSelectedJourneyCache();data=freshState();save();renderPage();}
+        return;
+      }
+      // Ticket 117-20: a thread selecionada foi encerrada em outra aba ou
+      // dispositivo; limpa o cache dela e recomeca do zero.
+      if(selected&&result.journey.thread.status&&result.journey.thread.status!=='active'){
+        volatileImage=null;volatileImageStage='';clearArtifactImage();forgetSelectedJourneyCache();data=freshState();save();renderPage();
         return;
       }
       const rebuilt=stateFromJourney(result.journey);
@@ -199,8 +300,10 @@
     if(volatileImage||!data?.approvals?.includes('screens')) return;
     try{const db=await artifactStore();const image=await new Promise((resolve,reject)=>{const request=db.transaction('images').objectStore('images').get(storageKey());request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);});db.close();if(image){volatileImage=image;volatileImageStage='screens';data.image=image;data.imageStage='screens';data.artifacts={screensImage:image};renderPage();}}catch{}
   }
-  async function clearArtifactImage(){
-    try{const db=await artifactStore();await new Promise((resolve,reject)=>{const tx=db.transaction('images','readwrite');tx.objectStore('images').delete(storageKey());tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});db.close();}catch{}
+  // Ticket 117-20: a chave e capturada na invocacao (parametro default) para o
+  // delete atingir a thread certa mesmo quando a selecao muda logo em seguida.
+  async function clearArtifactImage(key=storageKey()){
+    try{const db=await artifactStore();await new Promise((resolve,reject)=>{const tx=db.transaction('images','readwrite');tx.objectStore('images').delete(key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});db.close();}catch{}
   }
   function compactSummary() {
     return Object.fromEntries(Object.keys(blankSummary).map(key=>[key,data.summary[key]]));
@@ -369,7 +472,7 @@
   }
   function decisionLedger() {
     const stage=currentStage();
-    return `<section class="super-ai-ledger" aria-labelledby="super-ai-ledger-title"><header><div><p id="super-ai-ledger-title">REGISTRO DE DECISÕES</p><span>O que a Super IA já entendeu</span></div><b>${data.approvals.length} de 7 aprovações</b></header><div class="super-ai-ledger-grid"><section><small>RESTRIÇÃO CENTRAL</small><h3>${escapeHtml(data.summary.constraint||'Ainda estamos separando sintomas da causa.')}</h3><p>${escapeHtml(data.summary.metric||'A métrica de resultado aparecerá aqui.')}</p></section><section><small>SOLUÇÃO E USUÁRIOS</small><p>${escapeHtml(data.summary.solution||'A solução será definida depois do diagnóstico.')}</p>${summaryList(data.summary.users)}</section><section><small>ARQUITETURA</small>${summaryList(data.summary.data_entities,'Dados e regras serão definidos antes do deploy.')}</section><section><small>PUBLICAÇÃO</small>${summaryList(data.summary.deploy_requirements,'O plano de deploy aparecerá na última etapa.')}</section></div><footer><span>Etapa atual: ${escapeHtml(stage.label)}</span><button type="button" data-super-reset>Recomeçar diagnóstico</button></footer></section>`;
+    return `<section class="super-ai-ledger" aria-labelledby="super-ai-ledger-title"><header><div><p id="super-ai-ledger-title">REGISTRO DE DECISÕES</p><span>O que a Super IA já entendeu</span></div><b>${data.approvals.length} de 7 aprovações</b></header><div class="super-ai-ledger-grid"><section><small>RESTRIÇÃO CENTRAL</small><h3>${escapeHtml(data.summary.constraint||'Ainda estamos separando sintomas da causa.')}</h3><p>${escapeHtml(data.summary.metric||'A métrica de resultado aparecerá aqui.')}</p></section><section><small>SOLUÇÃO E USUÁRIOS</small><p>${escapeHtml(data.summary.solution||'A solução será definida depois do diagnóstico.')}</p>${summaryList(data.summary.users)}</section><section><small>ARQUITETURA</small>${summaryList(data.summary.data_entities,'Dados e regras serão definidos antes do deploy.')}</section><section><small>PUBLICAÇÃO</small>${summaryList(data.summary.deploy_requirements,'O plano de deploy aparecerá na última etapa.')}</section></div><footer><span>Etapa atual: ${escapeHtml(stage.label)}</span><div class="super-ai-ledger-actions"><button type="button" data-super-new-journey>Nova jornada</button><button type="button" data-super-reset>Recomeçar diagnóstico</button></div></footer></section>`;
   }
   function scrollConversation() {
     const move=()=>{
@@ -403,6 +506,9 @@
     scrollConversation();
   }
   async function request(payload) {
+    // Ticket 117-20: turno e reset viajam com o thread_id da jornada
+    // selecionada; sem thread selecionada, o payload segue identico ao de hoje.
+    payload=threadScopedPayload(payload,data?.threadId);
     const token=window.memberDb?.session?.access_token;
     if(!token) throw new Error('Sua sessão expirou. Entre novamente para continuar.');
     const response=await fetch('/api/super-ai',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`},body:JSON.stringify(payload)});
@@ -576,9 +682,12 @@
   });
   document.addEventListener('click',event=>{
     if(event.target.matches?.('[data-super-lightbox]')){event.target.close();return;}
-    const target=event.target.closest('[data-super-approve],[data-super-adjust],[data-super-image],[data-super-final],[data-super-copy],[data-super-reset],[data-super-choice],[data-super-custom],[data-super-palette],[data-super-palette-confirm],[data-super-prompt-tab],[data-super-retry],[data-super-delete],[data-super-expand],[data-super-lightbox-close],[data-super-readiness],[data-super-history]');
+    const target=event.target.closest('[data-super-approve],[data-super-adjust],[data-super-image],[data-super-final],[data-super-copy],[data-super-reset],[data-super-choice],[data-super-custom],[data-super-palette],[data-super-palette-confirm],[data-super-prompt-tab],[data-super-retry],[data-super-delete],[data-super-expand],[data-super-lightbox-close],[data-super-readiness],[data-super-history],[data-super-continue],[data-super-new-journey],[data-super-transcript]');
     if(!target) return;
-    if(target.hasAttribute('data-super-history')){openHistoryId=openHistoryId===target.dataset.superHistory?null:target.dataset.superHistory;renderPage();return;}
+    if(target.hasAttribute('data-super-history')){openHistoryId=openHistoryId===target.dataset.superHistory?null:target.dataset.superHistory;openTranscriptId=null;renderPage();return;}
+    if(target.hasAttribute('data-super-transcript')){const id=target.dataset.superTranscript;openTranscriptId=openTranscriptId===id?null:id;if(openTranscriptId)loadThreadTranscript(openTranscriptId);renderPage();return;}
+    if(target.hasAttribute('data-super-continue')){switchToThread(target.dataset.superContinue);return;}
+    if(target.hasAttribute('data-super-new-journey')){createNewJourney();return;}
     if(target.hasAttribute('data-super-lightbox-close')){target.closest('dialog')?.close();return;}
     if(target.hasAttribute('data-super-readiness')){checkReadiness();return;}
     if(target.hasAttribute('data-super-expand')){openArtifact(target.dataset.superExpand);return;}
@@ -594,7 +703,7 @@
     if(target.hasAttribute('data-super-image')) generateImage(target.dataset.imageKind||currentStage().id);
     if(target.hasAttribute('data-super-final')) generateFinal();
     if(target.hasAttribute('data-super-copy')) copyFinal(target);
-    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();data=freshState();journeyHistory=journeyHistory.map(item=>item.status==='active'?{...item,status:'reset'}:item);openHistoryId=null;save();renderPage();}
+    if(target.hasAttribute('data-super-reset')&&confirm('Recomeçar o diagnóstico e apagar as decisões desta jornada?')){const resetThreadId=data.threadId;request({action:'reset_event',stage:currentStage().id}).catch(()=>{});volatileImage=null;volatileImageStage='';clearArtifactImage();forgetSelectedJourneyCache();data=freshState();journeyHistory=journeyHistory.map(item=>(resetThreadId?item.id===resetThreadId:item.status==='active')?{...item,status:'reset'}:item);openHistoryId=null;openTranscriptId=null;save();renderPage();}
   });
-  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();loadJourneyHistory();},_test:{sha256Hex,armKitCallbacks,historyViewModel,historyDate,messageEntranceClass,optionsSignature,optionsSwapClass,panelOpenClass,approvalPopClass}};
+  window.SuperIA={render(context){host=context.view;currentUser=context.user;palettePreview=location.hash==='#super-ia/paleta';load();runtimeReadiness={status:'checking',text:false,image:false,message:''};renderPage();if(!palettePreview)restoreArtifactImage();checkReadiness();loadServerJourney();loadJourneyHistory();},_test:{sha256Hex,armKitCallbacks,historyViewModel,historyDate,messageEntranceClass,optionsSignature,optionsSwapClass,panelOpenClass,approvalPopClass,threadStorageKey,threadScopedPayload}};
 })();

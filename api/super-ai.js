@@ -39,7 +39,10 @@ function journeyStore(){return createStore({supabaseUrl:process.env.SUPABASE_URL
 async function persistTurn(req,user,body,result){
   const userText=[...(body.messages||[])].reverse().find(item=>item&&item.role==='user'&&item.text)?.text||'';
   const assistantTexts=[result.message,result.question&&result.question!==result.message?result.question:''].filter(Boolean);
-  const persisted=await journeyStore().recordTurn({token:bearer(req),userId:user.id,email:user.email,journey:JOURNEY,stage:body.stage,userText,assistantTexts,summary:result.summary});
+  // Ticket 117-20: thread_id explicito no body persiste NAQUELA thread; sem
+  // ele, o comportamento original (thread ativa da jornada) segue intacto.
+  const threadId=typeof body.thread_id==='string'&&body.thread_id?body.thread_id:undefined;
+  const persisted=await journeyStore().recordTurn({token:bearer(req),userId:user.id,email:user.email,journey:JOURNEY,stage:body.stage,threadId,userText,assistantTexts,summary:result.summary});
   return persisted.threadId;
 }
 
@@ -292,13 +295,32 @@ module.exports=async function handler(req,res){
     const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{},action=body.action;
     const user=await authenticate(req);
     if(action==='readiness')return send(res,200,readinessStatus());
+    // Ticket 117-20: thread_id opcional retoma uma jornada especifica; sem ele,
+    // a ativa (compat). Reset com thread_id encerra so a jornada selecionada.
     if(action==='journey'){
-      try{return send(res,200,{journey:await journeyStore().loadActiveJourney({token:bearer(req),userId:user.id,journey:JOURNEY})});}
+      try{
+        const journey=typeof body.thread_id==='string'&&body.thread_id
+          ?await journeyStore().loadJourney({token:bearer(req),userId:user.id,threadId:body.thread_id})
+          :await journeyStore().loadActiveJourney({token:bearer(req),userId:user.id,journey:JOURNEY});
+        return send(res,200,{journey});
+      }
       catch(error){console.error('super-ai journey load failed (fail-open):',error.message);return send(res,200,{journey:null,degraded:true});}
     }
     if(action==='reset_event'){
-      try{return send(res,200,{ok:true,...await journeyStore().recordReset({token:bearer(req),userId:user.id,journey:JOURNEY})});}
+      try{return send(res,200,{ok:true,...await journeyStore().recordReset({token:bearer(req),userId:user.id,journey:JOURNEY,threadId:typeof body.thread_id==='string'&&body.thread_id?body.thread_id:undefined})});}
       catch(error){console.error('super-ai reset event failed (fail-open):',error.message);return send(res,200,{ok:false,degraded:true});}
+    }
+    // Ticket 117-20: acoes novas de multi-jornada, fail-open e antes do gate da
+    // chave do modelo. new_journey cria uma thread SEM encerrar a atual;
+    // transcript devolve a conversa completa de uma thread, read-only.
+    if(action==='new_journey'){
+      try{const thread=await journeyStore().createThread({token:bearer(req),userId:user.id,email:user.email,journey:JOURNEY});return send(res,200,{thread_id:thread.id,thread});}
+      catch(error){console.error('super-ai new journey failed (fail-open):',error.message);return send(res,200,{thread_id:null,degraded:true});}
+    }
+    if(action==='transcript'){
+      if(typeof body.thread_id!=='string'||!body.thread_id)return send(res,200,{messages:[]});
+      try{return send(res,200,{messages:await journeyStore().loadTranscript({token:bearer(req),threadId:body.thread_id})});}
+      catch(error){console.error('super-ai transcript load failed (fail-open):',error.message);return send(res,200,{messages:[],degraded:true});}
     }
     // Ticket 117-17: historico de jornadas fail-open, antes do gate da chave do
     // modelo. Erro = lista vazia degradada e a UI se comporta como sem historico.
