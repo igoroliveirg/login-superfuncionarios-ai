@@ -1,0 +1,17 @@
+services:
+  member-area:
+    image: login-superfuncionarios-ai:${MEMBER_IMAGE_TAG}
+    container_name: member-area
+    restart: unless-stopped
+    env_file:
+      - ${MEMBER_ENV_FILE:?Defina MEMBER_ENV_FILE com o arquivo de ambiente da release}
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 4174
+    networks:
+      - edge
+
+networks:
+  edge:
+    external: true
