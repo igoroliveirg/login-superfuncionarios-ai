@@ -116,6 +116,52 @@ test('the templates route is wired into the resources nav, switch, titles and re
   assert.match(appSource,/\['tools','skills','designs','mcps','templates'\]\.includes\(name\)/);
 });
 
+test('the install prompt is a deterministic pure function interpolating the entry repo',()=>{
+  const twenty=library.entries.find(entry=>entry.id==='twenty');
+  const first=library.installPromptFor(twenty);
+  assert.equal(library.installPromptFor(twenty),first,'two calls are byte-identical');
+  const fresh={window:{}};
+  vm.runInNewContext(catalogSource,fresh);
+  assert.equal(fresh.window.MEMBER_TEMPLATE_LIBRARY.installPromptFor(twenty),first,'a fresh context produces the same bytes');
+  assert.match(first,/https:\/\/github\.com\/twentyhq\/twenty/,'the prompt clones the entry repo');
+  assert.match(first,/agente de código do aluno/);
+  assert.match(first,/Leia o README/);
+  assert.match(first,/plano curto em linguagem simples antes de editar/);
+});
+
+test('the install prompt carries the human gates and the communication rule',()=>{
+  const prompt=library.installPromptFor(library.entries.find(entry=>entry.id==='twenty'));
+  assert.match(prompt,/mostre o plano de instalação e espere um sim explícito/,'dependency gate');
+  assert.match(prompt,/somente no site ou aplicativo oficial/,'credentials only on official screens');
+  assert.match(prompt,/Nunca cole segredo no chat nem em arquivo versionado/,'no secret in chat or versioned file');
+  assert.match(prompt,/antes de qualquer deploy, publicação ou compra/,'human confirmation before deploy');
+  assert.match(prompt,/Nunca faça pergunta técnica ao aluno/,'no technical question');
+  assert.match(prompt,/Pergunta de negócio pode e deve ser feita/,'business question allowed');
+  assert.match(prompt,/pare e explique em\nlinguagem simples o que falta/,'honest stop');
+  assert.equal(catalogSource.match(/## Gates humanos/g).length,1,'the gates text lives once in the catalog');
+  assert.equal(appSource.match(/Gates humanos/g),null,'the gates text does not leak into app.js');
+});
+
+test('kit and ready entries never get the generic install prompt and no prompt carries an em-dash',()=>{
+  const byId=new Map(cards.map(card=>[card.id,card]));
+  assert.equal(byId.get('member-area-template').installPrompt,'','the kit card points to the kit, not a generic prompt');
+  assert.equal(byId.get('ditado-local-por-voz').installPrompt,'','ready tools get guided download, not a repo prompt');
+  assert.ok(byId.get('twenty').installPrompt.length>0);
+  assert.ok(byId.get('cloudmeet').installPrompt.length>0);
+  assert.ok(byId.get('social-media-agent').installPrompt.length>0);
+  for(const card of cards)assert.doesNotMatch(card.installPrompt,/\u2014/,`${card.name} prompt has no em-dash`);
+});
+
+test('the card renders a real copy button with label feedback and the kit card shows the kit instead',()=>{
+  assert.match(renderTemplatesSource,/card\.installPrompt\?`<button type="button" data-copy-command="\$\{encodeURIComponent\(card\.installPrompt\)\}"/);
+  assert.match(renderTemplatesSource,/data-copy-label="Copiar prompt de instalação"/);
+  assert.match(renderTemplatesSource,/aria-label="Copiar prompt de instalação do template \$\{esc\(card\.name\)\}"/);
+  assert.match(renderTemplatesSource,/card\.kit\?'<span class="template-kit-use">Usar o kit automatizado<\/span>'/);
+  assert.match(appSource,/target\.textContent=target\.dataset\.copyLabel\|\|'Copiar mensagem'/,'the copy handler restores the button own label');
+  assert.match(stylesSource,/\.template-links a,\.template-links button\{/);
+  assert.match(stylesSource,/@media\(prefers-reduced-motion:reduce\)\{\.template-card,\.template-links a,\.template-links button\{transition:none\}/);
+});
+
 test('the templates route renders the full twelve-card library and projects keeps only a shortcut',()=>{
   assert.match(renderTemplatesSource,/window\.MEMBER_TEMPLATE_LIBRARY/);
   assert.match(renderTemplatesSource,/library\.cards\(library\.entries\)/);

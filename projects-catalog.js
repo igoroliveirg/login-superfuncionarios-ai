@@ -285,6 +285,47 @@ const TEMPLATE_LIBRARY_ENTRIES=[
   {id:'openlinktree',name:'openlinktree',repo:'https://github.com/anajuway/openlinktree',resolve:'Linktree próprio.'},
   {id:'frontend-slides',name:'frontend-slides',repo:'https://github.com/zarazhangrui/frontend-slides',resolve:'Slides e apresentações.'}
 ];
+// Ticket 117-24: prompt de instalação por card. Função pura e determinística
+// (padrão do kitEntryFromSummary): sem LLM, sem rede, sem relógio. Gradação
+// decidida: member-area (kit) aponta a Entrada do kit e ferramentas prontas
+// (ready) não ganham prompt de repo; ambos retornam vazio. O texto dos gates
+// humanos vive somente aqui.
+function templateInstallPrompt(entry){
+  if(!entry||!entry.name||!entry.repo||entry.kit||entry.ready)return '';
+  return `# Instalação do template ${entry.name}
+
+Você é o agente de código do aluno. Sua missão é instalar este template na
+máquina dele e deixar tudo funcionando, conduzindo cada etapa em linguagem
+simples. Os gates humanos abaixo são obrigatórios: você mostra, o aluno
+aprova com um sim explícito, só então você continua.
+
+## Template
+- Nome: ${entry.name}
+- Repositório: ${entry.repo}
+
+## Como conduzir
+1. Clone o repositório ${entry.repo} em uma pasta nova.
+2. Leia o README e as instruções do próprio repositório antes de qualquer ação.
+3. Apresente um plano curto em linguagem simples antes de editar qualquer arquivo.
+4. Execute o plano por partes e mostre o resultado de cada parte.
+
+## Gates humanos (obrigatórios)
+- Antes de instalar qualquer dependência, mostre o plano de instalação e espere um sim explícito do aluno.
+- Credencial só em tela oficial: o aluno digita senha e chave somente no site ou aplicativo oficial do serviço.
+- Nunca cole segredo no chat nem em arquivo versionado. Se um segredo aparecer, pare e peça a troca da credencial.
+- Confirmação humana imediatamente antes de qualquer deploy, publicação ou compra. Sem um sim explícito, nada sai da máquina do aluno.
+
+## Regra de comunicação
+Nunca faça pergunta técnica ao aluno: decida você e explique a decisão em
+linguagem simples. Pergunta de negócio pode e deve ser feita quando a resposta
+mudar o resultado.
+
+## Fechamento honesto
+Se o repositório exigir algo que o aluno não tem, como conta paga, sistema
+operacional específico ou chave de API indisponível, pare e explique em
+linguagem simples o que falta e quais são as opções.
+`;
+}
 // Função pura: entradas sem descrição confirmada (sem resolve) ficam fora.
 function templateLibraryCards(entries){
   return (Array.isArray(entries)?entries:[]).filter(entry=>entry&&entry.name&&entry.repo&&entry.resolve).map(entry=>({
@@ -296,14 +337,16 @@ function templateLibraryCards(entries){
     stack:entry.stack||'Stack declarada no repositório',
     lessonLabel:entry.lesson?entry.lesson.label:(entry.ready?'Recurso pronto para usar':'Aula a produzir'),
     lessonHref:entry.lesson?entry.lesson.href:'',
-    kit:Boolean(entry.kit)
+    kit:Boolean(entry.kit),
+    installPrompt:templateInstallPrompt(entry)
   }));
 }
 window.MEMBER_TEMPLATE_LIBRARY={
   method:'Método comum de instalação, o padrão da aula Calendly: template no GitHub + agente de código (Codex ou Claude) + credenciais guiadas.',
   kitNote:'Kit automatizado: quem completa o diagnóstico da Super IA recebe a Entrada do kit, que instala este template com as respostas prontas.',
   entries:TEMPLATE_LIBRARY_ENTRIES,
-  cards:templateLibraryCards
+  cards:templateLibraryCards,
+  installPromptFor:templateInstallPrompt
 };
 
 window.MEMBER_PROJECTS[0].missions.forEach((mission,missionIndex)=>{
