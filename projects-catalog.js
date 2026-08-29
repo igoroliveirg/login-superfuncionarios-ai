@@ -279,8 +279,8 @@ const TEMPLATE_LIBRARY_ENTRIES=[
   {id:'social-media-agent',name:'social-media-agent',repo:'https://github.com/lucasgrow/social-media-agent',resolve:'Agente de social media: camada de produção que gera posts com identidade de marca.',stack:'Agente de código (Codex ou Claude) + APIs de imagem',lesson:{label:'Curso: Agente de Social Media com IA',href:'#course/agente-social-media-ia'}},
   {id:'ads-library-scraper',name:'ads-library-scraper',repo:'https://github.com/lucasgrow/ads-library-scraper',resolve:'Scraping da biblioteca de anúncios do Meta.'},
   {id:'film-toolkit',name:'film-toolkit',repo:'https://github.com/lucasgrow/film-toolkit',resolve:'Produção de vídeos.'},
-  {id:'quill',name:'quill',repo:'https://github.com/digimata/quill'},
-  {id:'parrot',name:'parrot',repo:'https://github.com/digimata/parrot'},
+  {id:'quill',name:'quill',repo:'https://github.com/digimata/quill',resolve:'Gravador e transcritor de reuniões 100% local para macOS: um clique no menu grava seu microfone e o áudio do sistema em trilhas separadas e gera transcript etiquetado por falante, sem nada sair da máquina.',stack:'Swift nativo, macOS 15+, transcrição on-device'},
+  {id:'parrot',name:'parrot',repo:'https://github.com/digimata/parrot',resolve:'Ditado local para macOS: segure a tecla fn, fale, solte, e o texto aparece no cursor em qualquer aplicativo, com transcrição on-device sem enviar áudio pra nuvem.',stack:'Swift nativo, macOS 14+ Apple Silicon, CoreML'},
   {id:'ditado-local-por-voz',name:'Ditado local por voz',repo:'https://forbuilders.ai/resources/ferramentas/ditado-local-por-voz',resolve:'Ditado local por voz.',ready:true},
   {id:'openlinktree',name:'openlinktree',repo:'https://github.com/anajuway/openlinktree',resolve:'Linktree próprio.'},
   {id:'frontend-slides',name:'frontend-slides',repo:'https://github.com/zarazhangrui/frontend-slides',resolve:'Slides e apresentações.'}

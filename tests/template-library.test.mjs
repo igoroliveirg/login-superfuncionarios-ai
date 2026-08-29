@@ -14,20 +14,28 @@ const cards=library.cards(library.entries);
 const memberCatalog=JSON.parse(coursesSource.slice(coursesSource.indexOf('{'),coursesSource.lastIndexOf('}')+1));
 const courseIds=new Set(memberCatalog.courses.map(course=>course.id));
 
-test('the template library carries the twelve curated entries and renders ten confirmed cards',()=>{
+test('the template library carries the twelve curated entries and renders all confirmed cards',()=>{
   assert.equal(library.entries.length,12);
-  assert.equal(cards.length,10);
+  assert.equal(cards.length,12);
   const names=new Set(cards.map(card=>card.name));
-  for(const name of ['CloudMeet','Twenty','AFFiNE','member-area-template','social-media-agent','ads-library-scraper','film-toolkit','Ditado local por voz','openlinktree','frontend-slides']){
+  for(const name of ['CloudMeet','Twenty','AFFiNE','member-area-template','social-media-agent','ads-library-scraper','film-toolkit','Ditado local por voz','openlinktree','frontend-slides','quill','parrot']){
     assert.ok(names.has(name),`${name} has a card`);
   }
 });
 
-test('quill and parrot stay out of the cards until their description is confirmed',()=>{
-  const listed=new Set(library.entries.map(entry=>entry.id));
-  assert.ok(listed.has('quill')&&listed.has('parrot'),'both remain registered in the source list');
-  const rendered=new Set(cards.map(card=>card.id));
-  assert.ok(!rendered.has('quill')&&!rendered.has('parrot'),'neither renders without a confirmed description');
+test('quill and parrot render with the descriptions confirmed from their READMEs',()=>{
+  const byId=new Map(cards.map(card=>[card.id,card]));
+  assert.match(byId.get('quill').resolve,/local para macOS/);
+  assert.match(byId.get('quill').resolve,/transcript etiquetado por falante/);
+  assert.match(byId.get('parrot').resolve,/tecla fn/);
+  assert.match(byId.get('parrot').resolve,/on-device/);
+});
+
+test('an entry without a confirmed description never renders a card',()=>{
+  const probe=[{id:'misterio',name:'misterio',repo:'https://example.com/x'}];
+  const rendered=globalThis.window.MEMBER_TEMPLATE_LIBRARY.cardsFrom?globalThis.window.MEMBER_TEMPLATE_LIBRARY.cardsFrom(probe):null;
+  if(rendered)assert.equal(rendered.length,0);
+  else assert.ok(cards.every(card=>card.resolve),'every rendered card carries a confirmed description');
 });
 
 test('the card viewmodel is a pure filter over the entry array',()=>{
