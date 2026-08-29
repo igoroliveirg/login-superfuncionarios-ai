@@ -80,11 +80,53 @@ test('all forty-two actions have unique concrete illustrations and micro instruc
 });
 
 test('external setup actions open the correct product screen from inside the guide',()=>{
-  const actionLinks=project.missions.flatMap(mission=>mission.guide.steps.flatMap(step=>step.links||[]));
+  const actionLinks=project.missions.flatMap(mission=>[
+    ...mission.guide.steps.flatMap(step=>step.links||[]),
+    ...(mission.equivalence?.links||[])
+  ]);
   const destinations=new Set(actionLinks.map(link=>link.href));
-  for(const href of ['https://github.com/signup','https://github.com/new','https://supabase.com/dashboard/projects','https://vercel.com/new','https://vercel.com/dashboard']){
+  for(const href of ['https://github.com/signup','https://github.com/new','https://dash.cloudflare.com/sign-up','https://supabase.com/dashboard/projects','https://vercel.com/new','https://vercel.com/dashboard']){
     assert.ok(destinations.has(href),`${href} is available at the step that needs it`);
   }
+});
+
+test('data mission teaches D1 and keeps Supabase inside the declared equivalence box',()=>{
+  const dados=project.missions.find(mission=>mission.id==='dados');
+  const {equivalence,...outside}=dados;
+  assert.doesNotMatch(JSON.stringify(outside),/Supabase/,'Supabase only appears in the equivalence box');
+  assert.match(JSON.stringify(outside),/D1/);
+  assert.match(equivalence.question,/Já usa ou prefere Supabase\?/);
+  assert.ok(equivalence.steps.length>=3);
+  assert.match(JSON.stringify(equivalence),/Supabase Storage/,'file storage equivalence is declared');
+});
+
+test('deploy mission teaches Workers or Pages with pages.dev preview and keeps Vercel inside the equivalence box',()=>{
+  const deploy=project.missions.find(mission=>mission.id==='deploy');
+  const {equivalence,...outside}=deploy;
+  assert.doesNotMatch(JSON.stringify(outside),/Vercel/,'Vercel only appears in the equivalence box');
+  assert.match(JSON.stringify(outside),/pages\.dev/);
+  assert.match(deploy.guide.intro,/Entrada do kit/,'learners coming from the Super IA diagnosis are pointed to the automated path');
+  assert.match(deploy.guide.intro,/não precisa comprar domínio/);
+  assert.match(equivalence.question,/Já usa ou prefere a Vercel\?/);
+  assert.ok(equivalence.steps.length>=3);
+});
+
+test('the D11 equivalence table appears once with the three declared pairs',()=>{
+  assert.equal(
+    Array.from(project.equivalences.pairs,pair=>`${pair.standard}|${pair.alternative}`).join(';'),
+    'Cloudflare D1|Supabase;Cloudflare R2|Supabase Storage;Workers/Pages|Vercel'
+  );
+  assert.equal(appSource.match(/stack-equivalences/g).length,1,'the table renders in a single surface');
+  assert.match(appSource,/guide-equivalence/);
+  assert.match(stylesSource,/\.stack-equivalences/);
+  assert.match(stylesSource,/\.guide-equivalence/);
+  assert.match(stylesSource,/html\[data-theme="light"\] \.guide-equivalence/);
+  assert.doesNotMatch(appSource,/Deploy da Vercel ativo/);
+});
+
+test('project surfaces carry no em dashes',()=>{
+  assert.doesNotMatch(catalogSource,/—/);
+  assert.doesNotMatch(appSource,/—/);
 });
 
 test('completing a guide advances to the next mission automatically',()=>{
