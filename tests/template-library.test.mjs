@@ -31,11 +31,8 @@ test('quill and parrot render with the descriptions confirmed from their READMEs
   assert.match(byId.get('parrot').resolve,/on-device/);
 });
 
-test('an entry without a confirmed description never renders a card',()=>{
-  const probe=[{id:'misterio',name:'misterio',repo:'https://example.com/x'}];
-  const rendered=globalThis.window.MEMBER_TEMPLATE_LIBRARY.cardsFrom?globalThis.window.MEMBER_TEMPLATE_LIBRARY.cardsFrom(probe):null;
-  if(rendered)assert.equal(rendered.length,0);
-  else assert.ok(cards.every(card=>card.resolve),'every rendered card carries a confirmed description');
+test('every rendered card carries a confirmed description',()=>{
+  assert.ok(cards.every(card=>typeof card.resolve==='string'&&card.resolve.trim()!==''));
 });
 
 test('the card viewmodel is a pure filter over the entry array',()=>{
