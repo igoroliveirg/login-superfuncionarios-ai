@@ -10,7 +10,7 @@ test('MCPs appears immediately after Design in the Resources submenu',()=>{
   const submenu=html.match(/id="resources-submenu"[\s\S]*?<\/div><\/div>/)?.[0]||'';
   assert.ok(submenu.indexOf('data-route="designs"')<submenu.indexOf('data-route="mcps"'));
   assert.match(submenu,/href="#mcps" data-route="mcps"[\s\S]*?<span class="nav-label">MCPs<\/span>/);
-  assert.match(app,/\['tools','skills','designs','mcps'\]\.includes\(name\)/);
+  assert.match(app,/\['tools','skills','designs','mcps','templates'\]\.includes\(name\)/);
   assert.match(app,/mcps:\(\) => renderResources\('mcps'\)/);
 });
 

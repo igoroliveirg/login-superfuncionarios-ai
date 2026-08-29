@@ -9,7 +9,7 @@ const css=readFileSync(new URL('../styles.css',import.meta.url),'utf8');
 test('resources exposes Design as the third destination before MCPs',()=>{
   assert.match(html,/href="#designs" data-route="designs"[\s\S]*?assets\/icons\/brush\.svg[\s\S]*?<span class="nav-label">Design<\/span>/);
   assert.doesNotMatch(html,/href="#designs" data-route="designs"[\s\S]{0,250}?assets\/icons\/explore\.svg/);
-  assert.match(app,/\['tools','skills','designs','mcps'\]\.includes\(name\)/);
+  assert.match(app,/\['tools','skills','designs','mcps','templates'\]\.includes\(name\)/);
   assert.match(app,/designs:renderDesigns/);
 });
 

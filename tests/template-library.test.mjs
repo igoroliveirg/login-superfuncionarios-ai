@@ -7,6 +7,9 @@ const catalogSource=await readFile(new URL('../projects-catalog.js',import.meta.
 const appSource=await readFile(new URL('../app.js',import.meta.url),'utf8');
 const stylesSource=await readFile(new URL('../styles.css',import.meta.url),'utf8');
 const coursesSource=await readFile(new URL('../catalog.js',import.meta.url),'utf8');
+const htmlSource=await readFile(new URL('../index.html',import.meta.url),'utf8');
+const renderTemplatesSource=appSource.slice(appSource.indexOf('function renderTemplates()'),appSource.indexOf('function designResourceCard'));
+const renderProjectsSource=appSource.slice(appSource.indexOf('function renderProjects()'),appSource.indexOf('function renderProject('));
 const context={window:{}};
 vm.runInNewContext(catalogSource,context);
 const library=context.window.MEMBER_TEMPLATE_LIBRARY;
@@ -87,15 +90,39 @@ test('the common installation method is the Calendly lesson pattern, cited once'
 });
 
 test('the templates section renders with Stardust cards, external safety and motion care',()=>{
-  assert.match(appSource,/projects-templates/);
-  assert.match(appSource,/template-grid/);
-  assert.ok(/class="template-card[^"]*"[^>]*>/.test(appSource));
-  assert.match(appSource,/safeUrl\(card\.repo\)/);
-  const repoLink=appSource.match(/template-links"><a href="\$\{esc\(safeUrl\(card\.repo\)\)\}"[^>]*>/)[0];
+  assert.match(renderTemplatesSource,/projects-templates/);
+  assert.match(renderTemplatesSource,/template-grid/);
+  assert.ok(/class="template-card[^"]*"[^>]*>/.test(renderTemplatesSource));
+  assert.match(renderTemplatesSource,/safeUrl\(card\.repo\)/);
+  const repoLink=renderTemplatesSource.match(/template-links"><a href="\$\{esc\(safeUrl\(card\.repo\)\)\}"[^>]*>/)[0];
   assert.match(repoLink,/target="_blank" rel="noopener noreferrer"/);
   assert.match(stylesSource,/\.template-card\{/);
   assert.match(stylesSource,/--motion-duration-quick/);
   assert.match(stylesSource,/@media\(prefers-reduced-motion:reduce\)\{\.template-card/);
   assert.match(stylesSource,/html\[data-theme="light"\] \.template-card\{/);
   assert.match(stylesSource,/\.template-grid\{grid-template-columns:1fr\}/);
+});
+
+test('the templates route is wired into the resources nav, switch, titles and renderers',()=>{
+  const submenu=htmlSource.match(/<div class="nav-submenu" id="resources-submenu"[\s\S]*?<\/div>/)[0];
+  assert.match(submenu,/<a class="nav-subitem" href="#templates" data-route="templates">/);
+  assert.match(submenu,/data-glyph="templates"/);
+  assert.match(submenu,/<span class="nav-label">Templates<\/span>/);
+  const switchSource=appSource.slice(appSource.indexOf('function resourceSwitch'),appSource.indexOf('function renderTemplates'));
+  assert.match(switchSource,/href="#templates"/);
+  assert.match(switchSource,/active==='templates'\?'aria-current="page"':''/);
+  assert.match(appSource,/templates:renderTemplates/);
+  assert.match(appSource,/mcps:'MCPs',templates:'Templates'/);
+  assert.match(appSource,/\['tools','skills','designs','mcps','templates'\]\.includes\(name\)/);
+});
+
+test('the templates route renders the full twelve-card library and projects keeps only a shortcut',()=>{
+  assert.match(renderTemplatesSource,/window\.MEMBER_TEMPLATE_LIBRARY/);
+  assert.match(renderTemplatesSource,/library\.cards\(library\.entries\)/);
+  assert.match(renderTemplatesSource,/templates\.map\(card=>/);
+  assert.equal(cards.length,12,'the shared viewmodel keeps the twelve cards the route renders');
+  assert.doesNotMatch(renderProjectsSource,/MEMBER_TEMPLATE_LIBRARY/);
+  assert.doesNotMatch(renderProjectsSource,/template-card/);
+  assert.match(renderProjectsSource,/href="#templates"/);
+  assert.match(renderProjectsSource,/Biblioteca de templates/);
 });
