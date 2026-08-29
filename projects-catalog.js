@@ -266,6 +266,46 @@ const SOFTWARE_GUIDE_DETAILS={
   ]
 };
 
+// Ticket 117-22: biblioteca de templates da aba Projetos. Fonte única:
+// tasks 117 refs/templates-catalogo.md. Regras: nunca descrever o que um repo
+// faz sem confirmação (quill e parrot entram sem resolve e ficam fora dos
+// cards); stack só quando declarada em fonte local (aula ou kit); consistência
+// D11 nos cards. O método comum de instalação é o padrão da aula Calendly.
+const TEMPLATE_LIBRARY_ENTRIES=[
+  {id:'cloudmeet',name:'CloudMeet',repo:'https://github.com/dennisklappe/CloudMeet',resolve:'Calendly próprio: página pública de agendamento de reuniões na sua infraestrutura.',stack:'SvelteKit + Tailwind CSS + Cloudflare Workers + D1 + KV',lesson:{label:'Workshop: Seu próprio Calendly',href:'#course/seu-proprio-calendly'}},
+  {id:'twenty',name:'Twenty',repo:'https://github.com/twentyhq/twenty',resolve:'CRM completo para gerir contatos, empresas e oportunidades.'},
+  {id:'affine',name:'AFFiNE',repo:'https://github.com/toeverything/AFFiNE',resolve:'Documentos e whiteboard no mesmo lugar, no espírito de Notion + Miro.'},
+  {id:'member-area-template',name:'member-area-template',repo:'https://github.com/lucasgrow/member-area-template',resolve:'Área de membros com custo zero.',stack:'Cloudflare Workers/Pages + D1 + R2',kit:true},
+  {id:'social-media-agent',name:'social-media-agent',repo:'https://github.com/lucasgrow/social-media-agent',resolve:'Agente de social media: camada de produção que gera posts com identidade de marca.',stack:'Agente de código (Codex ou Claude) + APIs de imagem',lesson:{label:'Curso: Agente de Social Media com IA',href:'#course/agente-social-media-ia'}},
+  {id:'ads-library-scraper',name:'ads-library-scraper',repo:'https://github.com/lucasgrow/ads-library-scraper',resolve:'Scraping da biblioteca de anúncios do Meta.'},
+  {id:'film-toolkit',name:'film-toolkit',repo:'https://github.com/lucasgrow/film-toolkit',resolve:'Produção de vídeos.'},
+  {id:'quill',name:'quill',repo:'https://github.com/digimata/quill'},
+  {id:'parrot',name:'parrot',repo:'https://github.com/digimata/parrot'},
+  {id:'ditado-local-por-voz',name:'Ditado local por voz',repo:'https://forbuilders.ai/resources/ferramentas/ditado-local-por-voz',resolve:'Ditado local por voz.',ready:true},
+  {id:'openlinktree',name:'openlinktree',repo:'https://github.com/anajuway/openlinktree',resolve:'Linktree próprio.'},
+  {id:'frontend-slides',name:'frontend-slides',repo:'https://github.com/zarazhangrui/frontend-slides',resolve:'Slides e apresentações.'}
+];
+// Função pura: entradas sem descrição confirmada (sem resolve) ficam fora.
+function templateLibraryCards(entries){
+  return (Array.isArray(entries)?entries:[]).filter(entry=>entry&&entry.name&&entry.repo&&entry.resolve).map(entry=>({
+    id:entry.id||'',
+    name:entry.name,
+    resolve:entry.resolve,
+    repo:entry.repo,
+    linkLabel:entry.repo.indexOf('https://github.com/')===0?'Abrir repositório':'Abrir recurso',
+    stack:entry.stack||'Stack declarada no repositório',
+    lessonLabel:entry.lesson?entry.lesson.label:(entry.ready?'Recurso pronto para usar':'Aula a produzir'),
+    lessonHref:entry.lesson?entry.lesson.href:'',
+    kit:Boolean(entry.kit)
+  }));
+}
+window.MEMBER_TEMPLATE_LIBRARY={
+  method:'Método comum de instalação, o padrão da aula Calendly: template no GitHub + agente de código (Codex ou Claude) + credenciais guiadas.',
+  kitNote:'Kit automatizado: quem completa o diagnóstico da Super IA recebe a Entrada do kit, que instala este template com as respostas prontas.',
+  entries:TEMPLATE_LIBRARY_ENTRIES,
+  cards:templateLibraryCards
+};
+
 window.MEMBER_PROJECTS[0].missions.forEach((mission,missionIndex)=>{
   const details=SOFTWARE_GUIDE_DETAILS[mission.id]||[];
   mission.guide.steps.forEach((step,stepIndex)=>{

@@ -1,0 +1,96 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import test from 'node:test';
+import vm from 'node:vm';
+
+const catalogSource=await readFile(new URL('../projects-catalog.js',import.meta.url),'utf8');
+const appSource=await readFile(new URL('../app.js',import.meta.url),'utf8');
+const stylesSource=await readFile(new URL('../styles.css',import.meta.url),'utf8');
+const coursesSource=await readFile(new URL('../catalog.js',import.meta.url),'utf8');
+const context={window:{}};
+vm.runInNewContext(catalogSource,context);
+const library=context.window.MEMBER_TEMPLATE_LIBRARY;
+const cards=library.cards(library.entries);
+const memberCatalog=JSON.parse(coursesSource.slice(coursesSource.indexOf('{'),coursesSource.lastIndexOf('}')+1));
+const courseIds=new Set(memberCatalog.courses.map(course=>course.id));
+
+test('the template library carries the twelve curated entries and renders ten confirmed cards',()=>{
+  assert.equal(library.entries.length,12);
+  assert.equal(cards.length,10);
+  const names=new Set(cards.map(card=>card.name));
+  for(const name of ['CloudMeet','Twenty','AFFiNE','member-area-template','social-media-agent','ads-library-scraper','film-toolkit','Ditado local por voz','openlinktree','frontend-slides']){
+    assert.ok(names.has(name),`${name} has a card`);
+  }
+});
+
+test('quill and parrot stay out of the cards until their description is confirmed',()=>{
+  const listed=new Set(library.entries.map(entry=>entry.id));
+  assert.ok(listed.has('quill')&&listed.has('parrot'),'both remain registered in the source list');
+  const rendered=new Set(cards.map(card=>card.id));
+  assert.ok(!rendered.has('quill')&&!rendered.has('parrot'),'neither renders without a confirmed description');
+});
+
+test('the card viewmodel is a pure filter over the entry array',()=>{
+  assert.equal(library.cards([]).length,0);
+  assert.equal(library.cards(null).length,0);
+  const sample=library.cards([
+    {id:'a',name:'A',repo:'https://github.com/x/a',resolve:'Faz algo confirmado.'},
+    {id:'b',name:'B',repo:'https://github.com/x/b'},
+    {id:'c',name:'C',resolve:'Sem repo.'}
+  ]);
+  assert.equal(sample.length,1);
+  assert.equal(sample[0].id,'a');
+  assert.equal(sample[0].stack,'Stack declarada no repositório');
+  assert.equal(sample[0].lessonLabel,'Aula a produzir');
+  assert.equal(sample[0].lessonHref,'');
+});
+
+test('lesson links point to courses that exist in the local catalog',()=>{
+  const cloudmeet=cards.find(card=>card.id==='cloudmeet');
+  assert.equal(cloudmeet.lessonHref,'#course/seu-proprio-calendly');
+  const social=cards.find(card=>card.id==='social-media-agent');
+  assert.equal(social.lessonHref,'#course/agente-social-media-ia');
+  for(const card of cards.filter(item=>item.lessonHref)){
+    const courseId=card.lessonHref.replace('#course/','');
+    assert.ok(courseIds.has(courseId),`${card.name} links to the real course ${courseId}`);
+  }
+});
+
+test('the member-area template is the automated kit card citing the kit entry',()=>{
+  const kitCards=cards.filter(card=>card.kit);
+  assert.equal(kitCards.length,1);
+  assert.equal(kitCards[0].id,'member-area-template');
+  assert.match(library.kitNote,/Entrada do kit/);
+  assert.match(kitCards[0].stack,/Cloudflare Workers\/Pages \+ D1 \+ R2/,'kit stack matches the D11 default');
+});
+
+test('every card declares an https link and an honest lesson state',()=>{
+  for(const card of cards){
+    assert.match(card.repo,/^https:\/\//,`${card.name} has an https link`);
+    assert.ok(card.resolve.length>0,`${card.name} says what it solves`);
+    assert.ok(card.lessonHref?card.lessonLabel.length>0:/Aula a produzir|Recurso pronto/.test(card.lessonLabel),`${card.name} is honest about its lesson`);
+  }
+  const ditado=cards.find(card=>card.id==='ditado-local-por-voz');
+  assert.equal(ditado.linkLabel,'Abrir recurso');
+  assert.equal(cards.find(card=>card.id==='twenty').linkLabel,'Abrir repositório');
+});
+
+test('the common installation method is the Calendly lesson pattern, cited once',()=>{
+  assert.match(library.method,/padrão da aula Calendly/);
+  assert.match(library.method,/template no GitHub \+ agente de código \(Codex ou Claude\) \+ credenciais guiadas/);
+  assert.equal(appSource.match(/library\.method/g).length,1,'the method renders in one place');
+});
+
+test('the templates section renders with Stardust cards, external safety and motion care',()=>{
+  assert.match(appSource,/projects-templates/);
+  assert.match(appSource,/template-grid/);
+  assert.ok(/class="template-card[^"]*"[^>]*>/.test(appSource));
+  assert.match(appSource,/safeUrl\(card\.repo\)/);
+  const repoLink=appSource.match(/template-links"><a href="\$\{esc\(safeUrl\(card\.repo\)\)\}"[^>]*>/)[0];
+  assert.match(repoLink,/target="_blank" rel="noopener noreferrer"/);
+  assert.match(stylesSource,/\.template-card\{/);
+  assert.match(stylesSource,/--motion-duration-quick/);
+  assert.match(stylesSource,/@media\(prefers-reduced-motion:reduce\)\{\.template-card/);
+  assert.match(stylesSource,/html\[data-theme="light"\] \.template-card\{/);
+  assert.match(stylesSource,/\.template-grid\{grid-template-columns:1fr\}/);
+});
