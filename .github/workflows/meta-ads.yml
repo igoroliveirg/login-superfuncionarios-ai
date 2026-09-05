@@ -1,0 +1,22 @@
+name: Meta Ads checks
+on:
+  pull_request:
+  push:
+    branches: [main, feat/meta-ads-integration-20260904]
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Application and API contracts
+        run: node --test services/meta-ads/test/*.test.mjs tests/*.test.mjs
+      - name: Release recovery tests
+        run: python3 -m unittest discover -s services/meta-ads/test -p 'test_release_health.py'
+      - name: Whitespace errors
+        run: git diff --check
