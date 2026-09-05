@@ -52,7 +52,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
     res.setHeader('Referrer-Policy','no-referrer');
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('X-Frame-Options','DENY');
-    res.setHeader('Content-Security-Policy', `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' ${config.supabaseUrl || ''}; frame-ancestors 'none'; base-uri 'none'; form-action 'self'`);
+    res.setHeader('Content-Security-Policy', `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.fbcdn.net https://*.facebook.com https://*.fbsbx.com; connect-src 'self' ${config.supabaseUrl || ''}; frame-ancestors 'none'; base-uri 'none'; form-action 'self'`);
     let pathname='';
     try {
       const url = new URL(req.url,config.origin); pathname=url.pathname;
@@ -88,7 +88,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         return send(res,200,pathname.endsWith('data-deletion')?{url:`${config.origin}${BASE}/exclusao/?concluida=${code}`,confirmation_code:code}:{success:true});
       }
       if (!pathname.startsWith(`${BASE}/api/`)) throw new AppError(404,'Página não encontrada.');
-      const allowed = new Map([['status','GET'],['accounts','GET'],['overview','GET'],['start','POST'],['select','POST'],['disconnect','POST']]);
+      const allowed = new Map([['status','GET'],['accounts','GET'],['overview','GET'],['daily','GET'],['assets','GET'],['start','POST'],['select','POST'],['disconnect','POST']]);
       const action=pathname.slice(`${BASE}/api/`.length);
       if (!allowed.has(action)) throw new AppError(404,'Página não encontrada.');
       if (allowed.get(action)!==req.method) throw new AppError(405,'Método não permitido.');
@@ -114,6 +114,9 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         store.select(owner,selected);return send(res,200,{account:selected});
       }
       if (!connection.account) throw new AppError(409,'Selecione uma conta de anúncios.');
+      const period=url.searchParams.get('period')||'last_7d';
+      if(action==='assets')return send(res,200,{...await meta.assets(connection.token,connection.account,period,url.searchParams.get('level')||'campaign'),fetchedAt:new Date().toISOString()});
+      if(action==='daily')return send(res,200,await meta.daily(connection.token,connection.account,period));
       return send(res,200,await meta.overview(connection.token,connection.account,url.searchParams.get('period') || 'last_7d'));
     } catch(error) {
       if (pathname===`${BASE}/callback`) return redirect(res,`${BASE}/?result=failed`);

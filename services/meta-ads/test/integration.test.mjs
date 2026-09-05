@@ -50,7 +50,7 @@ test('OAuth, authentication, account authorization and disconnect end-to-end',as
   const store=createStore(':memory:',key());
   const config={origin:'http://127.0.0.1',version:'v26.0',appId:'123',configId:'456',secret:'test-secret',enabled:true,supabaseUrl:'https://auth.example.test',anon:'anon'};
   let exchanges=0;
-  const meta={exchange:async()=>{exchanges++;return{metaUser:'555',token:'never-expose-me',expires:Date.now()+60000};},accounts:async()=>[{id:'act_11',name:'Account',currency:'BRL'}],overview:async()=>({spend:10})};
+  const meta={exchange:async()=>{exchanges++;return{metaUser:'555',token:'never-expose-me',expires:Date.now()+60000};},accounts:async()=>[{id:'act_11',name:'Account',currency:'BRL'}],overview:async()=>({spend:10}),assets:async(token,account)=>{assert.equal(token,'never-expose-me');assert.equal(account,'act_11');return{rows:[{id:'123'}]};},daily:async()=>({rows:[]})};
   const fetcher=async(_url,opts)=>new Response(JSON.stringify({id:opts.headers.Authorization==='Bearer user-b'?B:A,email_confirmed_at:'2026-01-01'}));
   const server=createServer({config,store,meta,fetcher});
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -76,6 +76,11 @@ test('OAuth, authentication, account authorization and disconnect end-to-end',as
   assert.deepEqual(await(await call('/api/status',{headers:{Authorization:'Bearer user-b'}})).json(),{connected:false});
   assert.equal((await call('/api/select',{method:'POST',headers:auth,body:JSON.stringify({account:'act_99'})})).status,403);
   assert.deepEqual(await(await call('/api/overview',{headers:auth})).json(),{spend:10});
+  assert.equal((await call('/api/assets')).status,401);
+  assert.equal((await call('/api/assets',{method:'POST',headers:auth})).status,405);
+  assert.equal((await call('/api/assets',{headers:{Authorization:'Bearer user-b'}})).status,409);
+  assert.deepEqual((await(await call('/api/assets?account=act_99',{headers:auth})).json()).rows,[{id:'123'}]);
+  assert.deepEqual(await(await call('/api/daily',{headers:auth})).json(),{rows:[]});
   const invalid=await call('/deauthorize',{method:'POST',body:new URLSearchParams({signed_request:signed('wrong','555')})});
   assert.equal(invalid.status,403);assert.ok(store.get(A));
   assert.equal((await call('/data-deletion',{method:'POST',body:new URLSearchParams({signed_request:signed('test-secret','555')})})).status,200);

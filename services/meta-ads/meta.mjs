@@ -25,12 +25,12 @@ export function verifySignedRequest(value, secret) {
 }
 
 export function createMeta(config, fetcher = fetch) {
-  async function request(path, params, token) {
+  async function request(path, params, token, batch) {
     const url = new URL(`https://graph.facebook.com/${config.version}/${path}`);
     url.search = new URLSearchParams(params);
     if (token) url.searchParams.set('appsecret_proof', createHmac('sha256', config.secret).update(token).digest('hex'));
     let res;
-    try { res = await fetcher(url, { headers: token ? { Authorization: `Bearer ${token}` } : {}, signal: AbortSignal.timeout(20_000), redirect: 'error' }); }
+    try { res = await fetcher(url, { method:batch?'POST':'GET',headers: {...(token ? { Authorization: `Bearer ${token}` } : {}),...(batch?{'Content-Type':'application/x-www-form-urlencoded'}:{})},body:batch?new URLSearchParams({batch:JSON.stringify(batch)}):undefined, signal: AbortSignal.timeout(20_000), redirect: 'error' }); }
     catch { throw new AppError(502, 'A Meta não respondeu. Tente novamente em alguns instantes.'); }
     const data = await res.json().catch(() => ({}));
     if (!res.ok || data.error) {
@@ -61,8 +61,70 @@ export function createMeta(config, fetcher = fetch) {
       throw new AppError(403,'Autorize as permissões de leitura e gestão de anúncios para conectar.');
     return debug;
   }
+  const fields='spend,impressions,clicks,ctr,cpm,frequency,actions,purchase_roas,date_start,date_stop';
+  function validate(id,period) {
+    if(!/^act_\d+$/.test(id))throw new AppError(400,'Selecione uma conta válida.');
+    if(!['last_7d','last_30d','yesterday'].includes(period))throw new AppError(400,'Período inválido.');
+  }
+  async function list(path,params,token) {
+    const rows=[],query={...params,limit:'100'};
+    for(let page=0;page<10;page++) {
+      const data=await request(path,query,token);
+      if(!Array.isArray(data.data))throw new AppError(502,'A Meta retornou dados inválidos.');
+      rows.push(...data.data);
+      if(!data.paging?.next)return rows;
+      const after=data.paging?.cursors?.after;
+      if(!after||after.length>4096)throw new AppError(502,'A Meta não concluiu a consulta.');
+      query.after=after;
+    }
+    throw new AppError(422,'Este relatório excedeu 1.000 registros. Escolha um período menor.');
+  }
+  function metrics(row={}) {
+    const action=(row.actions||[]).find(a=>a.action_type==='lead')||(row.actions||[]).find(a=>a.action_type==='onsite_conversion.lead_grouped');
+    const roas=(row.purchase_roas||[]).find(a=>a.action_type==='omni_purchase')||(row.purchase_roas||[]).find(a=>a.action_type==='offsite_conversion.fb_pixel_purchase');
+    const numeric=v=>v==null?null:Number.isFinite(Number(v))?Number(v):null;
+    return {spend:numeric(row.spend)??0,impressions:numeric(row.impressions)??0,clicks:numeric(row.clicks)??0,ctr:numeric(row.ctr),cpm:numeric(row.cpm),frequency:numeric(row.frequency),leads:action?numeric(action.value):null,roas:roas?numeric(roas.value):null,start:row.date_start,end:row.date_stop};
+  }
+  function imageUrl(value) {
+    try{const url=new URL(value);return url.protocol==='https:'&&/(^|\.)(fbcdn\.net|facebook\.com|fbsbx\.com)$/.test(url.hostname)?url.href:null;}catch{return null;}
+  }
   return {
     accounts,
+    async daily(token,id,period) {
+      validate(id,period);
+      return {rows:(await list(`${id}/insights`,{fields,date_preset:period,level:'account',time_increment:'1'},token)).map(metrics)};
+    },
+    async assets(token,id,period,level='campaign') {
+      validate(id,period);
+      const paths={campaign:'campaigns',adset:'adsets',ad:'ads'};
+      if(!Object.hasOwn(paths,level))throw new AppError(400,'Nível inválido.');
+      const extra=level==='campaign'?',objective,daily_budget,lifetime_budget':level==='adset'?',campaign_id,daily_budget,lifetime_budget':',campaign_id,adset_id,creative{id,title,body,thumbnail_url,image_url,object_type}';
+      const insightQuery=()=>list(`${id}/insights`,{fields:`${level}_id,${level}_name,${fields}`,date_preset:period,level},token);
+      let objects,insights;
+      if(level==='ad'){
+        // Scope creatives to IDs actually delivered in this period, not the account's entire historic catalog.
+        insights=await insightQuery();objects=[];
+        const ids=[...new Set(insights.map(row=>row.ad_id))];
+        if(ids.some(value=>!/^\d+$/.test(value)))throw new AppError(502,'A Meta retornou um anúncio inválido.');
+        for(let offset=0;offset<ids.length;offset+=50){
+          const batch=ids.slice(offset,offset+50);
+          const data=await request('',{},token,batch.map(key=>({method:'GET',relative_url:key+'?'+new URLSearchParams({fields:`id,name,effective_status${extra}`})})));
+          if(!Array.isArray(data)||data.length!==batch.length)throw new AppError(502,'A Meta não concluiu os detalhes dos anúncios.');
+          for(let index=0;index<data.length;index++){
+            let object;try{object=JSON.parse(data[index]?.body||'{}');}catch{object={};}
+            if(data[index]?.code===200&&object.id===batch[index])objects.push(object);
+          }
+          if(!objects.length&&batch.length)throw new AppError(502,'A Meta não liberou os detalhes dos anúncios. Atualize a conexão e tente novamente.');
+        }
+      }else{
+        [objects,insights]=await Promise.all([list(`${id}/${paths[level]}`,{fields:`id,name,effective_status${extra}`},token),insightQuery()]);
+      }
+      const byId=new Map(insights.map(row=>[row[`${level}_id`],row]));
+      const merged=new Map(objects.map(row=>[row.id,row]));
+      // Retain historical objects even when the current catalog no longer contains them.
+      for(const row of insights)if(!merged.has(row[`${level}_id`]))merged.set(row[`${level}_id`],{id:row[`${level}_id`],name:row[`${level}_name`],effective_status:'UNKNOWN'});
+      return {level,period,activityOnly:level==='ad',rows:[...merged.values()].map(row=>({id:row.id,name:row.name,status:row.effective_status,objective:row.objective||null,campaignId:row.campaign_id||null,adsetId:row.adset_id||null,dailyBudget:row.daily_budget==null?null:Number(row.daily_budget)/100,lifetimeBudget:row.lifetime_budget==null?null:Number(row.lifetime_budget)/100,...metrics(byId.get(row.id)),creative:row.creative?{id:row.creative.id,title:row.creative.title||'',body:row.creative.body||'',image:imageUrl(row.creative.image_url)||imageUrl(row.creative.thumbnail_url),type:row.creative.object_type||'UNKNOWN'}:null})).sort((a,b)=>b.spend-a.spend)};
+    },
     async exchange(code) {
       let token = await request('oauth/access_token', { client_id: config.appId, client_secret: config.secret,
         redirect_uri: `${config.origin}/integracoes/meta/callback`, code });
