@@ -1,0 +1,7 @@
+test
+*.env
+.env*
+*.sqlite*
+*.py
+README.md
+compose.yml
