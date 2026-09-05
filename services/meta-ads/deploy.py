@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import time
+from release_health import activate
 
 os.umask(0o077)
 base = pathlib.Path('/opt/meta-ads')
@@ -48,11 +49,17 @@ if not envfile.exists():
         output.write(''.join(f'{k}={v}\n' for k,v in values.items()))
 os.chmod(envfile, 0o600)
 environment = dict(os.environ, META_IMAGE_TAG=tag, META_ENV_FILE=str(envfile))
+current = base / 'current'
+previous = None
+if current.exists():
+    if not current.is_symlink():
+        sys.exit('Unexpected current path.')
+    previous_release = current.resolve()
+    if previous_release.parent != base / 'releases' or not (previous_release / 'compose.yml').is_file():
+        sys.exit('Previous release cannot be verified.')
+    previous = (previous_release / 'compose.yml', dict(environment, META_IMAGE_TAG=previous_release.name))
 subprocess.run(['docker','build','-t',f'superfuncionarios-meta-ads:{tag}',str(release)],check=True)
-subprocess.run(['docker','compose','-p','sf-meta-ads','-f',str(release/'compose.yml'),'up','-d'],env=environment,check=True)
-health = subprocess.run(['docker','exec','sf-meta-ads','node','-e',"fetch('http://127.0.0.1:4186/healthz').then(async r=>{if(!r.ok)process.exit(1);console.log(await r.text())}).catch(()=>process.exit(1))"],capture_output=True,text=True)
-if health.returncode:
-    sys.exit('Service not ready. Caddy remains unchanged; inspect the service health.')
+activate(release / 'compose.yml', environment, previous)
 config = pathlib.Path('/opt/platform/proxy/Caddyfile')
 original = config.read_text()
 start = original.index('login.superfuncionarios.ai {')
@@ -95,4 +102,4 @@ temporary=base/f'.current-{tag}'
 temporary.symlink_to(release)
 temporary.replace(current)
 print('Meta Ads deployed; existing member-area release preserved.')
-print(health.stdout.strip())
+print('Service health verified.')

@@ -13,6 +13,22 @@ function report(leads=[lead('a'),lead('b')],extra={}){
 }
 const analyze=(extra={})=>analyzeCommercial({report:report(),campaigns:[asset()],currency:'BRL',workspace:workspace(),period:'last_7d',...extra});
 
+test('activity costs use performed meetings and distinct paying leads, never scheduled meetings or payment count',()=>{
+  const data=report([lead('a'),lead('b')],{
+    meetings:[{id:'m1',lead_id:'a',status:'showed',starts_at:'2026-08-24T15:00:00Z'},{id:'m2',lead_id:'b',status:'scheduled',starts_at:'2026-08-24T15:00:00Z'}],
+    payments:[1,2].map(id=>({id:'p'+id,lead_id:'a',status:'paid',amount:10000,paid_at:'2026-08-24T15:00:00Z'}))
+  });
+  const row=analyze({report:data}).rows[0];
+  assert.equal(row.meetingCost,1000);assert.equal(row.customerCost,1000);
+  assert.equal(row.qualifiedCost,500);
+  for(const options of [{currency:'USD'},{campaigns:[asset({start:'2026-08-18'})]},{campaigns:null},{report:report()}]){
+    const missing=analyze({report:data,...options}).rows[0];
+    assert.equal(missing.meetingCost,null);assert.equal(missing.customerCost,null);
+  }
+  const zero=analyze({report:data,campaigns:[asset({spend:0})]}).rows[0];
+  assert.equal(zero.meetingCost,0);assert.equal(zero.customerCost,0);
+});
+
 test('commercial references default off, validate strictly and keep old saved settings compatible',()=>{
   assert.equal(defaultWorkspace().commercial.enabled,false);
   const old=workspace();delete old.commercial;
@@ -64,10 +80,10 @@ test('unresolved attribution suspends alerts, known other sources do not pollute
   assert.equal(organic.coveragePercent,100);assert.equal(organic.recommendations.length,1);
 });
 
-test('commercial suggestions are deterministic, limited to three and unique by campaign',()=>{
+test('commercial suggestions retain the complete deterministic queue, unique by campaign',()=>{
   const original=report();
   const rows=Array.from({length:5},(_,i)=>({...original.rows[0],campaignId:String(100+i)}));
   const result=analyze({report:{...original,rows},campaigns:rows.map(r=>asset({id:r.campaignId}))});
-  assert.equal(result.recommendations.length,3);
-  assert.deepEqual(result.recommendations.map(r=>r.assetId),['100','101','102']);
+  assert.equal(result.recommendations.length,5);
+  assert.deepEqual(result.recommendations.map(r=>r.assetId),['100','101','102','103','104']);
 });

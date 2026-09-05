@@ -41,7 +41,7 @@ export function createPublication({store,meta,enabled=false,now=Date.now}){
       if(content.claimsToVerify.length)throw new AppError(409,'Confira as informações pendentes e salve uma versão sem pendências antes de publicar.');
       const media=store.media(owner,account,creative.proposal.media.id);
       if(!media||media.sha256!==creative.proposal.media.sha256)throw new AppError(409,'A imagem revisada não está mais disponível.');
-      const snapshot={target,mode:input.mode,content,mediaId:media.id,mediaSha256:media.sha256,creativeId:creative.id,revision:creative.revision};
+      const snapshot={target,mode:input.mode,content,mediaId:media.id,mediaSha256:media.sha256,creativeId:creative.id,revision:creative.revision,...(creative.proposal.concept?{concept:creative.proposal.concept}:{}),...(creative.proposal.lineage?{lineage:creative.proposal.lineage}:{})};
       const claimed=store.beginPublication(owner,account,input.id,input.revision,snapshot);
       if(!claimed.started)return claimed.record;
       let record=claimed.record,p={...record.proposal,name:'SF · '+(input.mode==='test_delete'?'TESTE EXCLUIR':'Proposta')+' · '+record.id},phase='checking';

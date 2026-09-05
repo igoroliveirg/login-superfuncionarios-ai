@@ -19,10 +19,12 @@ export function analyzeCommercial({report,campaigns,currency,workspace,period}){
     const sameWindow=asset?.start===report.window.start&&asset?.end===end;
     const spend=sameWindow&&currency==='BRL'&&Number.isFinite(asset?.spend)&&asset.spend>=0?asset.spend:null;
     const qualifiedCost=spend!==null&&counts.qualified>0?spend/counts.qualified:null;
+    const meetingCost=spend!==null&&counts.meetingsPerformed>0?spend/counts.meetingsPerformed:null;
+    const customerCost=spend!==null&&counts.buyers>0?spend/counts.buyers:null;
     const meetingRate=counts.matureQualified>0?100*counts.matureQualifiedMeetings/counts.matureQualified:null;
     const saleRate=counts.matureQualified>0?100*counts.matureQualifiedBuyers/counts.matureQualified:null;
     const goal=asset?campaignMeasurement(asset,workspace).goal:null;
-    const row={campaignId:id,name:asset?.name||id,goal,...counts,spend,qualifiedCost,meetingRate,saleRate,
+    const row={campaignId:id,name:asset?.name||id,goal,...counts,spend,qualifiedCost,meetingCost,customerCost,meetingRate,saleRate,
       costUnavailable:spend!==null?null:currency!=='BRL'?'currency':!asset?'meta_unavailable':'period_or_spend'};
     if(!settings.enabled||!coverageEnough||asset?.status!=='ACTIVE'||!['leads','purchases'].includes(goal))return row;
     const base={assetId:id,name:row.name,source:'Meta Ads + CRM',period,start:report.window.start,end,
@@ -52,7 +54,7 @@ export function analyzeCommercial({report,campaigns,currency,workspace,period}){
   recommendations.sort((a,b)=>b.priority-a.priority||a.assetId.localeCompare(b.assetId)||a.id.localeCompare(b.id));
   // One actionable item per campaign; the UI also caps the combined Meta/CRM list.
   const unique=recommendations.filter((r,i,list)=>list.findIndex(other=>other.assetId===r.assetId)===i);
-  return {rows,recommendations:unique.slice(0,3),coveragePercent,minimumCoverage,calendar:workspace.calendar,settings,
+  return {rows,recommendations:unique,coveragePercent,minimumCoverage,calendar:workspace.calendar,settings,
     explanation:!settings.enabled?'Alertas comerciais desligados. Confirme os dias de atendimento e suas referências em Configurações.':!coverageEnough?'Alertas comerciais suspensos: a cobertura de atribuição está abaixo de 90% ou não há leads atribuíveis.':!unique.length?'Nenhum alerta comercial sustentado pelas referências, pela amostra e pelo prazo de atendimento configurados.':null,
-    definition:'Conversões usam apenas qualificados capturados no período cujo prazo de atendimento terminou. Cada lead conta uma vez; reuniões e pagamentos posteriores à captura entram até a consulta. Custo por qualificado usa o investimento e a aquisição do mesmo período.'};
+    definition:'Conversões usam apenas qualificados capturados no período cujo prazo de atendimento terminou. Cada lead conta uma vez; reuniões e pagamentos posteriores à captura entram até a consulta. Custo por qualificado usa o investimento e a aquisição do mesmo período. Custo por reunião divide esse investimento pelas reuniões realizadas no período. Custo por comprador divide pelo número de leads distintos com pagamento no período, incluindo clientes antigos; não é CAC de novos clientes. Esses dois custos usam atividade do período, não a coorte de aquisição.'};
 }

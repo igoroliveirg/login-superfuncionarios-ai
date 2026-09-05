@@ -24,6 +24,8 @@ export function verifySignedRequest(value, secret) {
   } catch { return null; }
 }
 
+import {videoFields,videoReport,placementReport} from './creative-delivery.mjs';
+import {audienceReport} from './creative-audience.mjs';
 export function createMeta(config, fetcher = fetch) {
   async function request(path, params, token, batch, mutation, method) {
     const url = new URL(`https://graph.facebook.com/${config.version}/${path}`);
@@ -185,6 +187,25 @@ export function createMeta(config, fetcher = fetch) {
       if(result.success!==true)throw new AppError(502,'A Meta não confirmou a alteração.');
       return {accepted:true};
     },
+    async creativeDelivery(token,account,period,adId) {
+      validate(account,period);objectId(adId);
+      const ad=await request(adId,{fields:'id,account_id,adset_id'},token);
+      if(ad.id!==adId||String(ad.account_id)!==account.slice(4))throw new AppError(403,'Anúncio de outra conta.');
+      const audience=async()=>{
+        if(!ad.adset_id)return {available:false};
+        objectId(ad.adset_id);
+        const set=await request(ad.adset_id,{fields:'id,account_id,name,targeting'},token);
+        if(set.id!==ad.adset_id||String(set.account_id)!==account.slice(4))throw new AppError(403,'Conjunto de outra conta.');
+        return audienceReport(set);
+      };
+      const results=await Promise.allSettled([
+        list(`${adId}/insights`,{fields:['date_start','date_stop',...videoFields].join(','),date_preset:period,level:'ad'},token),
+        list(`${adId}/insights`,{fields:'spend,impressions,clicks,date_start,date_stop',date_preset:period,level:'ad',breakdowns:'publisher_platform,platform_position'},token),
+        audience()
+      ]);
+      const section=(r,convert)=>r.status==='fulfilled'?{status:'ready',data:convert(r.value)}:{status:'error',message:'Não foi possível consultar esta fonte na Meta. Tente novamente.'};
+      return {adId,period,video:section(results[0],videoReport),placements:section(results[1],placementReport),audience:section(results[2],value=>value),fetchedAt:new Date().toISOString()};
+    },
     async daily(token,id,period) {
       validate(id,period);
       return {rows:(await list(`${id}/insights`,{fields,date_preset:period,level:'account',time_increment:'1'},token)).map(metrics)};
@@ -234,6 +255,17 @@ export function createMeta(config, fetcher = fetch) {
       if (!/^\d+$/.test(identity.id)) throw new AppError(502, 'Não foi possível confirmar a identidade da conexão.');
       const expires = Math.min(...[debug.expires_at, debug.data_access_expires_at].filter(v => v > 0).map(v=>v*1000), Date.now()+60*86400000);
       return { token: token.access_token, metaUser: identity.id, expires };
+    },
+    async overviewRange(token,id,range){
+      if(!/^act_\d+$/.test(id)||!range||!['since','until'].every(k=>/^\d{4}-\d{2}-\d{2}$/.test(range[k])&&Number.isFinite(Date.parse(range[k]))))throw new AppError(400,'Intervalo inválido.');
+      const days=(Date.parse(range.until)-Date.parse(range.since))/86400000+1;
+      if(days<1||days>31)throw new AppError(400,'Intervalo inválido.');
+      const data=await request(`${id}/insights`,{fields,time_range:JSON.stringify(range),level:'account'},token);
+      if(!Array.isArray(data.data)||data.data.length>1)throw new AppError(502,'A Meta retornou um relatório inválido.');
+      if(!data.data.length)return {empty:true,start:range.since,end:range.until};
+      const result=metrics(data.data[0]);
+      if(result.start!==range.since||result.end!==range.until)throw new AppError(502,'A Meta retornou um intervalo diferente do solicitado.');
+      return {empty:false,...result};
     },
     async overview(token, id, period) {
       if (!/^act_\d+$/.test(id)) throw new AppError(400, 'Selecione uma conta válida.');

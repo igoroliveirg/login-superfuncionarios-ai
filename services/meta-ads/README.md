@@ -1,4 +1,4 @@
-# Meta Ads connection
+# Meta Ads workspace
 
 Standalone module for `https://login.superfuncionarios.ai/integracoes/meta/`.
 Reuses the existing member-area login. Does not redeploy or modify member-area.
@@ -11,23 +11,63 @@ Reuses the existing member-area login. Does not redeploy or modify member-area.
 - Account selection validated against accounts actually authorized in Meta.
 - Read-only spend, impressions, clicks, leads and ROAS directly from Meta.
 - Reconnect, local disconnect, signed deauthorization and data-deletion endpoints.
-- No campaign mutations, automated spend, AI generation or CRM attribution yet.
+- Reviewed budget proposals and explicit execution with external confirmation or an uncertain state.
+- Creative analysis, period comparison, audience/delivery detail, versioned tags and experiments.
+- User-owned AI credentials for text, image and audit requests; no administrator-key fallback.
+- Creative concepts, local image/text composition, versioned proposals and reviewed publication.
+- Durable, separately authorized monitoring, budget and paid-audit automations.
+- CRM cohort/activity reports through an explicitly scoped PostgreSQL function.
 
-`ads_management` is part of the configured login for future campaign management;
-this release never invokes a write endpoint in the Marketing API.
+This branch includes Meta write paths. Merely viewing data does not authorize them.
+Execution, publication and automation activation each require their own reviewed
+confirmation and server-side limits. The implementation on disk is not proof of
+deployment: see `COMPLETE-DELIVERY-AUDIT.md` for verified state and remaining gates.
 
 ## Runtime / verification
 
-Node 22.13+; no package installation needed. `npm test` runs deterministic tests.
+Node 22.13+; no package installation needed. From the repository root, run
+`node --test services/meta-ads/test/*.test.mjs tests/*.test.mjs` for deterministic tests.
 Tests inject fake upstreams and do not spend money, publish ads or create accounts.
 Production OAuth consent and live Insights must be verified separately.
+
+Browser tests (`test/*.browser.mjs`) require an existing Playwright module and a
+local `test/preview.mjs` fixture; they refuse non-local URLs. These tests use fake
+Meta/AI providers, not a customer's budget. The fixture is excluded from production.
+
+## CRM rollout gate
+
+`migrations/001-commercial-snapshot.sql` creates the report function and a private
+owner/account allowlist. It grants no business data access automatically. A Meta
+connection alone is not authorization to read this CRM.
+
+1. Run `node test/run-crm-database.mjs` with local PostgreSQL tools. It verifies
+   role isolation, revocation, contact filtering and idempotent migration in a
+   disposable database.
+2. Verify the intended platform user and Meta account against live state.
+3. Run `node scripts/crm-preflight.mjs imersao-ia-vps <owner UUID> <act_account>`.
+   It tests the migration against the real schema inside a transaction that
+   rolls back, printing aggregates only. It does not install the function or
+   leave an access grant.
+4. With release and access authorization, apply the migration using the database
+   administrator, grant only the verified pair in `sf_meta_private.crm_access`,
+   and request a PostgREST schema reload. Do not use a browser service-role key.
+5. Verify the RPC through the authenticated application session, including a
+   denied user/account, response scope, definitions and source timestamps.
+
+On 05/09, migrations 001 and 002 were installed on the verified production host.
+The CRM grant is limited to Igor's verified active identity and the verified Meta
+account. SQL checks under the authenticated role passed; browser/API end-to-end
+verification and worker JWT provisioning remain release gates.
 
 ## Deployment
 
 Upload this folder to `/opt/meta-ads/releases/<release-id>` on `imersao-ia-vps`.
 Run `python3 deploy.py` as root from that directory. It creates the protected
 environment once, builds the service, checks readiness, backs up Caddy, validates
-the isolated route, and restores Caddy on failure. Existing releases are retained.
+the isolated route, and restores Caddy on failure. Include `release_health.py` in
+the upload: activation restores the previous service when startup/readiness fails
+and checks its health. Existing releases are retained. Recovery does not roll back
+data migrations, and Caddy failures only restore the routing configuration.
 
 Durable data: `/opt/meta-ads/data`. Secret environment: `/opt/meta-ads/service.env`.
 Back up these together into encrypted, access-controlled storage. Losing the
@@ -52,9 +92,10 @@ Module privacy information: `/integracoes/meta/privacidade/`.
 Module deletion instructions: `/integracoes/meta/exclusao/`.
 These module documents do not describe other products in the shared Meta app.
 
-App still in development: external customers require the relevant Meta review,
-access level and publication. Do not present the integration as released to all
-customers until the real OAuth and review have been completed.
+External customers require the relevant Meta review, access level and application
+publication. Check their current state in Meta rather than relying on an old README
+or on the app owner's successful connection. Public app status does not prove every
+feature or permission has been approved for every customer.
 
 ## Rollback
 

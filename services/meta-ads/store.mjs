@@ -4,6 +4,12 @@ import { mkdirSync, chmodSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { AppError } from './meta.mjs';
 import { defaultWorkspace } from './workspace.mjs';
+import {emptyWorkbench} from './workbench.mjs';
+import {automationStore} from './automation-store.mjs';
+import {auditStore} from './audit-store.mjs';
+import {creativeTagStore} from './creative-tag-store.mjs';
+import {validateComposition,formats} from './public/visual-composition.js';
+import {recommendationStore} from './recommendation-store.mjs';
 
 export const hash = value => createHash('sha256').update(value).digest('hex');
 
@@ -26,7 +32,11 @@ export function createStore(filename, key) {
     CREATE TABLE IF NOT EXISTS user_ai_usage (id TEXT NOT NULL, owner TEXT NOT NULL, kind TEXT NOT NULL, fingerprint TEXT NOT NULL, status TEXT NOT NULL, created INTEGER NOT NULL, input_tokens INTEGER, output_tokens INTEGER, PRIMARY KEY(owner,id));
     CREATE TABLE IF NOT EXISTS creative_media (id TEXT PRIMARY KEY, owner TEXT NOT NULL, account TEXT NOT NULL, sha256 TEXT NOT NULL, metadata TEXT NOT NULL, size INTEGER NOT NULL, sealed TEXT NOT NULL, created INTEGER NOT NULL, UNIQUE(owner,account,sha256));
     CREATE TABLE IF NOT EXISTS publications (id TEXT PRIMARY KEY, owner TEXT NOT NULL, account TEXT NOT NULL, creative_id TEXT NOT NULL, revision INTEGER NOT NULL, status TEXT NOT NULL, sealed TEXT NOT NULL, created INTEGER NOT NULL, updated INTEGER NOT NULL, UNIQUE(owner,account,creative_id,revision));`);
+  db.exec(`CREATE TABLE IF NOT EXISTS workbenches (owner TEXT NOT NULL, account TEXT NOT NULL, sealed TEXT NOT NULL, revision INTEGER NOT NULL, PRIMARY KEY(owner,account));
+    CREATE TRIGGER IF NOT EXISTS purge_workbench AFTER DELETE ON connections BEGIN DELETE FROM workbenches WHERE owner=OLD.owner; END;`);
   const bytes = Buffer.from(key, 'hex');
+  db.exec(`CREATE TABLE IF NOT EXISTS experiments(owner TEXT NOT NULL, account TEXT NOT NULL, id TEXT NOT NULL, request_id TEXT NOT NULL, revision INTEGER NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(owner,account,id), UNIQUE(owner,account,request_id));
+    CREATE TRIGGER IF NOT EXISTS purge_experiments AFTER DELETE ON connections BEGIN DELETE FROM experiments WHERE owner=OLD.owner; END;`);
   function seal(token, owner) {
     const iv = randomBytes(12), cipher = createCipheriv('aes-256-gcm', bytes, iv);
     cipher.setAAD(Buffer.from(owner));
@@ -43,6 +53,38 @@ export function createStore(filename, key) {
   function draftRow(row){return row?{id:row.id,revision:row.revision,status:row.status,created:row.created,updated:row.updated,proposal:JSON.parse(open(row.sealed,scope(row.owner,row.account)))}:null;}
   function purgeWorkspace(owner){db.prepare('DELETE FROM workspaces WHERE owner=?').run(owner);db.prepare('DELETE FROM drafts WHERE owner=?').run(owner);db.prepare('DELETE FROM executions WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_proposals WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_media WHERE owner=?').run(owner);db.prepare('DELETE FROM publications WHERE owner=?').run(owner);}
   return {
+    ...automationStore(db,seal,open),
+    ...auditStore(db,seal,open),
+    ...creativeTagStore(db,seal,open),
+    ...recommendationStore(db,{seal,open,scope}),
+    experiments(owner,account){return db.prepare('SELECT sealed FROM experiments WHERE owner=? AND account=? ORDER BY rowid DESC').all(owner,account).map(row=>JSON.parse(open(row.sealed,scope(owner,account))));},
+    saveExperiment(owner,account,requestId,value,expected=null){
+      db.exec('BEGIN IMMEDIATE');try{
+        if(expected===null){
+          const old=db.prepare('SELECT sealed FROM experiments WHERE owner=? AND account=? AND request_id=?').get(owner,account,requestId);
+          if(old){const saved=JSON.parse(open(old.sealed,scope(owner,account)));if(['adId','variantId','hypothesis','criterion','minResults'].some(k=>saved[k]!==value[k]))throw new AppError(409,'Esta solicitação já foi usada para outro teste.');db.exec('COMMIT');return saved;}
+          if(db.prepare('SELECT count(*) AS n FROM experiments WHERE owner=? AND account=?').get(owner,account).n>=200)throw new AppError(422,'Limite de 200 testes nesta conta.');
+          db.prepare('INSERT INTO experiments VALUES(?,?,?,?,?,?)').run(owner,account,value.id,requestId,value.revision,seal(JSON.stringify(value),scope(owner,account)));
+        }else{
+          const result=db.prepare('UPDATE experiments SET sealed=?,revision=? WHERE owner=? AND account=? AND id=? AND revision=?').run(seal(JSON.stringify(value),scope(owner,account)),value.revision,owner,account,value.id,expected);
+          if(result.changes!==1)throw new AppError(409,'O teste mudou. Reabra a versão atual.');
+        }
+        db.exec('COMMIT');return value;
+      }catch(error){db.exec('ROLLBACK');throw error;}
+    },
+    workbench(owner,account){const row=db.prepare('SELECT * FROM workbenches WHERE owner=? AND account=?').get(owner,account);return row?{value:JSON.parse(open(row.sealed,scope(owner,account))),revision:row.revision}:{value:emptyWorkbench(),revision:0};},
+    saveWorkbench(owner,account,value,revision){
+      db.exec('BEGIN IMMEDIATE');
+      try{
+        const current=db.prepare('SELECT revision FROM workbenches WHERE owner=? AND account=?').get(owner,account);
+        if((current?.revision||0)!==revision)throw new AppError(409,'As visões mudaram em outra janela. Atualize antes de salvar.');
+        const previous=this.workbench(owner,account).value.decisions;
+        for(const decision of value.decisions)if(!previous.some(p=>p.key===decision.key&&p.reason===decision.reason))this.decisionEvent(owner,account,decision.key,'dismissed',decision.reason);
+        for(const decision of previous)if(!value.decisions.some(p=>p.key===decision.key))this.decisionEvent(owner,account,decision.key,'reopened','');
+        db.prepare('INSERT INTO workbenches VALUES(?,?,?,?) ON CONFLICT(owner,account) DO UPDATE SET sealed=excluded.sealed,revision=excluded.revision').run(owner,account,seal(JSON.stringify(value),scope(owner,account)),revision+1);
+        db.exec('COMMIT');return {value,revision:revision+1};
+      }catch(error){db.exec('ROLLBACK');throw error;}
+    },
     close: () => db.close(),
     aiCredential(owner){
       const row=db.prepare('SELECT * FROM user_ai_credentials WHERE owner=?').get(owner);
@@ -101,13 +143,21 @@ export function createStore(filename, key) {
     },
     mediaList(owner,account){return db.prepare('SELECT id,metadata,created FROM creative_media WHERE owner=? AND account=? ORDER BY created DESC LIMIT 20').all(owner,account).map(row=>({id:row.id,...JSON.parse(row.metadata),created:row.created}));},
     media(owner,account,id){const row=db.prepare('SELECT * FROM creative_media WHERE owner=? AND account=? AND id=?').get(owner,account,id);return row?{id:row.id,...JSON.parse(row.metadata),bytes:Buffer.from(open(row.sealed,scope(owner,account)),'base64')}:null;},
-    attachMedia(owner,account,id,revision,mediaId){
+    attachMedia(owner,account,id,revision,mediaId,compositionInput){
       db.exec('BEGIN IMMEDIATE');
       try{
         const current=this.creative(owner,account,id),media=db.prepare('SELECT id,metadata FROM creative_media WHERE owner=? AND account=? AND id=?').get(owner,account,mediaId);
         if(!media)throw new AppError(404,'Imagem não encontrada nesta conta.');
         if(!current||current.status!=='ready'||current.revision!==revision||this.publicationFor(owner,account,id,revision))throw new AppError(409,'Esta proposta mudou ou entrou em publicação. Reabra a versão atual.');
-        const proposal={...current.proposal,media:{id:media.id,...JSON.parse(media.metadata)},reviewed:false};
+        let composition=null;
+        if(compositionInput){
+          try{composition=validateComposition(compositionInput);}catch(error){throw new AppError(400,error.message);}
+          if(!this.media(owner,account,composition.sourceId))throw new AppError(403,'Imagem de origem fora desta conta.');
+          const metadata=JSON.parse(media.metadata),[w,h]=formats[composition.format];
+          if(metadata.width!==w||metadata.height!==h)throw new AppError(400,'A imagem exportada não corresponde ao formato da composição.');
+        }
+        const history=[...(current.proposal.visualHistory||[]),...(current.proposal.media?[{revision:current.revision,media:current.proposal.media,composition:current.proposal.composition||null,at:Date.now()}]:[])].slice(-10);
+        const proposal={...current.proposal,media:{id:media.id,...JSON.parse(media.metadata)},composition,visualHistory:history,reviewed:false};
         db.prepare('UPDATE creative_proposals SET sealed=?,revision=revision+1,updated=? WHERE id=? AND owner=? AND account=?').run(seal(JSON.stringify(proposal),scope(owner,account)),Date.now(),id,owner,account);
         audit(owner,'creative_media_attached');db.exec('COMMIT');return this.creative(owner,account,id);
       }catch(error){db.exec('ROLLBACK');throw error;}
@@ -227,6 +277,8 @@ export function createStore(filename, key) {
     markSending(owner,account,id){
       db.exec('BEGIN IMMEDIATE');
       try{
+        const draft=this.draft(owner,account,id);
+        if(draft?.proposal.level==='campaign'&&db.prepare("SELECT id FROM automation_actions WHERE account=? AND asset_id=? AND status IN ('sending','uncertain')").get(account,draft.proposal.assetId))throw new AppError(409,'Há um ajuste automático sem confirmação nesta campanha. Verifique-o antes de enviar outro.');
         const row=db.prepare("UPDATE executions SET status='sending',updated=? WHERE draft_id=? AND owner=? AND account=? AND status='checking' RETURNING draft_id").get(Date.now(),id,owner,account);
         if(row)db.prepare("UPDATE drafts SET status='sending',updated=? WHERE id=? AND owner=? AND account=?").run(Date.now(),id,owner,account);
         db.exec('COMMIT');return Boolean(row);
@@ -271,11 +323,12 @@ export function createStore(filename, key) {
       const rows = db.prepare('DELETE FROM connections WHERE meta_user = ? RETURNING owner').all(id);
       for (const row of rows) { db.prepare('DELETE FROM states WHERE owner = ?').run(row.owner); purgeWorkspace(row.owner); audit(row.owner, 'meta_deauthorized'); }
     },
-    rate(owner) {
+    rate(owner,readOnly=false) {
+      const bucket=owner+(readOnly?':read':':write');
       const minute = Math.floor(Date.now() / 60_000);
       db.prepare('DELETE FROM rates WHERE minute < ?').run(minute - 1);
-      const row = db.prepare('INSERT INTO rates VALUES(?,?,1) ON CONFLICT(owner,minute) DO UPDATE SET count=count+1 RETURNING count').get(owner, minute);
-      return row.count <= 30;
+      const row = db.prepare('INSERT INTO rates VALUES(?,?,1) ON CONFLICT(owner,minute) DO UPDATE SET count=count+1 RETURNING count').get(bucket, minute);
+      return row.count <= (readOnly?180:30);
     }
   };
 }

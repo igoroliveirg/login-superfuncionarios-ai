@@ -61,7 +61,8 @@ export function createExecution({store,meta,enabled=false,now=Date.now}){
         store.finishExecution(owner,account,input.id,'failed',{message:error instanceof AppError?error.message:'Não foi possível validar o orçamento antes do envio.'},['checking']);
         return result(owner,account,input.id);
       }
-      if(!store.markSending(owner,account,input.id))throw new AppError(409,'A proposta não está mais disponível para execução.');
+      try{if(!store.markSending(owner,account,input.id))throw new AppError(409,'A proposta não está mais disponível para execução.');}
+      catch(error){store.finishExecution(owner,account,input.id,'failed',{message:error instanceof AppError?error.message:'Não foi possível autorizar o envio.'},['checking']);return result(owner,account,input.id);}
       try{
         await meta.updateDailyBudget(token,account,proposal.level,proposal.assetId,proposal.afterMinor);
         const observed=await meta.readBudget(token,account,proposal.level,proposal.assetId);

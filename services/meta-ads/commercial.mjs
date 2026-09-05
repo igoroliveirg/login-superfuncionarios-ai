@@ -1,7 +1,8 @@
 import {AppError} from './meta.mjs';
+import {createHash} from 'node:crypto';
 
 const clean=value=>typeof value==='string'?value.trim().toLowerCase():'';
-const metaSources=new Set(['meta','facebook','instagram','fb','ig','facebook_ads','instagram_ads','meta_ads','fb_ads','ig_ads']);
+const metaSources=new Set(['meta','facebook','instagram','fb','ig','facebook_ads','facebookads','instagram_ads','meta_ads','fb_ads','ig_ads']);
 const datePattern=/^\d{4}-\d{2}-\d{2}$/;
 const dayAfter=date=>new Date(Date.parse(date+'T00:00:00Z')+86400000).toISOString().slice(0,10);
 function validDate(date){const parsed=new Date(date+'T00:00:00Z');return typeof date==='string'&&datePattern.test(date)&&Number.isFinite(parsed.getTime())&&parsed.toISOString().slice(0,10)===date;}
@@ -54,7 +55,10 @@ function bucket(){return {leads:0,qualified:0,matureQualified:0,immatureQualifie
  * Never expose the snapshot itself to the browser. Events include their lead's acquisition
  * record even when that lead was created outside the selected reporting window.
  */
-export function commercialReport({account,catalog,snapshot,window,calendar,now=new Date()}){
+export function commercialReport({account,catalog,snapshot,window,calendar,now=new Date(),recordsRequest=null}){
+  if(recordsRequest&&(!Object.hasOwn(bucket(),recordsRequest.metric)||!Number.isSafeInteger(recordsRequest.offset)||recordsRequest.offset<0||recordsRequest.offset>1000000))throw new AppError(400,'Detalhamento inválido.');
+  const records=new Map();
+  const record=(metric,id,value)=>{if(recordsRequest?.metric===metric)records.set(id,{id,...value});};
   const formatter=validateWindow(window);
   if(!/^act_\d+$/.test(account))throw new AppError(400,'Conta comercial inválida.');
   if(!snapshot||snapshot.complete!==true||!snapshot.contactFilterVersion||!['leads','meetings','payments'].every(key=>Array.isArray(snapshot[key])))throw new AppError(502,'A consulta comercial está incompleta. Os valores não foram substituídos por zero.');
@@ -65,6 +69,7 @@ export function commercialReport({account,catalog,snapshot,window,calendar,now=n
   const attribute=campaignAttribution(catalog),leads=new Map(),campaigns=new Map();
   const coverage={acquisitionLeads:0,attributedToAccount:0,attributedElsewhere:0,unresolved:0,otherSource:0,excludedArchived:0,reasons:{},firstTouch:0,legacyAcquisition:0};
   const unassigned={meetingsPerformed:0,paidPayments:0,revenueMinor:0};
+  const general={revenueMinor:0,paidPayments:0};
   const ensure=id=>{if(!campaigns.has(id))campaigns.set(id,{campaignId:id,...bucket(),cohortMeetingLeads:new Set(),cohortBuyerLeads:new Set(),buyerLeads:new Set(),matureMeetingLeads:new Set(),matureBuyerLeads:new Set()});return campaigns.get(id);};
   for(const lead of snapshot.leads){
     if(!lead.id||leads.has(lead.id))throw new AppError(502,'A consulta comercial contém leads duplicados ou inválidos.');
@@ -82,12 +87,15 @@ export function commercialReport({account,catalog,snapshot,window,calendar,now=n
     if(attribution.state!=='attributed'||attribution.account!==account||!inCohort)continue;
     coverage[attribution.method==='first_touch'?'firstTouch':'legacyAcquisition']++;
     const row=ensure(attribution.campaignId);row.leads++;
+    record('leads',lead.id,{leadId:lead.id,campaignId:attribution.campaignId,date:lead.created_at});
     if(lead.qualification_status==='qualified'){
       row.qualified++;
+      record('qualified',lead.id,{leadId:lead.id,campaignId:attribution.campaignId,date:lead.created_at});
       // Cap work to the threshold; historical leads need no day-by-day lifetime scan.
       const mature=calendar.maturationDays===0||workingDaysAfter(acquired,lastCompletedDay,calendar.weekdays,calendar.maturationDays)>=calendar.maturationDays;
       leads.get(lead.id).matureQualified=mature;
       row[mature?'matureQualified':'immatureQualified']++;
+      record(mature?'matureQualified':'immatureQualified',lead.id,{leadId:lead.id,campaignId:attribution.campaignId,date:lead.created_at});
     }
   }
   const seenMeetings=new Set(),seenPayments=new Set();
@@ -100,9 +108,9 @@ export function commercialReport({account,catalog,snapshot,window,calendar,now=n
     if(!entry||entry.attribution.state!=='attributed'){if(inside(date))unassigned.meetingsPerformed++;continue;}
     if(entry.attribution.account!==account)continue;
     const row=ensure(entry.attribution.campaignId);
-    if(inside(date))row.meetingsPerformed++;
-    if(entry.inCohort)row.cohortMeetingLeads.add(meeting.lead_id);
-    if(entry.matureQualified)row.matureMeetingLeads.add(meeting.lead_id);
+    if(inside(date)){row.meetingsPerformed++;record('meetingsPerformed',meeting.id,{leadId:meeting.lead_id,campaignId:entry.attribution.campaignId,date:meeting.starts_at});}
+    if(entry.inCohort){row.cohortMeetingLeads.add(meeting.lead_id);record('cohortMeetings',meeting.lead_id,{leadId:meeting.lead_id,campaignId:entry.attribution.campaignId});}
+    if(entry.matureQualified){row.matureMeetingLeads.add(meeting.lead_id);record('matureQualifiedMeetings',meeting.lead_id,{leadId:meeting.lead_id,campaignId:entry.attribution.campaignId});}
   }
   for(const payment of snapshot.payments){
     if(!payment.id||seenPayments.has(payment.id))throw new AppError(502,'A consulta comercial contém pagamentos duplicados ou inválidos.');
@@ -112,18 +120,29 @@ export function commercialReport({account,catalog,snapshot,window,calendar,now=n
     if(!date)throw new AppError(502,'Um pagamento está sem data válida.');
     if(new Date(paidAt)>new Date(now))continue;
     const entry=leads.get(payment.lead_id);if(entry?.archived)continue;
+    // Same authorized, contact-filtered population as the snapshot, across all
+    // acquisition sources/accounts. Never label this as selected-account revenue.
+    if(inside(date)){general.revenueMinor+=payment.amount;general.paidPayments++;}
     if(!entry||entry.attribution.state!=='attributed'){
       if(inside(date)){unassigned.paidPayments++;unassigned.revenueMinor+=payment.amount;}continue;
     }
     if(entry.attribution.account!==account)continue;
     const row=ensure(entry.attribution.campaignId);
-    if(inside(date)){row.paidPayments++;row.revenueMinor+=payment.amount;row.buyerLeads.add(payment.lead_id);}
-    if(entry.inCohort){row.cohortRevenueMinor+=payment.amount;row.cohortBuyerLeads.add(payment.lead_id);}
-    if(entry.matureQualified)row.matureBuyerLeads.add(payment.lead_id);
+    if(inside(date)){row.paidPayments++;row.revenueMinor+=payment.amount;row.buyerLeads.add(payment.lead_id);record('buyers',payment.lead_id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId});record('revenueMinor',payment.id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId,date:paidAt,amountMinor:payment.amount});}
+    if(inside(date))record('paidPayments',payment.id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId,date:paidAt,amountMinor:payment.amount});
+    if(entry.inCohort){row.cohortRevenueMinor+=payment.amount;row.cohortBuyerLeads.add(payment.lead_id);record('cohortRevenueMinor',payment.id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId,date:paidAt,amountMinor:payment.amount});record('cohortBuyers',payment.lead_id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId});}
+    if(entry.matureQualified){row.matureBuyerLeads.add(payment.lead_id);record('matureQualifiedBuyers',payment.lead_id,{leadId:payment.lead_id,campaignId:entry.attribution.campaignId});}
   }
   const rows=[...campaigns.values()].map(({cohortMeetingLeads,cohortBuyerLeads,buyerLeads,matureMeetingLeads,matureBuyerLeads,...row})=>({...row,cohortMeetings:cohortMeetingLeads.size,cohortBuyers:cohortBuyerLeads.size,buyers:buyerLeads.size,matureQualifiedMeetings:matureMeetingLeads.size,matureQualifiedBuyers:matureBuyerLeads.size}));
   rows.sort((a,b)=>a.campaignId.localeCompare(b.campaignId));
   const totals=bucket();for(const row of rows)for(const key of Object.keys(totals))totals[key]+=row[key];
-  return {account,window,asOf,currency:'BRL',rows,totals,coverage,unassigned,
+  if(recordsRequest){
+    const items=[...records.values()].sort((a,b)=>a.id.localeCompare(b.id));
+    const fingerprint=createHash('sha256').update(JSON.stringify({account,window,metric:recordsRequest.metric,items})).digest('hex');
+    if(recordsRequest.fingerprint&&recordsRequest.fingerprint!==fingerprint)throw new AppError(409,'Os registros mudaram durante a paginação. Consulte novamente desde o início.');
+    const offset=recordsRequest.offset;
+    return {account,window,asOf,currency:'BRL',metric:recordsRequest.metric,value:totals[recordsRequest.metric],total:items.length,items:items.slice(offset,offset+50),fingerprint,nextOffset:offset+50<items.length?offset+50:null};
+  }
+  return {account,window,asOf,currency:'BRL',rows,totals,coverage,unassigned,general,
     definitions:{attribution:'Primeiro toque registrado; campos de aquisição legados somente quando o primeiro toque está ausente. Sem mistura com o último toque.',cohort:'Leads capturados no período; qualificação atual e resultados vinculados até a consulta.',activity:'Reuniões realizadas pela data marcada e pagamentos pagos pela data de recebimento; podem pertencer a leads capturados antes do período.',coverage:'População do CRM autorizado, antes do recorte por conta. Registros sem vínculo não são atribuídos à conta selecionada.',contactFilter:snapshot.contactFilterVersion,maturation:'Dias de atendimento completos após o dia da aquisição. O dia atual, ainda em andamento, não conta.'}};
 }

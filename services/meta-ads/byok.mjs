@@ -43,6 +43,7 @@ export function createByok({store,fetcher=fetch}){
   }
   async function relay(owner,input){
     const c=credential(owner);
+    if(input.credentialRevision!==undefined&&input.credentialRevision!==c.revision)throw new AppError(409,'A chave autorizada foi alterada. Autorize novamente antes de consumir.');
     if(!/^[a-zA-Z0-9_-]{16,80}$/.test(input.requestId||''))throw new AppError(400,'Solicitação sem identificador válido.');
     let url,body;
     if(input.kind==='text'){

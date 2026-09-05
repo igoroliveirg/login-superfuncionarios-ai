@@ -19,6 +19,11 @@ try{
   run('psql',[...args,'-f',migration]);
   const result=run('psql',[...args,'-f',sql]);
   if(!result.includes('CRM database assertions passed'))throw Error('Missing database test completion');
+  const membershipMigration=fileURLToPath(new URL('../migrations/002-worker-membership.sql',import.meta.url));
+  run('psql',[...args,'-f',membershipMigration]);run('psql',[...args,'-f',membershipMigration]);
+  const membership=run('psql',[...args,'-f',fileURLToPath(new URL('./member-authorization.sql',import.meta.url))]);
+  if(!membership.includes('Worker membership assertions passed'))throw Error('Missing membership test completion');
+  console.log('Worker membership assertions passed (revocation, role isolation, no table access).');
   passed=true;console.log('CRM database assertions passed (isolated PostgreSQL, no production access).');
 }catch(error){
   console.error('CRM database tests failed. PostgreSQL tools must be installed. Synthetic test files: '+root);

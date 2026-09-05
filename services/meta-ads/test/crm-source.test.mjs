@@ -39,9 +39,13 @@ test('CRM source rejects permissions, invalid response and partial data without 
 
 test('authenticated commercial API aggregates the RPC snapshot and isolates account changes',async t=>{
   const store=createStore(':memory:',randomBytes(32).toString('hex'));store.save(owner,'123','private-meta-fixture',Date.now()+86400000);store.select(owner,'act_1');
-  const cfg={...config,origin:'http://127.0.0.1'};let calls=0,changeSelection=false,deny=false,failMeta=false;
+  const cfg={...config,origin:'http://127.0.0.1'};let calls=0,changeSelection=false,deny=false,failMeta=false,wrongRoasPeriod=false,metaSpend=100,metaCurrency='BRL',paymentAmount=0;
   store.saveWorkspace(owner,'act_1',{...defaultWorkspace(),minResults:1,commercial:{enabled:true,targetQualifiedCost:10,minMeetingRate:null,minSaleRate:null}},0);
-  const server=createServer({config:cfg,store,meta:{accounts:async()=>[{id:'act_1',currency:'BRL',timezone:'America/Sao_Paulo'}],assets:async()=>{
+  const server=createServer({config:cfg,store,meta:{overview:async()=>{
+    if(failMeta)throw Error('private overview failure');
+    const span=commercialWindow('last_7d','America/Sao_Paulo');
+    return {spend:metaSpend,roas:2.5,start:wrongRoasPeriod?'2020-01-01':span.start,end:new Date(Date.parse(span.endExclusive)-86400000).toISOString().slice(0,10)};
+  },accounts:async()=>[{id:'act_1',currency:metaCurrency,timezone:'America/Sao_Paulo'}],assets:async()=>{
     if(failMeta)throw new Error('private Meta failure');
     const span=commercialWindow('last_7d','America/Sao_Paulo');
     return {rows:[{id:'123',name:'Test',objective:'OUTCOME_LEADS',status:'ACTIVE',spend:100,start:span.start,end:new Date(Date.parse(span.endExclusive)-86400000).toISOString().slice(0,10)}]};
@@ -52,6 +56,7 @@ test('authenticated commercial API aggregates the RPC snapshot and isolates acco
     const request=JSON.parse(options.body),data=responseFor({start:request.p_start,endExclusive:request.p_end_exclusive,timeZone:request.p_timezone});
     data.asOf=new Date().toISOString();
     data.snapshot.leads=[{id:'private-lead-id',created_at:request.p_start+'T12:00:00Z',qualification_status:'qualified',first_utm_source:'fb',first_utm_campaign:'123'}];
+    if(paymentAmount)data.snapshot.payments=[{id:'payment',lead_id:'private-lead-id',status:'paid',amount:paymentAmount,paid_at:request.p_start+'T13:00:00Z'}];
     if(changeSelection)store.select(owner,'act_2');
     return Response.json(data);
   }});
@@ -61,8 +66,20 @@ test('authenticated commercial API aggregates the RPC snapshot and isolates acco
   assert.equal((await call('?account=act_2')).status,409);assert.equal(calls,0);
   const success=await call('?account=act_1');assert.equal(success.status,200);const report=await success.json();
   assert.equal(report.totals.qualified,1);assert.equal(report.rows[0].campaignId,'123');
+  assert.equal(report.metaRoas,2.5);assert.equal(report.general.revenueMinor,0);
+  assert.equal(report.generalRoas.value,0);
+  paymentAmount=25000;assert.equal((await(await call()).json()).generalRoas.value,2.5);paymentAmount=0;
+  for(const spend of [0,-1,null]){metaSpend=spend;assert.equal((await(await call()).json()).generalRoas.value,null);}metaSpend=100;
+  metaCurrency='USD';assert.equal((await(await call()).json()).generalRoas.value,null);metaCurrency='BRL';
+  wrongRoasPeriod=true;assert.equal((await(await call()).json()).generalRoas.value,null);wrongRoasPeriod=false;
+  wrongRoasPeriod=true;assert.equal((await(await call()).json()).metaRoas,null);wrongRoasPeriod=false;
   assert.equal(report.analysis.rows[0].qualifiedCost,100);assert.equal(report.analysis.recommendations[0].kind,'qualified_cost');
   assert.equal(JSON.stringify(report).includes('private-lead-id'),false);assert.equal(JSON.stringify(report).includes('private-meta-fixture'),false);
+  const recordsUrl=cfg.origin+BASE+'/api/commercial-records?metric=qualified';
+  assert.equal((await fetch(recordsUrl)).status,401);
+  const detail=await(await fetch(recordsUrl,{headers:{Authorization:'Bearer fixture-user'}})).json();
+  assert.equal(detail.total,report.totals.qualified);assert.equal(detail.items[0].leadId,'private-lead-id');
+  assert.equal((await fetch(recordsUrl+'&account=act_2',{headers:{Authorization:'Bearer fixture-user'}})).status,409);
   failMeta=true;const partial=await(await call()).json();assert.equal(partial.totals.qualified,1);assert.equal(partial.analysis.rows[0].qualifiedCost,null);assert.equal(partial.analysis.recommendations.length,0);failMeta=false;
   deny=true;assert.equal((await call()).status,403);deny=false;
   changeSelection=true;assert.equal((await call()).status,409);

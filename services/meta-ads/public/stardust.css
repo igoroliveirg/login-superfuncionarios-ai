@@ -306,8 +306,8 @@ footer { gap: 24px; flex-wrap: wrap; }
   .ads-platform .platform-theme { grid-column: 2; grid-row: 1; width: auto; margin: 0; padding: 8px; grid-template-columns: 76px; }
   .platform-theme .theme-copy { display: none; }
   .ads-platform .product-name { grid-column: 1 / -1; margin: 0; }
-  .ads-platform .sidebar nav { position: fixed; z-index: 30; left: 12px; right: 12px; bottom: 12px; display: flex; margin: 0; padding: 8px; border: 1px solid var(--stroke); border-radius: 18px; background: var(--panel); box-shadow: var(--shadow); }
-  .ads-platform .workspace { padding-bottom: 88px; }
+  .ads-platform .sidebar nav { position: fixed; z-index: 30; left: 12px; right: 12px; bottom: 12px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 0; padding: 8px; border: 1px solid var(--stroke); border-radius: 18px; background: var(--panel); box-shadow: var(--shadow); }
+  .ads-platform .workspace { padding-bottom: 144px; }
   .ads-platform .sidebar nav button { flex: 1; font-size: 12px; padding: 8px; gap: 6px; }
   .ads-platform .sidebar nav .nav-glyph { display: none; }
   .ads-platform .sidebar-bottom { display: flex; flex-wrap: wrap; grid-column: 1 / -1; font-size: 12px; }

@@ -14,6 +14,7 @@ test('CRM HTML proxy failure is readable and retry restores source status and nu
     return route.continue();
   });
   await page.goto(origin+'/integracoes/meta/');
+  await page.locator('.sidebar').getByRole('button',{name:'Resultados',exact:true}).click();
   const panel=page.locator('#commercial-content');
   await panel.getByRole('button',{name:'Consultar CRM novamente'}).waitFor();
   assert.match(await panel.innerText(),/CRM.*resposta inválida/i);
@@ -52,6 +53,7 @@ test('a Meta summary failure does not hide healthy CRM results',async t=>{
   await page.route('**/api/today?*',route=>route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'A Meta não respondeu. Tente novamente.'})}));
   await page.goto(origin+'/integracoes/meta/');
   await page.getByText('A Meta não respondeu.',{exact:false}).waitFor();
+  await page.locator('.sidebar').getByRole('button',{name:'Resultados',exact:true}).click();
   await page.locator('#commercial-content').getByText('CRM atualizado',{exact:false}).waitFor();
   assert.match(await page.locator('#commercial-content').innerText(),/10\.000,00/);
   assert.deepEqual(errors,[]);

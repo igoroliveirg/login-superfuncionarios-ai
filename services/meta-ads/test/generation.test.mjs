@@ -22,6 +22,33 @@ function setup(filename=':memory:',key=randomBytes(32).toString('hex')){
 }
 const provider=(generate=async()=>({content:content(),provider:'openai',model:'fixture-model'}))=>({enabled:true,model:'fixture-model',dailyLimit:5,maxOutputTokens:1024,generate});
 
+test('chosen concept is validated before consumption, persists and participates in idempotency',async t=>{
+  const store=setup();t.after(()=>store.close());let calls=0;
+  const concept={template:'demonstration',name:'Mostrar atendimento',approach:'Demonstrar a aplicação real',opening:'Uma pergunta de um cliente',visual:'Tela autorizada do produto'};
+  const generation=createGeneration({store,provider:provider(async proposal=>{calls++;assert.deepEqual(proposal.concept,{...concept,source:'user_reviewed'});return {content:content(),provider:'fixture',model:'fixture'};})});
+  await assert.rejects(generation.generate(owner,'act_1',{...input(),concept:{...concept,opening:''}},()=>{}),e=>e.status===400);assert.equal(calls,0);
+  const record=await generation.generate(owner,'act_1',{...input(),concept},()=>{});assert.equal(record.proposal.concept.visual,concept.visual);
+  await generation.generate(owner,'act_1',{...input(),concept},()=>{});assert.equal(calls,1);
+  await assert.rejects(generation.generate(owner,'act_1',{...input(),concept:{...concept,name:'Outro conceito'}},()=>{}),e=>e.status===409);assert.equal(calls,1);
+});
+
+test('HTTP variation lineage uses authorized original and persists through edits without extra generation',async t=>{
+  const store=setup();let calls=0;const textProvider=provider(async proposal=>{calls++;assert.equal(proposal.lineage.original.body,'Texto original autorizado');return {content:content(),provider:'openai',model:'fixture'};});
+  const config={origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test',anon:'fixture'};
+  const server=createServer({config,store,textProvider,fetcher:async()=>Response.json({id:owner,email_confirmed_at:'2026-01-01'}),meta:{accounts:async()=>[{id:'act_1'}],assets:async(_t,_a,_p,level)=>({rows:level==='campaign'?[{id:'10',objective:'OUTCOME_LEADS'}]:[{id:'1',campaignId:'10',name:'Original',creative:{id:'20',body:'Texto original autorizado'},spend:100,leads:5}]})}});
+  await new Promise(r=>server.listen(0,'127.0.0.1',r));config.origin=`http://127.0.0.1:${server.address().port}`;t.after(()=>{server.close();store.close();});
+  const call=body=>fetch(config.origin+BASE+'/api/creative-proposals',{method:'POST',headers:{Authorization:'Bearer fixture',Origin:config.origin,'Content-Type':'application/json'},body:JSON.stringify({account:'act_1',...input(),...body})});
+  const lineage={adId:'1',hypothesis:'Uma abertura direta',criterion:'Avaliar custo após 20 resultados',original:{body:'Texto forjado'}};
+  assert.equal((await call({lineage:{...lineage,adId:'999'}})).status,403);
+  assert.equal((await call({lineage,goal:'purchases'})).status,409);
+  assert.equal((await call({lineage:{...lineage,experimentId:'other-user-experiment'}})).status,409);assert.equal(calls,0);
+  const response=await call({lineage});assert.equal(response.status,200);const record=(await response.json()).proposal;
+  assert.equal(record.proposal.lineage.adId,'1');assert.equal(record.proposal.lineage.original.body,'Texto original autorizado');
+  const edited=store.editCreative(owner,'act_1',record.id,record.revision,{...content(),headline:'Revisado'});assert.deepEqual(edited.proposal.lineage,record.proposal.lineage);
+  assert.equal((await call({lineage})).status,200);assert.equal(calls,1);
+  assert.equal((await call({lineage:{...lineage,hypothesis:'Outra hipótese'}})).status,409);assert.equal(calls,1);
+});
+
 test('generation configuration requires explicit opt-in, key, model and bounded limits',()=>{
   assert.equal(generationConfiguration({}).enabled,false);
   const env={META_AI_ENABLED:'1',META_AI_OPENAI_KEY:'fixture-key',META_AI_TEXT_MODEL:'explicit-model',META_AI_DAILY_REQUEST_LIMIT:'5',META_AI_MAX_OUTPUT_TOKENS:'1024'};

@@ -82,8 +82,10 @@ begin
   ),
   registry as (
     select 'act_'||regexp_replace(account_id,'^act_','') as account,campaign_id,
-      coalesce(jsonb_agg(distinct btrim(utm_campaign)) filter(where nullif(btrim(utm_campaign),'') is not null),'[]') as aliases
-    from public.gdia_ad_metrics_daily where platform='meta' and campaign_id ~ '^[0-9]+$' and regexp_replace(account_id,'^act_','') ~ '^[0-9]+$'
+      coalesce(jsonb_agg(distinct btrim(alias.value)) filter(where nullif(btrim(alias.value),'') is not null),'[]') as aliases
+    from public.gdia_ad_metrics_daily
+    cross join lateral (values (utm_campaign),(campaign_name)) as alias(value)
+    where platform='meta' and campaign_id ~ '^[0-9]+$' and regexp_replace(account_id,'^act_','') ~ '^[0-9]+$'
     group by account_id,campaign_id
   )
   select jsonb_build_object(

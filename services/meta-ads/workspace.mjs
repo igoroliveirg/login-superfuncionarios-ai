@@ -56,11 +56,14 @@ export function campaignMeasurement(row,workspace) {
   return {...measurement(row,key),targetCost:setting?.targetCost??(key===workspace.goal?workspace.targetCost:null)};
 }
 export function analyzeCampaigns(rows,workspace,period) {
-  const recommendations=[],unconfigured=[];
+  const recommendations=[],unconfigured=[],blocked=[];
   for(const row of rows){
     const metric=campaignMeasurement(row,workspace);
-    if(!metric.goal){unconfigured.push(row.id);continue;}
-    if(row.status!=='ACTIVE'||!Number.isFinite(row.spend)||metric.result===null||metric.targetCost===null)continue;
+    if(!metric.goal){unconfigured.push(row.id);if(row.status==='ACTIVE')blocked.push({assetId:row.id,name:row.name,reason:'Defina o objetivo desta campanha.',dependency:'goal'});continue;}
+    if(row.status!=='ACTIVE')continue;
+    if(!Number.isFinite(row.spend)||metric.result===null){blocked.push({assetId:row.id,name:row.name,reason:'A Meta não informou todas as métricas necessárias.',dependency:'data'});continue;}
+    if(metric.targetCost===null){blocked.push({assetId:row.id,name:row.name,reason:'Defina uma referência de custo para este objetivo.',dependency:'reference'});continue;}
+    if(metric.result<workspace.minResults){blocked.push({assetId:row.id,name:row.name,reason:`Aguardando amostra: ${metric.result} de ${workspace.minResults} resultados necessários.`,dependency:'sample'});continue;}
     // Low volume and absence of an action metric are not evidence of failure.
     if(metric.result<workspace.minResults||metric.cost===null||metric.cost<=metric.targetCost)continue;
     const excess=metric.cost/metric.targetCost;
@@ -72,7 +75,7 @@ export function analyzeCampaigns(rows,workspace,period) {
       limitation:'A comparação usa atribuição da Meta. Não comprova qualidade do lead nem retorno do CRM.',excess});
   }
   recommendations.sort((a,b)=>(b.spend-b.targetCost*b.result/b.costUnit)-(a.spend-a.targetCost*a.result/a.costUnit)||a.assetId.localeCompare(b.assetId));
-  return {recommendations:recommendations.slice(0,3),unconfigured,totalEligible:recommendations.length,
+  return {recommendations,unconfigured,blocked,totalEligible:recommendations.length,
     explanation:recommendations.length?null:'Nenhuma recomendação sustentada pelas referências e pela amostra atuais. Dados ausentes não são considerados zero.'};
 }
 export function rankCreatives(rows,campaigns,workspace) {

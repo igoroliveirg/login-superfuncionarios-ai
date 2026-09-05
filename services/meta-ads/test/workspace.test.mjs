@@ -18,7 +18,7 @@ test('recommendations use campaign objectives, known results, sample and explici
     sample('5',{status:'PAUSED'}),sample('6',{objective:null}),sample('7',{spend:null}),
     ...['8','9','10'].map(id=>sample(id))
   ],value,'last_7d');
-  assert.equal(result.recommendations.length,3);assert.equal(result.totalEligible,4);
+  assert.equal(result.recommendations.length,4);assert.equal(result.totalEligible,4);
   assert.deepEqual(result.unconfigured,['6']);
   assert.ok(result.recommendations.every(r=>['1','8','9','10'].includes(r.assetId)));
   assert.equal(analyzeCampaigns([sample()],defaultWorkspace(),'last_7d').recommendations.length,0);

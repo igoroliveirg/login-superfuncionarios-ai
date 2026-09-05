@@ -22,6 +22,17 @@ test('media permits raster containers only, bounds dimensions, size and rejects 
   const animated=png();animated.write('acTL',37);assert.throws(()=>inspectMedia(animated));
 });
 
+test('composition stores original, history and new approval revision, rejects wrong dimensions and foreign sources',t=>{
+  const store=setup();t.after(()=>store.close());const bytes=png(),media=store.saveMedia(owner,'act_1',inspectMedia(bytes),bytes),foreign=store.saveMedia(other,'act_1',inspectMedia(bytes),bytes),c=creative(store);
+  const first=store.attachMedia(owner,'act_1',c.id,1,media.id),composition={sourceId:media.id,format:'square',fit:'contain',background:'#020a13',imageX:.5,imageY:.5,zoom:1,layers:[{text:'Teste',x:.1,y:.1,width:.8,size:50,color:'#ffffff',align:'left'}]};
+  assert.throws(()=>store.attachMedia(owner,'act_1',c.id,2,media.id,{...composition,sourceId:foreign.id}),e=>e.status===403);
+  assert.throws(()=>store.attachMedia(owner,'act_1',c.id,2,media.id,{...composition,format:'story'}),e=>e.status===400);
+  assert.throws(()=>store.attachMedia(owner,'act_1',c.id,2,media.id,{...composition,layers:[{...composition.layers[0],text:'x'.repeat(601)}]}),e=>e.status===400);
+  const saved=store.attachMedia(owner,'act_1',c.id,first.revision,media.id,composition);assert.equal(saved.revision,3);assert.equal(saved.proposal.composition.sourceId,media.id);assert.equal(saved.proposal.visualHistory[0].revision,2);assert.equal(saved.proposal.reviewed,false);
+  assert.throws(()=>store.attachMedia(owner,'act_1',c.id,2,media.id,composition),e=>e.status===409);
+  assert.equal(store.attachMedia(owner,'act_1',c.id,3,media.id).proposal.composition,null);
+});
+
 test('media is deduplicated per account, isolated and attaching invalidates old approvals',t=>{
   const store=setup();t.after(()=>store.close());const image=png(),meta=inspectMedia(image),a=store.saveMedia(owner,'act_1',meta,image);
   assert.equal(store.saveMedia(owner,'act_1',meta,image).id,a.id);

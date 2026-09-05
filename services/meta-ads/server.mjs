@@ -15,9 +15,22 @@ import {createPublication} from './publication.mjs';
 import {imageConfiguration,createImageProvider,createImageGeneration} from './image-generation.mjs';
 import {createByok} from './byok.mjs';
 import {onboarding} from './onboarding.mjs';
+import {validateWorkbench} from './workbench.mjs';
+import {groupCreatives} from './creative-groups.mjs';
+import {comparisonWindows,compareSnapshots} from './period-comparison.mjs';
+import {experimentInput,captureExperiment,newExperiment,observationSummary} from './experiments.mjs';
+import {resolveLineage} from './creative-lineage.mjs';
+import {bindExperimentPublication} from './experiment-publication.mjs';
+import {auditSnapshot,createCampaignAudit,publicCampaignAudit} from './campaign-audit.mjs';
+import {creativeTagSource,validateCreativeTags,annotationView,createTagSuggestion} from './creative-tags.mjs';
+import {resolveRecommendationOrigin} from './recommendation-origin.mjs';
+import {createMemberAuthorization} from './member-authorization.mjs';
+import {validateAutomation,evaluateAutomation,previewBudget,createAutomationWorker,AUTOMATION_CONFIRMATION,BUDGET_AUTOMATION_CONFIRMATION,AUDIT_AUTOMATION_CONFIRMATION} from './automations.mjs';
 
 export const BASE = '/integracoes/meta';
 const publicFiles = new Map([
+  [`${BASE}/visual-editor.js`, ['visual-editor.js', 'application/javascript; charset=utf-8']],
+  [`${BASE}/visual-composition.js`, ['visual-composition.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/credenciais/`, ['credentials.html', 'text/html; charset=utf-8']],
   [`${BASE}/credentials.js`, ['credentials.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/bussola/privacidade/`, ['bussola-privacy.html', 'text/html; charset=utf-8']],
@@ -44,10 +57,12 @@ export function configuration(env = process.env) {
   return { origin, version, byok:env.META_BYOK_ENABLED==='1', appId:env.META_APP_ID || '1191063779877265', configId:env.META_CONFIG_ID || '1790076762418542', secret:env.META_APP_SECRET || '', enabled:env.META_LOGIN_ENABLED === '1', budgetExecution:env.META_BUDGET_EXECUTION_ENABLED==='1',publication:env.META_AD_PUBLICATION_ENABLED==='1', ai:generationConfiguration(env),images:imageConfiguration(env),supabaseUrl:env.SUPABASE_URL, anon:env.SUPABASE_ANON_KEY };
 }
 
-export function createServer({ config, store, meta = createMeta(config), fetcher = fetch, crm = createCommercialSource(config,fetcher),textProvider=createTextProvider(config.ai,fetcher),imageProvider=createImageProvider(config.images,fetcher) }) {
+export function createServer({ config, store, meta = createMeta(config), fetcher = fetch, membership=createMemberAuthorization(config,fetcher), crm = createCommercialSource(config,fetcher),textProvider=createTextProvider(config.ai,fetcher),imageProvider=createImageProvider(config.images,fetcher) }) {
   const execution=createExecution({store,meta,enabled:config.budgetExecution===true});
   const publication=createPublication({store,meta,enabled:config.publication===true});
   const ownAi=createByok({store,fetcher});
+  const campaignAudit=createCampaignAudit({store,ownAi});
+  const tagSuggestion=createTagSuggestion({store,ownAi});
   const secure = config.origin.startsWith('https:'), cookieName = secure ? '__Secure-sf_meta_flow' : 'sf_meta_flow';
   const cookie = (nonce, age) => `${cookieName}=${nonce}; Path=${BASE}; HttpOnly; SameSite=Lax; Max-Age=${age}${secure?'; Secure':''}`;
   const ready = () => Boolean(config.secret && config.enabled && config.supabaseUrl && config.anon);
@@ -72,10 +87,10 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       const access=await fetcher(`${config.supabaseUrl}/rest/v1/member_access?select=email&email=eq.${encodeURIComponent(user.email||'')}&active=eq.true`,{headers:{apikey:config.anon,Authorization:header},redirect:'error',signal:AbortSignal.timeout(10000)});
       if(!access.ok||!(await access.json()).length)throw new AppError(403,'Seu acesso à plataforma não está ativo.');
     }
-    if (!store.rate(user.id)) throw new AppError(429,'Aguarde um minuto antes de tentar novamente.');
+    if (!store.rate(user.id,req.method==='GET')) throw new AppError(429,'Aguarde um minuto antes de tentar novamente.');
     return user.id;
   }
-  return http.createServer(async (req,res) => {
+  const server=http.createServer(async (req,res) => {
     res.setHeader('Cache-Control','no-store');
     res.setHeader('Referrer-Policy','no-referrer');
     res.setHeader('X-Content-Type-Options','nosniff');
@@ -118,7 +133,16 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       if (!pathname.startsWith(`${BASE}/api/`)) throw new AppError(404,'Página não encontrada.');
       const allowed = new Map([['status','GET'],['accounts','GET'],['overview','GET'],['daily','GET'],['assets','GET'],['start','POST'],['select','POST'],['disconnect','POST'],['workspace','GET,POST'],['today','GET'],['creative-analysis','GET'],['drafts','GET,POST'],['edit-draft','POST'],['cancel-draft','POST'],['execute-budget','POST'],['verify-execution','POST']]);
       allowed.set('commercial','GET');
+      allowed.set('commercial-records','GET');
       allowed.set('onboarding','GET');
+      allowed.set('workbench','GET,POST');
+      allowed.set('period-comparison','GET');
+      allowed.set('experiments','GET,POST');
+      allowed.set('automations','GET,POST');
+      allowed.set('campaign-audits','GET,POST');
+      allowed.set('creative-tags','GET,POST');
+      allowed.set('creative-delivery','GET');
+      allowed.set('recommendation-history','GET');
       allowed.set('creative-proposals','GET,POST');allowed.set('edit-creative','POST');
       allowed.set('media','GET,POST');allowed.set('media-file','GET');allowed.set('attach-media','POST');
       allowed.set('publication-targets','GET');allowed.set('publications','GET,POST');allowed.set('verify-publication','POST');
@@ -128,7 +152,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       if (!allowed.has(action)) throw new AppError(404,'Página não encontrada.');
       if (!allowed.get(action).split(',').includes(req.method)) throw new AppError(405,'Método não permitido.');
       if (req.method==='POST' && req.headers.origin!==config.origin) throw new AppError(403,'Origem inválida.');
-      const owner=await authenticate(req,action.startsWith('ai-')||(config.byok&&['creative-proposals','generate-image'].includes(action)));
+      const owner=await authenticate(req,action==='campaign-audits'||action.startsWith('ai-')||(config.byok&&['creative-proposals','generate-image','automations'].includes(action)));
       if(action.startsWith('ai-')){
         if(!config.byok)throw new AppError(503,'Conexão individual de IA ainda não habilitada.');
         if(req.method==='GET')return send(res,200,ownAi.status(owner));
@@ -182,6 +206,123 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         if(!payload||typeof payload!=='object'||Array.isArray(payload))throw new AppError(400,'Requisição inválida.');
         if(payload.account!==connection.account)throw new AppError(409,'A conta selecionada mudou. Atualize antes de salvar.');
       }
+      if(action==='workbench'){
+        if(req.method==='GET')return send(res,200,store.workbench(owner,connection.account));
+        if(!Number.isSafeInteger(payload.revision)||payload.revision<0)throw new AppError(400,'Versão inválida.');
+        return send(res,200,store.saveWorkbench(owner,connection.account,validateWorkbench(payload.value),payload.revision));
+      }
+      if(action==='creative-delivery'){
+        const adId=url.searchParams.get('adId');if(!/^\d+$/.test(adId||''))throw new AppError(400,'Anúncio inválido.');
+        const result=await meta.creativeDelivery(connection.token,connection.account,period,adId);
+        const current=store.get(owner);if(!current||current.account!==connection.account||current.token!==connection.token||current.expires<=Date.now())throw new AppError(409,'A conexão mudou. Consulte novamente.');
+        return send(res,200,result);
+      }
+      if(action==='creative-tags'){
+        const adId=req.method==='GET'?url.searchParams.get('adId'):payload.adId;
+        if(typeof adId!=='string'||!/^\d+$/.test(adId))throw new AppError(400,'Anúncio inválido.');
+        const credentialRevision=store.aiCredential(owner)?.revision;
+        const catalog=await meta.assets(connection.token,connection.account,period,'ad'),row=catalog.rows.find(r=>r.id===adId);if(!row)throw new AppError(403,'Anúncio fora do catálogo autorizado.');
+        const source=creativeTagSource(row),current=store.creativeAnnotation(owner,connection.account,source.subject);
+        if(req.method==='GET')return send(res,200,{annotation:annotationView(current,source),aiEnabled:config.byok===true&&!!credentialRevision,ai:ownAi.status(owner)});
+        const assertCurrent=()=>{const c=store.get(owner);if(!c||c.token!==connection.token||c.account!==connection.account||c.expires<=Date.now())throw new AppError(409,'A conexão mudou.');};assertCurrent();
+        if(payload.signature!==source.signature||payload.revision!==(current?.revision||0))throw new AppError(409,'A peça ou classificação mudou. Reabra o editor.');
+        if(payload.operation==='save')return send(res,200,{annotation:annotationView(store.saveCreativeAnnotation(owner,connection.account,source,payload.revision,{manual:validateCreativeTags(payload.tags)}),source)});
+        if(payload.operation!=='suggest'||payload.confirmation!=='CLASSIFICAR TEXTO COM MINHA OPENAI')throw new AppError(400,'Confirme a classificação textual e a cobrança na sua OpenAI.');
+        if(config.byok!==true||!credentialRevision)throw new AppError(403,'Conecte sua própria OpenAI.');
+        if(payload.credentialRevision!==credentialRevision)throw new AppError(409,'A chave mudou desde a revisão. Reabra a classificação e confirme novamente.');
+        await authenticate(req,true);
+        const guard=()=>{assertCurrent();if(store.aiCredential(owner)?.revision!==credentialRevision)throw new AppError(409,'A chave foi alterada ou removida.');};
+        const result=await tagSuggestion.suggest(owner,connection.account,source,guard,credentialRevision);guard();
+        const saved=store.saveCreativeAnnotation(owner,connection.account,source,payload.revision,{suggestion:{tags:result.tags,signature:source.signature,source:'ai_text',model:'gpt-4.1-mini',at:Date.now()}});
+        return send(res,200,{annotation:annotationView(saved,source),reused:result.reused,ai:ownAi.status(owner)});
+      }
+      if(action==='campaign-audits'){
+        if(req.method==='GET')return send(res,200,{enabled:config.byok===true,ai:ownAi.status(owner),audits:store.campaignAudits(owner,connection.account).map(publicCampaignAudit)});
+        if(config.byok!==true||!store.aiCredential(owner))throw new AppError(403,'Conecte sua própria OpenAI antes de solicitar uma análise.');
+        if(payload.confirmation!=='ANALISAR COM MINHA OPENAI')throw new AppError(400,'Confirme a análise e a cobrança na sua OpenAI.');
+        const credentialRevision=store.aiCredential(owner).revision;
+        if(payload.credentialRevision!==credentialRevision)throw new AppError(409,'A chave mudou desde a revisão. Atualize a análise e confirme novamente.');
+        const [catalog,accounts]=await Promise.all([meta.assets(connection.token,connection.account,period,'campaign'),meta.accounts(connection.token)]),workspace=store.workspace(owner,connection.account);
+        const accountInfo=accounts.find(a=>a.id===connection.account);if(!accountInfo)throw new AppError(403,'Conta indisponível para análise.');
+        const snapshot=auditSnapshot({rows:catalog.rows,workspace,period,campaignIds:payload.campaignIds,accountInfo});
+        const assertAuthorized=()=>{
+          const c=store.get(owner);if(!c||c.token!==connection.token||c.account!==connection.account||c.expires<=Date.now()||store.aiCredential(owner)?.revision!==credentialRevision||store.workspace(owner,connection.account).revision!==workspace.revision)throw new AppError(409,'Conexão ou contexto alterado. Atualize antes de analisar.');
+        };
+        return send(res,200,await campaignAudit.analyze(owner,connection.account,snapshot,assertAuthorized,{credentialRevision}));
+      }
+      if(action==='automations'){
+        if(req.method==='GET')return send(res,200,{workerEnabled:config.automations===true,budgetEnabled:config.budgetExecution===true,auditEnabled:config.byok===true&&membership.configured,ai:ownAi.status(owner),automations:store.automations(owner,connection.account).map(r=>({...r,runs:store.automationRuns(owner,connection.account,r.id),actions:store.automationActions(owner,connection.account,r.id),versions:store.automationVersions(owner,connection.account,r.id)}))});
+        if(payload.operation==='verify-budget'){
+          if(typeof payload.id!=='string'||typeof payload.actionId!=='string')throw new AppError(400,'Ajuste inválido.');
+          const action=store.automationActions(owner,connection.account,payload.id).find(a=>a.id===payload.actionId);if(!action)throw new AppError(404,'Ajuste não encontrado.');
+          if(action.status==='verified')return send(res,200,{verified:true});
+          if(Date.now()-action.created<60000)throw new AppError(409,'Aguarde o envio em curso antes de verificar.');
+          const observed=await meta.readBudget(connection.token,connection.account,'campaign',action.assetId);
+          const live=store.get(owner);if(!live||live.token!==connection.token||live.account!==connection.account||live.expires<=Date.now())throw new AppError(409,'A conexão mudou.');
+          const verified=observed.dailyBudgetMinor===action.afterMinor&&observed.currency===action.currency;
+          store.finishAutomationAction(owner,connection.account,action.id,verified?'verified':'uncertain',{message:verified?'Orçamento verificado na Meta.':'Valor ainda diferente. Não houve reenvio.',observedMinor:observed.dailyBudgetMinor,verifiedAt:Date.now()});
+          return send(res,200,{verified});
+        }
+        if(['activate','suspend'].includes(payload.operation)){
+          if(typeof payload.id!=='string'||!Number.isSafeInteger(payload.revision))throw new AppError(400,'Rotina ou versão inválida.');
+          if(payload.operation==='activate'){
+            if(config.automations!==true)throw new AppError(503,'O serviço recorrente não está habilitado neste ambiente.');
+            const rule=store.automation(owner,connection.account,payload.id);if(!rule)throw new AppError(404,'Rotina não encontrada.');
+            if(rule.value.action==='budget'&&config.budgetExecution!==true)throw new AppError(503,'Execução de orçamento desabilitada.');
+            if(rule.value.action==='audit'&&(config.byok!==true||!store.aiCredential(owner)))throw new AppError(403,'Auditoria recorrente exige sua própria chave OpenAI.');
+            if(rule.value.action==='audit')await membership.assertActive(owner);
+            if(payload.confirmation!==(rule.value.action==='budget'?BUDGET_AUTOMATION_CONFIRMATION:rule.value.action==='audit'?AUDIT_AUTOMATION_CONFIRMATION:AUTOMATION_CONFIRMATION))throw new AppError(400,'Confirme o escopo, limites e cobrança antes de ativar.');
+          }
+          return send(res,200,{automation:store.setAutomationStatus(owner,connection.account,payload.id,payload.revision,payload.operation==='activate'?'active':'suspended',Date.now(),payload.credentialRevision)});
+        }
+        if(!['simulate','create','edit'].includes(payload.operation))throw new AppError(400,'Operação inválida.');
+        const value=validateAutomation(payload.value);
+        const catalog=await meta.assets(connection.token,connection.account,value.period,'campaign');
+        const live=store.get(owner);if(!live||live.token!==connection.token||live.account!==connection.account||live.expires<=Date.now())throw new AppError(409,'A conexão mudou.');
+        const result=evaluateAutomation(value,catalog.rows);
+        if(result.missing.length)throw new AppError(403,'Há campanhas fora do catálogo autorizado neste período.');
+        if(value.action==='budget'){
+          let reserved=payload.id?store.automation(owner,connection.account,payload.id)?.value.totalChangeMinor||0:0;
+          for(const item of result.items.filter(i=>i.matched)){
+            const actual=await meta.readBudget(connection.token,connection.account,'campaign',item.id);
+            item.budget=previewBudget(value,actual,reserved);if(item.budget.allowed)reserved+=item.budget.delta;
+          }
+          const selected=store.get(owner);if(!selected||selected.token!==connection.token||selected.account!==connection.account||selected.expires<=Date.now())throw new AppError(409,'A conexão mudou.');
+        }
+        if(payload.operation==='simulate')return send(res,200,{result});
+        if(payload.operation==='edit'){
+          if(typeof payload.id!=='string'||!Number.isSafeInteger(payload.revision))throw new AppError(400,'Rotina ou versão inválida.');
+          return send(res,200,{automation:store.editAutomation(owner,connection.account,payload.id,payload.revision,value),result});
+        }
+        return send(res,201,{automation:store.createAutomation(owner,connection.account,value),result});
+      }
+      if(action==='experiments'){
+        if(req.method==='GET')return send(res,200,{experiments:store.experiments(owner,connection.account)});
+        if(payload.operation==='bind-publication')return send(res,200,{experiment:await bindExperimentPublication({store,meta,owner,account:connection.account,token:connection.token,input:payload})});
+        const existing=store.experiments(owner,connection.account).find(e=>e.id===payload.id);
+        if(payload.operation==='close'){
+          if(!existing||existing.status!=='observing'||existing.revision!==payload.revision)throw new AppError(409,'O teste mudou ou já foi encerrado.');
+          if(typeof payload.conclusion!=='string'||!payload.conclusion.trim()||payload.conclusion.length>2000)throw new AppError(400,'Registre sua conclusão e as limitações observadas.');
+          return send(res,200,{experiment:store.saveExperiment(owner,connection.account,null,{...existing,status:'closed',conclusion:payload.conclusion.trim(),revision:existing.revision+1},existing.revision)});
+        }
+        if(!['create','observe'].includes(payload.operation))throw new AppError(400,'Operação de teste inválida.');
+        if(payload.operation==='create'&&!/^[a-zA-Z0-9_-]{16,80}$/.test(payload.requestId||''))throw new AppError(400,'Identificador da solicitação inválido.');
+        if(payload.operation==='observe'&&(!existing||existing.status!=='observing'||existing.revision!==payload.revision))throw new AppError(409,'O teste mudou ou foi encerrado.');
+        const input=payload.operation==='create'?experimentInput(payload):existing;
+        const [ads,campaigns]=await Promise.all([meta.assets(connection.token,connection.account,period,'ad'),meta.assets(connection.token,connection.account,period,'campaign')]);
+        const live=store.get(owner);if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou. Atualize antes de salvar.');
+        const snapshot=captureExperiment(rankCreatives(ads.rows,campaigns.rows,store.workspace(owner,connection.account).value),input,period);
+        if(payload.operation==='create')return send(res,201,{experiment:store.saveExperiment(owner,connection.account,payload.requestId,newExperiment(input,snapshot))});
+        if(existing.binding?.baselinePending){
+          const value={...existing,revision:existing.revision+1,baseline:snapshot,binding:{...existing.binding,baselinePending:false}};
+          return send(res,200,{experiment:store.saveExperiment(owner,connection.account,null,value,existing.revision),baselineStarted:true});
+        }
+        const last=existing.observations.at(-1)?.snapshot||existing.baseline;
+        if(JSON.stringify([last.original,last.variant])===JSON.stringify([snapshot.original,snapshot.variant]))return send(res,200,{experiment:existing,unchanged:true});
+        if(existing.observations.length>=60)throw new AppError(422,'Este teste atingiu 60 observações. Encerre-o com sua conclusão.');
+        const value={...existing,revision:existing.revision+1,observations:[...existing.observations,{snapshot,assessment:observationSummary(existing,snapshot)}]};
+        return send(res,200,{experiment:store.saveExperiment(owner,connection.account,null,value,existing.revision)});
+      }
       if(action==='workspace'){
         if(req.method==='GET')return send(res,200,{account:connection.account,...store.workspace(owner,connection.account)});
         if(!Number.isSafeInteger(payload.revision)||payload.revision<0)throw new AppError(400,'Versão de configuração inválida.');
@@ -201,7 +342,12 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         const assertConnection=(allowSelectionChange=false)=>{const live=store.get(owner);if(!live||(!allowSelectionChange&&live.account!==connection.account)||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a geração. Recarregue a página.');};
         const accounts=await meta.accounts(connection.token);assertConnection();
         if(!accounts.some(item=>item.id===connection.account))throw new AppError(403,'Esta conta não está mais autorizada na Meta.');
-        const proposal=await generation.generate(owner,connection.account,payload,assertConnection);
+        let lineage=null;
+        if(payload.lineage){
+          const [ads,campaigns]=await Promise.all([meta.assets(connection.token,connection.account,period,'ad'),meta.assets(connection.token,connection.account,period,'campaign')]);assertConnection();
+          lineage=resolveLineage(payload.lineage,rankCreatives(ads.rows,campaigns.rows,store.workspace(owner,connection.account).value),store.experiments(owner,connection.account),payload.goal,period);
+        }
+        const proposal=await generation.generate(owner,connection.account,payload,assertConnection,lineage);
         assertConnection();return send(res,200,{proposal});
       }
       if(action==='generate-image'){
@@ -218,7 +364,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       }
       if(action==='attach-media'){
         if(!/^[a-f0-9]{32}$/.test(payload.id||'')||!/^[a-f0-9]{32}$/.test(payload.mediaId||'')||!Number.isSafeInteger(payload.revision))throw new AppError(400,'Proposta ou imagem inválida.');
-        return send(res,200,{proposal:store.attachMedia(owner,connection.account,payload.id,payload.revision,payload.mediaId)});
+        return send(res,200,{proposal:store.attachMedia(owner,connection.account,payload.id,payload.revision,payload.mediaId,payload.composition)});
       }
       if(action==='publication-targets'){
         if(!publication.enabled)return send(res,200,{enabled:false,pages:[],adsets:[]});
@@ -240,29 +386,54 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
         return send(res,200,onboarding({account:connection.account,workspace:store.workspace(owner,connection.account),campaigns:catalog?.rows||null,aiConnected:config.byok===true&&ownAi.status(owner).connected}));
       }
+      if(action==='recommendation-history'){
+        const drafts=store.drafts(owner,connection.account);
+        return send(res,200,{items:store.recommendationHistory(owner,connection.account).map(r=>({...r,adjustments:drafts.filter(d=>d.proposal.sourceRecommendation?.key===r.key).map(d=>({id:d.id,revision:d.revision,status:d.status,created:d.created,beforeMinor:d.proposal.beforeMinor,afterMinor:d.proposal.afterMinor,currency:d.proposal.currency,execution:store.execution(owner,connection.account,d.id)}))}))});
+      }
       if(action==='today'){
         const workspace=store.workspace(owner,connection.account);
-        const [summary,catalog]=await Promise.all([meta.overview(connection.token,connection.account,period),meta.assets(connection.token,connection.account,period,'campaign')]);
-        return send(res,200,{account:connection.account,period,workspace,summary,measurement:measurement(summary,workspace.value.goal),...analyzeCampaigns(catalog.rows,workspace.value,period),rows:catalog.rows.map(r=>({...r,measurement:campaignMeasurement(r,workspace.value)})),fetchedAt:new Date().toISOString()});
+        const [summary,catalog,accountList]=await Promise.all([meta.overview(connection.token,connection.account,period),meta.assets(connection.token,connection.account,period,'campaign'),meta.accounts(connection.token)]);
+        const live=store.get(owner);if(!live||live.token!==connection.token||live.account!==connection.account||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta.');
+        const accountInfo=accountList.find(a=>a.id===connection.account);if(!accountInfo)throw new AppError(403,'Conta não autorizada.');
+        const analysis=analyzeCampaigns(catalog.rows,workspace.value,period);analysis.recommendations=store.rememberRecommendations(owner,connection.account,analysis.recommendations.map(r=>({...r,currency:accountInfo.currency||null,timezone:accountInfo.timezone||null})),workspace.revision);
+        return send(res,200,{account:connection.account,period,workspace,summary,measurement:measurement(summary,workspace.value.goal),...analysis,rows:catalog.rows.map(r=>({...r,measurement:campaignMeasurement(r,workspace.value)})),fetchedAt:new Date().toISOString()});
       }
       if(action==='creative-analysis'){
         const workspace=store.workspace(owner,connection.account);
         const [ads,campaigns]=await Promise.all([meta.assets(connection.token,connection.account,period,'ad'),meta.assets(connection.token,connection.account,period,'campaign')]);
-        return send(res,200,{account:connection.account,period,rows:rankCreatives(ads.rows,campaigns.rows,workspace.value),fetchedAt:new Date().toISOString()});
+        const rows=rankCreatives(ads.rows,campaigns.rows,workspace.value).map(r=>{const source=creativeTagSource(r);return {...r,annotation:annotationView(store.creativeAnnotation(owner,connection.account,source.subject),source)};});
+        return send(res,200,{account:connection.account,period,rows,groups:groupCreatives(rows),fetchedAt:new Date().toISOString()});
       }
-      if(action==='commercial'){
+      if(action==='period-comparison'){
+        const accounts=await meta.accounts(connection.token),account=accounts.find(a=>a.id===connection.account);
+        if(!account)throw new AppError(403,'Conta não autorizada.');
+        const windows=comparisonWindows(period,account.timezone),goal=store.workspace(owner,connection.account).value.goal;
+        const snapshots=await Promise.allSettled([meta.overviewRange(connection.token,connection.account,windows.current),meta.overviewRange(connection.token,connection.account,windows.previous)]);
+        const live=store.get(owner);if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou. Atualize a página.');
+        const source=(result,window)=>result.status==='fulfilled'?{status:result.value.empty?'empty':'ready',window,data:result.value}:{status:'unavailable',window,data:null};
+        const current=source(snapshots[0],windows.current),previous=source(snapshots[1],windows.previous);
+        return send(res,200,{account:connection.account,currency:account.currency,goal,windows,current,previous,metrics:compareSnapshots(current.data,previous.data,goal),fetchedAt:new Date().toISOString(),source:'Meta Ads'});
+      }
+      if(action==='commercial'||action==='commercial-records'){
         const accounts=await meta.accounts(connection.token),account=accounts.find(item=>item.id===connection.account);
         if(!account)throw new AppError(403,'Esta conta não está disponível na Meta.');
         const window=commercialWindow(period,account.timezone);
-        const [data,campaigns]=await Promise.all([
+        const [data,campaigns,metaOverview]=await Promise.all([
           crm.load({authorization:req.headers.authorization,owner,account:connection.account,window}),
-          meta.assets(connection.token,connection.account,period,'campaign').catch(()=>null)
+          action==='commercial-records'?null:meta.assets(connection.token,connection.account,period,'campaign').catch(()=>null),
+          action==='commercial-records'?null:Promise.resolve().then(()=>meta.overview(connection.token,connection.account,period)).catch(()=>null)
         ]);
         const live=store.get(owner);
         if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
         const workspace=store.workspace(owner,connection.account).value;
+        if(action==='commercial-records')return send(res,200,commercialReport({account:connection.account,catalog:data.catalog,snapshot:data.snapshot,window,calendar:workspace.calendar,now:new Date(data.asOf),recordsRequest:{metric:url.searchParams.get('metric'),offset:Number(url.searchParams.get('offset')||0),fingerprint:url.searchParams.get('fingerprint')}}));
         const report=commercialReport({account:connection.account,catalog:data.catalog,snapshot:data.snapshot,window,calendar:workspace.calendar,now:new Date(data.asOf)});
-        return send(res,200,{...report,sources:{crm:{name:'CRM',status:'ready',account:connection.account,currency:report.currency,window,fetchedAt:report.asOf,coverage:report.coverage},meta:{name:'Meta',status:campaigns?'ready':'unavailable',account:connection.account,currency:account.currency,window,fetchedAt:campaigns?new Date().toISOString():null}},analysis:analyzeCommercial({report,campaigns:campaigns?.rows||null,currency:account.currency,workspace,period})});
+        const metaEnd=new Date(Date.parse(window.endExclusive+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+        report.metaRoas=metaOverview?.start===window.start&&metaOverview?.end===metaEnd&&Number.isFinite(metaOverview.roas)&&metaOverview.roas>=0?metaOverview.roas:null;
+        const comparableSpend=account.currency===report.currency&&metaOverview?.start===window.start&&metaOverview?.end===metaEnd&&Number.isFinite(metaOverview.spend)&&metaOverview.spend>=0?metaOverview.spend:null;
+        report.generalRoas={value:comparableSpend>0?report.general.revenueMinor/100/comparableSpend:null,spend:comparableSpend,account:connection.account,currency:report.currency,window,definition:'Receita geral do CRM autorizado dividida pelo investimento da conta selecionada no mesmo período. Inclui receitas de outras fontes; não comprova atribuição nem representa investimento de todas as contas.'};
+        const analysis=analyzeCommercial({report,campaigns:campaigns?.rows||null,currency:account.currency,workspace,period});analysis.recommendations=store.rememberRecommendations(owner,connection.account,analysis.recommendations.map(r=>({...r,currency:report.currency||null,timezone:account.timezone||null})),store.workspace(owner,connection.account).revision);
+        return send(res,200,{...report,sources:{crm:{name:'CRM',status:'ready',account:connection.account,currency:report.currency,window,fetchedAt:report.asOf,coverage:report.coverage},meta:{name:'Meta',status:campaigns?'ready':'unavailable',account:connection.account,currency:account.currency,window,fetchedAt:campaigns?new Date().toISOString():null}},analysis});
       }
       if(action==='drafts'){
         if(req.method==='GET')return send(res,200,{account:connection.account,drafts:store.drafts(owner,connection.account).map(d=>({...d,execution:store.execution(owner,connection.account,d.id)})),executionAvailable:execution.enabled});
@@ -271,8 +442,10 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         const [catalog,accounts]=await Promise.all([meta.assets(connection.token,connection.account,period,payload.level),meta.accounts(connection.token)]);
         const row=catalog.rows.find(row=>row.id===payload.assetId),account=accounts.find(row=>row.id===connection.account);
         if(!row||!account)throw new AppError(403,'O item não está disponível nesta conta.');
-        if(store.get(owner)?.account!==connection.account)throw new AppError(409,'A conta mudou durante a consulta. Recarregue a página.');
-        return send(res,201,{draft:store.createDraft(owner,connection.account,payload.requestId,budgetProposal(payload,row,account.currency,period)),executionAvailable:execution.enabled});
+        const live=store.get(owner);if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
+        const sourceRecommendation=resolveRecommendationOrigin(payload.recommendationKey,{record:payload.recommendationKey?store.recommendation(owner,connection.account,payload.recommendationKey):null,row,account,workspace:store.workspace(owner,connection.account),period,level:payload.level});
+        const proposal={...budgetProposal(payload,row,account.currency,period),...(sourceRecommendation?{sourceRecommendation}:{})};
+        return send(res,201,{draft:store.createDraft(owner,connection.account,payload.requestId,proposal),executionAvailable:execution.enabled});
       }
       if(action==='edit-draft'){
         if(typeof payload.id!=='string'||!/^[a-f0-9]{32}$/.test(payload.id)||!Number.isSafeInteger(payload.revision)||payload.revision<1)throw new AppError(400,'Informe o rascunho e a versão que está sendo revisada.');
@@ -288,6 +461,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         const live=store.get(owner);
         if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
         const proposal=budgetProposal({...payload,level:original.level,assetId:original.assetId},row,account.currency,original.period);
+        if(original.sourceRecommendation)proposal.sourceRecommendation=original.sourceRecommendation;
         return send(res,200,{draft:store.editDraft(owner,connection.account,payload.id,payload.revision,proposal),executionAvailable:execution.enabled});
       }
       if(action==='execute-budget'||action==='verify-execution'){
@@ -311,11 +485,19 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       return send(res,error instanceof AppError?error.status:500,{error:error instanceof AppError?error.message:'Não foi possível concluir esta ação. Tente novamente.',...(error instanceof CommercialSourceError?{source:error.source}:{})});
     }
   });
+  if(config.automations===true){
+    const worker=createAutomationWorker({store,meta,budgetEnabled:config.budgetExecution===true,auditor:config.byok===true?campaignAudit:null,assertMember:membership.assertActive});let timer,busy=false;
+    server.on('listening',()=>{timer=setInterval(async()=>{if(busy)return;busy=true;try{await worker.tick();}catch{console.error('Automation worker could not finish a cycle.');}finally{busy=false;}},5000);timer.unref();});
+    server.on('close',()=>clearInterval(timer));
+  }
+  return server;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]) {
   process.umask(0o077);
   const config=configuration();
+  config.automations=process.env.META_AUTOMATIONS_ENABLED==='1';
+  config.membershipToken=process.env.META_MEMBERSHIP_TOKEN||'';
   const store=createStore(process.env.META_DB_PATH || '/data/meta.sqlite',process.env.META_TOKEN_KEY);
   const server=createServer({config,store});
   server.listen(Number(process.env.PORT || 4186),process.env.HOST || '127.0.0.1',()=>console.log('Meta integration service ready'));
