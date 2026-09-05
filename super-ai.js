@@ -388,6 +388,7 @@
     const stage=currentStage();
     const progress=Math.round((data.approvals.length/stages.length)*100);
     host.innerHTML=`<div class="view super-ai-page">
+      <p class="notice">${runtimeReadiness.text?'Geração pela sua conta OpenAI. Cobrança direta no provedor.':'Para gerar, conecte sua própria chave. Não usamos créditos do administrador.'} <a href="/integracoes/meta/credenciais/">Minha OpenAI: chave, limites e uso</a></p>
       <header class="super-ai-hero"><div class="super-ai-hero-mark"><span class="super-ai-orb super-ai-orb--hero" aria-hidden="true"><i></i></span><div><p class="eyebrow">SUPER IA</p><h1>Decida. Desenhe. Entregue.</h1></div></div><p class="super-ai-hero-lead">Do gargalo ao deploy, com uma decisão validada de cada vez.</p><div class="super-ai-hero-core" aria-label="${progress}% das decisões consolidadas"><b>${String(progress).padStart(2,'0')}%</b><small>JORNADA CONCLUÍDA</small></div></header>
       <ol class="super-ai-stages super-ai-stages--seven" aria-label="Etapas da Super IA">${stageRail()}</ol>
       <div class="super-ai-layout">${workbench()}</div>
@@ -400,6 +401,7 @@
     renderedPanels={ready:data.ready,history:openHistoryId};
     renderedOptionsSignature=optionsSignature(data.suggestions);
     host.querySelector('#super-ai-answer')?.setAttribute('autocomplete','off');
+    if(!runtimeReadiness.text)host.querySelectorAll('[data-super-form] button[type="submit"],[data-super-choice],[data-super-approve],[data-super-final],[data-super-retry]').forEach(button=>button.disabled=true);
     scrollConversation();
   }
   async function request(payload) {

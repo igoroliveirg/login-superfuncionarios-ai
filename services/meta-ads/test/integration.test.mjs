@@ -79,7 +79,8 @@ test('OAuth, authentication, account authorization and disconnect end-to-end',as
   assert.equal((await call('/api/assets')).status,401);
   assert.equal((await call('/api/assets',{method:'POST',headers:auth})).status,405);
   assert.equal((await call('/api/assets',{headers:{Authorization:'Bearer user-b'}})).status,409);
-  assert.deepEqual((await(await call('/api/assets?account=act_99',{headers:auth})).json()).rows,[{id:'123'}]);
+  assert.equal((await call('/api/assets?account=act_99',{headers:auth})).status,409);
+  assert.deepEqual((await(await call('/api/assets?account=act_11',{headers:auth})).json()).rows,[{id:'123',measurement:{goal:null,label:'Escolha um objetivo',result:null,cost:null,costUnit:1,targetCost:null}}]);
   assert.deepEqual(await(await call('/api/daily',{headers:auth})).json(),{rows:[]});
   const invalid=await call('/deauthorize',{method:'POST',body:new URLSearchParams({signed_request:signed('wrong','555')})});
   assert.equal(invalid.status,403);assert.ok(store.get(A));

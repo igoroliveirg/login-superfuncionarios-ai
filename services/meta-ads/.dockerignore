@@ -1,7 +1,8 @@
-test
-*.env
+service.env
 .env*
-*.sqlite*
+platform-reference
+test
+docs
+__pycache__
 *.py
-README.md
-compose.yml
+*.md
