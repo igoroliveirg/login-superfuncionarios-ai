@@ -108,3 +108,23 @@ test('account pagination uses a cursor, never an untrusted next URL',async()=>{
   assert.equal(urls.every(url=>url.startsWith('https://graph.facebook.com/')),true);
   assert.ok(urls[1].includes('after=next'));
 });
+
+test('user token is exchanged server-side and actual expiration retained',async()=>{
+  const calls=[],expiry=Math.floor(Date.now()/1000)+40*86400;
+  const config={version:'v26.0',secret:'fixture',appId:'123',origin:'https://test.example'};
+  const meta=createMeta(config,async(input,opts)=>{
+    const url=new URL(input);calls.push(url);
+    if(url.pathname.endsWith('debug_token'))return new Response(JSON.stringify({data:{is_valid:true,app_id:'123',type:'USER',scopes:['ads_read','ads_management'],expires_at:url.searchParams.get('input_token')==='long'?expiry:Math.floor(Date.now()/1000)+3600}}));
+    if(url.pathname.endsWith('/me')){assert.equal(opts.headers.Authorization,'Bearer long');return new Response('{"id":"555"}');}
+    if(url.searchParams.get('grant_type')==='fb_exchange_token'){assert.equal(url.searchParams.get('fb_exchange_token'),'short');return new Response('{"access_token":"long"}');}
+    return new Response('{"access_token":"short"}');
+  });
+  const connection=await meta.exchange('code');
+  assert.equal(connection.token,'long');assert.equal(connection.expires,expiry*1000);
+  assert.equal(calls.filter(u=>u.pathname.endsWith('debug_token')).length,2);
+});
+
+test('tokens belonging to another app are rejected before use',async()=>{
+  const meta=createMeta({version:'v26.0',secret:'fixture',appId:'123',origin:'https://test.example'},async input=>new Response(JSON.stringify(String(input).includes('debug_token')?{data:{is_valid:true,app_id:'999',type:'USER',scopes:['ads_read','ads_management']}}:{access_token:'short'})));
+  await assert.rejects(()=>meta.exchange('code'),e=>e.status===403);
+});

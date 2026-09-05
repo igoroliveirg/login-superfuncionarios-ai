@@ -40,7 +40,9 @@ The service starts **disabled** until `META_APP_SECRET` is securely provided and
 container using the same Compose project and release. Never expose app secrets,
 OAuth codes, bearer tokens or full Graph request URLs in logs or client responses.
 
-Meta app: `1191063779877265`; login configuration: `1790076762418542`.
+Meta app: `1191063779877265`; active user-token login configuration: `1770321157341816`.
+Original system-user configuration `1790076762418542` remains available in Meta for external-business onboarding, but cannot onboard the app-owning business.
+For existing deployments created before this change, `use-owner-config.py` selects the new configuration in the protected environment; recreate the service afterward.
 Exact OAuth redirect to register:
 `https://login.superfuncionarios.ai/integracoes/meta/callback`
 

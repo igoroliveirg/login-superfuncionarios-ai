@@ -54,20 +54,27 @@ export function createMeta(config, fetcher = fetch) {
     }
     throw new AppError(422, 'A conexão possui muitas contas. Autorize apenas as contas que deseja usar nesta plataforma.');
   }
+  async function inspect(token) {
+    const response=await request('debug_token',{input_token:token},`${config.appId}|${config.secret}`);
+    const debug=response.data;
+    if (!debug?.is_valid || String(debug.app_id)!==config.appId || !debug.scopes?.includes('ads_read') || !debug.scopes?.includes('ads_management'))
+      throw new AppError(403,'Autorize as permissões de leitura e gestão de anúncios para conectar.');
+    return debug;
+  }
   return {
     accounts,
     async exchange(code) {
-      const token = await request('oauth/access_token', { client_id: config.appId, client_secret: config.secret,
+      let token = await request('oauth/access_token', { client_id: config.appId, client_secret: config.secret,
         redirect_uri: `${config.origin}/integracoes/meta/callback`, code });
       if (!token.access_token) throw new AppError(502, 'A Meta não retornou uma conexão válida.');
+      let debug=await inspect(token.access_token);
+      if(debug.type==='USER') {
+        token=await request('oauth/access_token',{grant_type:'fb_exchange_token',fb_exchange_token:token.access_token,client_id:config.appId,client_secret:config.secret});
+        if(!token.access_token) throw new AppError(502,'A Meta não retornou uma conexão válida.');
+        debug=await inspect(token.access_token);
+      }
       const identity = await request('me', { fields: 'id' }, token.access_token);
       if (!/^\d+$/.test(identity.id)) throw new AppError(502, 'Não foi possível confirmar a identidade da conexão.');
-      const res = await fetcher(`https://graph.facebook.com/${config.version}/debug_token?${new URLSearchParams({input_token:token.access_token})}`, {
-        headers: {Authorization:`Bearer ${config.appId}|${config.secret}`}, signal:AbortSignal.timeout(20_000), redirect:'error'
-      });
-      const debug = (await res.json()).data;
-      if (!res.ok || !debug?.is_valid || String(debug.app_id) !== config.appId || !debug.scopes?.includes('ads_read') || !debug.scopes?.includes('ads_management'))
-        throw new AppError(403, 'Autorize as permissões de leitura e gestão de anúncios para conectar.');
       const expires = Math.min(...[debug.expires_at, debug.data_access_expires_at].filter(v => v > 0).map(v=>v*1000), Date.now()+60*86400000);
       return { token: token.access_token, metaUser: identity.id, expires };
     },
