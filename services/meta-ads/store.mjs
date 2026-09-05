@@ -26,6 +26,7 @@ export function createStore(filename, key) {
     CREATE TABLE IF NOT EXISTS workspaces (owner TEXT NOT NULL, account TEXT NOT NULL, sealed TEXT NOT NULL, revision INTEGER NOT NULL, updated INTEGER NOT NULL, PRIMARY KEY(owner,account));
     CREATE TABLE IF NOT EXISTS drafts (id TEXT PRIMARY KEY, owner TEXT NOT NULL, account TEXT NOT NULL, request_id TEXT NOT NULL, fingerprint TEXT NOT NULL, sealed TEXT NOT NULL, revision INTEGER NOT NULL DEFAULT 1, status TEXT NOT NULL DEFAULT 'draft', created INTEGER NOT NULL, updated INTEGER NOT NULL, UNIQUE(owner,account,request_id));
     CREATE TABLE IF NOT EXISTS executions (draft_id TEXT PRIMARY KEY, owner TEXT NOT NULL, account TEXT NOT NULL, approved_revision INTEGER NOT NULL, status TEXT NOT NULL, result TEXT NOT NULL DEFAULT '{}', created INTEGER NOT NULL, updated INTEGER NOT NULL);
+    CREATE TABLE IF NOT EXISTS budget_observations (draft_id TEXT NOT NULL, owner TEXT NOT NULL, account TEXT NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(draft_id,owner,account));
     CREATE TABLE IF NOT EXISTS creative_proposals (id TEXT PRIMARY KEY, owner TEXT NOT NULL, account TEXT NOT NULL, request_id TEXT NOT NULL, fingerprint TEXT NOT NULL, sealed TEXT NOT NULL, revision INTEGER NOT NULL DEFAULT 1, status TEXT NOT NULL, created INTEGER NOT NULL, updated INTEGER NOT NULL, UNIQUE(owner,account,request_id));
     CREATE TABLE IF NOT EXISTS generation_usage (day TEXT PRIMARY KEY, count INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS user_ai_credentials (owner TEXT PRIMARY KEY, sealed TEXT NOT NULL, revision TEXT NOT NULL, updated INTEGER NOT NULL);
@@ -51,7 +52,7 @@ export function createStore(filename, key) {
   function audit(owner, action) { db.prepare('INSERT INTO audit(owner,action,at) VALUES(?,?,?)').run(owner, action, Date.now()); }
   const scope=(owner,account)=>owner+'|'+account;
   function draftRow(row){return row?{id:row.id,revision:row.revision,status:row.status,created:row.created,updated:row.updated,proposal:JSON.parse(open(row.sealed,scope(row.owner,row.account)))}:null;}
-  function purgeWorkspace(owner){db.prepare('DELETE FROM workspaces WHERE owner=?').run(owner);db.prepare('DELETE FROM drafts WHERE owner=?').run(owner);db.prepare('DELETE FROM executions WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_proposals WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_media WHERE owner=?').run(owner);db.prepare('DELETE FROM publications WHERE owner=?').run(owner);}
+  function purgeWorkspace(owner){db.prepare('DELETE FROM budget_observations WHERE owner=?').run(owner);db.prepare('DELETE FROM workspaces WHERE owner=?').run(owner);db.prepare('DELETE FROM drafts WHERE owner=?').run(owner);db.prepare('DELETE FROM executions WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_proposals WHERE owner=?').run(owner);db.prepare('DELETE FROM creative_media WHERE owner=?').run(owner);db.prepare('DELETE FROM publications WHERE owner=?').run(owner);}
   return {
     ...automationStore(db,seal,open),
     ...auditStore(db,seal,open),
@@ -262,6 +263,16 @@ export function createStore(filename, key) {
     execution(owner,account,id){
       const row=db.prepare('SELECT * FROM executions WHERE owner=? AND account=? AND draft_id=?').get(owner,account,id);
       return row?{draftId:row.draft_id,approvedRevision:row.approved_revision,status:row.status,result:JSON.parse(row.result),created:row.created,updated:row.updated}:null;
+    },
+    budgetObservations(owner,account,id){
+      const row=db.prepare('SELECT sealed FROM budget_observations WHERE owner=? AND account=? AND draft_id=?').get(owner,account,id);
+      return row?JSON.parse(open(row.sealed,scope(owner,account))):[];
+    },
+    observeBudget(owner,account,id,snapshot){
+      if(this.execution(owner,account,id)?.status!=='succeeded')throw new AppError(409,'Ajuste não confirmado nesta conta.');
+      const observations=[snapshot,...this.budgetObservations(owner,account,id).filter(s=>s.start!==snapshot.start||s.end!==snapshot.end)].slice(0,30);
+      db.prepare('INSERT INTO budget_observations VALUES(?,?,?,?) ON CONFLICT(draft_id,owner,account) DO UPDATE SET sealed=excluded.sealed').run(id,owner,account,seal(JSON.stringify(observations),scope(owner,account)));
+      return observations;
     },
     beginExecution(owner,account,id,revision){
       db.exec('BEGIN IMMEDIATE');

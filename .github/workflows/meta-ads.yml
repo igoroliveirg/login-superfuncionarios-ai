@@ -17,6 +17,6 @@ jobs:
       - name: Application and API contracts
         run: node --test services/meta-ads/test/*.test.mjs tests/*.test.mjs
       - name: Release recovery tests
-        run: python3 -m unittest discover -s services/meta-ads/test -p 'test_release_health.py'
+        run: python3 -m unittest discover -s services/meta-ads/test -p 'test_*.py'
       - name: Whitespace errors
         run: git diff --check

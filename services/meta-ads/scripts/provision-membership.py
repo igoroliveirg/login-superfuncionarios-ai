@@ -11,6 +11,11 @@ import time
 import urllib.request
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise RuntimeError('Credential endpoint redirects are not permitted.')
+
+
 def provision():
     if os.geteuid() != 0 or subprocess.check_output(['hostname'], text=True).strip() != 'srv1901786':
         raise RuntimeError('Verified VPS root context required.')
@@ -38,7 +43,7 @@ def provision():
     for owner, expected in [('4bba1d60-2f01-4467-a6e1-654e58ad2391', True), ('00000000-0000-4000-8000-000000000000', False)]:
         req = urllib.request.Request(url, data=json.dumps({'p_owner': owner}).encode(), headers={
             'apikey': env['SUPABASE_ANON_KEY'], 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'})
-        with urllib.request.urlopen(req, timeout=15) as response:
+        with urllib.request.build_opener(NoRedirect()).open(req, timeout=15) as response:
             if response.geturl() != url or json.loads(response.read(257)) is not expected:
                 raise RuntimeError('Live eligibility verification failed.')
     updated = '\n'.join(line for line in original.splitlines() if not line.startswith('META_MEMBERSHIP_TOKEN=')) + '\nMETA_MEMBERSHIP_TOKEN=' + token + '\n'

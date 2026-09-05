@@ -4,6 +4,10 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from release_health import enable_worker
 
 if os.geteuid() != 0 or subprocess.check_output(['hostname'], text=True).strip() != 'srv1901786':
     raise SystemExit('Verified root host required.')
@@ -31,12 +35,8 @@ def replace(text):
         if os.path.exists(temporary):
             os.unlink(temporary)
 environment = dict(os.environ, META_IMAGE_TAG=release.name, META_ENV_FILE=str(target))
-command = ['docker', 'compose', '-p', 'sf-meta-ads', '-f', str(release / 'compose.yml'), 'up', '-d']
-replace(updated)
 try:
-    subprocess.run(command, env=environment, check=True, capture_output=True, timeout=60)
-except subprocess.SubprocessError:
-    replace(original)
-    subprocess.run(command, env=environment, capture_output=True, timeout=60)
-    raise SystemExit('Activation failed; prior environment restored. Verify service health.') from None
-print('Worker capability enabled; no user rules created or activated.')
+    enable_worker(release / 'compose.yml', environment, original, updated, replace)
+except RuntimeError as error:
+    raise SystemExit(str(error)) from None
+print('Worker configuration and service health verified; no user rules created or activated.')

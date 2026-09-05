@@ -87,7 +87,7 @@ export function rankCreatives(rows,campaigns,workspace) {
     return {...row,measurement:metric,assessment:!metric.goal?'unconfigured':!enough?'insufficient':metric.targetCost===null?'no_reference':metric.cost>metric.targetCost?'review':'within_reference'};
   }).sort((a,b)=>(a.measurement.goal||'').localeCompare(b.measurement.goal||'')||(a.measurement.cost??Infinity)-(b.measurement.cost??Infinity)||a.id.localeCompare(b.id));
 }
-export function budgetProposal(input,row,currency,period) {
+export function budgetProposal(input,row,currency,period,workspace=defaultWorkspace()) {
   if(!plain(input)||!['campaign','adset'].includes(input.level)||input.assetId!==row.id)fail('Selecione uma campanha ou conjunto válido.');
   if(!['BRL','USD','EUR'].includes(currency))throw new AppError(422,'Revisão de orçamento disponível apenas para BRL, USD e EUR nesta etapa.');
   if(!Number.isFinite(row.dailyBudget)||row.dailyBudget<=0)throw new AppError(422,'Este item não possui orçamento diário próprio. Revise o nível que controla o orçamento.');
@@ -97,5 +97,6 @@ export function budgetProposal(input,row,currency,period) {
   const before=Math.round(row.dailyBudget*100);
   if(cents===before)fail('Informe um orçamento diferente do atual.');
   return {kind:'daily_budget',level:input.level,assetId:row.id,name:row.name,currency,period,beforeMinor:before,afterMinor:cents,
-    reason:text(input.reason||'Revisão manual de orçamento.','Justificativa',2000),source:'Meta Ads',capturedAt:new Date().toISOString()};
+    reason:text(input.reason||'Revisão manual de orçamento.','Justificativa',2000),source:'Meta Ads',capturedAt:new Date().toISOString(),
+    baseline:{start:row.start||null,end:row.end||null,spend:row.spend??null,measurement:campaignMeasurement(row,workspace)}};
 }

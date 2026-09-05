@@ -6,6 +6,7 @@ import { createStore } from './store.mjs';
 import { AppError, createMeta, loginUrl, verifySignedRequest } from './meta.mjs';
 import { validateWorkspace, measurement,campaignMeasurement, analyzeCampaigns, rankCreatives, budgetProposal } from './workspace.mjs';
 import {createExecution} from './execution.mjs';
+import {followupWindow,followupSnapshot} from './budget-followup.mjs';
 import {commercialReport} from './commercial.mjs';
 import {analyzeCommercial} from './commercial-analysis.mjs';
 import {generationConfiguration,createTextProvider,createGeneration,validateCreativeContent} from './generation.mjs';
@@ -58,6 +59,11 @@ export function configuration(env = process.env) {
 }
 
 export function createServer({ config, store, meta = createMeta(config), fetcher = fetch, membership=createMemberAuthorization(config,fetcher), crm = createCommercialSource(config,fetcher),textProvider=createTextProvider(config.ai,fetcher),imageProvider=createImageProvider(config.images,fetcher) }) {
+  async function budgetRow(row,connection,period,level){
+    if(!row||level!=='adset'||row.objective||!row.campaignId)return row;
+    const parents=await meta.assets(connection.token,connection.account,period,'campaign');
+    return {...row,objective:parents.rows.find(parent=>parent.id===row.campaignId)?.objective||null};
+  }
   const execution=createExecution({store,meta,enabled:config.budgetExecution===true});
   const publication=createPublication({store,meta,enabled:config.publication===true});
   const ownAi=createByok({store,fetcher});
@@ -143,6 +149,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       allowed.set('creative-tags','GET,POST');
       allowed.set('creative-delivery','GET');
       allowed.set('recommendation-history','GET');
+      allowed.set('budget-followup','GET,POST');
       allowed.set('creative-proposals','GET,POST');allowed.set('edit-creative','POST');
       allowed.set('media','GET,POST');allowed.set('media-file','GET');allowed.set('attach-media','POST');
       allowed.set('publication-targets','GET');allowed.set('publications','GET,POST');allowed.set('verify-publication','POST');
@@ -440,11 +447,11 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         if(typeof payload.requestId!=='string'||!/^[a-zA-Z0-9_-]{16,80}$/.test(payload.requestId))throw new AppError(400,'Identificador da solicitação inválido.');
         if(!['campaign','adset'].includes(payload.level)||!/^\d+$/.test(payload.assetId||''))throw new AppError(400,'Selecione uma campanha ou conjunto.');
         const [catalog,accounts]=await Promise.all([meta.assets(connection.token,connection.account,period,payload.level),meta.accounts(connection.token)]);
-        const row=catalog.rows.find(row=>row.id===payload.assetId),account=accounts.find(row=>row.id===connection.account);
+        const row=await budgetRow(catalog.rows.find(row=>row.id===payload.assetId),connection,period,payload.level),account=accounts.find(row=>row.id===connection.account);
         if(!row||!account)throw new AppError(403,'O item não está disponível nesta conta.');
         const live=store.get(owner);if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
         const sourceRecommendation=resolveRecommendationOrigin(payload.recommendationKey,{record:payload.recommendationKey?store.recommendation(owner,connection.account,payload.recommendationKey):null,row,account,workspace:store.workspace(owner,connection.account),period,level:payload.level});
-        const proposal={...budgetProposal(payload,row,account.currency,period),...(sourceRecommendation?{sourceRecommendation}:{})};
+        const proposal={...budgetProposal(payload,row,account.currency,period,store.workspace(owner,connection.account).value),...(sourceRecommendation?{sourceRecommendation}:{})};
         return send(res,201,{draft:store.createDraft(owner,connection.account,payload.requestId,proposal),executionAvailable:execution.enabled});
       }
       if(action==='edit-draft'){
@@ -456,13 +463,30 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         const original=current.proposal;
         if(original.kind!=='daily_budget')throw new AppError(400,'Este rascunho não é um ajuste de orçamento.');
         const [catalog,accounts]=await Promise.all([meta.assets(connection.token,connection.account,original.period,original.level),meta.accounts(connection.token)]);
-        const row=catalog.rows.find(row=>row.id===original.assetId),account=accounts.find(row=>row.id===connection.account);
+        const row=await budgetRow(catalog.rows.find(row=>row.id===original.assetId),connection,original.period,original.level),account=accounts.find(row=>row.id===connection.account);
         if(!row||!account)throw new AppError(403,'O item não está disponível nesta conta.');
         const live=store.get(owner);
         if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta. Recarregue a página.');
-        const proposal=budgetProposal({...payload,level:original.level,assetId:original.assetId},row,account.currency,original.period);
+        const proposal=budgetProposal({...payload,level:original.level,assetId:original.assetId},row,account.currency,original.period,store.workspace(owner,connection.account).value);
         if(original.sourceRecommendation)proposal.sourceRecommendation=original.sourceRecommendation;
         return send(res,200,{draft:store.editDraft(owner,connection.account,payload.id,payload.revision,proposal),executionAvailable:execution.enabled});
+      }
+      if(action==='budget-followup'){
+        const id=req.method==='GET'?url.searchParams.get('id'):payload.id;
+        if(!/^[a-f0-9]{32}$/.test(id||''))throw new AppError(400,'Ajuste inválido.');
+        const draft=store.draft(owner,connection.account,id);
+        if(!draft)throw new AppError(404,'Ajuste não encontrado nesta conta.');
+        const observations=store.budgetObservations(owner,connection.account,id);
+        if(req.method==='GET')return send(res,200,{observations,baseline:draft.proposal.baseline||null});
+        const accounts=await meta.accounts(connection.token),account=accounts.find(a=>a.id===connection.account);
+        if(!account||account.currency!==draft.proposal.currency)throw new AppError(409,'A conta ou a moeda mudou.');
+        const range=followupWindow(store.execution(owner,connection.account,id),account.timezone);
+        if(!range)return send(res,200,{observations,baseline:draft.proposal.baseline||null,message:'Aguardando o primeiro dia completo após a confirmação do ajuste.'});
+        const data=await meta.assets(connection.token,connection.account,'last_30d',draft.proposal.level,range);
+        const live=store.get(owner);
+        if(!live||live.account!==connection.account||live.token!==connection.token||live.expires<=Date.now())throw new AppError(409,'A conexão mudou durante a consulta.');
+        const snapshot=followupSnapshot(draft.proposal,data.rows.find(r=>r.id===draft.proposal.assetId),range);
+        return send(res,200,{observations:store.observeBudget(owner,connection.account,id,snapshot),baseline:draft.proposal.baseline||null});
       }
       if(action==='execute-budget'||action==='verify-execution'){
         if(typeof payload.id!=='string'||!/^[a-f0-9]{32}$/.test(payload.id))throw new AppError(400,'Rascunho inválido.');

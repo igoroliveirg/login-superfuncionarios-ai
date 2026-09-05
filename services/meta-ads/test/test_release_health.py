@@ -10,6 +10,32 @@ spec.loader.exec_module(module)
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_worker_readiness_and_configuration_are_required(self):
+        replaced, probes = [], []
+        def run(command, **kwargs):
+            if command[1] == 'exec':
+                probes.append(command[-1])
+            return SimpleNamespace(returncode=0)
+        module.enable_worker('current', {}, 'old', 'new', replaced.append, run, lambda _: None)
+        self.assertEqual(replaced, ['new'])
+        self.assertIn('META_AUTOMATIONS_ENABLED', probes[0])
+        self.assertIn('META_MEMBERSHIP_TOKEN', probes[0])
+        self.assertIn('/healthz', probes[0])
+
+    def test_worker_failure_restores_environment_and_checks_recovery(self):
+        replaced = []
+        def run(command, **kwargs):
+            return SimpleNamespace(returncode=0 if command[1] == 'compose' or replaced[-1] == 'old' else 1)
+        with self.assertRaisesRegex(RuntimeError, 'restored and health verified'):
+            module.enable_worker('current', {}, 'old', 'new', replaced.append, run, lambda _: None)
+        self.assertEqual(replaced, ['new', 'old'])
+
+    def test_worker_recovery_failure_is_explicit(self):
+        def run(command, **kwargs):
+            return SimpleNamespace(returncode=0 if command[1] == 'compose' else 1)
+        with self.assertRaisesRegex(RuntimeError, 'recovery is unconfirmed'):
+            module.enable_worker('current', {}, 'old', 'new', lambda _: None, run, lambda _: None)
+
     def test_success_preserves_previous(self):
         calls = []
         def run(command, **kwargs):

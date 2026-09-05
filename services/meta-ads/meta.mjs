@@ -210,12 +210,16 @@ export function createMeta(config, fetcher = fetch) {
       validate(id,period);
       return {rows:(await list(`${id}/insights`,{fields,date_preset:period,level:'account',time_increment:'1'},token)).map(metrics)};
     },
-    async assets(token,id,period,level='campaign') {
+    async assets(token,id,period,level='campaign',range=null) {
       validate(id,period);
+      if(range){
+        const days=(Date.parse(range.until)-Date.parse(range.since))/86400000+1;
+        if(!['since','until'].every(k=>/^\d{4}-\d{2}-\d{2}$/.test(range[k]))||!Number.isFinite(days)||days<1||days>30)throw new AppError(400,'Intervalo inválido.');
+      }
       const paths={campaign:'campaigns',adset:'adsets',ad:'ads'};
       if(!Object.hasOwn(paths,level))throw new AppError(400,'Nível inválido.');
       const extra=level==='campaign'?',objective,daily_budget,lifetime_budget':level==='adset'?',campaign_id,daily_budget,lifetime_budget':',campaign_id,adset_id,creative{id,title,body,thumbnail_url,image_url,object_type}';
-      const insightQuery=()=>list(`${id}/insights`,{fields:`${level}_id,${level}_name,${fields}`,date_preset:period,level},token);
+      const insightQuery=()=>list(`${id}/insights`,{fields:`${level}_id,${level}_name,${fields}`,...(range?{time_range:JSON.stringify(range)}:{date_preset:period}),level},token);
       let objects,insights;
       if(level==='ad'){
         // Scope creatives to IDs actually delivered in this period, not the account's entire historic catalog.
