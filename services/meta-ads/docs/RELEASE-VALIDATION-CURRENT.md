@@ -22,6 +22,23 @@
 
 ## Não confundir com conclusão integral
 
+## Verificação operacional adicional
+
+Consulta direta somente leitura na Meta com a conexão protegida já existente:
+61 campanhas, 278 conjuntos e 95 anúncios no período `last_7d`; os 95 anúncios
+tinham URL de imagem e a série diária retornou sete linhas. Os três níveis
+totalizaram R$ 11.848,88 cada (não somar níveis). Essa leitura não valida geração,
+publicação ou a aparência das mídias.
+
+Consulta agregada no SQLite de produção confirmou ausência de credencial própria
+de IA para o usuário e zero automações desse usuário. Nenhum segredo foi exposto.
+O atalho antigo `test/check-live-generation.mjs`, que acessava uma chave global,
+foi aposentado no código: agora termina sem rede ou consumo, mesmo com a antiga
+flag de autorização. O fluxo válido continua sendo o Estúdio autenticado com BYOK.
+Regressão específica aprovada. Suíte atual: 332 aprovados e um TODO preexistente.
+
+## Gates ainda não comprovados
+
 As verificações locais não comprovam publicação de anúncio, geração paga ou
 execução real de regra. A sessão de produção mostrou falta de chave própria do
 usuário; foi solicitado conectá-la em Minha OpenAI, sem enviar segredo na
