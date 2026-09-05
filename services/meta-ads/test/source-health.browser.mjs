@@ -44,3 +44,15 @@ test('guided setup reviews suggestions and persists the chosen reference without
   assert.equal(await dialog.getByLabel('Custo de referência').inputValue(),'75');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
 });
+
+test('a Meta summary failure does not hide healthy CRM results',async t=>{
+  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+  const page=await browser.newPage();page.setDefaultTimeout(5000);
+  const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  await page.route('**/api/today?*',route=>route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'A Meta não respondeu. Tente novamente.'})}));
+  await page.goto(origin+'/integracoes/meta/');
+  await page.getByText('A Meta não respondeu.',{exact:false}).waitFor();
+  await page.locator('#commercial-content').getByText('CRM atualizado',{exact:false}).waitFor();
+  assert.match(await page.locator('#commercial-content').innerText(),/10\.000,00/);
+  assert.deepEqual(errors,[]);
+});

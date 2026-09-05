@@ -273,6 +273,7 @@
     }catch(error){if(current())section.innerHTML='<h3>Publicação</h3><p>'+esc(error.message)+' Feche e abra esta proposta para consultar novamente.</p>';}
   }
   function renderToday(){
+    if(!today)return;
     $('today-explanation').textContent=!workspace?.value.goal?'Escolha o objetivo do resumo em Configurações. As campanhas mantêm seus próprios objetivos.':today.explanation||'Compare os dados antes de preparar um ajuste. Referências definidas por você; análise por regras.';
     const commercialItems=commercial?.analysis.recommendations||[];
     const recommended=[...commercialItems,...today.recommendations.filter(r=>!commercialItems.some(c=>c.assetId===r.assetId))].slice(0,3);
@@ -409,7 +410,7 @@
   async function render(){
     clearMediaUrls();
     const generation=++run;
-    commercial=null;
+    commercial=null;today=null;
     generationSettings=null;proposals=[];generationControls();$('proposals-list').replaceChildren();$('proposal-editor').hidden=true;
     document.querySelectorAll('[data-view]').forEach(b=>{if(b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
     $('title').textContent=views[view][0];$('subtitle').textContent=views[view][1];
@@ -428,11 +429,11 @@
         const result=await get('workspace');if(generation!==run)return;workspace=result;fillWorkspace();message('');return;
       }
       if(view==='overview'){
+        void loadCommercial(generation);
         const [result,history,daily]=await Promise.all([get('today'),get('drafts'),get('daily').catch(()=>null)]);
         if(generation!==run)return;
         today=result;workspace=result.workspace;rows=result.rows;level='campaign';drafts=history.drafts;executionAvailable=history.executionAvailable;
         metrics(result.summary,result.fetchedAt);renderToday();
-        void loadCommercial(generation);
         if(daily)trend(daily);else $('trend').textContent='Não foi possível carregar a série diária. As recomendações acima continuam disponíveis.';
         message('');return;
       }
