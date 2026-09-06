@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install pinned media decoder
+        run: npm ci --prefix services/meta-ads --ignore-scripts --no-fund --no-audit
       - name: Application and API contracts
         run: node --test services/meta-ads/test/*.test.mjs tests/*.test.mjs
       - name: Release recovery tests

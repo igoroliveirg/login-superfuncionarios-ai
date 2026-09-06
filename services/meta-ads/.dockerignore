@@ -1,5 +1,6 @@
 service.env
 .env*
+node_modules
 platform-reference
 test
 docs

@@ -184,7 +184,7 @@ async function loadData() {
   } catch (error) { $('#loading-state').hidden = true; $('#error-state').hidden = false; $('#error-message').textContent = error.message; }
 }
 
-function authenticated(value) { authShell.hidden = value; app.hidden = !value; if (!value) { view.innerHTML=''; setAuthView('login'); } }
+function authenticated(value) { authShell.hidden = value; app.hidden = !value; if (!value) { window.ContentWorkspace?.destroy(); view.innerHTML=''; setAuthView('login'); } }
 
 const sidebarCollapseKey='immersao-sidebar-collapsed';
 function applySidebarCollapsed(collapsed,{persist=false}={}) {
@@ -192,6 +192,7 @@ function applySidebarCollapsed(collapsed,{persist=false}={}) {
   document.documentElement.classList.toggle('sidebar-collapsed',collapsed);
   if(button){const label=collapsed?'Expandir menu':'Recolher menu';button.setAttribute('aria-pressed',String(collapsed));button.setAttribute('aria-label',label);button.title=label;button.querySelectorAll('[data-sidebar-collapse-label],[data-sidebar-collapse-tooltip]').forEach(element=>element.textContent=label);}
   if(collapsed&&submenu&&resourceToggle){submenu.hidden=true;resourceToggle.setAttribute('aria-expanded','false');}
+  if(collapsed)setToolsExpanded(false);
   if(persist){try{localStorage.setItem(sidebarCollapseKey,String(collapsed));}catch{}}
 }
 try{applySidebarCollapsed(localStorage.getItem(sidebarCollapseKey)==='true');}catch{applySidebarCollapsed(false);}
@@ -199,16 +200,32 @@ try{applySidebarCollapsed(localStorage.getItem(sidebarCollapseKey)==='true');}ca
 async function enterSession(session) { state.user = session.user; authenticated(true); await loadData(); }
 
 function parseRoute() { const hash = location.hash.slice(1) || 'home'; const [name,id,subId] = hash.split('/'); return {name,id,subId}; }
+function setToolsExpanded(expanded) {
+  const toggle=$('[data-tools-toggle]'),submenu=$('#platform-tools-submenu');
+  if(!toggle||!submenu)return;
+  toggle.setAttribute('aria-expanded',String(expanded));submenu.hidden=!expanded;
+}
+function renderToolsEntry() {
+  view.innerHTML='<section class="view"><header class="section-heading"><div><p class="eyebrow">Plataforma</p><h1>Ferramentas</h1></div></header><nav class="tools-directory" aria-label="Ferramentas"><a class="button button-secondary" href="/integracoes/meta/">Gestão de Anúncios</a><a class="button button-secondary" href="#conteudo">Conteúdo</a></nav></section>';
+}
+function renderContentEntry() {
+  if(window.ContentWorkspace)window.ContentWorkspace.render({view,user:state.user,profile:state.profile});
+  else view.innerHTML='<section class="view"><header class="section-heading"><div><p class="eyebrow">Ferramentas</p><h1>Conteúdo</h1><p class="muted">A ferramenta de conteúdo não carregou. Criação e publicação no Instagram ainda não estão disponíveis aqui.</p></div></header></section>';
+}
 function setNav(name) {
   document.querySelectorAll('[data-route]').forEach(link => { const active = link.dataset.route === name || (['course','lesson'].includes(name) && link.dataset.route === 'courses') || (name==='project' && link.dataset.route==='projects'); link.classList.toggle('active',active); active ? link.setAttribute('aria-current','page') : link.removeAttribute('aria-current'); });
   const resourcesActive=['tools','skills','designs','mcps'].includes(name),toggle=$('[data-resource-toggle]'),submenu=$('#resources-submenu');
   const resourcesOpen=resourcesActive&&!document.documentElement.classList.contains('sidebar-collapsed');
   toggle.classList.toggle('active',resourcesActive);toggle.setAttribute('aria-expanded',String(resourcesOpen));submenu.hidden=!resourcesOpen;
+  $('[data-tools-toggle]')?.classList.toggle('active',['conteudo','ferramentas'].includes(name));
+  setToolsExpanded(['conteudo','ferramentas'].includes(name)&&!document.documentElement.classList.contains('sidebar-collapsed'));
 }
 function route() {
-  if (app.hidden || !state.courses.length) return;
-  const route = parseRoute(); document.body.dataset.route=route.name; setNav(route.name); document.title = `Imersão IA - ${({home:'Início',courses:'Cursos',course:'Curso',lesson:'Aula','super-ia':'Super IA',projects:'Projetos',project:'Projeto',explore:'Explorar',progress:'Progresso',tools:'Ferramentas',skills:'Skills',designs:'Design',mcps:'MCPs',profile:'Perfil',case:'Caso real'})[route.name] || 'Área de membros'}`;
-  const renderers = {home:renderHome,courses:renderCourses,course:() => renderCourse(route.id),lesson:() => renderLesson(route.id),'super-ia':() => window.SuperIA.render({view,user:state.user,profile:state.profile}),projects:renderProjects,project:() => route.subId?renderProjectGuide(route.id,route.subId):renderProject(route.id),explore:renderExplore,progress:renderProgress,tools:() => renderResources('tools'),skills:() => renderResources('skills'),designs:renderDesigns,mcps:() => renderResources('mcps'),profile:renderProfile,case:() => renderCase(route.id)};
+  const route = parseRoute(),courseIndependent=new Set(['conteudo','ferramentas']);
+  if (app.hidden || (!state.courses.length&&!courseIndependent.has(route.name))) return;
+  document.body.dataset.route=route.name; setNav(route.name); document.title = `Imersão IA - ${({home:'Início',courses:'Cursos',course:'Curso',lesson:'Aula','super-ia':'Super IA',projects:'Projetos',project:'Projeto',explore:'Explorar',progress:'Progresso',conteudo:'Conteúdo',ferramentas:'Ferramentas',tools:'Ferramentas',skills:'Skills',designs:'Design',mcps:'MCPs',profile:'Perfil',case:'Caso real'})[route.name] || 'Área de membros'}`;
+  if(route.name!=='conteudo')window.ContentWorkspace?.destroy();
+  const renderers = {conteudo:renderContentEntry,ferramentas:renderToolsEntry,home:renderHome,courses:renderCourses,course:() => renderCourse(route.id),lesson:() => renderLesson(route.id),'super-ia':() => window.SuperIA.render({view,user:state.user,profile:state.profile}),projects:renderProjects,project:() => route.subId?renderProjectGuide(route.id,route.subId):renderProject(route.id),explore:renderExplore,progress:renderProgress,tools:() => renderResources('tools'),skills:() => renderResources('skills'),designs:renderDesigns,mcps:() => renderResources('mcps'),profile:renderProfile,case:() => renderCase(route.id)};
   (renderers[route.name] || renderHome)(); $('#content').focus({preventScroll:true}); scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 }
 
@@ -418,6 +435,12 @@ function openCopilot() { const lesson=parseRoute().name==='lesson'?state.lessons
 document.body.addEventListener('click',async event=>{ const target=event.target.closest('[data-auth-target],[data-password-toggle],[data-course-filter],[data-complete-lesson],[data-favorite],[data-lesson-tab],[data-chapter-seconds],[data-logout],[data-global-search],[data-copilot],[data-close-dialog],[data-resource-toggle],[data-theme-toggle],[data-project-step],[data-copy-command],[data-copy-design]'); if(!target)return; if(target.dataset.authTarget)setAuthView(target.dataset.authTarget); if(target.hasAttribute('data-password-toggle')){const input=target.parentElement.querySelector('input'),show=input.type==='password';input.type=show?'text':'password';target.textContent=show?'Ocultar':'Mostrar';target.setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha');} if(target.dataset.courseFilter){state.courseFilter=target.dataset.courseFilter;renderCourses();} if(target.dataset.completeLesson)await completeLesson(target.dataset.completeLesson); if(target.dataset.favorite)await toggleFavorite(target.dataset.favorite); if(target.dataset.projectStep)toggleProjectStep(target.dataset.projectId,target.dataset.projectStep,{advance:target.hasAttribute('data-project-advance')}); if(target.hasAttribute('data-copy-command')){try{await navigator.clipboard.writeText(decodeURIComponent(target.dataset.copyCommand));toast('Mensagem copiada.');target.textContent='Copiado';setTimeout(()=>{if(target.isConnected)target.textContent='Copiar mensagem';},1600);}catch{toast('Não foi possível copiar. Selecione o texto manualmente.');}} if(target.hasAttribute('data-copy-design')){const original=target.textContent;try{target.disabled=true;target.textContent='Copiando...';const response=await fetch(target.dataset.copyDesign);if(!response.ok)throw new Error('Falha ao carregar');await navigator.clipboard.writeText(await response.text());toast('DESIGN.md copiado.');target.textContent='DESIGN.md copiado';}catch{toast('Não foi possível copiar o arquivo agora.');target.textContent='Tentar novamente';}finally{target.disabled=false;setTimeout(()=>{if(target.isConnected)target.textContent=original;},1800);}} if(target.dataset.lessonTab){state.lessonTab=target.dataset.lessonTab;renderLesson(parseRoute().id);} if(target.dataset.chapterSeconds)seekChapter(Number(target.dataset.chapterSeconds)); if(target.hasAttribute('data-logout')){await memberDb.signOut();state.user=null;authenticated(false);location.hash='';} if(target.hasAttribute('data-global-search'))openSearch(); if(target.hasAttribute('data-copilot'))openCopilot(); if(target.hasAttribute('data-close-dialog'))dialog.close(); if(target.hasAttribute('data-theme-toggle'))applyTheme(document.documentElement.dataset.theme==='light'?'dark':'light',{persist:true}); if(target.hasAttribute('data-resource-toggle')){const submenu=$('#resources-submenu'),expanded=target.getAttribute('aria-expanded')==='true';target.setAttribute('aria-expanded',String(!expanded));submenu.hidden=expanded;} });
 document.body.addEventListener('keydown',event=>{const tab=event.target.closest('[data-lesson-tab]');if(!tab||!['ArrowLeft','ArrowRight'].includes(event.key))return;event.preventDefault();const tabs=[...tab.parentElement.querySelectorAll('[data-lesson-tab]')],index=tabs.indexOf(tab),next=tabs[(index+(event.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];next.click();requestAnimationFrame(()=>document.querySelector(`[data-lesson-tab="${next.dataset.lessonTab}"]`)?.focus());});
 document.body.addEventListener('click',event=>{
+  const toolsToggle=event.target.closest('[data-tools-toggle]');
+  if(toolsToggle){
+    const expanded=toolsToggle.getAttribute('aria-expanded')==='true';
+    if(document.documentElement.classList.contains('sidebar-collapsed'))applySidebarCollapsed(false,{persist:true});
+    setToolsExpanded(!expanded);return;
+  }
   const collapseButton=event.target.closest('[data-sidebar-collapse]');
   if(collapseButton){applySidebarCollapsed(!document.documentElement.classList.contains('sidebar-collapsed'),{persist:true});return;}
   if(event.target.closest('[data-resource-toggle]')&&document.documentElement.classList.contains('sidebar-collapsed'))applySidebarCollapsed(false,{persist:true});

@@ -2,6 +2,7 @@ import http from 'node:http';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { randomBytes } from 'node:crypto';
+import {AsyncLocalStorage} from 'node:async_hooks';
 import { createStore } from './store.mjs';
 import { AppError, createMeta, loginUrl, verifySignedRequest } from './meta.mjs';
 import { validateWorkspace, measurement,campaignMeasurement, analyzeCampaigns, rankCreatives, budgetProposal } from './workspace.mjs';
@@ -27,11 +28,20 @@ import {creativeTagSource,validateCreativeTags,annotationView,createTagSuggestio
 import {resolveRecommendationOrigin} from './recommendation-origin.mjs';
 import {createMemberAuthorization} from './member-authorization.mjs';
 import {validateAutomation,evaluateAutomation,previewBudget,createAutomationWorker,AUTOMATION_CONFIRMATION,BUDGET_AUTOMATION_CONFIRMATION,AUDIT_AUTOMATION_CONFIRMATION} from './automations.mjs';
+import {createContent} from './content.mjs';
+import {createContentHttp} from './content-http.mjs';
+import {createContentAssets} from './content-assets.mjs';
+import {decodeContentImage} from './content-image.mjs';
+import {createContentOperationsHttp,contentOperationRoutes,contentHttpError} from './content-operations-http.mjs';
+import {createContentServices} from './content-services.mjs';
+import {ContentDeliveryError} from './content-delivery.mjs';
+import {createContentWorker} from './content-worker.mjs';
 
 export const BASE = '/integracoes/meta';
 const publicFiles = new Map([
   [`${BASE}/visual-editor.js`, ['visual-editor.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/visual-composition.js`, ['visual-composition.js', 'application/javascript; charset=utf-8']],
+  [`${BASE}/content-composition.js`, ['content-composition.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/credenciais/`, ['credentials.html', 'text/html; charset=utf-8']],
   [`${BASE}/credentials.js`, ['credentials.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/bussola/privacidade/`, ['bussola-privacy.html', 'text/html; charset=utf-8']],
@@ -55,10 +65,17 @@ export function configuration(env = process.env) {
   if (parsed.origin !== origin || (parsed.protocol !== 'https:' && !['localhost','127.0.0.1'].includes(parsed.hostname))) throw new Error('Invalid META_PUBLIC_ORIGIN');
   const version = env.META_GRAPH_VERSION || 'v26.0';
   if (!/^v\d+\.0$/.test(version)) throw new Error('Invalid META_GRAPH_VERSION');
-  return { origin, version, byok:env.META_BYOK_ENABLED==='1', appId:env.META_APP_ID || '1191063779877265', configId:env.META_CONFIG_ID || '1790076762418542', secret:env.META_APP_SECRET || '', enabled:env.META_LOGIN_ENABLED === '1', budgetExecution:env.META_BUDGET_EXECUTION_ENABLED==='1',publication:env.META_AD_PUBLICATION_ENABLED==='1', ai:generationConfiguration(env),images:imageConfiguration(env),supabaseUrl:env.SUPABASE_URL, anon:env.SUPABASE_ANON_KEY };
+  let contentPublishingEvidence,contentOAuthEvidence,contentCapabilities,contentInsightsEvidence;
+  if(env.CONTENT_INSTAGRAM_EVIDENCE){try{contentPublishingEvidence=JSON.parse(env.CONTENT_INSTAGRAM_EVIDENCE);}catch{throw Error('Invalid content Instagram evidence configuration');}}
+  if(env.CONTENT_INSTAGRAM_OAUTH_EVIDENCE){try{contentOAuthEvidence=JSON.parse(env.CONTENT_INSTAGRAM_OAUTH_EVIDENCE);}catch{throw Error('Invalid content Instagram OAuth evidence configuration');}}
+  if(env.CONTENT_INSTAGRAM_CAPABILITIES){try{contentCapabilities=JSON.parse(env.CONTENT_INSTAGRAM_CAPABILITIES);if(!contentCapabilities||Array.isArray(contentCapabilities)||typeof contentCapabilities!=='object')throw Error();}catch{throw Error('Invalid content Instagram capabilities configuration');}}
+  if(env.CONTENT_INSTAGRAM_INSIGHTS_EVIDENCE){try{contentInsightsEvidence=JSON.parse(env.CONTENT_INSTAGRAM_INSIGHTS_EVIDENCE);}catch{throw Error('Invalid content Instagram insights evidence configuration');}}
+  const contentOAuth={enabled:env.CONTENT_INSTAGRAM_LOGIN_ENABLED==='1',appId:env.INSTAGRAM_LOGIN_APP_ID,appSecret:env.INSTAGRAM_LOGIN_APP_SECRET,callbackUrl:origin+BASE+'/content-callback',scopes:['instagram_business_basic','instagram_business_content_publish','instagram_business_manage_insights'],evidence:contentOAuthEvidence};
+  return { origin, version, byok:env.META_BYOK_ENABLED==='1', appId:env.META_APP_ID || '1191063779877265', configId:env.META_CONFIG_ID || '1790076762418542', secret:env.META_APP_SECRET || '', enabled:env.META_LOGIN_ENABLED === '1', budgetExecution:env.META_BUDGET_EXECUTION_ENABLED==='1',publication:env.META_AD_PUBLICATION_ENABLED==='1', ai:generationConfiguration(env),images:imageConfiguration(env),supabaseUrl:env.SUPABASE_URL, anon:env.SUPABASE_ANON_KEY,contentDbPath:env.CONTENT_DB_PATH||null,contentDataKey:env.CONTENT_DATA_KEY||null,contentPublishingEnabled:env.CONTENT_INSTAGRAM_PUBLISH_ENABLED==='1',contentWorkerEnabled:env.CONTENT_WORKER_ENABLED==='1',contentPublishingEvidence,contentOAuth,contentCapabilities,contentInsightsEvidence,contentInsightsEnabled:env.CONTENT_INSTAGRAM_INSIGHTS_ENABLED==='1' };
 }
 
-export function createServer({ config, store, meta = createMeta(config), fetcher = fetch, membership=createMemberAuthorization(config,fetcher), crm = createCommercialSource(config,fetcher),textProvider=createTextProvider(config.ai,fetcher),imageProvider=createImageProvider(config.images,fetcher) }) {
+export function createServer({ config, store, content=null, contentAssets=null, contentServices=null, meta = createMeta(config), fetcher = fetch, membership=createMemberAuthorization(config,fetcher), crm = createCommercialSource(config,fetcher),textProvider=createTextProvider(config.ai,fetcher),imageProvider=createImageProvider(config.images,fetcher) }) {
+  if(config.contentWorkerEnabled===true&&(!membership.configured||config.contentPublishingEnabled!==true))throw Error('Content worker requires explicit publishing enablement and recurring member verification');
   async function budgetRow(row,connection,period,level){
     if(!row||level!=='adset'||row.objective||!row.campaignId)return row;
     const parents=await meta.assets(connection.token,connection.account,period,'campaign');
@@ -66,11 +83,26 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
   }
   const execution=createExecution({store,meta,enabled:config.budgetExecution===true});
   const publication=createPublication({store,meta,enabled:config.publication===true});
-  const ownAi=createByok({store,fetcher});
+  const ownAi=createByok({store,fetcher,assertMember:owner=>contentMembership.assertActive(owner)});
+  const contentRequests=new AsyncLocalStorage();
+  const contentMembership={get configured(){return membership.configured;},async assertActive(owner){
+    const request=contentRequests.getStore();
+    if(request?.owner){
+      if(request.owner!==owner||await authenticate(request.req,true,false)!==owner)throw new AppError(409,'A sessão mudou durante o processamento.');
+      return;
+    }
+    await membership.assertActive(owner);
+  }};
+  contentServices??=createContentServices({config,content,assets:contentAssets,byok:ownAi,membership:contentMembership,fetcher,store});
   const campaignAudit=createCampaignAudit({store,ownAi});
   const tagSuggestion=createTagSuggestion({store,ownAi});
+  const contentHttp=createContentHttp(content,contentAssets,{...contentServices,assertMember:owner=>contentMembership.assertActive(owner)});
+  const contentOperations=createContentOperationsHttp({content,byok:ownAi,...contentServices});
   const secure = config.origin.startsWith('https:'), cookieName = secure ? '__Secure-sf_meta_flow' : 'sf_meta_flow';
   const cookie = (nonce, age) => `${cookieName}=${nonce}; Path=${BASE}; HttpOnly; SameSite=Lax; Max-Age=${age}${secure?'; Secure':''}`;
+  const socialCookieName=secure?'__Secure-sf_content_flow':'sf_content_flow';
+  const socialCookie=(nonce,age)=>`${socialCookieName}=${nonce}; Path=${BASE}; HttpOnly; SameSite=Lax; Max-Age=${age}${secure?'; Secure':''}`;
+  const socialNonce=req=>(req.headers.cookie||'').split(';').map(x=>x.trim()).find(x=>x.startsWith(`${socialCookieName}=`))?.slice(socialCookieName.length+1);
   const ready = () => Boolean(config.secret && config.enabled && config.supabaseUrl && config.anon);
   const send = (res, status, data) => { res.writeHead(status, { 'Content-Type':'application/json; charset=utf-8' }); res.end(JSON.stringify(data)); };
   const redirect = (res, url) => { res.writeHead(303, { Location:url }); res.end(); };
@@ -79,7 +111,7 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
     for await (const chunk of req) { size += chunk.length; if (size>limit) throw new AppError(413,'Requisição muito grande.'); chunks.push(chunk); }
     const result=Buffer.concat(chunks);return binary?result:result.toString();
   }
-  async function authenticate(req,memberOnly=false) {
+  async function authenticate(req,memberOnly=false,enforceRate=true) {
     const header = req.headers.authorization;
     if (!header?.startsWith('Bearer ') || header.length>10000) throw new AppError(401, 'Entre na plataforma para continuar.');
     if (!config.supabaseUrl || !config.anon) throw new AppError(503, 'O serviço de login está indisponível.');
@@ -93,10 +125,10 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       const access=await fetcher(`${config.supabaseUrl}/rest/v1/member_access?select=email&email=eq.${encodeURIComponent(user.email||'')}&active=eq.true`,{headers:{apikey:config.anon,Authorization:header},redirect:'error',signal:AbortSignal.timeout(10000)});
       if(!access.ok||!(await access.json()).length)throw new AppError(403,'Seu acesso à plataforma não está ativo.');
     }
-    if (!store.rate(user.id,req.method==='GET')) throw new AppError(429,'Aguarde um minuto antes de tentar novamente.');
+    if (enforceRate&&!store.rate(user.id,req.method==='GET')) throw new AppError(429,'Aguarde um minuto antes de tentar novamente.');
     return user.id;
   }
-  const server=http.createServer(async (req,res) => {
+  const server=http.createServer((req,res)=>contentRequests.run({req},async()=>{
     res.setHeader('Cache-Control','no-store');
     res.setHeader('Referrer-Policy','no-referrer');
     res.setHeader('X-Content-Type-Options','nosniff');
@@ -105,6 +137,11 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
     let pathname='';
     try {
       const url = new URL(req.url,config.origin); pathname=url.pathname;
+      if(pathname.startsWith(`${BASE}/content-delivery/`)){
+        if(!contentServices.delivery)throw new AppError(404,'Arquivo temporário não disponível.');
+        const file=await contentServices.delivery.readDelivery(req.url,{method:req.method});
+        res.writeHead(file.status,file.headers);return res.end(file.bytes);
+      }
       if (pathname==='/healthz' && req.method==='GET') return send(res,200,{status:'ok',meta_ready:ready()});
       if (pathname===BASE && req.method==='GET') return redirect(res,`${BASE}/`);
       const file = publicFiles.get(pathname);
@@ -113,6 +150,13 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
         return res.end(req.method==='HEAD'?undefined:readFileSync(new URL(`./public/${file[0]}`,import.meta.url)));
       }
       if (pathname===`${BASE}/api/config` && req.method==='GET') return send(res,200,{ready:ready(),budgetExecution:execution.enabled});
+      if(pathname===`${BASE}/content-callback`&&req.method==='GET'){
+        res.setHeader('Set-Cookie',socialCookie('',0));
+        if(!contentServices.social)throw new AppError(503,'Conexão editorial indisponível.');
+        if([...url.searchParams.keys()].some(k=>!['state','code','error','error_description','error_reason'].includes(k))||url.searchParams.getAll('state').length!==1||url.searchParams.getAll('code').length!==1||url.searchParams.has('error'))throw new AppError(400,'Não foi possível concluir a conexão.');
+        await contentServices.social.complete({state:url.searchParams.get('state'),code:url.searchParams.get('code'),browserNonce:socialNonce(req)});
+        return redirect(res,'/#conteudo');
+      }
       if (pathname===`${BASE}/callback` && req.method==='GET') {
         const nonce = (req.headers.cookie || '').split(';').map(x=>x.trim()).find(x=>x.startsWith(`${cookieName}=`))?.slice(cookieName.length+1);
         res.setHeader('Set-Cookie',cookie('',0));
@@ -155,11 +199,51 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       allowed.set('publication-targets','GET');allowed.set('publications','GET,POST');allowed.set('verify-publication','POST');
       allowed.set('generate-image','GET,POST');
       allowed.set('ai-credentials','GET,POST');allowed.set('ai-remove','POST');allowed.set('ai-relay','POST');
+      allowed.set('content-workspace','GET');allowed.set('content-save','POST');allowed.set('content-record','GET');
+      allowed.set('content-assets','GET,POST');allowed.set('content-asset-file','GET');
+      for(const [name,methods] of contentOperationRoutes)allowed.set(name,methods);
       const action=pathname.slice(`${BASE}/api/`.length);
       if (!allowed.has(action)) throw new AppError(404,'Página não encontrada.');
       if (!allowed.get(action).split(',').includes(req.method)) throw new AppError(405,'Método não permitido.');
       if (req.method==='POST' && req.headers.origin!==config.origin) throw new AppError(403,'Origem inválida.');
-      const owner=await authenticate(req,action==='campaign-audits'||action.startsWith('ai-')||(config.byok&&['creative-proposals','generate-image','automations'].includes(action)));
+      const contentAction=contentOperationRoutes.has(action)||['content-workspace','content-save','content-record','content-assets','content-asset-file'].includes(action);
+      const owner=await authenticate(req,contentAction||action==='campaign-audits'||action.startsWith('ai-')||(config.byok&&['creative-proposals','generate-image','automations'].includes(action)));
+      contentRequests.getStore().owner=owner;
+      if(contentAction){
+        if(contentOperationRoutes.has(action)){
+          let input;
+          if(req.method==='POST'){const raw=await body(req,action==='content-assist'?12*1024*1024:action==='content-sources'?2*1024*1024:131072);try{input=JSON.parse(raw);}catch{throw new AppError(400,'Pedido de conteúdo inválido.');}}
+          await contentMembership.assertActive(owner);
+          let browserNonce;
+          if(action==='content-connections'&&input?.operation==='start'){
+            const prior=socialNonce(req);browserNonce=/^[A-Za-z0-9_-]{32,128}$/.test(prior||'')?prior:randomBytes(32).toString('base64url');
+          }
+          const result=await contentOperations.handle(owner,action,req.method,url,input,{browserNonce});
+          if(browserNonce)res.setHeader('Set-Cookie',socialCookie(browserNonce,600));
+          return send(res,result.status,result.data);
+        }
+        if(action==='content-asset-file'){
+          const {asset,bytes}=await contentHttp.assetFile(owner,url);
+          res.writeHead(200,{'Content-Type':asset.mime,'Content-Length':bytes.length,'Content-Disposition':`inline; filename="image.${asset.mime==='image/png'?'png':'jpg'}"`});
+          return res.end(bytes);
+        }
+        if(action==='content-assets'){
+          if(req.method==='GET')return send(res,200,await contentHttp.assetList(owner,url));
+          const metadata=req.headers['x-content-metadata'];
+          if(typeof metadata!=='string'||metadata.length>8192||!/^[A-Za-z0-9_-]+$/.test(metadata))throw new AppError(400,'Informe a origem e o direito de uso da imagem.');
+          let input;try{input=JSON.parse(Buffer.from(metadata,'base64url').toString('utf8'));}catch{throw new AppError(400,'Dados da imagem inválidos.');}
+          const beforeCommit=async()=>{
+            if(await authenticate(req,true,false)!==owner)throw new AppError(409,'A sessão mudou durante o envio. Entre novamente.');
+          };
+          return send(res,201,{asset:await contentHttp.assetUpload(owner,input,await body(req,5*1024*1024,true),{beforeCommit})});
+        }
+        if(action==='content-workspace')return send(res,200,contentHttp.workspace(owner,url));
+        if(action==='content-record')return send(res,200,contentHttp.record(owner,url));
+        const rawContent=await body(req);
+        let input;try{input=JSON.parse(rawContent);}catch{throw new AppError(400,'Requisição de conteúdo inválida.');}
+        const result=await contentHttp.save(owner,input);
+        return send(res,result.status,{record:result.record});
+      }
       if(action.startsWith('ai-')){
         if(!config.byok)throw new AppError(503,'Conexão individual de IA ainda não habilitada.');
         if(req.method==='GET')return send(res,200,ownAi.status(owner));
@@ -505,15 +589,28 @@ export function createServer({ config, store, meta = createMeta(config), fetcher
       if(action==='daily')return send(res,200,await meta.daily(connection.token,connection.account,period));
       return send(res,200,await meta.overview(connection.token,connection.account,url.searchParams.get('period') || 'last_7d'));
     } catch(error) {
+      if(error instanceof ContentDeliveryError){const wrapped=new AppError(error.status,error.message);wrapped.code=error.code;wrapped.retryable=false;error=wrapped;}
+      error=contentHttpError(error);
+      if(pathname===`${BASE}/content-callback`)return redirect(res,'/?contentConnection=failed#conteudo');
       if (pathname===`${BASE}/callback`) return redirect(res,`${BASE}/?result=failed`);
-      return send(res,error instanceof AppError?error.status:500,{error:error instanceof AppError?error.message:'Não foi possível concluir esta ação. Tente novamente.',...(error instanceof CommercialSourceError?{source:error.source}:{})});
+      const status=error instanceof AppError?error.status:500;
+      const message=error instanceof AppError?error.message:'Não foi possível concluir esta ação. Tente novamente.';
+      const code=error instanceof AppError&&error.code?error.code:status===400?'invalid_request':status===401?'http_401':status===403?'http_403':status===404?'not_found':status===405?'method_not_allowed':status===409?'conflict':status===413?'payload_too_large':status===422?'invalid_content':status===429?'rate_limited':status===503?'unavailable':'internal_error';
+      const retryable=error instanceof AppError&&typeof error.retryable==='boolean'?error.retryable:[429,502,503].includes(status);
+      return send(res,status,{error:message,code,message,retryable,...(error instanceof AppError&&error.currentRevision!==undefined?{currentRevision:error.currentRevision}:{}),...(error instanceof CommercialSourceError?{source:error.source}:{})});
     }
-  });
+  }));
   if(config.automations===true){
     const worker=createAutomationWorker({store,meta,budgetEnabled:config.budgetExecution===true,auditor:config.byok===true?campaignAudit:null,assertMember:membership.assertActive});let timer,busy=false;
     server.on('listening',()=>{timer=setInterval(async()=>{if(busy)return;busy=true;try{await worker.tick();}catch{console.error('Automation worker could not finish a cycle.');}finally{busy=false;}},5000);timer.unref();});
     server.on('close',()=>clearInterval(timer));
   }
+  const closeContent=()=>{for(const service of new Set(Object.values(contentServices)))service?.close?.();contentAssets?.close();content?.close();};
+  const contentWorker=createContentWorker({enabled:config.contentWorkerEnabled===true,publishing:contentServices.publishing,onError:message=>console.error(message)});
+  server.on('listening',()=>contentWorker.start());
+  let contentShutdown=Promise.resolve();
+  server.on('close',()=>{if(config.contentWorkerEnabled===true)contentShutdown=contentWorker.stop().then(closeContent);else closeContent();});
+  server.drainContent=()=>contentShutdown;
   return server;
 }
 
@@ -523,7 +620,9 @@ if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]) {
   config.automations=process.env.META_AUTOMATIONS_ENABLED==='1';
   config.membershipToken=process.env.META_MEMBERSHIP_TOKEN||'';
   const store=createStore(process.env.META_DB_PATH || '/data/meta.sqlite',process.env.META_TOKEN_KEY);
-  const server=createServer({config,store});
+  const content=config.contentDbPath&&config.contentDataKey?createContent({filename:config.contentDbPath,key:config.contentDataKey}):null;
+  const contentAssets=content?createContentAssets({filename:config.contentDbPath+'.assets',key:config.contentDataKey,resolveBrand:(owner,brandId)=>content.read(owner,{kind:'brand',id:brandId}),decodeImage:decodeContentImage}):null;
+  const server=createServer({config,store,content,contentAssets});
   server.listen(Number(process.env.PORT || 4186),process.env.HOST || '127.0.0.1',()=>console.log('Meta integration service ready'));
-  process.on('SIGTERM',()=>server.close(()=>{store.close();process.exit(0);}));
+  process.on('SIGTERM',()=>server.close(async()=>{await server.drainContent();store.close();process.exit(0);}));
 }

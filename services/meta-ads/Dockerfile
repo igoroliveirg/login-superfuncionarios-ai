@@ -1,5 +1,7 @@
 FROM node:22-alpine
 WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --ignore-scripts --no-fund --no-audit
 COPY --chown=node:node package.json *.mjs ./
 COPY --chown=node:node public ./public
 USER node

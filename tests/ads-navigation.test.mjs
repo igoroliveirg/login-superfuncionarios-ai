@@ -3,12 +3,16 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const root=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const ads=readFileSync(new URL('../services/meta-ads/public/index.html',import.meta.url),'utf8');
-test('Main desktop and mobile menus link to same-origin ads workspace',()=>{
-  const links=root.match(/<a href="\/integracoes\/meta\/" data-platform-ads[^>]*>/g)||[];
-  assert.equal(links.length,2);
+test('Ads stays in the desktop Tools group and the mobile Tools directory',()=>{
+  const links=root.match(/<a(?=[^>]*href="\/integracoes\/meta\/")(?=[^>]*data-platform-ads)[^>]*>/g)||[];
+  assert.equal(links.length,1);
   assert.ok(root.indexOf('data-platform-ads')<root.indexOf('class="sidebar-collapse"'));
-  assert.match(root.slice(root.indexOf('class="mobile-nav"')),/data-platform-ads/);
+  const mobile=root.slice(root.indexOf('class="mobile-nav"'));
+  assert.match(mobile,/href="#ferramentas" data-route="ferramentas"/);
+  assert.doesNotMatch(mobile,/data-platform-ads/);
   assert.ok(links.every(link=>!link.includes('data-route')&&!link.includes('target=')));
+  const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+  assert.match(app,/function renderToolsEntry[\s\S]*?href="\/integracoes\/meta\/"[\s\S]*?href="#conteudo"/);
   const css=readFileSync(new URL('../styles.css',import.meta.url),'utf8');
   assert.match(css,/\.app \.mobile-nav\{grid-template-columns:repeat\(7,minmax\(44px,1fr\)\)/);
 });

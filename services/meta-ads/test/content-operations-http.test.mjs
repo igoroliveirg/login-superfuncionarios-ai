@@ -1,0 +1,124 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {randomBytes} from 'node:crypto';
+import {createStore} from '../store.mjs';
+import {createContent} from '../content.mjs';
+import {createContentAssets} from '../content-assets.mjs';
+import {createContentGeneration} from '../content-generation.mjs';
+import {createByok} from '../byok.mjs';
+import {createServer,configuration,BASE} from '../server.mjs';
+import {ContentDeliveryError} from '../content-delivery.mjs';
+
+const owner='11111111-1111-4111-8111-111111111111';
+const other='22222222-2222-4222-8222-222222222222';
+test('signed delivery is an exact unauthenticated capability route, not a public asset library',async t=>{
+  const store=createStore(':memory:',randomBytes(32).toString('hex')),config={origin:'http://127.0.0.1'};
+  const path=BASE+'/content-delivery/'+'a'.repeat(43),calls=[];
+  const server=createServer({config,store,meta:{},fetcher:async()=>{throw Error('No authentication or provider call expected');},contentServices:{delivery:{async readDelivery(url,{method}){calls.push({url,method});if(url!==path)throw new ContentDeliveryError(404,'DELIVERY_UNAVAILABLE','Arquivo temporário não disponível.');if(!['GET','HEAD'].includes(method))throw new ContentDeliveryError(405,'DELIVERY_METHOD','Método não permitido.');return {status:200,headers:{'Content-Type':'image/jpeg','Cache-Control':'private, no-store'},bytes:method==='HEAD'?Buffer.alloc(0):Buffer.from([255,216,255])};}}}});
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const origin=`http://127.0.0.1:${server.address().port}`;
+  t.after(async()=>{await new Promise(resolve=>server.close(resolve));store.close();});
+  const image=await fetch(origin+path);assert.equal(image.status,200);assert.equal(image.headers.get('cache-control'),'private, no-store');assert.deepEqual(Buffer.from(await image.arrayBuffer()),Buffer.from([255,216,255]));
+  assert.equal((await fetch(origin+path,{method:'HEAD'})).status,200);
+  assert.equal((await fetch(origin+path,{method:'POST'})).status,405);
+  const unknown=await fetch(origin+path+'?assetId=other');assert.equal(unknown.status,404);assert.equal((await unknown.json()).code,'DELIVERY_UNAVAILABLE');
+  assert.equal(calls.length,4);
+});
+
+test('organic activation requires explicit server flags and profile-bound evidence',()=>{
+  const defaults=configuration({});assert.equal(defaults.contentPublishingEnabled,false);assert.equal(defaults.contentWorkerEnabled,false);assert.equal(defaults.contentInsightsEnabled,false);
+  const record={apiVersion:'v26.0',observedAt:1,validUntil:2,operations:{}};
+  const configured=configuration({CONTENT_INSTAGRAM_CAPABILITIES:JSON.stringify({'123':record}),CONTENT_INSTAGRAM_INSIGHTS_EVIDENCE:'{"id":"verified"}',CONTENT_INSTAGRAM_INSIGHTS_ENABLED:'1'});
+  assert.deepEqual(configured.contentCapabilities['123'],record);assert.equal(configured.contentInsightsEnabled,true);assert.equal(configured.contentPublishingEnabled,false);
+  assert.throws(()=>configuration({CONTENT_INSTAGRAM_CAPABILITIES:'[]'}),/Invalid content Instagram capabilities/);
+});
+test('content generation uses the authenticated member credential and does not require Ads',async t=>{
+  const store=createStore(':memory:',randomBytes(32).toString('hex'));
+  const content=createContent({key:randomBytes(32).toString('hex')});
+  let paid=0;
+  const fetcher=async(url,options={})=>{
+    if(String(url).endsWith('/auth/v1/user'))return Response.json({id:options.headers.Authorization==='Bearer other'?other:owner,email:'member@example.test',email_confirmed_at:'2026-01-01'});
+    if(String(url).includes('/member_access?'))return Response.json([{email:'member@example.test'}]);
+    if(String(url).includes('/v1/models/'))return Response.json({id:'fixture'});
+    if(String(url).endsWith('/v1/responses')){paid++;return Response.json({output:[{content:[{type:'output_text',text:JSON.stringify({caption:'Legenda sugerida',parts:[],claimsToVerify:[]})}]}]});}
+    throw Error('Unexpected network request');
+  };
+  const byok=createByok({store,fetcher});
+  const generation=createContentGeneration({key:randomBytes(32).toString('hex'),content,byok});
+  const brand=content.save(owner,{kind:'brand',expectedRevision:0,requestId:'ops-brand-001',payload:{name:'Marca editorial',context:{tone:'Direto'}}});
+  const revision=content.save(owner,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'ops-revision-001',payload:{format:'image',caption:'Legenda original',orderedParts:[{assetId:'fixture-image'}],sourceIds:[]}});
+  const config={origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test',anon:'fixture',byok:false};
+  const server=createServer({config,store,content,contentServices:{generation},meta:{},fetcher});
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));config.origin=`http://127.0.0.1:${server.address().port}`;
+  t.after(async()=>{await new Promise(resolve=>server.close(resolve));store.close();});
+  const call=async(path,input,token='member')=>{const r=await fetch(config.origin+BASE+'/api/'+path,{method:input?'POST':'GET',headers:{Authorization:`Bearer ${token}`,Origin:config.origin,'Content-Type':'application/json'},body:input?JSON.stringify(input):undefined});return {status:r.status,data:await r.json()};};
+  const initial=await call('content-credentials');assert.equal(initial.status,200);assert.equal(initial.data.connected,false);
+  const input={brandId:brand.id,contentId:revision.contentId,revisionId:revision.id,credentialRevision:'missing-credential',requestId:'ops-generation-001',instruction:'Ajuste somente a legenda.',selection:{caption:true,partIndices:[]},confirmation:'GERAR COM MINHA OPENAI'};
+  assert.equal((await call('content-generate',input)).status,403);assert.equal(paid,0);
+  const connected=await call('content-credentials',{key:'sk-'+'a'.repeat(32),textLimit:5,imageLimit:0,revision:null,confirmation:'CONECTAR MINHA OPENAI'});
+  assert.equal(connected.status,200);assert.equal(connected.data.connected,true);assert.equal(JSON.stringify(connected).includes('sk-'),false);
+  input.credentialRevision=connected.data.revision;
+  const generated=await call('content-generate',input);assert.equal(generated.status,202);assert.equal(generated.data.job.state,'completed');assert.equal(generated.data.job.suggestions.caption,'Legenda sugerida');assert.equal(paid,1);
+  assert.deepEqual((await call('content-generate',input)).data,generated.data);assert.equal(paid,1);
+  assert.equal((await call(`content-generate?brandId=${brand.id}&requestId=${input.requestId}`,undefined,'other')).status,404);
+  assert.equal(content.read(owner,{kind:'revision',brandId:brand.id,id:revision.id}).caption,'Legenda original');
+  assert.equal((await call(`content-generate?brandId=${brand.id}&requestId=${input.requestId}&ownerId=${other}`)).status,400);
+  assert.equal((await call('content-assist',{operation:'close',brandId:brand.id})).status,400);
+});
+
+test('configured content runtime exposes private sources and editorial plans without Instagram or AI',async t=>{
+  const key=randomBytes(32).toString('hex'),store=createStore(':memory:',key),content=createContent({key});
+  const assets=createContentAssets({key,resolveBrand:(o,b)=>content.read(o,{kind:'brand',id:b}),decodeImage:async()=>({mime:'image/png',width:1080,height:1080})});
+  const config={origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test',anon:'fixture',contentDataKey:key};
+  let active=true,paid=0;
+  const fetcher=async(url,options={})=>{
+    if(String(url).endsWith('/auth/v1/user'))return Response.json({id:options.headers.Authorization==='Bearer other'?other:owner,email:'member@example.test',email_confirmed_at:'2026-01-01'});
+    if(String(url).includes('/member_access?'))return Response.json(active?[{email:'member@example.test'}]:[]);
+    if(String(url).includes('/v1/models/'))return Response.json({id:'fixture'});
+    if(String(url).endsWith('/v1/responses')){paid++;active=false;return Response.json({output:[{content:[{type:'output_text',text:JSON.stringify({caption:'Texto descartado',parts:[],claimsToVerify:[]})}]}]});}
+    throw Error('No external provider authorized');
+  };
+  const brand=content.save(owner,{kind:'brand',expectedRevision:0,requestId:'runtime-brand-001',payload:{name:'Marca sem integração',context:{}}});
+  const revision=content.save(owner,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'runtime-revision-001',payload:{format:'image',caption:'Texto manual',orderedParts:[{assetId:'fixture'}],sourceIds:[]}});
+  const server=createServer({config,store,content,contentAssets:assets,fetcher,meta:{}});
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));config.origin=`http://127.0.0.1:${server.address().port}`;
+  t.after(async()=>{await new Promise(resolve=>server.close(resolve));store.close();});
+  const call=async(path,input,token='member')=>{const r=await fetch(config.origin+BASE+'/api/'+path,{method:input?'POST':'GET',headers:{Authorization:`Bearer ${token}`,Origin:config.origin,'Content-Type':'application/json'},body:input?JSON.stringify(input):undefined});return {status:r.status,data:await r.json()};};
+  const added=await call('content-sources',{operation:'save',brandId:brand.id,expectedRevision:0,requestId:'runtime-source-001',source:{kind:'text',name:'Referência privada',text:'Informações internas do trabalho.',confidential:true,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',evidence:'Documento interno',rights:'owned'}}});
+  assert.equal(added.status,200);assert.equal(added.data.source.confidential,true);
+  const list=await call(`content-sources?brandId=${brand.id}`);assert.equal(list.data.sources.length,1);assert.equal(list.data.sources[0].text,undefined);
+  assert.equal((await call(`content-sources?brandId=${brand.id}`,undefined,'other')).status,404);
+  const upload={operation:'save',brandId:brand.id,expectedRevision:0,requestId:'runtime-file-001',source:{kind:'file',name:'Referência.md',mime:'text/markdown',bytesBase64:Buffer.from('# Material\nTexto revisável.').toString('base64'),confidential:true,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',rights:'owned',evidence:'Arquivo próprio'}}};
+  const file=await call('content-sources',upload);assert.equal(file.status,200);assert.match(file.data.source.text,/Texto revisável/);
+  assert.equal((await call('content-sources',{...upload,requestId:'runtime-file-bad',source:{...upload.source,bytesBase64:'a==='}})).status,400);
+  const unknownSource=await call('content-save',{kind:'brief',brandId:brand.id,expectedRevision:0,requestId:'runtime-brief-bad',payload:{topic:'Tema',objective:'Objetivo',audience:'Público',pillar:'Editorial',sourceIds:['unknown-source']}});
+  assert.equal(unknownSource.status,404);
+  const linked=await call('content-save',{kind:'brief',brandId:brand.id,expectedRevision:0,requestId:'runtime-brief-good',payload:{topic:'Tema',objective:'Objetivo',audience:'Público',pillar:'Editorial',sourceIds:[added.data.source.id]}});
+  assert.equal(linked.status,201);
+  const social=await call(`content-connections?brandId=${brand.id}`);assert.equal(social.status,200);assert.deepEqual(social.data,{connections:[],oauthEnabled:[]});
+  const start=await call('content-connections',{operation:'start',brandId:brand.id,provider:'instagram_login',requestId:'runtime-oauth-001'});assert.equal(start.status,503);assert.equal(start.data.code,'SOCIAL_PROTOCOL_UNVERIFIED');
+  const plan=await call('content-schedules',{operation:'plan',brandId:brand.id,revisionId:revision.id,dueAtUtc:'2026-10-01T12:00:00Z',localDateTime:'2026-10-01T09:00:00',timeZone:'America/Sao_Paulo',offset:'-03:00',requestId:'runtime-plan-001'});
+  assert.equal(plan.status,200);assert.equal(plan.data.schedule.state,'planned');assert.equal(plan.data.schedule.approvalId,null);
+  assert.equal((await call(`content-schedules?brandId=${brand.id}&scheduleId=${plan.data.schedule.id}`)).data.schedule.id,plan.data.schedule.id);
+  const ideas=await call('content-assist',{operation:'ideas',brandId:brand.id,topic:'Atendimento',objective:'Explicar o processo',audience:'Lojistas',sourceIds:[added.data.source.id]});
+  assert.equal(ideas.status,200);assert.equal(ideas.data.result.basis.sources[0].id,added.data.source.id);
+  assert.equal((await call(`content-results?brandId=${brand.id}`)).status,200);
+  const noReceipt=await call('content-results',{operation:'collect',brandId:brand.id,scheduleId:plan.data.schedule.id,requestId:'runtime-metrics-001',windowSeconds:86400});
+  assert.equal(noReceipt.status,409);assert.equal(noReceipt.data.code,'METRICS_RECEIPT_REQUIRED');
+  const copyInput={brandId:brand.id,revisionId:revision.id,account:'act_1',requestId:'copy:runtime.001',confirmation:'CRIAR PROPOSTA PARA ANUNCIOS'};
+  assert.equal((await call('content-ads-copy',copyInput)).status,403);
+  store.save(owner,'meta-user','fixture-token',Date.now()+60_000);store.select(owner,'act_1');
+  store.saveWorkspace(owner,'act_1',{business:{destination:'https://example.test'}},0);
+  const copy=await call('content-ads-copy',copyInput);
+  assert.equal(copy.status,200);assert.equal(copy.data.copy.publication.attempted,false);
+  assert.equal(store.creatives(owner,'act_1').length,1);
+  assert.deepEqual((await call('content-ads-copy',copyInput)).data,copy.data);
+  assert.equal(store.creatives(owner,'act_1').length,1);
+  assert.equal(paid,0);
+  const ownKey=await call('content-credentials',{key:'sk-'+'a'.repeat(32),textLimit:2,imageLimit:0,revision:null,confirmation:'CONECTAR MINHA OPENAI'});
+  assert.equal(ownKey.status,200);
+  const revoked=await call('content-generate',{brandId:brand.id,contentId:revision.contentId,revisionId:revision.id,credentialRevision:ownKey.data.revision,requestId:'runtime-revoked-gen',instruction:'Revisar legenda',selection:{caption:true,partIndices:[]},confirmation:'GERAR COM MINHA OPENAI'});
+  assert.equal(revoked.status,403);assert.equal(paid,1);
+  active=true;
+  const discarded=await call(`content-generate?brandId=${brand.id}&requestId=runtime-revoked-gen`);
+  assert.equal(discarded.data.job.state,'discarded');assert.equal(discarded.data.job.suggestions,undefined);
+});

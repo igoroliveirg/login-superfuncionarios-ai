@@ -1398,3 +1398,5 @@ html[data-theme="light"] .resources-result span{color:#815000}
 /* Seven destinations: preserve readable touch targets on narrow screens. */
 @media(max-width:760px){.app .mobile-nav{grid-template-columns:repeat(7,minmax(44px,1fr));overflow-x:auto}.mobile-nav a{min-height:44px}}
 @media(max-width:760px){.observatory-index{min-height:44px;align-items:center}.theme-toggle-compact{min-height:44px}}
+.tools-directory{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
+.tools-directory>a{min-height:48px}

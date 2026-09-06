@@ -8,3 +8,4 @@ smoke.mjs
 .dev-server.pid
 .vercel
 .env*
+node_modules/

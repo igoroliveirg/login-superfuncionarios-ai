@@ -14,6 +14,16 @@ const key='sk-'+ 'fakeA'.repeat(10),key2='sk-'+ 'fakeB'.repeat(10);
 const input=(apiKey=key,revision=null,limits={})=>({key:apiKey,revision,confirmation:'CONECTAR MINHA OPENAI',textLimit:2,imageLimit:1,...limits});
 const payload=(requestId='request_000000000001')=>({kind:'text',requestId,payload:{input:[{role:'user',content:'Teste sintético'}],max_output_tokens:32,text:{format:{type:'json_object'}}}});
 const output=()=>Response.json({status:'completed',output:[],usage:{input_tokens:10,output_tokens:3}});
+test('Transcription uses only the connected key, fixed audio endpoint and durable request identity',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
+ const ai=createByok({store,fetcher:async(url,options)=>{if(String(url).includes('/models/'))return Response.json({});sent={url:String(url),authorization:options.headers.Authorization,body:options.body};return Response.json({text:'Transcrição revisável'});}});
+ await ai.save(owner,input());
+ const request={kind:'transcription',requestId:'request_000000000031',credentialRevision:ai.status(owner).revision,payload:{audioBase64:Buffer.from('fixture audio').toString('base64'),mime:'audio/mpeg',filename:'entrevista.mp3',language:'pt'}};
+ assert.deepEqual(await ai.relay(owner,request),{text:'Transcrição revisável'});
+ assert.equal(sent.url,'https://api.openai.com/v1/audio/transcriptions');assert.equal(sent.authorization,'Bearer '+key);assert.ok(sent.body instanceof FormData);
+ await assert.rejects(()=>ai.relay(owner,request),e=>e.status===409);
+ await assert.rejects(()=>ai.relay(other,{...request,requestId:'request_000000000032'}),e=>e.status===403);
+});
 test('Own-key relay preserves inline production attachments, rejects remote URLs and keeps image limit zero',async t=>{
  const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
  const ai=createByok({store,fetcher:async(url,opts)=>{if(String(url).includes('/models/'))return Response.json({});sent=JSON.parse(opts.body);return output();}});
@@ -55,13 +65,18 @@ test('No admin fallback; fixed destinations; quotas are per-user, durable across
  assert.ok(paid.every(c=>JSON.parse(c.body).model==='gpt-4.1-mini'&&JSON.parse(c.body).store===false));
 });
 test('Provider refusal redacted, counted, never retried; deletion during in-flight request discards result',async t=>{
- const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let finish;
- const ai=createByok({store,fetcher:async url=>String(url).includes('/models/')?Response.json({}):new Promise(resolve=>finish=resolve)});
- await ai.save(owner,input());const pending=ai.relay(owner,payload());ai.remove(owner,ai.status(owner).revision);finish(output());
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let finish,started;const startedPromise=new Promise(resolve=>started=resolve);
+ const ai=createByok({store,fetcher:async url=>String(url).includes('/models/')?Response.json({}):new Promise(resolve=>{finish=resolve;started();})});
+ await ai.save(owner,input());const pending=ai.relay(owner,payload());await startedPromise;ai.remove(owner,ai.status(owner).revision);finish(output());
  await assert.rejects(()=>pending,e=>e.status===409);assert.equal(ai.status(owner).usage.recent[0].status,'uncertain');
  const bad=createByok({store,fetcher:async url=>String(url).includes('/models/')?Response.json({}):Response.json({error:{message:key}},{status:429})});
  await bad.save(owner,input());await assert.rejects(()=>bad.relay(owner,payload('request_000000000002')),e=>!e.message.includes(key)&&e.status===502);
  assert.equal(bad.status(owner).usage.counts.text,2);
+});
+test('membership revoked during key validation cannot persist a new credential',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let active=true;
+ const ai=createByok({store,assertMember:async()=>{if(!active)throw Object.assign(new Error('Revoked'),{status:403});},fetcher:async()=>{active=false;return Response.json({});}});
+ await assert.rejects(()=>ai.save(owner,input()),e=>e.status===403);assert.equal(ai.status(owner).connected,false);
 });
 test('Credential and relay HTTP routes enforce membership, auth, origin, and ignore forged owner IDs',async t=>{
  const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());

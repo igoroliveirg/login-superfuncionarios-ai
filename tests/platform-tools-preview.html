@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="/"><title>QA isolada — navegação Ferramentas</title><link rel="stylesheet" href="assets/brand/tokens.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="super-ai.css">
+<div class="app" id="fixture"></div>
+<script>
+(async()=>{
+  const [html,code]=await Promise.all([fetch('index.html').then(r=>r.text()),fetch('app.js').then(r=>r.text())]);
+  const source=new DOMParser().parseFromString(html,'text/html');
+  for(const selector of ['.sidebar','.mobile-nav'])document.querySelector('#fixture').append(source.querySelector(selector));
+  const main=document.createElement('main');main.id='content';main.tabIndex=-1;main.innerHTML='<p>QA isolada da navegação. Sem sessão, dados ou ações comerciais.</p><button id="light">Alternar tema</button><div id="view"></div>';document.querySelector('#fixture').append(main);
+  const functionSource=name=>code.match(new RegExp('function '+name+'\\([^]*?\\n\\}'))[0];
+  const script=document.createElement('script');
+  script.textContent="const $=s=>document.querySelector(s),view=$('#view'),sidebarCollapseKey='qa-sidebar';\n"+
+    ['setToolsExpanded','applySidebarCollapsed','renderToolsEntry','renderContentEntry'].map(functionSource).join('\n')+'\n'+
+    code.match(/document.body.addEventListener\('click',event=>\{\n  const toolsToggle=[\s\S]*?\n\}\);/)[0]+
+    "\nfunction show(){location.hash==='#conteudo'?renderContentEntry():renderToolsEntry();}addEventListener('hashchange',show);show();$('#light').onclick=()=>document.documentElement.dataset.theme=document.documentElement.dataset.theme==='light'?'dark':'light';";
+  document.body.append(script);
+})();
+</script></html>

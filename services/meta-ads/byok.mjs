@@ -2,11 +2,12 @@ import {randomBytes,createHash} from 'node:crypto';
 import {AppError} from './meta.mjs';
 import {createTextProvider} from './generation.mjs';
 import {createImageProvider} from './image-generation.mjs';
-const TEXT_MODEL='gpt-4.1-mini', IMAGE_MODEL='gpt-image-2';
-export function createByok({store,fetcher=fetch}){
+const TEXT_MODEL='gpt-4.1-mini', IMAGE_MODEL='gpt-image-2', TRANSCRIBE_MODEL='gpt-transcribe';
+export function createByok({store,fetcher=fetch,assertMember=async()=>{}}){
   function credential(owner){const c=store.aiCredential(owner);if(!c)throw new AppError(403,'Conecte sua própria chave OpenAI em Minha OpenAI para gerar.');return c;}
   function status(owner){const c=store.aiCredential(owner);return {connected:!!c,revision:c?.revision||null,updated:c?.updated||null,billing:'user_openai',textModel:TEXT_MODEL,imageModel:IMAGE_MODEL,textLimit:c?.textLimit??20,imageLimit:c?.imageLimit??3,usage:store.aiUsage(owner)};}
   async function save(owner,input){
+    await assertMember(owner);
     if(input.confirmation!=='CONECTAR MINHA OPENAI')throw new AppError(400,'Confirme que a chave e a cobrança pertencem à sua conta OpenAI.');
     if(typeof input.key!=='string'||!/^sk-[A-Za-z0-9_-]{20,500}$/.test(input.key))throw new AppError(400,'Informe uma chave OpenAI válida.');
     if(!Number.isSafeInteger(input.textLimit)||input.textLimit<1||input.textLimit>200||!Number.isSafeInteger(input.imageLimit)||input.imageLimit<0||input.imageLimit>20)throw new AppError(400,'Escolha de 1 a 200 textos e de 0 a 20 imagens por dia.');
@@ -15,12 +16,14 @@ export function createByok({store,fetcher=fetch}){
     try{response=await fetcher('https://api.openai.com/v1/models/'+TEXT_MODEL,{headers:{Authorization:'Bearer '+input.key},redirect:'error',signal:AbortSignal.timeout(12000)});}catch{throw new AppError(503,'Não foi possível validar a chave com a OpenAI. Tente mais tarde.');}
     await response.body?.cancel();
     if(!response.ok)throw new AppError(400,'A OpenAI não confirmou acesso ao modelo de texto. Confira a chave e as permissões do projeto. Sua conexão anterior foi preservada.');
+    await assertMember(owner);
     store.saveAiCredential(owner,{key:input.key,textLimit:input.textLimit,imageLimit:input.imageLimit},input.revision);
     return status(owner);
   }
   async function metered(owner,c,url,options,id=randomBytes(16).toString('hex')){
-    if(!['https://api.openai.com/v1/responses','https://api.openai.com/v1/images/edits','https://api.openai.com/v1/images/generations'].includes(String(url)))throw new AppError(400,'Destino de IA inválido.');
+    if(!['https://api.openai.com/v1/responses','https://api.openai.com/v1/images/edits','https://api.openai.com/v1/images/generations','https://api.openai.com/v1/audio/transcriptions'].includes(String(url)))throw new AppError(400,'Destino de IA inválido.');
     const kind=String(url).includes('/images/')?'image':'text';
+    await assertMember(owner);
     store.claimAiUsage(owner,id,kind,createHash('sha256').update(String(options.body)).digest('hex'),c.revision);
     let response;
     try{
@@ -29,6 +32,7 @@ export function createByok({store,fetcher=fetch}){
       const chunks=[];let size=0;const reader=response.body?.getReader();if(!reader)throw Error('empty');
       try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>12*1024*1024)throw Error('large');chunks.push(value);}}finally{await reader.cancel();}
       const bytes=Buffer.concat(chunks),data=JSON.parse(bytes.toString());
+      await assertMember(owner);
       if(store.aiCredential(owner)?.revision!==c.revision)throw new AppError(409,'Sua chave foi alterada ou removida durante a geração. Pode ter havido consumo na sua conta.');
       store.finishAiUsage(owner,id,'completed',data.usage);
       return new Response(bytes,{status:200,headers:{'Content-Type':'application/json'}});
@@ -73,8 +77,15 @@ export function createByok({store,fetcher=fetch}){
     }else if(input.kind==='image'){
       const p=input.payload;if(typeof p?.prompt!=='string'||p.prompt.length>16000||!p.prompt.trim())throw new AppError(400,'Pedido de imagem inválido.');
       url='https://api.openai.com/v1/images/generations';body={model:IMAGE_MODEL,prompt:p.prompt,size:'1536x1024',quality:'medium',output_format:'webp',n:1};
+    }else if(input.kind==='transcription'){
+      const p=input.payload;
+      if(!p||typeof p.audioBase64!=='string'||!/^[A-Za-z0-9+/]*={0,2}$/.test(p.audioBase64)||typeof p.mime!=='string'||!['audio/mpeg','audio/mp4','audio/wav','audio/webm','audio/ogg'].includes(p.mime)||typeof p.filename!=='string'||!/^[A-Za-z0-9._-]{1,160}$/.test(p.filename)||(p.language!==undefined&&(typeof p.language!=='string'||!/^[a-z]{2,3}$/i.test(p.language))))throw new AppError(400,'Pedido de transcrição inválido.');
+      const audio=Buffer.from(p.audioBase64,'base64');if(!audio.length||audio.length>20*1024*1024)throw new AppError(413,'Envie um áudio de até 20 MB para transcrição.');
+      const form=new FormData();form.set('model',TRANSCRIBE_MODEL);form.set('response_format','json');if(p.language)form.set('language',p.language.toLowerCase());form.set('file',new Blob([audio],{type:p.mime}),p.filename);
+      url='https://api.openai.com/v1/audio/transcriptions';body=form;
     }else throw new AppError(400,'Tipo de geração inválido.');
-    const response=await metered(owner,c,url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(180000)},input.requestId);
+    const multipart=input.kind==='transcription';
+    const response=await metered(owner,c,url,{method:'POST',headers:multipart?{}:{'Content-Type':'application/json'},body:multipart?body:JSON.stringify(body),signal:AbortSignal.timeout(180000)},input.requestId);
     return response.json();
   }
   return {status,save,providers,relay,remove:(owner,revision)=>{store.removeAiCredential(owner,revision);return status(owner);}};

@@ -191,6 +191,22 @@ export function createStore(filename, key) {
       }
       return db.prepare('SELECT * FROM creative_proposals WHERE owner=? AND account=? ORDER BY created DESC LIMIT 100').all(owner,account).map(draftRow);
     },
+    // Manual content-copy proposals are deliberately outside the paid-generation
+    // quota. They are only legacy creative records: this method never creates a
+    // publication, remote object, budget operation, or provider request.
+    prepareContentCopy(owner,account,requestId,proposal){
+      if(typeof account!=='string'||!/^act_[0-9]+$/.test(account)||typeof requestId!=='string'||!/^[A-Za-z0-9_-]{16,80}$/.test(requestId)||!proposal||typeof proposal!=='object'||Array.isArray(proposal))throw new AppError(400,'Proposta de conteúdo inválida.');
+      const connection=this.get(owner);if(!connection||connection.account!==account||connection.expires<=Date.now())throw new AppError(403,'A conta de anúncios selecionada não está autorizada para este proprietário.');
+      if(proposal.remote!==undefined||proposal.publication!==undefined||proposal.budget!==undefined)throw new AppError(400,'A cópia de conteúdo não pode definir publicação ou orçamento.');
+      const fingerprint=hash(JSON.stringify(proposal));db.exec('BEGIN IMMEDIATE');
+      try{
+        const previous=db.prepare('SELECT * FROM creative_proposals WHERE owner=? AND account=? AND request_id=?').get(owner,account,requestId);
+        if(previous){if(previous.fingerprint!==fingerprint)throw new AppError(409,'Esta solicitação já foi usada para outra proposta.');db.exec('COMMIT');return draftRow(previous);}
+        const id=randomBytes(16).toString('hex'),at=Date.now(),value={...proposal,origin:'content_copy',reviewed:false,remote:undefined};
+        db.prepare("INSERT INTO creative_proposals(id,owner,account,request_id,fingerprint,sealed,status,created,updated) VALUES(?,?,?,?,?,?,'ready',?,?)").run(id,owner,account,requestId,fingerprint,seal(JSON.stringify(value),scope(owner,account)),at,at);
+        audit(owner,'content_copy_prepared');db.exec('COMMIT');return this.creative(owner,account,id);
+      }catch(error){db.exec('ROLLBACK');throw error;}
+    },
     beginCreative(owner,account,requestId,proposal,dailyLimit,bucket='text'){
       if(!Number.isInteger(dailyLimit)||dailyLimit<1)throw new AppError(503,'Limite de geração não configurado.');
       if(!['text','image'].includes(bucket))throw new Error('Invalid quota bucket');
