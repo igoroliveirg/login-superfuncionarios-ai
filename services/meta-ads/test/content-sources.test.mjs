@@ -40,6 +40,23 @@ test('stores versioned private local text documents with declared rights and dur
   assert.deepEqual(await restored.read(owner,{brandId:f.brand.id,id:created.id}),revised);
 });
 
+test('an image source references only a private same-brand asset and never invents a description',async t=>{
+  const f=await setup(t),asset={id:'asset-image-0001',ownerId:owner,brandId:f.brand.id,filename:'equipe.png',publicable:false,source:{origin:'upload',author:provenance.author,date:provenance.date,evidence:provenance.evidence,rights:provenance.rights,url:null}};
+  const sources=createContentSources({key:randomBytes(32).toString('hex'),content:f.content,assets:{read:async(actualOwner,{brandId,id})=>{
+    assert.equal(actualOwner,owner);assert.equal(brandId,f.brand.id);assert.equal(id,asset.id);return asset;
+  }}});t.after(()=>sources.close());
+  const saved=await sources.save(owner,{brandId:f.brand.id,expectedRevision:0,requestId:'source-image-0001',source:{kind:'image',name:'Foto da equipe',assetId:asset.id,text:'',confidential:true,publicable:false,provenance}});
+  assert.equal(saved.kind,'image');assert.equal(saved.assetId,asset.id);assert.equal(saved.text,'');assert.equal(saved.provenance.rights,'owned');
+  await assert.rejects(()=>sources.save(owner,{brandId:f.brand.id,expectedRevision:0,requestId:'source-image-0002',source:{kind:'image',name:'Foto sem prova',assetId:asset.id,text:'Descrição inventada',confidential:false,publicable:true,provenance:{...provenance,rights:'unknown',evidence:''}}}),error=>error.status===422);
+});
+
+test('membership is revalidated after an image-library lookup before persisting a source',async t=>{
+  const f=await setup(t);let active=true;
+  const sources=createContentSources({key:randomBytes(32).toString('hex'),content:f.content,assertMember:async()=>{if(!active)throw Object.assign(new Error('Revogado'),{status:403});},assets:{read:async()=>{active=false;return {id:'asset-image-0002',ownerId:owner,brandId:f.brand.id,publicable:false,source:{origin:'upload',author:provenance.author,date:provenance.date,evidence:provenance.evidence,rights:provenance.rights}};}}});t.after(()=>sources.close());
+  await assert.rejects(()=>sources.save(owner,{brandId:f.brand.id,expectedRevision:0,requestId:'source-image-revoked-0001',source:{kind:'image',name:'Foto privada',assetId:'asset-image-0002',text:'',confidential:true,publicable:false,provenance}}),error=>error.status===403);
+  active=true;assert.deepEqual(await sources.list(owner,{brandId:f.brand.id}),[]);
+});
+
 test('source ingestion rejects unsafe declarations and fails closed when link extraction capability is unavailable',async t=>{
   const f=await setup(t);
   await assert.rejects(()=>f.sources.save(owner,{brandId:f.brand.id,expectedRevision:0,requestId:'source-save-1001',source:{kind:'text',name:'Confidencial',text:'Segredo',confidential:true,publicable:true,provenance}}),error=>error.status===422);

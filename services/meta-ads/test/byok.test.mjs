@@ -24,6 +24,13 @@ test('Transcription uses only the connected key, fixed audio endpoint and durabl
  await assert.rejects(()=>ai.relay(owner,request),e=>e.status===409);
  await assert.rejects(()=>ai.relay(other,{...request,requestId:'request_000000000032'}),e=>e.status===403);
 });
+test('Transcription accepts a bounded MP4 video only through the own-key media relay',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
+ const ai=createByok({store,fetcher:async(url,options)=>{if(String(url).includes('/models/'))return Response.json({});sent={url:String(url),body:options.body};return Response.json({text:'Texto revisável'});}});
+ await ai.save(owner,input());
+ const request={kind:'transcription',requestId:'request_000000000033',credentialRevision:ai.status(owner).revision,payload:{mediaBase64:Buffer.from('video fixture').toString('base64'),mime:'video/mp4',filename:'entrevista.mp4'}};
+ assert.deepEqual(await ai.relay(owner,request),{text:'Texto revisável'});assert.equal(sent.url,'https://api.openai.com/v1/audio/transcriptions');assert.equal(sent.body.get('file').type,'video/mp4');
+});
 test('Own-key relay preserves inline production attachments, rejects remote URLs and keeps image limit zero',async t=>{
  const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
  const ai=createByok({store,fetcher:async(url,opts)=>{if(String(url).includes('/models/'))return Response.json({});sent=JSON.parse(opts.body);return output();}});

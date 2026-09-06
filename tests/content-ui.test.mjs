@@ -5,6 +5,7 @@ import vm from 'node:vm';
 
 const source=readFileSync(new URL('../content.js',import.meta.url),'utf8');
 const appSource=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const contentCss=readFileSync(new URL('../content.css',import.meta.url),'utf8');
 
 function boot(fetchImpl,{token='member-token',urlApi=URL,contentEditor,publishingUi}={}){
   const window={memberDb:{session:{access_token:token}},...(contentEditor?{ContentEditor:contentEditor}:{}),...(publishingUi?{ContentPublishingUI:publishingUi}:{})};
@@ -85,7 +86,7 @@ test('creating a brief keeps it inside the selected brand',async()=>{
   const calls=[];
   const api=boot(async(url,options={})=>{
     calls.push({url:String(url),options});
-    if(options.method==='POST')return jsonResponse({record:{id:'brief-2',brandId:'brand-1',topic:'Agentes no atendimento',objective:'Orientar',audience:'Empreendedores',pillar:'Operação',sourceIds:[],revision:1}});
+    if(options.method==='POST')return jsonResponse({record:{id:'brief-2',brandId:'brand-1',topic:'Agentes no atendimento',objective:'Orientar',audience:'Empreendedores',pillar:'Operação',approach:'Começar por uma situação real.',sourceIds:[],revision:1}});
     if(String(url).includes('kind=brands'))return jsonResponse({brands:[{id:'brand-1',name:'AIHero',context:{},revision:1}]});
     return jsonResponse({briefs:[]});
   });
@@ -94,7 +95,7 @@ test('creating a brief keeps it inside the selected brand',async()=>{
   await mounted.ready;
   const button={closest:selector=>selector==='[data-content-action]'?button:null,dataset:{contentAction:'new-brief'}};
   view.emit('click',button);
-  const values={topic:'Agentes no atendimento',objective:'Orientar',audience:'Empreendedores',pillar:'Operação'};
+  const values={topic:'Agentes no atendimento',objective:'Orientar',audience:'Empreendedores',pillar:'Operação',approach:'Começar por uma situação real.'};
   const form={matches:selector=>selector==='[data-content-form]',dataset:{contentForm:'brief'},elements:Object.fromEntries(Object.entries(values).map(([key,value])=>[key,{value}])),querySelector(){return null;}};
   await view.emit('submit',form);
   await mounted.whenIdle();
@@ -103,6 +104,7 @@ test('creating a brief keeps it inside the selected brand',async()=>{
   assert.equal(body.brandId,'brand-1');
   assert.deepEqual(body.payload,{...values,sourceIds:[]});
   assert.match(view.innerHTML,/Agentes no atendimento/);
+  assert.match(view.innerHTML,/Começar por uma situação real/);
   assert.match(view.innerHTML,/Pauta salva/);
 });
 
@@ -148,10 +150,35 @@ test('Production lists only real saved items for the selected brand',async()=>{
   view.emit('click',production);await mounted.whenIdle();
   assert.match(view.innerHTML,/Criação manual/);
   assert.match(view.innerHTML,/Uma ideia por vez/);
-  assert.match(view.innerHTML,/Carrossel · revisão 2/);
+  assert.match(view.innerHTML,/Carrossel · Em produção · revisão 2/);
   assert.match(view.innerHTML,/Abrir editor/);
   assert.match(view.innerHTML,/data-production-thumb="content-1"/);
+  assert.match(view.innerHTML,/content-production-summary/);
+  assert.match(contentCss,/grid-template-columns:112px minmax\(0,1fr\)/);
+  assert.match(contentCss,/\.content-production-thumb\{[^}]*grid-row:1\/3/);
+  assert.match(contentCss,/\.content-production-actions\{grid-column:2/);
+  assert.match(contentCss,/@container contentpanel \(max-width:520px\)[\s\S]*?grid-template-columns:minmax\(0,1fr\)!important/);
   assert.ok(calls.some(url=>url.includes('kind=items&brandId=brand-1')));
+});
+
+test('Production search and segmented filters cover text, format and stage',async()=>{
+  const items=[
+    {id:'content-1',stage:'producing',revision:1,format:'image',caption:'Rotina da loja',text:'Foto do balcão',updatedAt:'2026-09-06T12:00:00Z'},
+    {id:'content-2',stage:'draft',revision:1,format:'carousel',caption:'Campanha de inverno',text:'Roteiro detalhado da vitrine',updatedAt:'2026-09-06T12:00:00Z'},
+    {id:'content-3',stage:'ready',revision:1,format:'image',caption:'Checklist semanal',updatedAt:'2026-09-06T12:00:00Z'}
+  ];
+  const api=boot(async url=>String(url).includes('kind=items')?jsonResponse({items}):String(url).includes('kind=brands')?jsonResponse({brands:[{id:'brand-1',name:'AIHero',context:{},revision:1}]}):jsonResponse({briefs:[]}));
+  const view=viewFixture(),mounted=api.render({view,user:{id:'user-1'},profile:{}});await mounted.ready;
+  const production={closest:selector=>selector==='[data-content-action]'?production:null,dataset:{contentAction:'production'}};view.emit('click',production);await mounted.whenIdle();
+  const search=value=>view.emit('input',{matches:selector=>selector==='[data-content-search]',value});
+  search('roteiro detalhado');assert.match(view.innerHTML,/Campanha de inverno/);assert.doesNotMatch(view.innerHTML,/Rotina da loja|Checklist semanal/);
+  search('pronta');assert.match(view.innerHTML,/Checklist semanal/);assert.doesNotMatch(view.innerHTML,/Campanha de inverno|Rotina da loja/);
+  search('');
+  const filter=(name,value)=>{const control={dataset:{contentFilter:name,value},closest:selector=>selector==='[data-content-filter]'?control:null};view.emit('click',control);};
+  filter('format','carousel');assert.match(view.innerHTML,/Campanha de inverno/);assert.doesNotMatch(view.innerHTML,/Rotina da loja|Checklist semanal/);
+  filter('format','all');filter('stage','ready');assert.match(view.innerHTML,/Checklist semanal/);assert.doesNotMatch(view.innerHTML,/Campanha de inverno|Rotina da loja/);
+  assert.match(view.innerHTML,/data-content-filter="format"/);assert.match(view.innerHTML,/aria-pressed="true"/);assert.doesNotMatch(view.innerHTML,/content-production-tools[\s\S]*?<select|content-production-tools[\s\S]*?checkbox/);
+  assert.match(contentCss,/\.content-production-tools button\[aria-pressed="true"\]/);
 });
 
 test('Production lazily loads the current revision thumbnail with member auth and revokes it',async()=>{

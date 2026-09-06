@@ -37,11 +37,26 @@ test('ideas are explicitly anchored to versioned sources from the same brand',as
   assert.equal(ideas.basis.mode,'deterministic_source_anchored');assert.equal(ideas.basis.sources[0].revision,1);assert.match(ideas.ideas[0].evidence,/reduziu dúvidas/);assert.deepEqual(ideas.ideas[0].sourceIds,[source.id]);
   assert.deepEqual(ideas.existingBriefs,[{id:existing.id,revision:1,topic:'Primeira etapa',objective:'Explicar o processo',audience:'Novos participantes',match:'same_topic_normalized'}]);
 });
+test('ideas flag an explainable similar topic without blocking a deliberate variation',async t=>{
+  const f=setup(t),source=await f.sources.save(owner,{brandId:f.brand.id,expectedRevision:0,requestId:'assist-similar-source-0001',source:{kind:'text',name:'Entrevista',text:'O atendimento automatizado reduziu o tempo de espera.',confidential:false,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',evidence:'Entrevista própria',rights:'owned'}}});
+  const existing=f.content.save(owner,{kind:'brief',brandId:f.brand.id,expectedRevision:0,requestId:'assist-similar-brief-0001',payload:{topic:'Automação prática no atendimento comercial',objective:'Explicar o processo',audience:'Gestores',pillar:'Operação',sourceIds:[source.id]}});
+  const result=await f.assist.ideas(owner,{brandId:f.brand.id,topic:'Como automatizar o atendimento de vendas',objective:'Reduzir espera',audience:'Gestores',sourceIds:[source.id]});
+  assert.deepEqual(result.existingBriefs,[{id:existing.id,revision:1,topic:'Automação prática no atendimento comercial',objective:'Explicar o processo',audience:'Gestores',match:'similar_topic_terms',matchedTerms:['autom','atend']}]);
+  assert.equal(result.ideas.length,3);
+});
 test('paid assistant actions require confirmation, own-key relay, and never retry an uncertain request',async t=>{
   const f=setup(t),base={brandId:f.brand.id,requestId:'assist-transcribe-0001',credentialRevision:'cred_1234567890',audioBase64:Buffer.from('audio').toString('base64'),mime:'audio/mpeg',filename:'audio.mp3'};
   await assert.rejects(()=>f.assist.transcribe(owner,base),error=>error.status===400);
-  const result=await f.assist.transcribe(owner,{...base,confirmation:'TRANSCRIBIR COM MINHA OPENAI'});assert.deepEqual(result,{text:'Áudio convertido em texto.',reviewRequired:true});
+  const result=await f.assist.transcribe(owner,{...base,confirmation:'TRANSCRIBIR COM MINHA OPENAI'});assert.deepEqual(result,{text:'Áudio convertido em texto.',reviewRequired:true,media:{kind:'audio',mime:'audio/mpeg',filename:'audio.mp3'}});
   assert.deepEqual(await f.assist.transcribe(owner,{...base,confirmation:'TRANSCRIBIR COM MINHA OPENAI'}),result);
+});
+
+test('own-key video transcription returns reviewable text without creating a source',async t=>{
+  const f=setup(t),input={brandId:f.brand.id,requestId:'assist-video-transcribe-0001',credentialRevision:'cred_1234567890',mediaBase64:Buffer.from('video fixture').toString('base64'),mime:'video/mp4',filename:'entrevista.mp4',confirmation:'TRANSCRIBIR COM MINHA OPENAI'};
+  f.setRelay(async(_owner,request)=>{assert.equal(request.kind,'transcription');assert.equal(request.payload.mediaBase64,input.mediaBase64);assert.equal(request.payload.mime,'video/mp4');return {text:'Transcrição revisável do vídeo.'};});
+  const result=await f.assist.transcribe(owner,input);
+  assert.deepEqual(result,{text:'Transcrição revisável do vídeo.',reviewRequired:true,media:{kind:'video',mime:'video/mp4',filename:'entrevista.mp4'}});
+  assert.deepEqual(await f.sources.list(owner,{brandId:f.brand.id}),[]);assert.equal(f.calls,1);
 });
 
 test('own-key image output is normalized and stored as an adoptable private asset without editing a revision',async t=>{

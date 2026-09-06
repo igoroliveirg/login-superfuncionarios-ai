@@ -95,7 +95,7 @@ export function createContentOperationsHttp({content,byok,...services}){
       if(action==='content-results'){
         const results=requireService('results');
         if(method==='GET')return {status:200,data:{results:await results.list(owner,query(url,['brandId','scheduleId','limit']))}};
-        const cmd=operation(input,['collect','read','compare']);return {status:200,data:{results:await results[cmd.operation](owner,cmd.payload)}};
+        const cmd=operation(input,['collect','read','compare','feedback','listFeedback']);return {status:200,data:{results:await results[cmd.operation](owner,cmd.payload)}};
       }
       fail(404,'not_found','Etapa não encontrada.');
     }

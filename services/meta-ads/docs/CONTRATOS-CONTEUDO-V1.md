@@ -14,7 +14,7 @@ Marca existe sem conexão Meta, perfil Instagram, chave de IA ou conta Ads. `adA
 | Brand | `id, ownerId, revision, name, context, createdAt`; contexto versionado contém fatos/fontes, tom e materiais autorizados. |
 | SocialConnection / SocialProfile | Conexão: `id, ownerId, brandId, provider, credentialRevision, expiresAt, status, grants, capabilitiesId`; perfil: `id, connectionId, externalProfileId, handle, accountType`. Handle é apresentação; ID externo fixa destino. |
 | Capabilities | `id, provider, apiVersion, profileId, observedAt, validUntil, evidence, formats, constraints, permissions`; por operação: `supported / unsupported / unknown`, motivo e fonte. Desconhecido/expirado bloqueia efeito externo. |
-| Brief | `id, ownerId, brandId, revision, objective, audience, topic, pillar, sourceIds`; pauta não é agenda nem autorização de consumo. |
+| Brief | `id, ownerId, brandId, revision, objective, audience, topic, pillar, approach?, sourceIds`; pauta não é agenda nem autorização de consumo. |
 | ContentItem | `id, ownerId, brandId, briefId?, currentRevisionId, stage, originContentId?, archivedAt?`; estágio editorial `idea / producing / review / ready` deriva de operações válidas. |
 | ContentRevision | `id, contentId, sequence, parentRevisionId?, brandRevision, format, caption, orderedParts, sourceIds, manifestHash, createdBy, createdAt`; snapshot imutável, formato `image / carousel / reel / story`. |
 | Asset / SourceRight | Asset: `id, sha256, mime, size, dimensions, duration?, audio?, validation, sourceRightIds, parentAssetId?, transformVersion?`; fonte/direito: origem, URL/data quando aplicável, autor, autorização/evidência, escopo e validade. Ambos pertencem ao owner/marca. |
@@ -39,6 +39,8 @@ Rotas propostas sob `${BASE}/api/content-*` são tratadas após autenticação/o
 | `GET/POST content-schedules` | GET lista por marca/perfil/período; POST `operation: authorize / reschedule / pause / resume / cancel`, revisão esperada e snapshot exato. Retorna agenda persistida; `mode: now` usa o mesmo worker. |
 | `GET content-publications`; `POST content-reconcile` | Consulta estado/recibo; reconciliação solicita somente leitura remota da tentativa existente, sem criar/publicar novamente. |
 | `GET/POST content-connections` | Estado/capacidades; comandos `start / disconnect` com provedor/identidade explícitos. Callback com state de uso único, owner/marca/provedor/intenção; PKCE somente conforme fluxo verificado. |
+| `GET/POST content-sources`; `POST content-assist` | Fontes de texto/arquivo/link/imagem privada com proveniência; transcrição de áudio ou MP4 até 20 MiB usa BYOK e devolve texto revisável sem salvar a fonte automaticamente. |
+| `GET/POST content-results` | Snapshots orgânicos com fonte/período/unidade; comparação exige ao menos três observações compatíveis. Feedback útil/não útil é explícito, cifrado, idempotente e reversível por evento, sem modificar marca, peça, agenda ou métricas. |
 
 Toda mutação usa `requestId`; unicidade `(ownerId, brandId, operation, requestId)` mais hash canônico do payload. Repetição idêntica devolve o resultado/pedido; payload diferente retorna 409. CAS vencido também retorna 409, sem mesclar silenciosamente.
 Falhas retornam `{code, message, retryable, currentRevision?}`: 401 sessão, 403 autoridade, 404 recurso fora do escopo, 409 conflito/estado, 422 conteúdo/capacidade, 429 quota e 503 indisponibilidade. Mensagens não expõem segredos nem payload bruto de provedores.

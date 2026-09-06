@@ -8,7 +8,7 @@ import {AppError} from './meta.mjs';
 const ID=/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$/;
 const REQUEST=/^[A-Za-z0-9][A-Za-z0-9_.:-]{7,127}$/;
 const RIGHTS=new Set(['owned','licensed','unknown']);
-const TYPES=new Set(['text','file','link']);
+const TYPES=new Set(['text','file','link','image']);
 const TEXT_TYPES=new Set(['text/plain','text/markdown','text/csv']);
 
 function error(status,code,message){const value=new AppError(status,message);value.code=code;value.retryable=false;return value;}
@@ -45,25 +45,30 @@ function localText(name,mime,bytes){
   return utf8(bytes);
 }
 function source(value){
-  closed(value,['kind','name','text','bytes','bytesBase64','mime','url','confidential','publicable','provenance'],'Fonte');
+  closed(value,['kind','name','text','bytes','bytesBase64','mime','url','assetId','confidential','publicable','provenance'],'Fonte');
   if(!TYPES.has(value.kind)||typeof value.confidential!=='boolean'||typeof value.publicable!=='boolean')fail(422,'invalid_source','Fonte inválida.');
   const name=text(value.name,'Nome',255),right=provenance(value.provenance);
   if(value.confidential&&value.publicable)fail(422,'invalid_source','Conteúdo confidencial não pode ser marcado como publicável.');
   if(value.publicable&&(right.rights==='unknown'||!right.evidence))fail(422,'invalid_source','Registre direito e evidência antes de marcar a fonte como publicável.');
   if(value.kind==='text'){
-    if(value.bytes!==undefined||value.bytesBase64!==undefined||value.mime!==undefined||value.url!==undefined)fail(400,'invalid_source','Fonte de texto contém campos incompatíveis.');
-    return {kind:'text',name,text:text(value.text,'Texto',500000),mime:'text/plain',url:null,fileBase64:null,confidential:value.confidential,publicable:value.publicable,provenance:right,status:'ready'};
+    if(value.bytes!==undefined||value.bytesBase64!==undefined||value.mime!==undefined||value.url!==undefined||value.assetId!==undefined)fail(400,'invalid_source','Fonte de texto contém campos incompatíveis.');
+    return {kind:'text',name,text:text(value.text,'Texto',500000),mime:'text/plain',url:null,assetId:null,fileBase64:null,confidential:value.confidential,publicable:value.publicable,provenance:right,status:'ready'};
   }
   if(value.kind==='file'){
-    if(value.text!==undefined||value.url!==undefined||typeof value.mime!=='string')fail(400,'invalid_source','Arquivo contém campos incompatíveis.');
+    if(value.text!==undefined||value.url!==undefined||value.assetId!==undefined||typeof value.mime!=='string')fail(400,'invalid_source','Arquivo contém campos incompatíveis.');
     const bytes=fileBytes(value.bytes,value.bytesBase64),extracted=localText(name,value.mime,bytes);
-    return {kind:'file',name,text:extracted,mime:value.mime,url:null,fileBase64:bytes.toString('base64'),confidential:value.confidential,publicable:value.publicable,provenance:right,status:'ready'};
+    return {kind:'file',name,text:extracted,mime:value.mime,url:null,assetId:null,fileBase64:bytes.toString('base64'),confidential:value.confidential,publicable:value.publicable,provenance:right,status:'ready'};
+  }
+  if(value.kind==='image'){
+    if(value.bytes!==undefined||value.bytesBase64!==undefined||value.mime!==undefined||value.url!==undefined)fail(400,'invalid_source','Imagem contém campos incompatíveis.');
+    return {kind:'image',name,text:value.text===undefined?'':text(value.text,'Anotação revisada',500000,{empty:true}),mime:null,url:null,assetId:identifier(value.assetId,'assetId'),fileBase64:null,confidential:value.confidential,publicable:value.publicable,provenance:right,status:'ready'};
   }
   if(value.text!==undefined||value.bytes!==undefined||value.bytesBase64!==undefined||value.mime!==undefined)fail(400,'invalid_source','Link contém campos incompatíveis.');
-  return {kind:'link',name,text:'',mime:null,url:safeUrl(value.url),fileBase64:null,confidential:value.confidential,publicable:value.publicable,provenance:right,status:'pending'};
+  if(value.assetId!==undefined)fail(400,'invalid_source','Link contém campos incompatíveis.');
+  return {kind:'link',name,text:'',mime:null,url:safeUrl(value.url),assetId:null,fileBase64:null,confidential:value.confidential,publicable:value.publicable,provenance:right,status:'pending'};
 }
 
-export function createContentSources({filename=':memory:',key,content,fetchLink=null,assertMember=async()=>{},onInvalidate,now=()=>Date.now(),makeId=()=>randomUUID()}={}){
+export function createContentSources({filename=':memory:',key,content,assets,fetchLink=null,assertMember=async()=>{},onInvalidate,now=()=>Date.now(),makeId=()=>randomUUID()}={}){
   if(!/^[a-f0-9]{64}$/i.test(key||''))throw new Error('CONTENT_DATA_KEY must contain 32 bytes as hex');
   if(filename!==':memory:')mkdirSync(dirname(filename),{recursive:true,mode:0o700});
   const db=new DatabaseSync(filename);if(filename!==':memory:')chmodSync(filename,0o600);
@@ -78,11 +83,21 @@ export function createContentSources({filename=':memory:',key,content,fetchLink=
   function transaction(work){db.exec('BEGIN IMMEDIATE');try{const result=work();db.exec('COMMIT');return result;}catch(cause){db.exec('ROLLBACK');throw cause;}}
   function requireBrand(owner,brand){if(!content?.read)fail(503,'content_unavailable','O espaço de conteúdo não está configurado neste ambiente.');return content.read(owner,{kind:'brand',id:brand});}
   function row(owner,brand,id){return db.prepare('SELECT * FROM content_sources WHERE owner_id=? AND brand_id=? AND id=?').get(owner,brand,id)||null;}
-  function decode(rowValue,{summary=false}={}){if(!rowValue)return null;const value=open(rowValue.sealed,aad('source',rowValue.owner_id,rowValue.brand_id)),base={id:rowValue.id,brandId:rowValue.brand_id,revision:rowValue.revision,kind:value.kind,name:value.name,mime:value.mime,url:value.url,status:value.status,confidential:value.confidential,publicable:value.publicable,provenance:value.provenance,createdAt:rowValue.created_at,updatedAt:rowValue.updated_at};return summary?{...base,hasText:!!value.text}: {...base,text:value.text};}
+  function decode(rowValue,{summary=false}={}){if(!rowValue)return null;const value=open(rowValue.sealed,aad('source',rowValue.owner_id,rowValue.brand_id)),base={id:rowValue.id,brandId:rowValue.brand_id,revision:rowValue.revision,kind:value.kind,name:value.name,mime:value.mime,url:value.url,assetId:value.assetId||null,status:value.status,confidential:value.confidential,publicable:value.publicable,provenance:value.provenance,createdAt:rowValue.created_at,updatedAt:rowValue.updated_at};return summary?{...base,hasText:!!value.text}: {...base,text:value.text};}
+  async function imageAsset(owner,brand,value){
+    if(value.kind!=='image')return value;
+    if(!assets?.read)fail(503,'asset_library_unavailable','A biblioteca privada de imagens não está configurada neste ambiente.');
+    const asset=await assets.read(owner,{brandId:brand,id:value.assetId});
+    if(!asset||asset.id!==value.assetId||asset.ownerId!==owner||asset.brandId!==brand||!asset.source)fail(404,'not_found','Imagem privada não encontrada nesta marca.');
+    const assetProvenance=provenance({author:asset.source.author,date:asset.source.date,evidence:asset.source.evidence,rights:asset.source.rights});
+    if(canonical(assetProvenance)!==canonical(value.provenance))fail(409,'asset_provenance_conflict','A proveniência informada não corresponde à imagem privada. Reabra o arquivo antes de salvar a fonte.');
+    if(value.publicable&&!asset.publicable)fail(422,'invalid_source','A imagem privada ainda não tem direito de uso suficiente para ser publicável.');
+    return {...value,provenance:assetProvenance};
+  }
   function replay(owner,brand,operation,request,payloadHash,work){const saved=db.prepare('SELECT * FROM content_source_requests WHERE owner_id=? AND brand_id=? AND operation=? AND request_id=?').get(owner,brand,operation,request);if(saved){if(saved.payload_hash!==payloadHash)fail(409,'idempotency_conflict','requestId já foi usado com outro pedido.');return open(saved.result_sealed,aad(`request:${operation}`,owner,brand));}return transaction(()=>{const concurrent=db.prepare('SELECT * FROM content_source_requests WHERE owner_id=? AND brand_id=? AND operation=? AND request_id=?').get(owner,brand,operation,request);if(concurrent){if(concurrent.payload_hash!==payloadHash)fail(409,'idempotency_conflict','requestId já foi usado com outro pedido.');return open(concurrent.result_sealed,aad(`request:${operation}`,owner,brand));}const result=work();db.prepare('INSERT INTO content_source_requests VALUES(?,?,?,?,?,?,?)').run(owner,brand,operation,request,payloadHash,seal(result,aad(`request:${operation}`,owner,brand)),now());return result;});}
   function write(owner,brand,id,expected,value){const current=row(owner,brand,id),at=now();if(!current){if(expected!==0)fail(409,'revision_conflict','Fonte nova exige expectedRevision 0.');db.prepare('INSERT INTO content_sources VALUES(?,?,?,?,?,?,?)').run(owner,brand,id,1,seal(value,aad('source',owner,brand)),at,at);db.prepare('INSERT INTO content_source_revisions VALUES(?,?,?,?,?,?)').run(owner,brand,id,1,seal(value,aad('revision',owner,brand)),at);return decode(row(owner,brand,id));}if(current.revision!==expected)fail(409,'revision_conflict','A fonte mudou. Reabra a versão atual.',current.revision);if(onInvalidate?.(owner,{brandId:brand,sourceId:id})?.then)fail(503,'source_invalidation_async','A invalidação deve concluir na transação local.');const revision=current.revision+1;db.prepare('UPDATE content_sources SET revision=?,sealed=?,updated_at=? WHERE owner_id=? AND brand_id=? AND id=? AND revision=?').run(revision,seal(value,aad('source',owner,brand)),at,owner,brand,id,expected);db.prepare('INSERT INTO content_source_revisions VALUES(?,?,?,?,?,?)').run(owner,brand,id,revision,seal(value,aad('revision',owner,brand)),at);return decode(row(owner,brand,id));}
   return {
-    async save(owner,input){closed(input,['brandId','id','expectedRevision','requestId','source'],'Operação');const brand=identifier(input.brandId,'brandId'),request=requestId(input.requestId),expected=input.expectedRevision;if(!Number.isSafeInteger(expected)||expected<0)fail(400,'invalid_revision','expectedRevision inválida.');await assertMember(owner);requireBrand(owner,brand);const value=source(input.source),creating=input.id===undefined,id=creating?identifier(makeId(),'sourceId'):identifier(input.id,'sourceId'),operation=creating?'source:create':'source:save',payloadHash=digest({id:creating?null:id,expected,source:value});return replay(owner,brand,operation,request,payloadHash,()=>write(owner,brand,id,expected,value));},
+    async save(owner,input){closed(input,['brandId','id','expectedRevision','requestId','source'],'Operação');const brand=identifier(input.brandId,'brandId'),request=requestId(input.requestId),expected=input.expectedRevision;if(!Number.isSafeInteger(expected)||expected<0)fail(400,'invalid_revision','expectedRevision inválida.');await assertMember(owner);requireBrand(owner,brand);const value=await imageAsset(owner,brand,source(input.source));await assertMember(owner);const creating=input.id===undefined,id=creating?identifier(makeId(),'sourceId'):identifier(input.id,'sourceId'),operation=creating?'source:create':'source:save',payloadHash=digest({id:creating?null:id,expected,source:value});return replay(owner,brand,operation,request,payloadHash,()=>write(owner,brand,id,expected,value));},
     async revise(owner,input){return this.save(owner,input);},
     async extract(owner,input){closed(input,['brandId','id','expectedRevision','requestId'],'Operação');const brand=identifier(input.brandId,'brandId'),id=identifier(input.id,'sourceId'),request=requestId(input.requestId),expected=input.expectedRevision;if(!Number.isSafeInteger(expected)||expected<1)fail(400,'invalid_revision','expectedRevision inválida.');await assertMember(owner);requireBrand(owner,brand);const current=decode(row(owner,brand,id));if(!current)fail(404,'not_found','Fonte não encontrada.');const full=open(row(owner,brand,id).sealed,aad('source',owner,brand));const payloadHash=digest({id,expected,url:full.url});const operation='source:extract';const existing=db.prepare('SELECT * FROM content_source_requests WHERE owner_id=? AND brand_id=? AND operation=? AND request_id=?').get(owner,brand,operation,request);if(existing){if(existing.payload_hash!==payloadHash)fail(409,'idempotency_conflict','requestId já foi usado com outro pedido.');return open(existing.result_sealed,aad(`request:${operation}`,owner,brand));}if(full.kind!=='link')fail(422,'invalid_source','Somente links podem ser extraídos.');if(typeof fetchLink!=='function')fail(503,'capability_missing','A extração segura de links não está disponível neste ambiente.');const extracted=await fetchLink({url:full.url,maxBytes:1024*1024}),extractedText=typeof extracted?.text==='string'?extracted.text:TEXT_TYPES.has(extracted?.mime)?utf8(extracted.bytes):null;if(!extractedText||extractedText.length>500000)fail(502,'source_extraction_failed','Não foi possível extrair texto revisável do link.');await assertMember(owner);const next={...full,text:extractedText.trim(),mime:extracted.mime||'text/plain',url:extracted.url||full.url,status:'ready'};return replay(owner,brand,operation,request,payloadHash,()=>write(owner,brand,id,expected,next));},
     async read(owner,input){closed(input,['brandId','id'],'Consulta');const brand=identifier(input.brandId,'brandId'),id=identifier(input.id,'sourceId');await assertMember(owner);requireBrand(owner,brand);const value=decode(row(owner,brand,id));if(!value)fail(404,'not_found','Fonte não encontrada.');return value;},

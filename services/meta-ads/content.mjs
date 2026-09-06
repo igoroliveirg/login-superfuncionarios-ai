@@ -55,7 +55,7 @@ function limit(value){if(value===undefined)return 50;if(!Number.isSafeInteger(va
 export function createContent({filename=':memory:',key,now=()=>Date.now(),makeId=()=>randomUUID(),store=createContentStore(filename,key)}={}){
   function owner(value){return identifier(value,'ownerId');}
   function brandPayload(payload){keys(payload,['name','context']);object(payload.context,'Contexto');return {name:text(payload.name,'Nome',120),context:jsonValue(payload.context,'Contexto')};}
-  function briefPayload(payload){keys(payload,['objective','audience','topic','pillar','sourceIds']);return {objective:text(payload.objective,'Objetivo',1000),audience:text(payload.audience,'Público',1000),topic:text(payload.topic,'Assunto',1000),pillar:text(payload.pillar,'Pilar',120),sourceIds:strings(payload.sourceIds,'Fontes')};}
+  function briefPayload(payload){keys(payload,['objective','audience','topic','pillar','approach','sourceIds']);return {objective:text(payload.objective,'Objetivo',1000),audience:text(payload.audience,'Público',1000),topic:text(payload.topic,'Assunto',1000),pillar:text(payload.pillar,'Pilar',120),approach:text(payload.approach??'','Abordagem',2000,{empty:true}),sourceIds:strings(payload.sourceIds,'Fontes')};}
   function revisionPayload(payload){
     keys(payload,['briefId','format','caption','orderedParts','sourceIds']);
     const briefId=payload.briefId===null||payload.briefId===undefined?null:identifier(payload.briefId,'briefId');

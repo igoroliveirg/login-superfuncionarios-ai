@@ -38,6 +38,7 @@ import {ContentDeliveryError} from './content-delivery.mjs';
 import {createContentWorker} from './content-worker.mjs';
 
 export const BASE = '/integracoes/meta';
+const MAX_CONTENT_ASSIST_BODY_BYTES=Math.ceil((20*1024*1024)*4/3)+64*1024;
 const publicFiles = new Map([
   [`${BASE}/visual-editor.js`, ['visual-editor.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/visual-composition.js`, ['visual-composition.js', 'application/javascript; charset=utf-8']],
@@ -212,7 +213,7 @@ export function createServer({ config, store, content=null, contentAssets=null, 
       if(contentAction){
         if(contentOperationRoutes.has(action)){
           let input;
-          if(req.method==='POST'){const raw=await body(req,action==='content-assist'?12*1024*1024:action==='content-sources'?2*1024*1024:131072);try{input=JSON.parse(raw);}catch{throw new AppError(400,'Pedido de conteúdo inválido.');}}
+          if(req.method==='POST'){const raw=await body(req,action==='content-assist'?MAX_CONTENT_ASSIST_BODY_BYTES:action==='content-sources'?2*1024*1024:131072);try{input=JSON.parse(raw);}catch{throw new AppError(400,'Pedido de conteúdo inválido.');}}
           await contentMembership.assertActive(owner);
           let browserNonce;
           if(action==='content-connections'&&input?.operation==='start'){

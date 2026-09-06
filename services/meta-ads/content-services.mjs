@@ -22,7 +22,7 @@ export function createContentServices({config,content,assets,byok,membership,fet
   const key=config.contentDataKey;
   const assertMember=owner=>membership.assertActive(owner);
   const services={};
-  services.sources=createContentSources({filename:path('sources'),key,content,assertMember,
+  services.sources=createContentSources({filename:path('sources'),key,content,assets,assertMember,
     onInvalidate:(owner,{brandId})=>services.publishing?.invalidateBrand(owner,brandId,'PUBLISH_SOURCE_CHANGED'),
     fetchLink:input=>fetchContentSource({...input,resolveHost:hostname=>lookup(hostname,{all:true})})});
   services.generation=createContentGeneration({filename:path('generation'),key,content,byok,sources:services.sources,assertMember});

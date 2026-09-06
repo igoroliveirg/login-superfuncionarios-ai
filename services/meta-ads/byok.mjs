@@ -79,9 +79,9 @@ export function createByok({store,fetcher=fetch,assertMember=async()=>{}}){
       url='https://api.openai.com/v1/images/generations';body={model:IMAGE_MODEL,prompt:p.prompt,size:'1536x1024',quality:'medium',output_format:'webp',n:1};
     }else if(input.kind==='transcription'){
       const p=input.payload;
-      if(!p||typeof p.audioBase64!=='string'||!/^[A-Za-z0-9+/]*={0,2}$/.test(p.audioBase64)||typeof p.mime!=='string'||!['audio/mpeg','audio/mp4','audio/wav','audio/webm','audio/ogg'].includes(p.mime)||typeof p.filename!=='string'||!/^[A-Za-z0-9._-]{1,160}$/.test(p.filename)||(p.language!==undefined&&(typeof p.language!=='string'||!/^[a-z]{2,3}$/i.test(p.language))))throw new AppError(400,'Pedido de transcrição inválido.');
-      const audio=Buffer.from(p.audioBase64,'base64');if(!audio.length||audio.length>20*1024*1024)throw new AppError(413,'Envie um áudio de até 20 MB para transcrição.');
-      const form=new FormData();form.set('model',TRANSCRIBE_MODEL);form.set('response_format','json');if(p.language)form.set('language',p.language.toLowerCase());form.set('file',new Blob([audio],{type:p.mime}),p.filename);
+      const supplied=[p?.audioBase64,p?.mediaBase64].filter(value=>value!==undefined);if(!p||supplied.length!==1||typeof supplied[0]!=='string'||supplied[0].length>Math.ceil(20*1024*1024*4/3)+8||!/^[A-Za-z0-9+/]*={0,2}$/.test(supplied[0])||typeof p.mime!=='string'||!['audio/mpeg','audio/mp4','audio/wav','audio/webm','audio/ogg','video/mp4'].includes(p.mime)||typeof p.filename!=='string'||!/^[A-Za-z0-9._-]{1,160}$/.test(p.filename)||(p.language!==undefined&&(typeof p.language!=='string'||!/^[a-z]{2,3}$/i.test(p.language))))throw new AppError(400,'Pedido de transcrição inválido.');
+      const media=Buffer.from(supplied[0],'base64');if(!media.length||media.length>20*1024*1024)throw new AppError(413,'Envie áudio ou vídeo de até 20 MB para transcrição.');
+      const form=new FormData();form.set('model',TRANSCRIBE_MODEL);form.set('response_format','json');if(p.language)form.set('language',p.language.toLowerCase());form.set('file',new Blob([media],{type:p.mime}),p.filename);
       url='https://api.openai.com/v1/audio/transcriptions';body=form;
     }else throw new AppError(400,'Tipo de geração inválido.');
     const multipart=input.kind==='transcription';

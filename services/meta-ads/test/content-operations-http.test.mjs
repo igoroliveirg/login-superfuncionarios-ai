@@ -83,6 +83,10 @@ test('configured content runtime exposes private sources and editorial plans wit
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));config.origin=`http://127.0.0.1:${server.address().port}`;
   t.after(async()=>{await new Promise(resolve=>server.close(resolve));store.close();});
   const call=async(path,input,token='member')=>{const r=await fetch(config.origin+BASE+'/api/'+path,{method:input?'POST':'GET',headers:{Authorization:`Bearer ${token}`,Origin:config.origin,'Content-Type':'application/json'},body:input?JSON.stringify(input):undefined});return {status:r.status,data:await r.json()};};
+  active=false;
+  const boundedMedia=await call('content-assist',{operation:'transcribe',brandId:brand.id,requestId:'runtime-media-limit-001',credentialRevision:'cred_fixture',confirmation:'TRANSCRIBIR COM MINHA OPENAI',mediaBase64:Buffer.alloc(20*1024*1024).toString('base64'),mime:'video/mp4',filename:'limite.mp4'});
+  assert.equal(boundedMedia.status,403);
+  active=true;
   const added=await call('content-sources',{operation:'save',brandId:brand.id,expectedRevision:0,requestId:'runtime-source-001',source:{kind:'text',name:'Referência privada',text:'Informações internas do trabalho.',confidential:true,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',evidence:'Documento interno',rights:'owned'}}});
   assert.equal(added.status,200);assert.equal(added.data.source.confidential,true);
   const list=await call(`content-sources?brandId=${brand.id}`);assert.equal(list.data.sources.length,1);assert.equal(list.data.sources[0].text,undefined);

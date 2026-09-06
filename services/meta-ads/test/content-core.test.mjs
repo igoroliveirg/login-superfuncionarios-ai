@@ -10,7 +10,7 @@ import {createContent} from '../content.mjs';
 const ownerA='11111111-1111-4111-8111-111111111111',ownerB='22222222-2222-4222-8222-222222222222';
 const key=()=>randomBytes(32).toString('hex');
 const brandPayload={name:'Marca Cacau Secreto',context:{facts:['Oferta comprovada 42'],tone:['direto'],authorizedMaterials:['depoimento privado alfa']}};
-const briefPayload={objective:'Ensinar sem vender cedo',audience:'Gestores de pequenas equipes',topic:'Automação responsável',pillar:'Educação',sourceIds:['source-1']};
+const briefPayload={objective:'Ensinar sem vender cedo',audience:'Gestores de pequenas equipes',topic:'Automação responsável',pillar:'Educação',approach:'Partir de um caso real e chegar a uma decisão prática.',sourceIds:['source-1']};
 const revisionPayload={briefId:null,format:'carousel',caption:'Legenda ultrassecreta do lançamento',orderedParts:[{id:'slide-1',text:'Abertura confidencial'},{id:'slide-2',text:'Prova 42'}],sourceIds:['source-1']};
 
 function memory(t){const content=createContent({key:key()});t.after(()=>content.close());return content;}
@@ -32,6 +32,7 @@ test('saves, lists and reads brands and briefs without Ads or AI dependencies',t
   const content=memory(t),brand=saveBrand(content);
   assert.equal(brand.ownerId,ownerA);assert.equal(brand.revision,1);assert.deepEqual(content.list(ownerA,{kind:'brands'}),[brand]);
   const brief=content.save(ownerA,{kind:'brief',brandId:brand.id,expectedRevision:0,requestId:'brief-request-0001',payload:briefPayload});
+  assert.equal(brief.approach,briefPayload.approach);
   assert.equal(brief.brandId,brand.id);assert.equal(brief.revision,1);assert.deepEqual(content.read(ownerA,{kind:'brief',brandId:brand.id,id:brief.id}),brief);assert.deepEqual(content.list(ownerA,{kind:'briefs',brandId:brand.id}),[brief]);
 });
 
