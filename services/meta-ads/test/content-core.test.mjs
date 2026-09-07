@@ -75,6 +75,17 @@ test('lists lightweight editorial items and reads their current immutable revisi
   assert.throws(()=>content.read(ownerB,{kind:'item',brandId:brand.id,id:first.contentId}),error=>error.status===404&&error.code==='not_found');
 });
 
+test('persists editorial workflow and an evidenced channel variant in the immutable revision',t=>{
+  const content=memory(t),brand=saveBrand(content),origin=content.save(ownerA,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'variant-origin-0001',payload:revisionPayload});
+  const workflow={assignee:'Equipe de conteúdo',dueAt:'2026-09-10T14:00',blocker:'Aguardando foto aprovada'};
+  const variantOf={contentId:origin.contentId,revisionId:origin.id,channel:'linkedin'};
+  const variant=content.save(ownerA,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'variant-save-0001',payload:{...revisionPayload,caption:'Versão adaptada sem alterar a original',workflow,channel:'linkedin',variantOf}});
+  assert.deepEqual(variant.workflow,workflow);assert.equal(variant.channel,'linkedin');assert.deepEqual(variant.variantOf,variantOf);
+  const listed=content.list(ownerA,{kind:'items',brandId:brand.id}).find(item=>item.id===variant.contentId);
+  assert.deepEqual(listed.workflow,workflow);assert.equal(listed.channel,'linkedin');assert.deepEqual(listed.variantOf,variantOf);
+  assert.throws(()=>content.save(ownerA,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'variant-missing-0001',payload:{...revisionPayload,variantOf:{contentId:'missing',revisionId:'missing-revision',channel:'instagram'}}}),error=>error.status===404);
+});
+
 test('explicit brand-memory edits append recoverable snapshots without rewriting existing content',t=>{
   const content=memory(t),brand=saveBrand(content),firstMemory=content.list(ownerA,{kind:'brand-revisions',brandId:brand.id})[0];
   const revision=content.save(ownerA,{kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'content-before-memory-0001',payload:revisionPayload});

@@ -21,7 +21,17 @@ test('calendar distinguishes a plan from an authorized or uncertain publication'
   assert.match(host.innerHTML,/Revisar e autorizar/);
   assert.match(host.innerHTML,/Resultado incerto/);
   assert.match(host.innerHTML,/Verificar sem reenviar/);
-  assert.match(host.innerHTML,/Mover ou planejar uma peça não publica/);
+  assert.match(host.innerHTML,/Planejar não publica/);
+  assert.match(host.innerHTML,/Semana/);
+  assert.match(host.innerHTML,/Mês/);
+  assert.match(host.innerHTML,/Feed/);
+  host.onclick({target:actionTarget({cp:'calendar-view',view:'feed'})});
+  assert.match(host.innerHTML,/Feed Instagram/);
+  assert.match(host.innerHTML,/A ordem simula o plano/);
+  assert.match(host.innerHTML,/aria-label="Revisar Plano sem envio"/);
+  host.onclick({target:actionTarget({cp:'calendar-view',view:'month'})});
+  assert.match(host.innerHTML,/Mês editorial/);
+  assert.match(host.innerHTML,/aria-pressed="true">Mês/);
 });
 
 test('results stay honest when the integration has no snapshots',async()=>{
@@ -30,7 +40,22 @@ test('results stay honest when the integration has no snapshots',async()=>{
   assert.match(host.innerHTML,/Dados insuficientes/);
   assert.match(host.innerHTML,/não significa resultado zero/i);
   assert.match(host.innerHTML,/Nenhum melhor horário ou conteúdo vencedor foi inferido/);
-  assert.match(host.innerHTML,/Métricas Ads não entram aqui/);
+  assert.match(host.innerHTML,/Ainda sem recomendação/);
+  assert.match(host.innerHTML,/pelo menos 3 publicações orgânicas comparáveis/);
+  assert.match(host.innerHTML,/Métricas de anúncios continuam separadas/);
+  assert.match(host.innerHTML,/Colete o primeiro resultado/);
+});
+
+test('results expose an observed time only from three comparable organic snapshots with provenance',async()=>{
+  const snapshots=[10,30,20].map((value,index)=>({id:`snapshot-${index}`,scheduleId:`schedule-${index}`,status:'available',comparisonEligible:true,paidSeparation:'organic',windowSeconds:86400,format:'image',profileId:'profile-1',period:{start:`2026-09-0${index+1}T13:00:00.000Z`,end:`2026-09-0${index+2}T13:00:00.000Z`},source:{provider:'instagram_login',apiVersion:'v99.0',evidenceId:`evidence-${index}`},metrics:{reach:{value,unit:'accounts',denominator:null}}}));
+  const api=boot(async url=>String(url).includes('content-connections')?response({connections:[],oauthEnabled:[]}):String(url).includes('content-results')?response({results:snapshots}):String(url).includes('content-schedules')?response({schedules:[]}):response({items:[]}));
+  const host={innerHTML:'',querySelector(){return null;}},mounted=api.render({host,area:'results',brandId:'brand-1'});await mounted.ready;
+  assert.match(host.innerHTML,/Melhor horário observado/);
+  assert.match(host.innerHTML,/Maior alcance dentro desta amostra/);
+  assert.match(host.innerHTML,/3 publicações/);
+  assert.match(host.innerHTML,/instagram_login · v99\.0/);
+  assert.match(host.innerHTML,/evidence-1/);
+  assert.doesNotMatch(host.innerHTML,/Ainda sem recomendação/);
 });
 
 test('results render structured metrics, evidence and cumulative observation honestly',async()=>{
@@ -47,6 +72,17 @@ test('results render structured metrics, evidence and cumulative observation hon
   assert.match(host.innerHTML,/Período observado acumulado — não é janela exata/);
   assert.match(host.innerHTML,/2026-09-05T12:00:00\.000Z/);
   assert.doesNotMatch(host.innerHTML,/Janela exata observada/);
+});
+
+test('results record Repeat, Adapt or Stop as reversible editorial decisions',async()=>{
+  const snapshot={id:'snapshot-decision',caption:'Peça observada',status:'available',metrics:{reach:{value:42,unit:'accounts',denominator:null}},source:{provider:'instagram_login',apiVersion:'v1',evidenceId:'evidence-1'},period:{start:'2026-09-01',end:'2026-09-02'}};
+  const calls=[],decisions=[],api=boot(async(url,options={})=>{const value=String(url),body=options.body?JSON.parse(options.body):null;calls.push(body);if(value.includes('content-connections'))return response({connections:[],oauthEnabled:[]});if(value.includes('content-schedules'))return response({schedules:[]});if(value.includes('content-workspace'))return response({items:[]});if(body?.operation==='listFeedback')return response({results:[]});if(body?.operation==='feedback')return response({results:{id:'feedback-decision',target:{kind:'snapshot',snapshot},decision:body.decision,useful:body.useful,note:body.note,state:'active'}});return response({results:[snapshot]});});
+  const host={innerHTML:'',querySelector(){return null;}},mounted=api.render({host,area:'results',brandId:'brand-1',onDecision:value=>decisions.push(value)});await mounted.ready;
+  assert.match(host.innerHTML,/Repetir/);assert.match(host.innerHTML,/Adaptar/);assert.match(host.innerHTML,/Parar/);
+  host.onclick({target:actionTarget({cp:'decision',decision:'adapt',snapshot:'snapshot-decision'})});
+  assert.match(host.innerHTML,/Adaptar para outro contexto/);
+  const form={matches:selector=>selector==='[data-cp-form]',dataset:{cpForm:'feedback'},elements:{decision:{value:'adapt'},useful:{value:'true'},note:{value:'Levar para carrossel'}}};host.onsubmit({target:form,preventDefault(){}});await mounted.whenIdle();
+  const saved=calls.find(body=>body?.operation==='feedback');assert.equal(saved.decision,'adapt');assert.equal(saved.note,'Levar para carrossel');assert.equal(decisions[0].decision,'adapt');assert.equal(decisions[0].snapshot.id,'snapshot-decision');
 });
 
 test('results compare compatible snapshots and record then retract explicit feedback',async()=>{
@@ -102,6 +138,29 @@ test('snapshot feedback reloads without a comparison and stays visible',async()=
   assert.match(host.innerHTML,/Peça 2/);assert.match(host.innerHTML,/Feedback ativo/);assert.doesNotMatch(host.innerHTML,/Feedback retraído/);
 });
 
+test('Ads handoff lists authorized accounts and links to the prepared proposal workspace',async()=>{
+  const calls=[];
+  const api=boot(async(url,options={})=>{
+    const value=String(url),body=options.body?JSON.parse(options.body):null;calls.push({value,body});
+    if(value.endsWith('/status'))return response({connected:true,account:'act_222'});
+    if(value.endsWith('/accounts'))return response({accounts:[{id:'act_111',name:'Conta A'},{id:'act_222',name:'Conta B'}]});
+    if(value.includes('content-connections'))return response({connections:[],oauthEnabled:[]});
+    if(value.includes('content-schedules'))return response({schedules:[{id:'schedule-1',contentId:'content-1',revisionId:'revision-1',state:'published',receipt:{mediaId:'media-1',permalink:'https://instagram.com/p/example'}}]});
+    if(value.includes('content-workspace'))return response({items:[{id:'content-1',caption:'Peça publicada'}]});
+    if(value.includes('content-results')&&options.method!=='POST')return response({results:[]});
+    if(body?.operation==='listFeedback')return response({results:[]});
+    if(value.includes('content-ads-copy'))return response({copy:{id:'copy-1',legacyProposal:{id:'proposal-1'}}});
+    return response({results:[]});
+  });
+  const host={innerHTML:'',querySelector(){return null;}},mounted=api.render({host,area:'results',brandId:'brand-1'});await mounted.ready;
+  host.onclick({target:actionTarget({cp:'ads-copy',revision:'revision-1'})});await mounted.whenIdle();
+  assert.match(host.innerHTML,/Conta A · act_111/);assert.match(host.innerHTML,/Conta B · act_222/);assert.match(host.innerHTML,/value="act_222" selected/);
+  assert.doesNotMatch(host.innerHTML,/pattern="act_\[0-9\]/);
+  const form={matches:selector=>selector==='[data-cp-form]',dataset:{cpForm:'ads-copy'},elements:{account:{value:'act_222'}}};host.onsubmit({target:form,preventDefault(){}});await mounted.whenIdle();
+  assert.equal(calls.find(call=>call.value.includes('content-ads-copy')).body.account,'act_222');
+  assert.match(host.innerHTML,/Proposta pronta para revisão/);assert.match(host.innerHTML,/href="\/integracoes\/meta\/#studio"/);
+});
+
 test('approval, scheduling, reconciliation and Ads copy keep separate explicit contracts',()=>{
   assert.match(source,/expectedManifestHash:panel\.validation\.manifestHash/);
   assert.match(source,/confirmation:'APROVAR ESTA VERSAO'/);
@@ -123,6 +182,11 @@ test('approval, scheduling, reconciliation and Ads copy keep separate explicit c
   assert.match(source,/operation:'feedback',action:'record'/);
   assert.match(source,/action:'retract'/);
   assert.match(source,/Feedback \$\{feedback\.state==='active'\?'ativo':'retraído'\}/);
+  assert.match(source,/operation:'requestChanges'/);
+  assert.match(source,/confirmation:'PEDIR ALTERACAO'/);
+  assert.match(source,/Pedidos de alteração/);
+  assert.match(source,/Comentários ficam ligados à revisão exata/);
+  assert.match(source,/loadFeedPreviews/);
   assert.match(html,/content-assist-ui\.js/);
   assert.match(html,/content-publishing-ui\.js/);
   assert.match(html,/content-publishing-ui\.css/);

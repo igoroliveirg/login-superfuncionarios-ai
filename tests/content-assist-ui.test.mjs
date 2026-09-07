@@ -69,6 +69,33 @@ test('media transcription stays revisable and image evidence is saved only by ex
   assert.doesNotMatch(source,/asset\.publicable!==true/);
 });
 
+test('authorized links become usable only after extraction and text files import in a validated batch',async()=>{
+  const calls=[],api=boot(async(url,options={})=>{
+    const value=String(url),body=options.body?JSON.parse(options.body):null;calls.push({value,body,method:options.method||'GET'});
+    if(value.endsWith('content-credentials'))return response({connected:false});
+    if(options.method!=='POST'&&value.includes('content-workspace'))return response({items:[]});
+    if(options.method!=='POST'&&value.includes('content-assets'))return response({assets:[]});
+    if(options.method!=='POST')return response({sources:[{id:'link-1',revision:1,name:'Página autorizada',kind:'link',status:'pending',confidential:false,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',evidence:'Página própria'}}]});
+    if(body.operation==='extract')return response({source:{id:'link-1',revision:2,name:'Página autorizada',kind:'link',status:'ready',confidential:false,publicable:false,provenance:{author:'Equipe',date:'2026-09-06',evidence:'Página própria'}}});
+    if(body.operation==='save')return response({source:{id:`file-${calls.length}`,revision:1,status:'ready',...body.source}});
+    throw Error('unexpected request');
+  });
+  const panel=host(),mounted=api.render({host:panel,mode:'planning',brandId:'brand-1',brand:{context:{}}});await mounted.ready;
+  assert.match(panel.innerHTML,/Conteúdo ainda não obtido/);
+  assert.match(panel.innerHTML,/Buscar conteúdo do link/);
+  panel.onclick({target:target({ca:'extract-source',source:'link-1'})});await mounted.whenIdle();
+  const extraction=calls.find(call=>call.body?.operation==='extract').body;
+  assert.deepEqual(extraction,{operation:'extract',brandId:'brand-1',id:'link-1',expectedRevision:1,requestId:extraction.requestId});
+  assert.match(panel.innerHTML,/Conteúdo obtido e pronto para revisão/);
+  const file=name=>({name,type:name.endsWith('.md')?'text/markdown':'text/plain',size:4,async arrayBuffer(){return Uint8Array.from([1,2,3,4]).buffer;}}),batch={matches:selector=>selector==='[data-ca-form]',dataset:{caForm:'source-file'},elements:{file:{files:[file('guia.md'),file('notas.txt')]},author:{value:'Equipe'},date:{value:'2026-09-07'},evidence:{value:'Arquivos próprios'},confidential:{value:'true'},publicable:{value:'false'}}};
+  panel.onsubmit({target:batch,preventDefault(){}});await mounted.whenIdle();
+  const saved=calls.filter(call=>call.body?.operation==='save').map(call=>call.body.source);
+  assert.deepEqual(saved.map(item=>item.name),['guia.md','notas.txt']);
+  assert.ok(saved.every(item=>item.confidential===true&&item.publicable===false&&item.bytesBase64==='AQIDBA=='));
+  assert.match(panel.innerHTML,/2 arquivos salvos como fonte/);
+  assert.match(panel.innerHTML,/Nenhuma pauta foi criada automaticamente/);
+});
+
 test('partial generation requires the member credential and explicit confirmation contract',()=>{
   assert.match(source,/confirmation:'GERAR COM MINHA OPENAI'/);
   assert.match(source,/selection:\{caption,partIndices:currentPart\?\[index\]:\[\]\}/);
@@ -77,10 +104,16 @@ test('partial generation requires the member credential and explicit confirmatio
   assert.match(source,/state\.stale=stable\(state\.getDraft\?\.\(\)\)!==base/);
   assert.match(source,/não pode substituir a versão atual/);
   assert.match(source,/A resposta nunca é aplicada automaticamente/);
+  assert.match(source,/Base usada pelo assistente/);
+  assert.match(source,/state\.pieceRevision/);
+  assert.match(source,/state\.channel/);
 });
 
 test('file, transcription, image and AI idea tools require their explicit contracts',()=>{
   assert.match(source,/bytesBase64/);
+  assert.match(source,/multiple required/);
+  assert.match(source,/files\.length>10/);
+  assert.match(source,/operation:'extract'/);
   assert.match(source,/1024\*1024/);
   assert.match(source,/confirmation:'TRANSCRIBIR COM MINHA OPENAI'/);
   assert.match(source,/confirmation:'GERAR IMAGEM COM MINHA OPENAI'/);

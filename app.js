@@ -382,7 +382,7 @@ function renderResources(kind) {
 window.setResourceCategory=(category,kind)=>{state.resourceCategory=category;renderResources(kind);};
 
 function resourceSwitch(active) {
-  return `<nav class="resources-switch" aria-label="Categorias de recursos"><a class="${active==='tools'?'active':''}" href="#tools" ${active==='tools'?'aria-current="page"':''}>Ferramentas</a><a class="${active==='skills'?'active':''}" href="#skills" ${active==='skills'?'aria-current="page"':''}>Skills</a><a class="${active==='designs'?'active':''}" href="#designs" ${active==='designs'?'aria-current="page"':''}>Design</a><a class="${active==='mcps'?'active':''}" href="#mcps" ${active==='mcps'?'aria-current="page"':''}>MCPs</a></nav>`;
+  return `<nav class="resources-switch" aria-label="Categorias de recursos"><a class="${active==='tools'?'active':''}" href="#tools" ${active==='tools'?'aria-current="page"':''}>Aplicativos</a><a class="${active==='skills'?'active':''}" href="#skills" ${active==='skills'?'aria-current="page"':''}>Skills</a><a class="${active==='designs'?'active':''}" href="#designs" ${active==='designs'?'aria-current="page"':''}>Design</a><a class="${active==='mcps'?'active':''}" href="#mcps" ${active==='mcps'?'aria-current="page"':''}>MCPs</a></nav>`;
 }
 
 function designResourceCard(item,index) {

@@ -3,6 +3,7 @@ import {AppError} from './meta.mjs';
 import {createContentStore} from './content-store.mjs';
 
 const FORMATS=new Set(['image','carousel','reel','story']);
+const CHANNELS=new Set(['instagram','facebook','linkedin','tiktok','youtube','email']);
 const ID=/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$/;
 const REQUEST=/^[A-Za-z0-9][A-Za-z0-9_.:-]{7,127}$/;
 
@@ -56,18 +57,30 @@ export function createContent({filename=':memory:',key,now=()=>Date.now(),makeId
   function owner(value){return identifier(value,'ownerId');}
   function brandPayload(payload){keys(payload,['name','context']);object(payload.context,'Contexto');return {name:text(payload.name,'Nome',120),context:jsonValue(payload.context,'Contexto')};}
   function briefPayload(payload){keys(payload,['objective','audience','topic','pillar','approach','sourceIds']);return {objective:text(payload.objective,'Objetivo',1000),audience:text(payload.audience,'Público',1000),topic:text(payload.topic,'Assunto',1000),pillar:text(payload.pillar,'Pilar',120),approach:text(payload.approach??'','Abordagem',2000,{empty:true}),sourceIds:strings(payload.sourceIds,'Fontes')};}
+  function workflowPayload(value){
+    if(value===undefined)return undefined;keys(value,['assignee','dueAt','blocker'],'Fluxo editorial');
+    const assignee=text(value.assignee??'','Responsável',120,{empty:true}),blocker=text(value.blocker??'','Impedimento',1000,{empty:true}),dueAt=text(value.dueAt??'','Prazo',64,{empty:true});
+    if(dueAt&&Number.isNaN(new Date(dueAt).getTime()))fail(422,'invalid_content','Prazo inválido.');
+    return {assignee,dueAt,blocker};
+  }
+  function variantPayload(value){
+    if(value===undefined||value===null)return undefined;keys(value,['contentId','revisionId','channel'],'Origem da variante');
+    const channel=value.channel===undefined?undefined:text(value.channel,'Canal',32);if(channel&&!CHANNELS.has(channel))fail(422,'invalid_content','Canal inválido.');
+    return {contentId:identifier(value.contentId,'contentId'),revisionId:identifier(value.revisionId,'revisionId'),...(channel?{channel}:{})};
+  }
   function revisionPayload(payload){
-    keys(payload,['briefId','format','caption','orderedParts','sourceIds']);
+    keys(payload,['briefId','format','caption','orderedParts','sourceIds','workflow','channel','variantOf']);
     const briefId=payload.briefId===null||payload.briefId===undefined?null:identifier(payload.briefId,'briefId');
     if(!FORMATS.has(payload.format))fail(422,'invalid_content','Formato inválido.');
     if(!Array.isArray(payload.orderedParts)||payload.orderedParts.length>100)fail(422,'invalid_content','Partes ordenadas inválidas.');
-    return {briefId,format:payload.format,caption:text(payload.caption,'Legenda',10000,{empty:true}),orderedParts:jsonValue(payload.orderedParts,'Partes ordenadas',262144),sourceIds:strings(payload.sourceIds,'Fontes')};
+    const workflow=workflowPayload(payload.workflow),variantOf=variantPayload(payload.variantOf),channel=payload.channel===undefined?undefined:text(payload.channel,'Canal',32);if(channel&&!CHANNELS.has(channel))fail(422,'invalid_content','Canal inválido.');
+    return {briefId,format:payload.format,caption:text(payload.caption,'Legenda',10000,{empty:true}),orderedParts:jsonValue(payload.orderedParts,'Partes ordenadas',262144),sourceIds:strings(payload.sourceIds,'Fontes'),...(workflow?{workflow}:{}),...(channel?{channel}:{}),...(variantOf?{variantOf}:{})};
   }
   function assertBrand(ownerId,brandId){const brand=store.brand(ownerId,brandId);if(!brand)fail(404,'not_found','Marca não encontrada.');return brand;}
   function itemRecord(ownerId,item){
     const currentRevision=item.current_revision_id?store.revision(ownerId,item.brand_id,item.current_revision_id):null;
     if(!currentRevision)fail(503,'content_state_unavailable','A revisão atual do conteúdo não está disponível.');
-    return {item:{id:item.id,brandId:item.brand_id,stage:item.stage,currentRevisionId:item.current_revision_id,revision:item.current_sequence,format:currentRevision.format,caption:currentRevision.caption,updatedAt:item.updated_at},currentRevision};
+    return {item:{id:item.id,brandId:item.brand_id,stage:item.stage,currentRevisionId:item.current_revision_id,revision:item.current_sequence,format:currentRevision.format,caption:currentRevision.caption,...(currentRevision.orderedParts?.[0]?.assetId?{coverAssetId:currentRevision.orderedParts[0].assetId}:{}),...(currentRevision.workflow?{workflow:currentRevision.workflow}:{}),...(currentRevision.channel?{channel:currentRevision.channel}:{}),...(currentRevision.variantOf?{variantOf:currentRevision.variantOf}:{}),updatedAt:item.updated_at},currentRevision};
   }
   function replay(ownerId,brandId,operation,input,work){
     const {requestId:ignoredRequestId,...requestPayload}=input,payloadHash=digest(requestPayload),old=store.request(ownerId,brandId,operation,input.requestId);
@@ -117,12 +130,13 @@ export function createContent({filename=':memory:',key,now=()=>Date.now(),makeId
         if(!brandMemory)fail(503,'brand_history_unavailable','O histórico da marca não está disponível para esta revisão.');
         const brief=value.briefId?store.brief(ownerId,brandId,value.briefId):null;
         if(value.briefId&&!brief)fail(404,'not_found','Pauta não encontrada nesta marca.');
+        if(value.variantOf){const origin=store.item(ownerId,brandId,value.variantOf.contentId),originRevision=store.revision(ownerId,brandId,value.variantOf.revisionId);if(!origin||!originRevision||originRevision.contentId!==origin.id)fail(404,'not_found','Peça de origem da variante não encontrada nesta marca.');}
         const id=contentId||identifier(makeId(),'contentId');let item=store.item(ownerId,brandId,id);
         if(creating){store.insertItem(ownerId,brandId,id,now());item=store.item(ownerId,brandId,id);}
         else if(!item)fail(404,'not_found','Conteúdo não encontrado.');
         if(item.current_sequence!==input.expectedRevision)fail(409,'revision_conflict','O conteúdo mudou. Reabra a versão atual.',item.current_sequence);
         const sequence=item.current_sequence+1,parentRevisionId=item.current_revision_id||null,revisionId=identifier(makeId(),'revisionId');
-        const snapshot={briefId:value.briefId,briefRevision:brief?.revision||null,brandRevision:brand.revision,brandRevisionId:brandMemory.id,format:value.format,caption:value.caption,orderedParts:value.orderedParts,sourceIds:value.sourceIds,createdBy:ownerId};
+        const snapshot={briefId:value.briefId,briefRevision:brief?.revision||null,brandRevision:brand.revision,brandRevisionId:brandMemory.id,format:value.format,caption:value.caption,orderedParts:value.orderedParts,sourceIds:value.sourceIds,...(value.workflow?{workflow:value.workflow}:{}),...(value.channel?{channel:value.channel}:{}),...(value.variantOf?{variantOf:value.variantOf}:{}),createdBy:ownerId};
         const manifestHash=digest(snapshot);
         if(!creating)beforeCommit?.({ownerId,brandId,contentId:id});
         store.insertRevision(ownerId,brandId,id,revisionId,sequence,parentRevisionId,manifestHash,snapshot,now());

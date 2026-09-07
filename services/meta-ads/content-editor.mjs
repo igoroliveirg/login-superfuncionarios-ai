@@ -13,7 +13,7 @@ export function createContentEditor({content,assets}){
     closed(input,['kind','brandId','contentId','expectedRevision','requestId','payload']);
     content.read(owner,{kind:'brand',id:input.brandId});
     const payload=input.payload;
-    closed(payload,['briefId','format','caption','orderedParts','sourceIds']);
+    closed(payload,['briefId','format','caption','orderedParts','sourceIds','workflow','channel','variantOf']);
     if(!['image','carousel'].includes(payload.format)||!Array.isArray(payload.orderedParts)||(payload.format==='image'?payload.orderedParts.length!==1:payload.orderedParts.length<2||payload.orderedParts.length>20))fail(422,'invalid_format','Use uma imagem ou um carrossel de 2 a 20 partes. A publicação depende dos limites do perfil.');
     const parts=[];
     for(const part of payload.orderedParts){

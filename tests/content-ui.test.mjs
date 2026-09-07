@@ -40,6 +40,11 @@ test('render loads the member brands and real briefs with bearer auth',async()=>
   await mounted.ready;
 
   assert.match(view.innerHTML,/Conteúdo/);
+  assert.match(view.innerHTML,/Contexto ativo/);
+  assert.match(view.innerHTML,/Próximo movimento/);
+  assert.match(view.innerHTML,/Ritmo do plano editorial/);
+  assert.match(view.innerHTML,/Cadência/);
+  assert.match(view.innerHTML,/Lacunas/);
   assert.match(view.innerHTML,/<section class="content-briefs"/);
   assert.doesNotMatch(view.innerHTML,/<main class="content-briefs"/);
   assert.match(view.innerHTML,/AIHero/);
@@ -141,17 +146,21 @@ test('Production lists only real saved items for the selected brand',async()=>{
   const calls=[];
   const api=boot(async(url)=>{
     calls.push(String(url));
-    if(String(url).includes('kind=items'))return jsonResponse({items:[{id:'content-1',brandId:'brand-1',stage:'producing',currentRevisionId:'revision-2',revision:2,format:'carousel',caption:'Uma ideia por vez',updatedAt:'2026-09-06T12:00:00Z'}]});
+    if(String(url).includes('kind=items'))return jsonResponse({items:[{id:'content-1',brandId:'brand-1',stage:'producing',currentRevisionId:'revision-2',revision:2,format:'carousel',caption:'Uma ideia por vez',channel:'instagram',workflow:{assignee:'Marina',dueAt:'2026-09-10T14:00',blocker:'Aguardando foto aprovada'},updatedAt:'2026-09-06T12:00:00Z'}]});
     if(String(url).includes('kind=brands'))return jsonResponse({brands:[{id:'brand-1',name:'AIHero',context:{},revision:1}]});
     return jsonResponse({briefs:[]});
   });
   const view=viewFixture(),mounted=api.render({view,user:{id:'user-1'},profile:{}});await mounted.ready;
   const production={closest:selector=>selector==='[data-content-action]'?production:null,dataset:{contentAction:'production'}};
   view.emit('click',production);await mounted.whenIdle();
-  assert.match(view.innerHTML,/Criação manual/);
+  assert.match(view.innerHTML,/Fluxo de criação/);
   assert.match(view.innerHTML,/Uma ideia por vez/);
-  assert.match(view.innerHTML,/Carrossel · Em produção · revisão 2/);
-  assert.match(view.innerHTML,/Abrir editor/);
+  assert.match(view.innerHTML,/Em produção/);
+  assert.match(view.innerHTML,/Carrossel · revisão 2/);
+  assert.match(view.innerHTML,/>Editar</);
+  assert.match(view.innerHTML,/>Revisar</);
+  assert.match(view.innerHTML,/Marina/);
+  assert.match(view.innerHTML,/Impedimento:.*Aguardando foto aprovada/);
   assert.match(view.innerHTML,/data-production-thumb="content-1"/);
   assert.match(view.innerHTML,/content-production-summary/);
   assert.match(contentCss,/grid-template-columns:112px minmax\(0,1fr\)/);
@@ -208,6 +217,10 @@ test('Calendar and Results mount inside the selected brand workspace',async()=>{
   const view=viewFixture(),mounted=api.render({view,user:{id:'user-1'},profile:{}});await mounted.ready;
   for(const area of ['calendar','results']){const button={closest:selector=>selector==='[data-content-action]'?button:null,dataset:{contentAction:`open-${area}`}};view.emit('click',button);await mounted.whenIdle();}
   assert.deepEqual(mountedAreas.map(item=>[item.area,item.brandId,item.brandName]),[['calendar','brand-1','AIHero'],['results','brand-1','AIHero']]);
+  assert.equal(typeof mountedAreas[1].onDecision,'function');
+  mountedAreas[1].onDecision({decision:'adapt',snapshot:{id:'snapshot-1',caption:'Uma ideia validada'}});
+  assert.match(view.innerHTML,/Adaptar: Uma ideia validada/);
+  assert.match(view.innerHTML,/Levar o aprendizado para outro canal ou formato/);
   assert.match(view.innerHTML,/Pautas/);
   assert.match(view.innerHTML,/Produção/);
   assert.match(view.innerHTML,/Calendário/);
@@ -233,7 +246,7 @@ test('brand history lists immutable snapshots and opens one read-only',async()=>
   await mounted.ready;
   const history={closest:selector=>selector==='[data-content-action]'?history:null,dataset:{contentAction:'brand-history',brandId:'brand-1'}};
   view.emit('click',history);await mounted.whenIdle();
-  assert.match(view.innerHTML,/Histórico da marca/);
+  assert.match(view.innerHTML,/Memória editorial/);
   assert.match(view.innerHTML,/Revisão 2/);
   assert.match(view.innerHTML,/Ver revisão/);
   const revision={closest:selector=>selector==='[data-content-action]'?revision:null,dataset:{contentAction:'view-brand-revision',historyId:'history-2'}};
@@ -245,7 +258,7 @@ test('brand history lists immutable snapshots and opens one read-only',async()=>
   assert.ok(calls.some(url=>url.includes('kind=brand-revision&brandId=brand-1&id=history-2')));
 });
 
-test('editing tone and facts preserves unknown brand context keys',async()=>{
+test('editing the brand context preserves unknown keys and saves pillars and cadence',async()=>{
   const calls=[];
   const record={id:'brand-1',name:'AIHero',revision:4,context:{tone:'Técnico',facts:['10 anos'],futureRule:{enabled:true}}};
   const api=boot(async(url,options={})=>{
@@ -258,11 +271,11 @@ test('editing tone and facts preserves unknown brand context keys',async()=>{
   const view=viewFixture();const mounted=api.render({view,user:{id:'user-1'},profile:{}});await mounted.ready;
   const edit={closest:selector=>selector==='[data-content-action]'?edit:null,dataset:{contentAction:'edit-brand',brandId:'brand-1'}};
   view.emit('click',edit);await mounted.whenIdle();
-  const values={id:'brand-1',revision:'4',name:'AIHero',audience:'',offer:'',objective:'',tone:'Claro e humano',facts:'10 anos\n12 turmas'};
+  const values={id:'brand-1',revision:'4',name:'AIHero',audience:'',offer:'',objective:'',tone:'Claro e humano',pillars:'Educação\nBastidores',cadence:'3 posts por semana',facts:'10 anos\n12 turmas'};
   const form={matches:selector=>selector==='[data-content-form]',dataset:{contentForm:'brand'},elements:Object.fromEntries(Object.entries(values).map(([key,value])=>[key,{value}])),querySelector(){return null;}};
   view.emit('submit',form);await mounted.whenIdle();
   const body=JSON.parse(calls.find(call=>call.options.method==='POST').options.body);
-  assert.deepEqual(body.payload.context,{tone:'Claro e humano',facts:['10 anos','12 turmas'],futureRule:{enabled:true}});
+  assert.deepEqual(body.payload.context,{tone:'Claro e humano',pillars:['Educação','Bastidores'],cadence:'3 posts por semana',facts:['10 anos','12 turmas'],futureRule:{enabled:true}});
 });
 
 test('the private library loads authorized thumbnails and revokes object URLs on destroy',async()=>{
@@ -279,7 +292,7 @@ test('the private library loads authorized thumbnails and revokes object URLs on
   const view=viewFixture(),mounted=api.render({view,user:{id:'user-1'},profile:{}});await mounted.ready;
   const library={closest:selector=>selector==='[data-content-action]'?library:null,dataset:{contentAction:'asset-library'}};
   view.emit('click',library);await mounted.whenIdle();
-  assert.match(view.innerHTML,/Biblioteca da marca/);
+  assert.match(view.innerHTML,/Materiais próprios/);
   assert.match(view.innerHTML,/referencia\.png/);
   assert.match(view.innerHTML,/Direitos a confirmar/);
   assert.match(view.innerHTML,/blob:private-preview/);

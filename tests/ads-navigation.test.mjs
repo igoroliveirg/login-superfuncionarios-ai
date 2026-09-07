@@ -14,7 +14,7 @@ test('Ads stays in the desktop Tools group and the mobile Tools directory',()=>{
   const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
   assert.match(app,/function renderToolsEntry[\s\S]*?href="\/integracoes\/meta\/"[\s\S]*?href="#conteudo"/);
   const css=readFileSync(new URL('../styles.css',import.meta.url),'utf8');
-  assert.match(css,/\.app \.mobile-nav\{grid-template-columns:repeat\(7,minmax\(44px,1fr\)\)/);
+  assert.match(css,/\.app \.mobile-nav\{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax\(72px,1fr\)/);
 });
 test('Ads shell returns to platform and places theme outside account filters',()=>{
   assert.match(ads,/href="\/#home"/);
@@ -25,4 +25,11 @@ test('Ads shell returns to platform and places theme outside account filters',()
   const boot=readFileSync(new URL('../services/meta-ads/public/theme.js',import.meta.url),'utf8');
   assert.match(root,/localStorage.getItem\('immersao-theme'\)/);
   assert.match(boot,/var key = 'immersao-theme'/);
+});
+test('Ads shell exposes both sibling tools without mixing their responsibilities',()=>{
+  const switcher=ads.match(/<nav class="tool-switcher"[\s\S]*?<\/nav>/)?.[0]||'';
+  assert.match(switcher,/aria-label="Ferramentas da plataforma"/);
+  assert.match(switcher,/href="\/integracoes\/meta\/" aria-current="page">Gestão de Anúncios/);
+  assert.match(switcher,/href="\/#conteudo">Conteúdo/);
+  assert.match(ads,/href="\/#ferramentas">Ferramentas/);
 });

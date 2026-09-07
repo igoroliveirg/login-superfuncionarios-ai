@@ -76,7 +76,7 @@ export function createContentOperationsHttp({content,byok,...services}){
         return {status:200,data:{result:await social[cmd.operation](owner,cmd.payload)}};
       }
       if(action==='content-review'){
-        const cmd=operation(input,['validate','approve','revoke','read']);
+        const cmd=operation(input,['validate','approve','revoke','read','requestChanges','listChanges']);
         const review=requireService('review');
         return {status:200,data:{result:await review[cmd.operation](owner,cmd.payload)}};
       }

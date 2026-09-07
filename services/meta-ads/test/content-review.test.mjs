@@ -85,6 +85,27 @@ test('explicit approval persists the exact manifest, is idempotent and remains h
   await assert.rejects(reopened.read('other',{brandId:f.brand.id,approvalId:approval.id}),e=>e.status===404);
 });
 
+test('change requests stay attached to the exact revision and anchor without approving it',async t=>{
+  const f=await fixture(t),input={brandId:f.brand.id,revisionId:f.revision.id,anchor:{kind:'part',partIndex:0},note:'Trocar a abertura por uma promessa mais específica.',requestId:'change-001',confirmation:'PEDIR ALTERACAO'};
+  const change=await f.review.requestChanges(f.owner,input);
+  assert.equal(change.contentId,f.revision.contentId);assert.equal(change.revisionId,f.revision.id);assert.deepEqual(change.anchor,{kind:'part',partIndex:0});assert.equal(change.approvalId,undefined);
+  assert.deepEqual(await f.review.requestChanges(f.owner,input),change);
+  assert.deepEqual(await f.review.listChanges(f.owner,{brandId:f.brand.id,contentId:f.revision.contentId}),[change]);
+  assert.deepEqual(await f.review.listChanges(f.owner,{brandId:f.brand.id,contentId:f.revision.contentId,revisionId:f.revision.id}),[change]);
+  await assert.rejects(f.review.requestChanges(f.owner,{...input,requestId:'change-bad-anchor',anchor:{kind:'part',partIndex:1}}),error=>error.code==='REVIEW_INVALID_INPUT');
+  await assert.rejects(f.review.requestChanges(f.owner,{...input,requestId:'change-empty',note:' '}),error=>error.code==='REVIEW_INVALID_INPUT');
+  await assert.rejects(f.review.listChanges('other',{brandId:f.brand.id,contentId:f.revision.contentId}),error=>error.status===404);
+  await f.editor.save(f.owner,{kind:'revision',brandId:f.brand.id,contentId:f.revision.contentId,expectedRevision:1,requestId:'revision-after-change',payload:{...f.payload,caption:'Legenda ajustada'}});
+  assert.deepEqual(await f.review.requestChanges(f.owner,input),change);
+  await assert.rejects(f.review.requestChanges(f.owner,{...input,requestId:'change-stale'}),error=>error.code==='REVIEW_REVISION_STALE');
+});
+
+test('review manifest includes workflow, channel and variant linkage from the immutable revision',async t=>{
+  const f=await fixture(t),revision=await f.editor.save(f.owner,{kind:'revision',brandId:f.brand.id,contentId:f.revision.contentId,expectedRevision:1,requestId:'revision-workflow-review',payload:{...f.payload,workflow:{assignee:'Marina',dueAt:'2026-09-10T14:00',blocker:''},channel:'instagram',variantOf:{contentId:f.revision.contentId,revisionId:f.revision.id}}});
+  const result=await f.review.validate(f.owner,{...f.query,revisionId:revision.id});
+  assert.equal(result.valid,true);assert.equal(result.manifestHash,revision.manifestHash);
+});
+
 test('only fresh server evidence and explicit format constraints permit approval; binding rotation invalidates use',async t=>{
   const f=await fixture(t),baseline=structuredClone(f.profile);
   const mutations=[p=>p.status='disconnected',p=>p.expiresAt=0,p=>p.accountType='PERSONAL',p=>p.capabilities.id=null,p=>p.capabilities.ownerId='other',p=>p.capabilities.operations.publish.status='unsupported',p=>p.capabilities.operations.publish.status='unknown',p=>p.capabilities.validUntil=0,p=>p.capabilities.formats.image.constraints.maxParts=undefined,p=>p.capabilities.formats.image.constraints.maxWidth=1000,p=>p.capabilities.formats.image.constraints.mimeTypes=['image/jpeg'],p=>p.capabilities.formats.image.constraints.maxBytes=1,p=>p.capabilities.formats.image.constraints.maxCaptionLength=1,p=>p.grants.instagram_business_basic.status='revoked',p=>p.grants.instagram_business_content_publish.expiresAt=0];

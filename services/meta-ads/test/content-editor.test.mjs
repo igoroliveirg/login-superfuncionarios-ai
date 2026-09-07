@@ -14,8 +14,10 @@ test('editor pins authorized original and exported raster hashes in immutable re
   const original=await upload('editor-original-01','original'),exported=await upload('editor-export-01','exported');
   const editor=createContentEditor({content:core,assets});
   const composition={sourceId:original.id,format:'square',fit:'contain',background:'#ffffff',imageX:.5,imageY:.5,zoom:1,layers:[{text:'Uma ideia',x:.1,y:.1,width:.8,size:50,color:'#111111',align:'left'}]};
-  const input={kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'editor-save-0001',payload:{format:'image',caption:'Legenda',sourceIds:[],orderedParts:[{assetId:exported.id,sourceAssetId:original.id,composition}]}};
+  const workflow={assignee:'Marina',dueAt:'2026-09-10T14:00',blocker:''};
+  const input={kind:'revision',brandId:brand.id,expectedRevision:0,requestId:'editor-save-0001',payload:{format:'image',caption:'Legenda',sourceIds:[],workflow,channel:'instagram',orderedParts:[{assetId:exported.id,sourceAssetId:original.id,composition}]}};
   const revision=await editor.save(owner,input);
+  assert.deepEqual(revision.workflow,workflow);assert.equal(revision.channel,'instagram');
   assert.equal(revision.orderedParts[0].sha256,exported.sha256);assert.equal(revision.orderedParts[0].sourceSha256,original.sha256);
   assert.deepEqual(await editor.save(owner,input),revision);
   await assert.rejects(editor.save('other',input),e=>e.status===404);

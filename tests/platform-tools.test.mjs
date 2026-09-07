@@ -17,6 +17,9 @@ test('Ferramentas sits below Super IA and groups only Ads and Content',()=>{
   assert.match(group,/href="#conteudo" data-route="conteudo"/);
   assert.equal((sidebar.match(/data-platform-ads/g)||[]).length,1);
   assert.doesNotMatch(group,/prototype|4210/);
+  const resources=sidebar.slice(sidebar.indexOf('id="resources-submenu"'));
+  assert.match(resources,/>Aplicativos<\/span>/);
+  assert.doesNotMatch(resources,/>Ferramentas<\/span>/);
 });
 
 test('mobile opens both tools inside the existing application router',()=>{

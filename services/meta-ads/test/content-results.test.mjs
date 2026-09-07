@@ -43,13 +43,13 @@ test('editorial feedback is encrypted, scoped, replay-safe and append-only rever
   const options={filename:join(f.root,'feedback.sqlite'),key:f.key,content:f.content,publishing:f.publishing,now:f.now},results=createContentResults(options),second=createContentResults(options);t.after(()=>{results.close();second.close();});
   const snapshot=await results.collect(f.owner,{brandId:f.brand.id,scheduleId:schedule.id,requestId:'feedback-snapshot',windowSeconds:86400});
   const brandBefore=f.content.read(f.owner,{kind:'brand',id:f.brand.id}),itemBefore=f.content.read(f.owner,{kind:'item',brandId:f.brand.id,id:schedule.contentId}),scheduleBefore=await f.publishing.read(f.owner,{brandId:f.brand.id,scheduleId:schedule.id});
-  const input={action:'record',brandId:f.brand.id,snapshotId:snapshot.id,requestId:'feedback-record',useful:false,note:'Private editorial observation 91f76'};
-  const [first,replay]=await Promise.all([results.feedback(f.owner,input),second.feedback(f.owner,input)]);assert.deepEqual(first,replay);assert.equal(first.state,'active');assert.equal(first.target.snapshot.id,snapshot.id);
+  const input={action:'record',brandId:f.brand.id,snapshotId:snapshot.id,requestId:'feedback-record',useful:false,decision:'adapt',note:'Private editorial observation 91f76'};
+  const [first,replay]=await Promise.all([results.feedback(f.owner,input),second.feedback(f.owner,input)]);assert.deepEqual(first,replay);assert.equal(first.state,'active');assert.equal(first.target.snapshot.id,snapshot.id);assert.equal(first.decision,'adapt');
   await assert.rejects(results.feedback(f.owner,{...input,useful:true}),e=>e.status===409);
   await assert.rejects(results.feedback('other',input),e=>e.status===404);
   await assert.rejects(results.feedback(f.owner,{...input,requestId:'foreign-snapshot',snapshotId:'missing'}),e=>e.status===404);
   await assert.rejects(results.feedback(f.owner,{...input,requestId:'invalid-payload',comparison:{snapshotIds:[snapshot.id],metric:'reach'}}),e=>e.status===400);
-  for(const invalid of [{useful:'yes'},{note:'a'.repeat(1001)},{target:{snapshotId:snapshot.id}}])await assert.rejects(results.feedback(f.owner,{...input,...invalid,requestId:'invalid-feedback'}),e=>e.status===400);
+  for(const invalid of [{useful:'yes'},{decision:'invent'},{note:'a'.repeat(1001)},{target:{snapshotId:snapshot.id}}])await assert.rejects(results.feedback(f.owner,{...input,...invalid,requestId:'invalid-feedback'}),e=>e.status===400);
   const anotherBrand=f.content.save(f.owner,{kind:'brand',expectedRevision:0,requestId:'feedback-other-brand',payload:{name:'Other brand',context:{}}});
   await assert.rejects(results.feedback(f.owner,{...input,brandId:anotherBrand.id}),e=>e.status===404);
   const retraction={action:'retract',brandId:f.brand.id,feedbackId:first.id,requestId:'feedback-retract'},retracted=await second.feedback(f.owner,retraction);assert.equal(retracted.state,'retracted');assert.deepEqual(await results.feedback(f.owner,retraction),retracted);

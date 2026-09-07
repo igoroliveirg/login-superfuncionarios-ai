@@ -63,7 +63,9 @@ export function createContentReview({filename=':memory:',key,content,assets,reso
   db.exec(`PRAGMA foreign_keys=ON; PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; PRAGMA secure_delete=ON;
     CREATE TABLE IF NOT EXISTS content_review_approvals(owner TEXT NOT NULL,brand TEXT NOT NULL,id TEXT NOT NULL,sealed TEXT NOT NULL,PRIMARY KEY(owner,brand,id));
     CREATE TABLE IF NOT EXISTS content_review_requests(owner TEXT NOT NULL,brand TEXT NOT NULL,operation TEXT NOT NULL,id TEXT NOT NULL,payload_hash TEXT NOT NULL,sealed TEXT NOT NULL,PRIMARY KEY(owner,brand,operation,id));
-    CREATE TABLE IF NOT EXISTS content_review_revocations(owner TEXT NOT NULL,brand TEXT NOT NULL,approval_id TEXT NOT NULL,sealed TEXT NOT NULL,PRIMARY KEY(owner,brand,approval_id),FOREIGN KEY(owner,brand,approval_id) REFERENCES content_review_approvals(owner,brand,id) ON DELETE RESTRICT);`);
+    CREATE TABLE IF NOT EXISTS content_review_revocations(owner TEXT NOT NULL,brand TEXT NOT NULL,approval_id TEXT NOT NULL,sealed TEXT NOT NULL,PRIMARY KEY(owner,brand,approval_id),FOREIGN KEY(owner,brand,approval_id) REFERENCES content_review_approvals(owner,brand,id) ON DELETE RESTRICT);
+    CREATE TABLE IF NOT EXISTS content_review_changes(owner TEXT NOT NULL,brand TEXT NOT NULL,id TEXT NOT NULL,content_id TEXT NOT NULL,revision_id TEXT NOT NULL,created INTEGER NOT NULL,sealed TEXT NOT NULL,PRIMARY KEY(owner,brand,id));
+    CREATE INDEX IF NOT EXISTS content_review_changes_item ON content_review_changes(owner,brand,content_id,created DESC,id);`);
   const secret=Buffer.from(key,'hex'),aad=(owner,brand,entity,id)=>JSON.stringify(['content-review:v1',owner,brand,entity,id]);
   function seal(value,scope){const iv=randomBytes(12),cipher=createCipheriv('aes-256-gcm',secret,iv);cipher.setAAD(Buffer.from(scope));const bytes=Buffer.concat([cipher.update(JSON.stringify(value)),cipher.final()]);return Buffer.concat([iv,cipher.getAuthTag(),bytes]).toString('base64');}
   function open(value,scope){try{const raw=Buffer.from(value,'base64'),cipher=createDecipheriv('aes-256-gcm',secret,raw.subarray(0,12));cipher.setAAD(Buffer.from(scope));cipher.setAuthTag(raw.subarray(12,28));return JSON.parse(Buffer.concat([cipher.update(raw.subarray(28)),cipher.final()]).toString());}catch{fail(503,'REVIEW_STORAGE_UNAVAILABLE','Não foi possível verificar o histórico de revisão.');}}
@@ -78,7 +80,7 @@ export function createContentReview({filename=':memory:',key,content,assets,reso
     authorize(owner,input.brandId);
     const revision=content.read(owner,{kind:'revision',brandId:input.brandId,id:input.revisionId});
     if(revision.ownerId!==owner||revision.brandId!==input.brandId||revision.id!==input.revisionId)fail(404,'REVIEW_NOT_FOUND','Revisão não disponível neste espaço.');
-    const snapshot=Object.fromEntries(['briefId','briefRevision','brandRevision','brandRevisionId','format','caption','orderedParts','sourceIds','createdBy'].map(k=>[k,revision[k]]));
+    const snapshot=Object.fromEntries(['briefId','briefRevision','brandRevision','brandRevisionId','format','caption','orderedParts','sourceIds','workflow','channel','variantOf','createdBy'].filter(k=>revision[k]!==undefined).map(k=>[k,revision[k]]));
     if(!hash(revision.manifestHash)||digest(snapshot)!==revision.manifestHash)fail(409,'REVIEW_MANIFEST_CHANGED','O manifesto da revisão não pôde ser verificado.');
     const {item}=content.read(owner,{kind:'item',brandId:input.brandId,id:revision.contentId});
     if(item.brandId!==input.brandId||item.id!==revision.contentId)fail(404,'REVIEW_NOT_FOUND','Peça não disponível neste espaço.');
@@ -95,6 +97,12 @@ export function createContentReview({filename=':memory:',key,content,assets,reso
   function stored(owner,input){const row=db.prepare('SELECT * FROM content_review_approvals WHERE owner=? AND brand=? AND id=?').get(owner,input.brandId,input.approvalId);if(!row)fail(404,'REVIEW_NOT_FOUND','Aprovação não disponível neste espaço.');return open(row.sealed,aad(owner,input.brandId,'approval',input.approvalId));}
   function revoked(owner,input){const row=db.prepare('SELECT * FROM content_review_revocations WHERE owner=? AND brand=? AND approval_id=?').get(owner,input.brandId,input.approvalId);return row?open(row.sealed,aad(owner,input.brandId,'revocation',input.approvalId)):null;}
   function active(owner,input){if(revoked(owner,input))fail(409,'REVIEW_APPROVAL_REVOKED','A aprovação foi revogada.');}
+  function reviewAnchor(value,revision){
+    if(!value||typeof value!=='object'||Array.isArray(value)||Object.keys(value).some(key=>!['kind','partIndex'].includes(key))||!['caption','media','part'].includes(value.kind))fail(400,'REVIEW_INVALID_INPUT','Escolha onde a alteração deve ser feita.');
+    if(value.kind==='caption'&&value.partIndex!==undefined)fail(400,'REVIEW_INVALID_INPUT','A legenda não usa número de parte.');
+    if(value.kind!=='caption'&&(!Number.isSafeInteger(value.partIndex)||value.partIndex<0||value.partIndex>=revision.orderedParts.length))fail(400,'REVIEW_INVALID_INPUT','A parte indicada não existe nesta revisão.');
+    return value.kind==='caption'?{kind:'caption'}:{kind:value.kind,partIndex:value.partIndex};
+  }
   async function sources(owner,input,revision){
     if(!Array.isArray(revision.sourceIds)||!revision.sourceIds.every(identifier))fail(422,'REVIEW_SOURCE_UNAVAILABLE','Fontes da revisão inválidas.');
     if(!revision.sourceIds.length)return [];
@@ -196,6 +204,27 @@ export function createContentReview({filename=':memory:',key,content,assets,reso
           event={id:randomUUID(),ownerId:owner,brandId:input.brandId,approvalId:input.approvalId,revokedBy:owner,revokedAt:clock()};db.prepare('INSERT INTO content_review_revocations VALUES(?,?,?,?)').run(owner,input.brandId,input.approvalId,seal(event,aad(owner,input.brandId,'revocation',input.approvalId)));}
         record(owner,input,'revoke',prior.fingerprint,event);return event;
       });
+    },
+    async requestChanges(owner,input){
+      fields(input,['brandId','revisionId','anchor','note','requestId','confirmation']);
+      if(input.confirmation!=='PEDIR ALTERACAO'||typeof input.note!=='string'||!input.note.trim()||input.note.length>1000)fail(400,'REVIEW_INVALID_INPUT','Descreva a alteração solicitada.');
+      authorize(owner,input.brandId);const prior=request(owner,input,'requestChanges');if(prior.result)return prior.result;
+      const {revision,isCurrent}=current(owner,input);if(!isCurrent)fail(409,'REVIEW_REVISION_STALE','A revisão mudou antes do pedido de alteração.');
+      const anchor=reviewAnchor(input.anchor,revision);
+      return transaction(()=>{
+        const concurrent=request(owner,input,'requestChanges');if(concurrent.result)return concurrent.result;
+        const latest=current(owner,input);if(!latest.isCurrent||latest.revision.manifestHash!==revision.manifestHash)fail(409,'REVIEW_REVISION_STALE','A revisão mudou durante o pedido de alteração.');
+        const change={id:randomUUID(),ownerId:owner,brandId:input.brandId,contentId:revision.contentId,revisionId:revision.id,anchor,note:input.note.trim(),requestedBy:owner,requestedAt:clock()};
+        db.prepare('INSERT INTO content_review_changes VALUES(?,?,?,?,?,?,?)').run(owner,input.brandId,change.id,change.contentId,change.revisionId,change.requestedAt,seal(change,aad(owner,input.brandId,'change',change.id)));
+        record(owner,input,'requestChanges',concurrent.fingerprint,change);return change;
+      });
+    },
+    async listChanges(owner,input){
+      fields(input,['brandId','contentId','revisionId','limit']);authorize(owner,input.brandId);
+      const limit=input.limit??50;if(!identifier(input.contentId)||!Number.isSafeInteger(limit)||limit<1||limit>100||(input.revisionId!==undefined&&!identifier(input.revisionId)))fail(400,'REVIEW_INVALID_INPUT','Consulta de alterações inválida.');
+      const {item}=content.read(owner,{kind:'item',brandId:input.brandId,id:input.contentId});if(item.id!==input.contentId||item.brandId!==input.brandId)fail(404,'REVIEW_NOT_FOUND','Peça não disponível neste espaço.');
+      const rows=input.revisionId===undefined?db.prepare('SELECT * FROM content_review_changes WHERE owner=? AND brand=? AND content_id=? ORDER BY created DESC,id LIMIT ?').all(owner,input.brandId,input.contentId,limit):db.prepare('SELECT * FROM content_review_changes WHERE owner=? AND brand=? AND content_id=? AND revision_id=? ORDER BY created DESC,id LIMIT ?').all(owner,input.brandId,input.contentId,input.revisionId,limit);
+      return rows.map(row=>open(row.sealed,aad(owner,input.brandId,'change',row.id)));
     },
     async read(owner,input){fields(input,['brandId','approvalId']);authorize(owner,input.brandId);if(!identifier(input.approvalId))fail(400,'REVIEW_INVALID_INPUT','Identificador inválido.');return {approval:stored(owner,input),revocation:revoked(owner,input)};},
     async resolveApproval(owner,input){
