@@ -1,0 +1,8 @@
+{
+  "name": "superfuncionarios-meta-ads",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.13"},
+  "dependencies": {"sharp": "0.35.4"},
+  "scripts": {"start": "node server.mjs", "test": "node --test test/*.test.mjs", "test:crm-db": "node test/run-crm-database.mjs"}
+}

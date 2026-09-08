@@ -1,0 +1,28 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
+const origin=process.env.PREVIEW_URL;
+if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(origin||''))throw Error('Local fixture required');
+test('Results saves search, period and metric selection through a page reload',async t=>{
+  const browser=await chromium.launch();t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:1000}});
+  await page.goto(origin+'/integracoes/meta/');await page.locator('#decision-stats strong').first().waitFor();
+  await page.locator('nav [data-view="results"]').click();await page.locator('#result-search').waitFor();
+  const total=await page.locator('.commercial-table tbody tr').count();assert.ok(total>1);
+  await page.locator('#result-search').fill('Remarketing');assert.equal(await page.locator('.commercial-table tbody tr:visible').count(),1);
+  await page.getByText('Escolher métricas da tabela',{exact:true}).click();await page.locator('#result-metrics input[value="2"]').uncheck();
+  await page.locator('#result-view-name').fill('Remarketing custos');await page.getByRole('button',{name:'Salvar visão de resultados',exact:true}).click();
+  await page.locator('#result-views button').filter({hasText:'Remarketing custos'}).waitFor();
+  await page.reload();await page.locator('nav [data-view="results"]').click();await page.locator('#result-views button').filter({hasText:'Remarketing custos'}).click();
+  await page.waitForFunction(()=>document.querySelector('#result-search')?.value==='Remarketing');
+  assert.equal(await page.locator('.commercial-table tbody tr:visible').count(),1);
+  assert.equal(await page.locator('.commercial-table thead th').nth(2).isVisible(),false);
+  assert.equal(await page.locator('#period').inputValue(),'last_7d');
+  await page.getByText('Conferir registros dos indicadores',{exact:true}).click();
+  await page.getByRole('button',{name:'Consultar registros',exact:true}).click();
+  await page.locator('#result-record-list li').first().waitFor();
+  assert.equal(await page.locator('#result-record-list li').count(),1);
+  await page.locator('#result-record-metric').selectOption('cohortBuyers');
+  await page.getByRole('button',{name:'Consultar registros',exact:true}).click();await page.locator('#result-record-list li').first().waitFor();
+  assert.equal(await page.locator('#result-record-list li').count(),1);
+  await page.screenshot({path:'/tmp/ads-result-views.png',fullPage:true});
+});

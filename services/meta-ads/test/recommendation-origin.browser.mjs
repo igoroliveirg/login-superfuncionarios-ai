@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');const origin=process.env.PREVIEW_URL;if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(origin))throw Error('Local fixture required');
+test('recommendation to review to synthetic execution stays linked without claiming resolved results',async t=>{
+  const browser=await chromium.launch();t.after(()=>browser.close());const page=await browser.newPage();page.setDefaultTimeout(10000);const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(origin+'/integracoes/meta/');
+  await page.locator('#priority-cards [data-recommendation]').first().click();await page.locator('#budget-amount').fill('40');await page.locator('#budget-reason').fill('Conferir orçamento com a equipe');await page.locator('#budget-form button').click();await page.locator('.recommendation-origin').waitFor();
+  await page.locator('#execution-consent').check();await page.locator('#execute-proposal').click();await page.locator('#detail-content>.notice').filter({hasText:'Valor verificado na Meta'}).waitFor();await page.keyboard.press('Escape');await page.locator('[data-queue="tracking"]').click();await page.locator('#today-recommendations .notice').filter({hasText:'Valor verificado na Meta'}).waitFor();
+  await page.reload();await page.locator('#decision-history summary').click();await page.locator('#load-decision-history').click();await page.locator('[data-linked-review]').first().click();await page.locator('.recommendation-origin').waitFor();assert.match(await page.locator('#detail-content').innerText(),/Valor verificado na Meta/);
+  await page.locator('#observe-budget').click();await page.getByText('Aguardando o primeiro dia completo após a confirmação do ajuste.',{exact:true}).waitFor();
+  assert.match(await page.locator('#budget-followup').innerText(),/Dados consultados ao preparar a proposta/);
+  await page.locator('#detail').screenshot({path:'/tmp/ads-recommendation-origin.png'});assert.deepEqual(errors,[]);
+});

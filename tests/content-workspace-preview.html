@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="/"><title>QA isolada — Conteúdo</title>
+<link rel="stylesheet" href="assets/brand/tokens.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="super-ai.css"><link rel="stylesheet" href="content.css"><link rel="stylesheet" href="content-editor.css"><link rel="stylesheet" href="content-publishing-ui.css">
+<div class="app" id="fixture"><main id="content" tabindex="-1"><p class="muted">Ambiente local de teste. Dados fictícios; nenhuma conta externa conectada.</p><button class="button button-secondary" id="qa-theme">Alternar tema de teste</button><div id="view"></div></main></div>
+<script src="content-assist-ui.js"></script><script src="content-publishing-ui.js"></script><script src="content-editor.js"></script><script src="content.js"></script>
+<script>
+(async()=>{
+  const html=await fetch('index.html').then(r=>r.text()),source=new DOMParser().parseFromString(html,'text/html');
+  for(const selector of ['.sidebar','.mobile-nav'])document.querySelector('#fixture').append(source.querySelector(selector));
+  window.memberDb={session:{access_token:'fixture-member'}};
+  const user={id:'11111111-1111-4111-8111-111111111111',email:'fixture@example.test'};
+  const mount=()=>window.ContentWorkspace.render({view:document.querySelector('#view'),user,profile:{full_name:'Pessoa de teste'}});
+  document.querySelector('#qa-theme').onclick=()=>document.documentElement.dataset.theme=document.documentElement.dataset.theme==='light'?'dark':'light';
+  const toggle=document.querySelector('[data-tools-toggle]'),submenu=document.querySelector('#platform-tools-submenu');
+  toggle.setAttribute('aria-expanded','true');submenu.hidden=false;
+  toggle.onclick=()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));submenu.hidden=open;};
+  addEventListener('hashchange',()=>{if(location.hash==='#conteudo')mount();});mount();
+})();
+</script></html>

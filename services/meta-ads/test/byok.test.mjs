@@ -1,0 +1,134 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {randomBytes} from 'node:crypto';
+import {mkdtempSync,readFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {DatabaseSync} from 'node:sqlite';
+import {createStore} from '../store.mjs';
+import {createByok} from '../byok.mjs';
+import {createServer} from '../server.mjs';
+import {defaultWorkspace} from '../workspace.mjs';
+const owner='11111111-1111-4111-8111-111111111111',other='22222222-2222-4222-8222-222222222222';
+const key='sk-'+ 'fakeA'.repeat(10),key2='sk-'+ 'fakeB'.repeat(10);
+const input=(apiKey=key,revision=null,limits={})=>({key:apiKey,revision,confirmation:'CONECTAR MINHA OPENAI',textLimit:2,imageLimit:1,...limits});
+const payload=(requestId='request_000000000001')=>({kind:'text',requestId,payload:{input:[{role:'user',content:'Teste sintético'}],max_output_tokens:32,text:{format:{type:'json_object'}}}});
+const output=()=>Response.json({status:'completed',output:[],usage:{input_tokens:10,output_tokens:3}});
+test('Transcription uses only the connected key, fixed audio endpoint and durable request identity',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
+ const ai=createByok({store,fetcher:async(url,options)=>{if(String(url).includes('/models/'))return Response.json({});sent={url:String(url),authorization:options.headers.Authorization,body:options.body};return Response.json({text:'Transcrição revisável'});}});
+ await ai.save(owner,input());
+ const request={kind:'transcription',requestId:'request_000000000031',credentialRevision:ai.status(owner).revision,payload:{audioBase64:Buffer.from('fixture audio').toString('base64'),mime:'audio/mpeg',filename:'entrevista.mp3',language:'pt'}};
+ assert.deepEqual(await ai.relay(owner,request),{text:'Transcrição revisável'});
+ assert.equal(sent.url,'https://api.openai.com/v1/audio/transcriptions');assert.equal(sent.authorization,'Bearer '+key);assert.ok(sent.body instanceof FormData);
+ await assert.rejects(()=>ai.relay(owner,request),e=>e.status===409);
+ await assert.rejects(()=>ai.relay(other,{...request,requestId:'request_000000000032'}),e=>e.status===403);
+});
+test('Transcription accepts a bounded MP4 video only through the own-key media relay',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
+ const ai=createByok({store,fetcher:async(url,options)=>{if(String(url).includes('/models/'))return Response.json({});sent={url:String(url),body:options.body};return Response.json({text:'Texto revisável'});}});
+ await ai.save(owner,input());
+ const request={kind:'transcription',requestId:'request_000000000033',credentialRevision:ai.status(owner).revision,payload:{mediaBase64:Buffer.from('video fixture').toString('base64'),mime:'video/mp4',filename:'entrevista.mp4'}};
+ assert.deepEqual(await ai.relay(owner,request),{text:'Texto revisável'});assert.equal(sent.url,'https://api.openai.com/v1/audio/transcriptions');assert.equal(sent.body.get('file').type,'video/mp4');
+});
+test('Own-key relay preserves inline production attachments, rejects remote URLs and keeps image limit zero',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let sent;
+ const ai=createByok({store,fetcher:async(url,opts)=>{if(String(url).includes('/models/'))return Response.json({});sent=JSON.parse(opts.body);return output();}});
+ await ai.save(owner,input(key,null,{imageLimit:0}));assert.equal(ai.status(owner).imageLimit,0);
+ const p=payload();p.payload.input=[{role:'user',content:[{type:'input_text',text:'Analise o anexo'},{type:'input_image',image_url:'data:image/png;base64,aGVsbG8='}]}];
+ await ai.relay(owner,p);assert.equal(sent.input[0].content[1].image_url,'data:image/png;base64,aGVsbG8=');
+ p.requestId='request_000000000002';p.payload.input[0].content[1].image_url='https://example.test/private';
+ await assert.rejects(()=>ai.relay(owner,p),e=>e.status===400);assert.equal(ai.status(owner).usage.counts.text,1);
+});
+test('Keys encrypted at rest and bound to owner; status never returns key; replacement is CAS',async t=>{
+ const dir=mkdtempSync(join(tmpdir(),'sf-byok-')),file=join(dir,'test.sqlite'),secret=randomBytes(32).toString('hex');
+ const store=createStore(file,secret);t.after(()=>store.close());const ai=createByok({store,fetcher:async()=>Response.json({id:'gpt-4.1-mini'})});
+ await ai.save(owner,input());await ai.save(other,input(key2));
+ assert.equal(store.aiCredential(owner).key,key);assert.equal(store.aiCredential(other).key,key2);
+ assert.doesNotMatch(JSON.stringify(ai.status(owner)),/sk-|fakeA/);
+ const db=new DatabaseSync(file);t.after(()=>db.close());const rows=db.prepare('SELECT * FROM user_ai_credentials').all();
+ assert.ok(rows.every(r=>!r.sealed.includes(key)&&!r.sealed.includes(key2)));
+ assert.ok(!readFileSync(file).includes(Buffer.from(key)));
+ db.prepare('UPDATE user_ai_credentials SET sealed=? WHERE owner=?').run(rows.find(r=>r.owner===other).sealed,owner);
+ assert.throws(()=>store.aiCredential(owner));
+ db.prepare('UPDATE user_ai_credentials SET sealed=? WHERE owner=?').run(rows.find(r=>r.owner===owner).sealed,owner);
+ await assert.rejects(()=>ai.save(owner,input(key2)),e=>e.status===409);
+ const revision=ai.status(owner).revision;await ai.save(owner,input(key2,revision));
+ assert.throws(()=>ai.remove(owner,revision),e=>e.status===409);
+ ai.remove(owner,ai.status(owner).revision);assert.equal(ai.status(owner).connected,false);assert.equal(ai.status(other).connected,true);
+});
+test('No admin fallback; fixed destinations; quotas are per-user, durable across key replacement and revocation',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());const calls=[];
+ const ai=createByok({store,fetcher:async(url,options)=>{calls.push({url:String(url),key:options.headers.Authorization,body:options.body});return String(url).includes('/models/')?Response.json({}):output();}});
+ await assert.rejects(()=>ai.relay(owner,payload()),e=>e.status===403);assert.equal(calls.length,0);
+ await ai.save(owner,input());await ai.save(other,input(key2));
+ await ai.relay(owner,payload());await ai.relay(other,payload());
+ await assert.rejects(()=>ai.relay(owner,payload()),e=>e.status===409);
+ await ai.save(owner,input(key2,ai.status(owner).revision));await ai.relay(owner,payload('request_000000000002'));
+ ai.remove(owner,ai.status(owner).revision);await ai.save(owner,input());
+ await assert.rejects(()=>ai.relay(owner,payload('request_000000000003')),e=>e.status===429);
+ assert.equal(ai.status(owner).usage.counts.text,2);assert.equal(ai.status(other).usage.counts.text,1);
+ const paid=calls.filter(c=>c.url.endsWith('/responses'));assert.deepEqual(paid.map(c=>c.key),['Bearer '+key,'Bearer '+key2,'Bearer '+key2]);
+ assert.ok(paid.every(c=>JSON.parse(c.body).model==='gpt-4.1-mini'&&JSON.parse(c.body).store===false));
+});
+test('Provider refusal redacted, counted, never retried; deletion during in-flight request discards result',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let finish,started;const startedPromise=new Promise(resolve=>started=resolve);
+ const ai=createByok({store,fetcher:async url=>String(url).includes('/models/')?Response.json({}):new Promise(resolve=>{finish=resolve;started();})});
+ await ai.save(owner,input());const pending=ai.relay(owner,payload());await startedPromise;ai.remove(owner,ai.status(owner).revision);finish(output());
+ await assert.rejects(()=>pending,e=>e.status===409);assert.equal(ai.status(owner).usage.recent[0].status,'uncertain');
+ const bad=createByok({store,fetcher:async url=>String(url).includes('/models/')?Response.json({}):Response.json({error:{message:key}},{status:429})});
+ await bad.save(owner,input());await assert.rejects(()=>bad.relay(owner,payload('request_000000000002')),e=>!e.message.includes(key)&&e.status===502);
+ assert.equal(bad.status(owner).usage.counts.text,2);
+});
+test('membership revoked during key validation cannot persist a new credential',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());let active=true;
+ const ai=createByok({store,assertMember:async()=>{if(!active)throw Object.assign(new Error('Revoked'),{status:403});},fetcher:async()=>{active=false;return Response.json({});}});
+ await assert.rejects(()=>ai.save(owner,input()),e=>e.status===403);assert.equal(ai.status(owner).connected,false);
+});
+test('Credential and relay HTTP routes enforce membership, auth, origin, and ignore forged owner IDs',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());
+ const config={origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test',anon:'public',byok:true};
+ let paid=0;
+ const fetcher=async(url,opts)=>{
+  if(String(url).includes('/auth/v1/user'))return Response.json({id:opts.headers.Authorization==='Bearer B'?other:owner,email:'a@example.test',email_confirmed_at:'2026-01-01'});
+  if(String(url).includes('/member_access'))return Response.json(opts.headers.Authorization==='Bearer denied'?[]:[{email:'a@example.test'}]);
+  if(String(url).includes('/models/'))return Response.json({});
+  paid++;return output();
+ };
+ const server=createServer({config,store,fetcher,meta:{}});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));t.after(()=>server.close());
+ const base='http://127.0.0.1:'+server.address().port+'/integracoes/meta/api/';
+ const req=(route,token='A',body,origin=config.origin)=>fetch(base+route,{method:body?'POST':'GET',headers:{...(token?{Authorization:'Bearer '+token}:{}),Origin:origin,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
+ assert.equal((await req('ai-credentials',null)).status,401);
+ assert.equal((await req('ai-credentials','denied')).status,403);
+ assert.equal((await req('ai-credentials','A',input(),'https://evil.example')).status,403);
+ assert.equal((await req('ai-credentials','A',{...input(),owner:other})).status,200);
+ assert.equal((await(await req('ai-credentials','B')).json()).connected,false);
+ assert.equal((await req('ai-relay','B',{...payload(),owner})).status,403);assert.equal(paid,0);
+ assert.equal((await req('ai-relay','A',payload())).status,200);assert.equal(paid,1);
+});
+
+test('Ads generation uses only owner credential and revokes stale generation consent after key replacement',async t=>{
+ const store=createStore(':memory:',randomBytes(32).toString('hex'));t.after(()=>store.close());
+ store.save(owner,'meta-user','meta-token',Date.now()+86400000);store.select(owner,'act_1');
+ store.saveWorkspace(owner,'act_1',{...defaultWorkspace(),business:{name:'Fixture',offer:'Fixture',destination:'https://example.test',tone:'',audience:'',brandNotes:''}},0);
+ let paid=0,sharedCalls=0;const config={origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test',anon:'public',byok:true};
+ const content={headline:'Título',body:'Corpo',description:'Descrição',rationale:'Hipótese',visualBrief:'Imagem',claimsToVerify:[]};
+ const fetcher=async(url,options)=>{
+  if(String(url).includes('/auth/v1/user'))return Response.json({id:owner,email:'user@example.test',email_confirmed_at:'2026-01-01'});
+  if(String(url).includes('/member_access'))return Response.json([{email:'user@example.test'}]);
+  if(String(url).includes('/models/'))return Response.json({});
+  assert.equal(options.headers.Authorization,'Bearer '+key);paid++;
+  return Response.json({status:'completed',output:[{type:'message',content:[{type:'output_text',text:JSON.stringify(content)}]}],usage:{input_tokens:3,output_tokens:5}});
+ };
+ const server=createServer({config,store,fetcher,meta:{accounts:async()=>[{id:'act_1'}]},textProvider:{enabled:true,generate:async()=>{sharedCalls++;throw Error('ADMIN MUST NEVER RUN');}}});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));t.after(()=>server.close());
+ const base='http://127.0.0.1:'+server.address().port+'/integracoes/meta/api/';
+ const req=(path,body)=>fetch(base+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer user',Origin:config.origin,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
+ assert.equal((await(await req('creative-proposals')).json()).capabilities.enabled,false);
+ await req('ai-credentials',input());const cap=(await(await req('creative-proposals')).json()).capabilities;
+ assert.equal(cap.enabled,true);assert.equal(cap.billing,'user_openai');
+ const body={account:'act_1',confirmation:'GERAR PROPOSTA',policyId:cap.policyId,requestId:'ads_request_00000001',prompt:'Texto de teste',goal:'leads',workspaceRevision:1};
+ const response=await req('creative-proposals',body);assert.equal(response.status,200);const data=await response.json();assert.equal(data.proposal.status,'ready');assert.equal(paid,1);assert.equal(sharedCalls,0);
+ const revision=(await(await req('ai-credentials')).json()).revision;await req('ai-credentials',input(key2,revision));
+ assert.equal((await req('creative-proposals',{...body,requestId:'ads_request_00000002'})).status,409);assert.equal(paid,1);
+});

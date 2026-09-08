@@ -6,6 +6,7 @@ const {spawn}=require('node:child_process');
 const {createStore}=require('./lib/super-ai-store');
 const {kitEntryFromSummary}=require('./lib/kit-entry');
 const JOURNEY='super-ia';
+const userAI=require('./lib/user-ai');
 const rateWindow=new Map();
 const stages=new Set(['diagnosis','solution','wireframe','screens','frontend','backend','deploy']);
 const IMAGE_HEARTBEAT_MS=12_000;
@@ -16,6 +17,7 @@ function outputText(result){if(result.output_text)return result.output_text;retu
 function limitValue(value,depth=0){if(depth>5)return null;if(typeof value==='string')return value.slice(0,6000);if(Array.isArray(value))return value.slice(0,20).map(item=>limitValue(item,depth+1));if(value&&typeof value==='object')return Object.fromEntries(Object.entries(value).slice(0,30).map(([key,item])=>[key.slice(0,60),limitValue(item,depth+1)]));return value;}
 function allowed(userId){const now=Date.now(),previous=rateWindow.get(userId)||[];const recent=previous.filter(time=>now-time<60_000);if(recent.length>=20)return false;recent.push(now);rateWindow.set(userId,recent);return true;}
 function readinessStatus(env=process.env){
+  if(env.PLATFORM_PERSONAL_AI_BLOCKED==='1')return {text:false,image:false};
   const localCodex=env.SUPER_AI_LOCAL_CODEX==='1';
   return {text:Boolean(env.OPENAI_API_KEY||localCodex),image:Boolean(env.OPENAI_API_KEY)};
 }
@@ -137,11 +139,11 @@ async function localCodexJson({system,input,schema}){
 }
 
 async function openAIJson({system,input,schema,name,maxOutput=5000}){
-  if(process.env.SUPER_AI_LOCAL_CODEX==='1')return localCodexJson({system,input,schema});
+  if(!userAI.enabled()&&process.env.SUPER_AI_LOCAL_CODEX==='1')return localCodexJson({system,input,schema});
   const timeout=Math.max(30_000,Number(process.env.SUPER_AI_TEXT_TIMEOUT_MS)||90_000);
   let response;
   try{
-    response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`,'Content-Type':'application/json'},signal:AbortSignal.timeout(timeout),body:JSON.stringify({model:process.env.OPENAI_TEXT_MODEL||'gpt-5.6-luna',store:false,max_output_tokens:maxOutput,input:[{role:'system',content:system},{role:'user',content:JSON.stringify(limitValue(input))}],text:{verbosity:'medium',format:{type:'json_schema',name,schema,strict:true}}})});
+    response=await (userAI.enabled()?userAI.fetch:fetch)('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`,'Content-Type':'application/json'},signal:AbortSignal.timeout(timeout),body:JSON.stringify({model:process.env.OPENAI_TEXT_MODEL||'gpt-5.6-luna',store:false,max_output_tokens:maxOutput,input:[{role:'system',content:system},{role:'user',content:JSON.stringify(limitValue(input))}],text:{verbosity:'medium',format:{type:'json_schema',name,schema,strict:true}}})});
   }catch(error){
     if(error?.name==='TimeoutError')throw Object.assign(new Error('A resposta demorou mais que o esperado. Tente novamente.'),{status:504});
     throw error;
@@ -157,7 +159,7 @@ async function imageAction(body){
   const palette=Array.isArray(summary.palette)?summary.palette.map(color=>String(color).toUpperCase()).filter(color=>/^#[0-9A-F]{6}$/.test(color)):[];
   if(palette.length!==4) throw Object.assign(new Error('Escolha as quatro cores da plataforma antes de gerar as telas.'),{status:400});
   const prompt=`Crie uma PRÉVIA DE INTERFACE premium, em alta fidelidade, para um sistema empresarial. É uma imagem de design de produto, não um anúncio e não deve conter moldura de notebook. Mostre as três primeiras telas do fluxo aprovado, completas e legíveis, com hierarquia clara, dados plausíveis e uma ação principal evidente. Estética sofisticada, funcional e específica ao problema; evite dashboard genérico e excesso de cartões. Use os textos em português brasileiro.\n\nPALETA OBRIGATÓRIA — use somente estas quatro cores como base do sistema, respeitando contraste e legibilidade:\n${palette.join(', ')}\nNome da paleta: ${summary.palette_name}\n\nWIREFRAME E DIREÇÃO APROVADOS:\n${JSON.stringify(summary)}\n\nPreserve o fluxo, a ordem e as telas indicadas. A imagem serve para aprovação visual antes da implementação do frontend. Não invente funcionalidades fora do escopo e não substitua a paleta.`;
-  const response=await fetch('https://api.openai.com/v1/images/generations',{method:'POST',headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`,'Content-Type':'application/json'},body:JSON.stringify({model:process.env.OPENAI_IMAGE_MODEL||'gpt-image-2',prompt,size:'1536x1024',quality:'high',output_format:'webp',n:1})});
+  const response=await (userAI.enabled()?userAI.fetch:fetch)('https://api.openai.com/v1/images/generations',{method:'POST',headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`,'Content-Type':'application/json'},body:JSON.stringify({model:process.env.OPENAI_IMAGE_MODEL||'gpt-image-2',prompt,size:'1536x1024',quality:'high',output_format:'webp',n:1})});
   const result=await response.json();
   if(!response.ok)throw Object.assign(new Error(result.error?.message||'Não foi possível gerar a prévia visual.'),{status:502});
   const encoded=result.data?.[0]?.b64_json;
@@ -284,13 +286,14 @@ Português brasileiro claro, direto e detalhado. Use títulos funcionais e check
   return enrichFinalPackage(result,body.summary);
 }
 
-module.exports=async function handler(req,res){
+const handler=async function handler(req,res){
   if(req.method!=='POST')return send(res,405,{error:'Método não permitido.'});
   try{
     const raw=typeof req.body==='string'?req.body:JSON.stringify(req.body||{});
     if(Buffer.byteLength(raw)>MAX_BODY_BYTES)return send(res,413,{error:'A jornada ficou grande demais. Recomece com respostas mais curtas.'});
     const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{},action=body.action;
     const user=await authenticate(req);
+    if(action==='readiness'&&userAI.enabled())return send(res,200,await userAI.readiness());
     if(action==='readiness')return send(res,200,readinessStatus());
     if(action==='journey'){
       try{return send(res,200,{journey:await journeyStore().loadActiveJourney({token:bearer(req),userId:user.id,journey:JOURNEY})});}
@@ -306,11 +309,12 @@ module.exports=async function handler(req,res){
       try{return send(res,200,{journeys:await journeyStore().listJourneys({token:bearer(req),userId:user.id,journey:JOURNEY})});}
       catch(error){console.error('super-ai journeys load failed (fail-open):',error.message);return send(res,200,{journeys:[],degraded:true});}
     }
+    if(process.env.PLATFORM_PERSONAL_AI_BLOCKED==='1'&&!userAI.enabled())return send(res,403,{error:'Geração de IA indisponível: o uso das credenciais pessoais do administrador está bloqueado.'});
     const localCodex=process.env.SUPER_AI_LOCAL_CODEX==='1';
-    if(!process.env.OPENAI_API_KEY&&!localCodex)return send(res,503,{error:'A Super IA ainda não foi conectada ao modelo neste ambiente.'});
+    if(!userAI.enabled()&&!process.env.OPENAI_API_KEY&&!localCodex)return send(res,503,{error:'A Super IA ainda não foi conectada ao modelo neste ambiente.'});
     if(!allowed(user.id))return send(res,429,{error:'Muitas tentativas em pouco tempo. Aguarde um minuto.'});
     if(!stages.has(body.stage))return send(res,400,{error:'Etapa inválida.'});
-    if(action==='image'&&!process.env.OPENAI_API_KEY)return send(res,503,{error:'A geração de imagens requer uma chave da API da OpenAI neste ambiente.'});
+    if(action==='image'&&!userAI.enabled()&&!process.env.OPENAI_API_KEY)return send(res,503,{error:'A geração de imagens requer uma chave da API da OpenAI neste ambiente.'});
     if(action==='image')return await streamImage(res,body);
     if(action==='final_prompt')return send(res,200,await finalPromptAction(body));
     if(action!=='turn')return send(res,400,{error:'Ação inválida.'});
@@ -338,4 +342,5 @@ module.exports=async function handler(req,res){
   }catch(error){return send(res,error.status||500,{error:error.status?error.message:'A Super IA encontrou um erro temporário. Tente novamente.'});}
 };
 
+module.exports=(req,res)=>userAI.run(req,()=>handler(req,res));
 module.exports._test={limitValue,outputText,localCodexJson,enrichFinalPackage,frontendExecutionGuide,backendExecutionGuide,cloudflareDeployGuide,readinessStatus,persistTurn,baseSystem,stageSummaryGaps,stageContracts,IMAGE_HEARTBEAT_MS,JOURNEY};

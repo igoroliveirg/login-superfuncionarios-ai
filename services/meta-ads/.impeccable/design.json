@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-05T01:22:53.735Z",
+  "title": "Meta Ads — SuperFuncionários: implementação existente",
+  "extensions": {
+    "implementationRecord": "../BRAND-IMPLEMENTATION.md",
+    "directionContract": "../DESIGN.md",
+    "canonicalBrandTokens": "../../../assets/brand/tokens.css",
+    "scope": "Registro local após cinco correções aprovadas pelo revisor; não substitui DESIGN.md global ou do módulo e não verifica produção.",
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {"name": "mobile-max", "value": "720px"},
+      {"name": "compact-desktop-max", "value": "1100px"},
+      {"name": "wide-desktop-min", "value": "1500px"}
+    ],
+    "focus": {"value": "2px solid var(--cyan, #61d8ce)", "offset": "3px"},
+    "depth": {"strategy": "Superfícies e bordas, sem sombras.", "dialogBackdrop": "rgba(0,0,0,.6)"},
+    "observedDifferences": [
+      "O CSS local repete a paleta canônica sem importar tokens.css.",
+      "Texto secundário e bordas locais diferem dos tokens globais; os valores locais estão no frontmatter do registro.",
+      "Alvos de 44px estão nos botões, campos, seletores de nível e nomes de linhas; não são aplicados a todo link ou summary."
+    ]
+  },
+  "components": [
+    {
+      "name": "Ação principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação ouro com alvo mínimo de 44px, hover e foco visível.",
+      "html": "<button class=\"ds-primary\">Ver campanhas elegíveis</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border:1px solid transparent;border-radius:12px;background:var(--gold,#efb94f);color:var(--bg,#020812);font:650 14px/1.5 system-ui,sans-serif;cursor:pointer}.ds-primary:hover:not(:disabled){filter:brightness(1.12)}.ds-primary:focus-visible{outline:2px solid var(--cyan,#61d8ce);outline-offset:3px}.ds-primary:disabled{opacity:.5;cursor:wait}"
+    },
+    {
+      "name": "Ação secundária",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ação neutra usada em atualização, exportação e abertura de detalhe.",
+      "html": "<button class=\"ds-secondary\">Atualizar dados</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border:1px solid var(--line,#283747);border-radius:12px;background:transparent;color:var(--ink,#f4ede3);font:650 14px/1.5 system-ui,sans-serif;cursor:pointer}.ds-secondary:hover:not(:disabled){filter:brightness(1.12)}.ds-secondary:focus-visible{outline:2px solid var(--cyan,#61d8ce);outline-offset:3px}.ds-secondary:disabled{opacity:.5;cursor:wait}"
+    },
+    {
+      "name": "Busca por nome ou ID",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Campo rotulado, fundo de painel e cursor ouro.",
+      "html": "<label class=\"ds-label\">Buscar por nome ou ID<input class=\"ds-search\" type=\"search\" placeholder=\"Digite para buscar nesta conta\"></label>",
+      "css": ".ds-label{display:block;color:var(--muted,#a7b6c6);font:12px/1.5 system-ui,sans-serif}.ds-search{display:block;margin-top:5px;min-height:44px;width:100%;padding:9px 12px;border:1px solid var(--line,#283747);border-radius:9px;background:var(--panel,#071421);color:var(--ink,#f4ede3);font:14px/1.5 system-ui,sans-serif;caret-color:var(--gold,#efb94f)}.ds-search::placeholder{color:var(--muted,#a7b6c6)}.ds-search:focus-visible{outline:2px solid var(--cyan,#61d8ce);outline-offset:3px}"
+    },
+    {
+      "name": "Navegação operacional",
+      "kind": "nav",
+      "description": "Seleção tonal ouro com estado semântico de página atual; demonstração estática.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Gestão de anúncios\"><button aria-current=\"page\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 5h18M3 12h18M3 19h18M8 3v18\"/></svg>Campanhas</button><button>Criativos</button></nav>",
+      "css": ".ds-nav{display:grid;gap:6px;background:var(--panel,#071421);padding:12px}.ds-nav button{display:flex;align-items:center;gap:10px;min-height:44px;padding:12px;border:1px solid transparent;border-radius:12px;background:none;color:var(--muted,#a7b6c6);font:500 14px/1.5 system-ui,sans-serif;text-align:left;cursor:pointer}.ds-nav button[aria-current=page]{background:#30281a;color:var(--gold,#efb94f)}.ds-nav button:hover{filter:brightness(1.12)}.ds-nav button:focus-visible{outline:2px solid var(--cyan,#61d8ce);outline-offset:3px}.ds-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}"
+    },
+    {
+      "name": "Status atual",
+      "kind": "chip",
+      "description": "Etiquetas informativas, sem interação; texto diferencia atividade e pausa.",
+      "html": "<span class=\"ds-pill ds-active\">Ativo</span> <span class=\"ds-pill ds-paused\">Campanha pausada</span> <span class=\"ds-pill\">Em análise</span>",
+      "css": ".ds-pill{display:inline-block;padding:2px 6px;border-radius:4px;background:#223246;color:#ced9e5;font:11px/1.5 system-ui,sans-serif}.ds-active{color:var(--cyan,#61d8ce);background:#133b39}.ds-paused{color:#f4ce81;background:#3b301c}"
+    },
+    {
+      "name": "Painel de simulação",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Superfície delimitada por borda, sem sombra; declara o limite da função.",
+      "html": "<section class=\"ds-panel\"><h2>Confira uma regra antes de agir</h2><p>Simulação local com os dados de campanhas carregados. Não cria uma automação e não altera seus anúncios.</p></section>",
+      "css": ".ds-panel{padding:22px;border:1px solid var(--line,#283747);border-radius:12px;background:var(--panel,#071421);color:var(--ink,#f4ede3);font:14px/1.5 system-ui,sans-serif}.ds-panel h2{margin:0;font-size:18px;line-height:1.35}.ds-panel p{margin:8px 0 16px;max-width:75ch}"
+    },
+    {
+      "name": "Nome de campanha na tabela",
+      "kind": "custom",
+      "description": "Nome clicável de largura total, com quebra e alvo de 44px; abre diálogo na aplicação.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-row-name\">Nome da campanha</button><span class=\"ds-row-meta\">ID fornecido pela Meta</span></div>",
+      "css": ".ds-row{padding:16px 14px;background:var(--panel,#071421);border-bottom:1px solid var(--line,#283747);font-family:system-ui,sans-serif}.ds-row:hover{background:var(--raised,#0b1a29)}.ds-row-name{display:block;width:100%;min-height:44px;padding:0;border:0;border-radius:0;background:none;color:var(--ink,#f4ede3);font:650 13px/1.5 system-ui,sans-serif;text-align:left;white-space:normal;cursor:pointer}.ds-row-name:hover{text-decoration:underline;text-underline-offset:3px}.ds-row-name:focus-visible{outline:2px solid var(--cyan,#61d8ce);outline-offset:3px}.ds-row-meta{display:block;margin-top:6px;color:var(--muted,#a7b6c6);font-size:11px}"
+    },
+    {
+      "name": "Criativo sem miniatura",
+      "kind": "card",
+      "description": "Estado real de ausência de mídia fornecida pela Meta; sem imagem artificial.",
+      "html": "<article class=\"ds-creative\"><div class=\"ds-media\">Miniatura não disponibilizada pela Meta</div><div class=\"ds-creative-body\"><h3>Nome do anúncio</h3><p>Texto do criativo não disponibilizado</p></div></article>",
+      "css": ".ds-creative{overflow:hidden;border:1px solid var(--line,#283747);border-radius:12px;background:var(--panel,#071421);font:14px/1.5 system-ui,sans-serif;color:var(--ink,#f4ede3)}.ds-media{height:220px;display:flex;align-items:center;justify-content:center;background:#101b29;color:var(--muted,#a7b6c6);font-size:12px}.ds-creative-body{padding:18px}.ds-creative h3{margin:0 0 8px;font-size:15px;line-height:1.4}.ds-creative p{font-size:12px;color:var(--muted,#a7b6c6)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "operar campanhas sem sair do contexto da conta, do período e da fonte.",
+    "overview": "Direção já estabelecida: operar campanhas sem sair do contexto da conta, do período e da fonte. A interface usa o logo SF existente, tipografia sans compacta e números tabulares. Conta e período acompanham as vistas operacionais; o resumo precede a tabela e o gráfico diário aparece depois dela.",
+    "keyCharacteristics": [],
+    "rules": [],
+    "dos": [
+      "Do preservar o logo SF oficial, os tokens canônicos e a direção existente do módulo.",
+      "Do manter conta, período, fuso, origem e semântica de ausência disponíveis durante a leitura dos resultados.",
+      "Do manter acesso às métricas recolhidas no celular, aos detalhes e à rolagem da tabela por teclado.",
+      "Do combinar rótulos de status com cor e conservar foco visível."
+    ],
+    "donts": [
+      "Don't apresentar diagnóstico por regras como IA generativa ou simulação como execução.",
+      "Don't substituir dados ou mídias ausentes por valores e imagens inventados.",
+      "Don't tratar esta fotografia do código como nova aprovação de produção ou auditoria completa de acessibilidade."
+    ]
+  }
+}

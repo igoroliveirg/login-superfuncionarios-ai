@@ -103,7 +103,7 @@ test('local development can use the authenticated Codex CLI without exposing a b
   assert.match(api,/--ignore-user-config/);
   assert.match(api,/--sandbox','read-only'/);
   assert.match(api,/cwd:os\.tmpdir\(\)/);
-  assert.match(api,/if\(process\.env\.SUPER_AI_LOCAL_CODEX==='1'\)return localCodexJson/);
+  assert.match(api,/if\(!userAI\.enabled\(\)&&process\.env\.SUPER_AI_LOCAL_CODEX==='1'\)return localCodexJson/);
   assert.match(client,/volatileImage=result\.image/);
   assert.match(client,/image:volatileImage,imageStage:volatileImageStage/);
   assert.match(api,/A geração de imagens requer uma chave da API da OpenAI/);

@@ -1,0 +1,9 @@
+service.env
+.env*
+node_modules
+platform-reference
+test
+docs
+__pycache__
+*.py
+*.md

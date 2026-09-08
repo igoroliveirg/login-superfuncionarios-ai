@@ -1021,6 +1021,10 @@ html[data-theme="light"] .view{color:#102330}
 html[data-theme="light"] h1,html[data-theme="light"] h2,html[data-theme="light"] h3{color:#102330}
 html[data-theme="light"] .muted{color:#405b6c}
 html[data-theme="light"] .eyebrow{color:#8b5900}
+/* Authentication keeps a dark surface regardless of the application theme. */
+html[data-theme="light"] .auth-shell h1{color:var(--immersao-cream)}
+html[data-theme="light"] .auth-shell .muted{color:var(--immersao-muted)}
+html[data-theme="light"] .auth-shell .eyebrow{color:var(--immersao-gold)}
 
 /* Daylight rail: the entire application changes atmosphere, not only its canvas. */
 html[data-theme="light"] .sidebar{
@@ -1395,4 +1399,8 @@ html[data-theme="light"] .designs-result{color:#405b6c}
 html[data-theme="light"] .resources-result span{color:#815000}
 
 .theme-toggle-compact,.case-filters button{min-height:44px}
+/* Seven destinations: preserve readable touch targets on narrow screens. */
+@media(max-width:760px){.app .mobile-nav{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(72px,1fr);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}.app .mobile-nav::-webkit-scrollbar{display:none}.mobile-nav a{min-height:48px;scroll-snap-align:start}}
 @media(max-width:760px){.observatory-index{min-height:44px;align-items:center}.theme-toggle-compact{min-height:44px}}
+.tools-directory{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
+.tools-directory>a{min-height:48px}
