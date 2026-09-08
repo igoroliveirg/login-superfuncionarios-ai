@@ -52,7 +52,9 @@ const publicFiles = new Map([
   [`${BASE}/app.js`, ['app.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/style.css`, ['style.css', 'text/css; charset=utf-8']],
   [`${BASE}/workspace.css`, ['workspace.css', 'text/css; charset=utf-8']],
-  [`${BASE}/stardust.css`, ['stardust.css', 'text/css; charset=utf-8']],
+  [`${BASE}/platform-theme.css`, ['platform-theme.css', 'text/css; charset=utf-8']],
+  // Backwards-compatible URL for already indexed legal pages; same current theme bytes.
+  [`${BASE}/stardust.css`, ['platform-theme.css', 'text/css; charset=utf-8']],
   [`${BASE}/theme.js`, ['theme.js', 'application/javascript; charset=utf-8']],
   [`${BASE}/brand/logo-superfuncionarios-dark.png`, ['brand/logo-superfuncionarios-dark.png', 'image/png']],
   [`${BASE}/brand/logo-superfuncionarios-light.png`, ['brand/logo-superfuncionarios-light.png', 'image/png']],

@@ -7,6 +7,12 @@ const source=readFileSync(new URL('../content.js',import.meta.url),'utf8');
 const appSource=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 const contentCss=readFileSync(new URL('../content.css',import.meta.url),'utf8');
 
+test('Content typography and daylight tokens follow the platform design contract',()=>{
+  assert.match(contentCss,/\.content-heading h1\{[^}]*font-family:var\(--immersao-font-display/);
+  assert.match(contentCss,/html\[data-theme="light"\] \.content-workspace\{[^}]*--immersao-text:#102a3a/);
+  assert.match(contentCss,/html\[data-theme="light"\] \.content-workspace\{[^}]*--immersao-muted:#405b6c/);
+});
+
 function boot(fetchImpl,{token='member-token',urlApi=URL,contentEditor,publishingUi}={}){
   const window={memberDb:{session:{access_token:token}},...(contentEditor?{ContentEditor:contentEditor}:{}),...(publishingUi?{ContentPublishingUI:publishingUi}:{})};
   const context=vm.createContext({window,fetch:fetchImpl,AbortController,URL:urlApi,URLSearchParams,TextEncoder,btoa:value=>Buffer.from(value,'binary').toString('base64'),crypto:{randomUUID:()=>`request-${Math.random().toString(16).slice(2).padEnd(8,'0')}`},setTimeout,clearTimeout,console});

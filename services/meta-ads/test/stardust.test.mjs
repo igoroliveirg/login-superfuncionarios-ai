@@ -46,18 +46,18 @@ test('Stardust theme boot precedes CSS and application, and does not use unsafe 
   assert.match(html,/<dialog[^>]*aria-labelledby="detail-title"/);
 });
 
-test('Stardust styles, boot, official logos and legal pages are served with unchanged strict CSP',async t=>{
+test('Platform theme, boot, official logos and legal pages are served with unchanged strict CSP',async t=>{
   const store=createStore(':memory:',randomBytes(32).toString('hex'));
   const server=createServer({config:{origin:'http://127.0.0.1',supabaseUrl:'https://auth.example.test'},store,meta:{}});
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   t.after(()=>{server.close();store.close();});
   const origin=`http://127.0.0.1:${server.address().port}${BASE}`;
-  for(const path of ['/theme.js','/stardust.css','/','/privacidade/','/exclusao/','/bussola/privacidade/','/bussola/exclusao/']){
+  for(const path of ['/theme.js','/platform-theme.css','/','/privacidade/','/exclusao/','/bussola/privacidade/','/bussola/exclusao/']){
     const response=await fetch(origin+path);assert.equal(response.status,200,path);
     assert.match(response.headers.get('content-security-policy'),/script-src 'self'/);
     assert.doesNotMatch(response.headers.get('content-security-policy'),/unsafe-inline|unsafe-eval/);
     const text=await response.text();
-    if(path.endsWith('/')){assert.match(text,/\/theme.js/);assert.match(text,/\/stardust.css/);assert.match(text,/data-theme-toggle/);}
+    if(path.endsWith('/')){assert.match(text,/\/theme.js/);assert.match(text,/\/(?:platform-theme|stardust)\.css/);assert.match(text,/data-theme-toggle/);}
   }
   for(const [theme,expected] of [['dark','ff66876304755472508347a85c4c8f13395fe307358c91825bf86a7513bce02a'],['light','27fc97413bdb1fe1cd88aab9d43390e702d737032fc7eb132a888fe1275a79ce']]){
     const path=origin+`/brand/logo-superfuncionarios-${theme}.png`;

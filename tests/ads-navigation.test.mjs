@@ -33,3 +33,15 @@ test('Ads shell exposes both sibling tools without mixing their responsibilities
   assert.match(switcher,/href="\/#conteudo">Conteúdo/);
   assert.match(ads,/href="\/#ferramentas">Ferramentas/);
 });
+test('Ads shell uses the current platform theme instead of the discontinued legacy stylesheet',()=>{
+  assert.match(ads,/href="\/integracoes\/meta\/platform-theme\.css"/);
+  assert.doesNotMatch(ads,/href="\/integracoes\/meta\/stardust\.css"/);
+  assert.match(ads,/name="theme-color" content="#020812"/);
+  const css=readFileSync(new URL('../services/meta-ads/public/platform-theme.css',import.meta.url),'utf8');
+  assert.match(css,/--cosmos: #020812/);
+  assert.match(css,/--night: #071421/);
+  assert.match(css,/--surface: #0b1a29/);
+  assert.match(css,/--gold: #efb94f/);
+  assert.match(css,/--cream: #f4ede3/);
+  assert.match(css,/\.ads-platform \.sidebar \{ width: 232px/);
+});

@@ -30,11 +30,14 @@ html[data-theme="light"] .content-workspace{--content-text:#102a3a;--content-mut
 @container contentpanel (max-width:520px){.content-production-list article{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:14px!important}.content-production-thumb{grid-column:1;grid-row:auto;width:100%;max-height:220px;aspect-ratio:16/9}.content-production-summary,.content-production-actions{grid-column:1}.content-production-actions{width:100%}.content-production-actions .button{flex:1 1 180px}}
 @container contentpanel (max-width:620px){.cp-snapshot-picker{grid-template-columns:1fr}}
 
+/* Keep every Content component on the active daylight palette. */
+html[data-theme="light"] .content-workspace{--content-text:#102a3a;--content-muted:#405b6c;--immersao-text:#102a3a;--immersao-muted:#405b6c;--immersao-gold:#8b5900;--immersao-cyan:#087f7a}
+
 /* Content command center — competitive UX synthesis, 2026-09-07 */
 .content-workspace{gap:20px;max-width:1560px}
 .content-heading{align-items:center;padding:12px 0 18px}
 .content-heading>div{max-width:680px}
-.content-heading h1{margin:4px 0 6px;font-family:"SF Pro Display",Inter,ui-sans-serif,system-ui,sans-serif;font-size:clamp(2.1rem,4vw,3.4rem);font-weight:720;line-height:1;letter-spacing:-.04em}
+.content-heading h1{margin:4px 0 6px;font-family:var(--immersao-font-display,"Iowan Old Style",Baskerville,"Palatino Linotype",Georgia,serif);font-size:clamp(2.75rem,5vw,5rem);font-weight:400;line-height:.92;letter-spacing:-.04em}
 .content-heading>div>p:last-child{font-size:.95rem}
 .content-toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,420px);gap:14px;align-items:center}
 .content-area-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:4px;border-radius:12px}

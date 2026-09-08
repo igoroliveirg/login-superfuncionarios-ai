@@ -1,18 +1,19 @@
-/* Stardust 1.0 — official primitives; application aliases preserve contrast in both themes. */
+/* SuperFuncionarios platform theme.
+   Mirrors DESIGN.md and the member-area shell. Keep this scoped and token-led. */
 :root {
   color-scheme: dark;
-  --cosmos: #020a13;
-  --night: #061625;
-  --surface: #0a1c2b;
+  --cosmos: #020812;
+  --night: #071421;
+  --surface: #0b1a29;
   --mineral: #102332;
   --line: #213747;
-  --cream: #f7f0e6;
-  --muted: #a9b9c9;
+  --cream: #f4ede3;
+  --muted: #9aabbd;
   --quiet: #71879a;
-  --gold: #f4b942;
-  --gold-light: #ffd978;
-  --gold-deep: #b97714;
-  --cyan: #58e2db;
+  --gold: #efb94f;
+  --gold-light: #f5ce7b;
+  --gold-deep: #cd8f27;
+  --cyan: #61d8ce;
   --success: #52d6a6;
   --warning: #ffcc66;
   --danger: #ff6f75;
@@ -267,7 +268,7 @@ footer { gap: 24px; flex-wrap: wrap; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* Production shell parity: login.superfuncionarios.ai, verified 2026-09-05.
+/* Production shell parity: login.superfuncionarios.ai.
    Content components retain their accessible sizing; chrome follows the main app. */
 .ads-platform .sidebar { width: 232px; padding: 28px 18px; background: rgba(2,8,18,.88); overflow-y: auto; }
 .ads-platform .workspace { margin-left: 232px; }
