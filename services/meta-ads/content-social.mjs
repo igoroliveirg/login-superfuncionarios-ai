@@ -154,9 +154,9 @@ export function createContentSocial({filename=':memory:',key,resolveBrand,resolv
       const claimed=db.prepare('UPDATE content_social_flows SET consumed=1 WHERE state_hash=? AND nonce_hash=? AND consumed=0 AND expires>? AND epoch=(SELECT epoch FROM content_social_epochs WHERE owner=? AND brand=? AND provider=?) AND epoch=?').run(stateHash,hash(input.browserNonce),clock(),row.owner,row.brand,row.provider,row.epoch);
       if(claimed.changes!==1)invalidFlow();
       let auth,observation;
-      try{auth=await p.exchange({code:input.code,transport,now:clock});}catch{fail(502,'SOCIAL_PROVIDER_UNAVAILABLE','O provedor não concluiu a verificação. Inicie uma nova conexão.');}
+      try{auth=await p.exchange({code:input.code,transport,now:clock});}catch(error){console.warn('Content social provider verification failed',{stage:'exchange',provider:row.provider,code:error?.code||'unknown'});fail(502,'SOCIAL_PROVIDER_UNAVAILABLE','O provedor não concluiu a verificação. Inicie uma nova conexão.');}
       validateAuth(auth);
-      try{observation=await p.inspect({token:auth.token,expiresAt:auth.expiresAt,transport:readTransport(row.provider,auth.token),now:clock});}catch{fail(502,'SOCIAL_PROVIDER_UNAVAILABLE','O provedor não concluiu a verificação. Inicie uma nova conexão.');}
+      try{observation=await p.inspect({token:auth.token,expiresAt:auth.expiresAt,transport:readTransport(row.provider,auth.token),now:clock});}catch(error){console.warn('Content social provider verification failed',{stage:'inspect',provider:row.provider,code:error?.code||'unknown'});fail(502,'SOCIAL_PROVIDER_UNAVAILABLE','O provedor não concluiu a verificação. Inicie uma nova conexão.');}
       await authorize(row.owner,row.brand);
       if(configured(row.provider).evidence.id!==protocol.id)protocolBlocked();
       return transaction(()=>{

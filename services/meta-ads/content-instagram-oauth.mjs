@@ -49,19 +49,22 @@ export function createInstagramLoginOAuth(config={}){
     async exchange({code,transport,now}){
       const at=clock(now);if(typeof code!=='string'||!/^[A-Za-z0-9._~-]{8,8192}$/.test(code))fail('INSTAGRAM_OAUTH_PROVIDER','O código OAuth do Instagram é inválido.');
       const body=new URLSearchParams({client_id:config.appId,client_secret:config.appSecret,grant_type:'authorization_code',redirect_uri:callback.href,code}).toString();
-      const short=await call(transport,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body});
-      const shortToken=token(short.access_token);if(typeof short.user_id!=='string'&&!Number.isSafeInteger(short.user_id))fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou o usuário autenticado.');
+      let short;try{short=await call(transport,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body});}catch(error){console.warn('Instagram OAuth exchange failed',{stage:'short-exchange',code:error?.code||'unknown'});throw error;}
+      let shortToken;try{shortToken=token(short.access_token);}catch(error){console.warn('Instagram OAuth exchange failed',{stage:'short-token',code:error?.code||'unknown'});throw error;}const userId=short.user_id;if(!(typeof userId==='string'&&/^\d{1,30}$/.test(userId))&&!(typeof userId==='number'&&Number.isInteger(userId)&&userId>0)){console.warn('Instagram OAuth exchange failed',{stage:'short-user',code:'INSTAGRAM_OAUTH_PROVIDER'});fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou o usuário autenticado.');}
       const longUrl=new URL(LONG_LIVED);longUrl.searchParams.set('grant_type','ig_exchange_token');longUrl.searchParams.set('client_secret',config.appSecret);longUrl.searchParams.set('access_token',shortToken);
-      const long=await call(transport,longUrl.href,{method:'GET',headers:{Accept:'application/json'}}),expiresIn=long.expires_in;
-      if(!Number.isSafeInteger(expiresIn)||expiresIn<60||expiresIn>90*24*60*60)fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou a validade da credencial.');
-      return {token:token(long.access_token),expiresAt:at+expiresIn*1000};
+      let long;try{long=await call(transport,longUrl.href,{method:'GET',headers:{Accept:'application/json'}});}catch(error){console.warn('Instagram OAuth exchange failed',{stage:'long-exchange',code:error?.code||'unknown'});throw error;}const expiresIn=long.expires_in;
+      if(!Number.isSafeInteger(expiresIn)||expiresIn<60||expiresIn>90*24*60*60){console.warn('Instagram OAuth exchange failed',{stage:'long-expiry',code:'INSTAGRAM_OAUTH_PROVIDER'});fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou a validade da credencial.');}
+      let longToken;try{longToken=token(long.access_token);}catch(error){console.warn('Instagram OAuth exchange failed',{stage:'long-token',code:error?.code||'unknown'});throw error;}return {token:longToken,expiresAt:at+expiresIn*1000};
     },
     async inspect({token:accessToken,expiresAt,transport,now}){
       const at=clock(now),credential=token(accessToken),credentialExpiresAt=clock(expiresAt);if(credentialExpiresAt<=at)fail('INSTAGRAM_OAUTH_PROVIDER','A credencial Instagram já expirou.');const profileUrl=new URL(`https://graph.instagram.com/${registeredEvidence.apiVersion}/me`);profileUrl.searchParams.set('fields','id,username,account_type');
-      const headers={Authorization:`Bearer ${credential}`,Accept:'application/json'},profile=await call(transport,profileUrl.href,{method:'GET',headers}),permissionsUrl=new URL(`https://graph.instagram.com/${registeredEvidence.apiVersion}/me/permissions`),permissions=await call(transport,permissionsUrl.href,{method:'GET',headers});
-      const accountType=profile.account_type==='BUSINESS'?'BUSINESS':['CREATOR','MEDIA_CREATOR'].includes(profile.account_type)?'CREATOR':null;if(!/^\d{1,30}$/.test(String(profile.id||''))||typeof profile.username!=='string'||!/^[A-Za-z0-9._]{1,30}$/.test(profile.username)||!accountType)fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou um perfil profissional elegível.');
-      const grants={};if(!Array.isArray(permissions.data))fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou as permissões concedidas.');
-      for(const grant of permissions.data){const name=grant?.permission,reportedExpiresAt=Number.isSafeInteger(grant?.expires_at)?grant.expires_at*1000:null,grantExpiresAt=Math.min(reportedExpiresAt&&reportedExpiresAt>at?reportedExpiresAt:credentialExpiresAt,credentialExpiresAt,registeredEvidence.validUntil);if(requestedScopes.includes(name)&&grant.status==='granted'&&grantExpiresAt>at)grants[name]={status:'granted',expiresAt:grantExpiresAt};}
+      const headers={Authorization:`Bearer ${credential}`,Accept:'application/json'};let profile;try{profile=await call(transport,profileUrl.href,{method:'GET',headers});}catch(error){console.warn('Instagram OAuth inspection failed',{stage:'profile-request',code:error?.code||'unknown'});throw error;}
+      const accountType=profile.account_type==='BUSINESS'?'BUSINESS':['CREATOR','MEDIA_CREATOR'].includes(profile.account_type)?'CREATOR':null;if(!/^\d{1,30}$/.test(String(profile.id||''))||typeof profile.username!=='string'||!/^[A-Za-z0-9._]{1,30}$/.test(profile.username)||!accountType){console.warn('Instagram OAuth inspection failed',{stage:'profile-validation',code:'INSTAGRAM_OAUTH_PROVIDER'});fail('INSTAGRAM_OAUTH_PROVIDER','O Instagram não confirmou um perfil profissional elegível.');}
+      // Instagram Login confirms the requested scope set through its all-or-nothing
+      // consent screen. Unlike Facebook Login, graph.instagram.com does not expose
+      // GET /me/permissions for this token type. These grants record consent only;
+      // server-side capability evidence still gates every publishing/insights action.
+      const grantExpiresAt=Math.min(credentialExpiresAt,registeredEvidence.validUntil),grants=Object.fromEntries(requestedScopes.map(name=>[name,{status:'granted',expiresAt:grantExpiresAt}]));
       const externalProfileId=String(profile.id);let capabilities;
       if(config.resolveCapabilities!==undefined){
         if(typeof config.resolveCapabilities!=='function')fail('INSTAGRAM_OAUTH_CONFIGURATION','O verificador de capacidades precisa ser uma função de servidor.');
